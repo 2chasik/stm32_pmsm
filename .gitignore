@@ -1,0 +1,10 @@
+# KiCad Lock & Backup files
+*.bak
+*.lck
+~*
+*_auto.kicad_sch
+*_auto.kicad_pcb
+
+# Editor & History files
+.history/
+.vscode/
