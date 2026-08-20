@@ -1,0 +1,60 @@
+const fs = require('fs');
+const text = fs.readFileSync(process.argv[2], 'utf8');
+
+function balancedBlocks(source, marker) {
+  const out = [];
+  let from = 0;
+  while ((from = source.indexOf(marker, from)) >= 0) {
+    let depth = 0, inString = false, escaped = false;
+    for (let i = from; i < source.length; i++) {
+      const c = source[i];
+      if (inString) {
+        if (escaped) escaped = false;
+        else if (c === '\\') escaped = true;
+        else if (c === '"') inString = false;
+      } else if (c === '"') inString = true;
+      else if (c === '(') depth++;
+      else if (c === ')' && --depth === 0) { out.push(source.slice(from, i + 1)); from = i + 1; break; }
+    }
+  }
+  return out;
+}
+
+const nets = new Map();
+for (const block of balancedBlocks(text, '\n\t\t(net')) {
+  const name = block.match(/\(name "([^"]+)"\)/)?.[1];
+  if (!name) continue;
+  const nodes = [...block.matchAll(/\(node\s+\(ref "([^"]+)"\)\s+\(pin "([^"]+)"\)/g)].map(m => `${m[1]}.${m[2]}`);
+  nets.set(name.replace(/^\//, ''), new Set(nodes));
+}
+
+const expected = {
+  '+3.3V': ['U4.11', 'U4.12', 'C303.1', 'C304.1', 'R306.1'],
+  GND: ['U4.5', 'U4.13', 'C303.2', 'C304.2'],
+  CUR_U: ['U1.8', 'R10.2'], CUR_V: ['U1.9', 'R11.2'], CUR_W: ['U1.10', 'R12.2'],
+  VBUS_SENSE: ['U1.11', 'R401.2', 'R402.1', 'C401.1'],
+  TIM1_CH1: ['U1.42', 'U2.37'], TIM1_CH1N: ['U1.21', 'U2.38'],
+  TIM1_CH2: ['U1.43', 'U2.39'], TIM1_CH2N: ['U1.24', 'U2.40'],
+  TIM1_CH3: ['U1.44', 'U2.41'], TIM1_CH3N: ['U1.25', 'U2.42'],
+  DRV_CS: ['U1.18', 'U2.32'], SPI1_SCK: ['U1.19', 'U2.31', 'U4.2'],
+  SPI1_MISO: ['U1.20', 'U2.29', 'U4.3'], SPI1_MOSI: ['U1.58', 'U2.30', 'U4.4'],
+  DRV_EN: ['U1.22', 'U2.33'], DRV_nFAULT: ['U1.23', 'U2.28'],
+  CAN_RX: ['U1.34', 'U3.4'], CAN_TX: ['U1.35', 'U3.1'],
+  ENC_CS: ['U1.14', 'U4.1', 'R306.2'],
+  ENC_A: ['U1.12', 'R303.2'], ENC_B: ['U1.13', 'R304.2'], ENC_Z: ['U1.51', 'R305.2'],
+  PHASE_U: ['U2.9', 'Q1.3', 'Q2.2', 'J2.1'],
+  PHASE_V: ['U2.16', 'Q3.3', 'Q4.2', 'J2.2'],
+  PHASE_W: ['U2.19', 'Q5.3', 'Q6.2', 'J2.3']
+};
+
+const failures = [];
+for (const [name, requiredNodes] of Object.entries(expected)) {
+  const nodes = nets.get(name);
+  if (!nodes) { failures.push(`${name}: net missing`); continue; }
+  for (const node of requiredNodes) if (!nodes.has(node)) failures.push(`${name}: missing ${node}`);
+}
+if (failures.length) {
+  console.error(failures.join('\n'));
+  process.exit(1);
+}
+console.log(`PASS: ${Object.keys(expected).length} critical nets verified.`);

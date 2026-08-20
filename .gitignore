@@ -1,10 +1,43 @@
-# KiCad Lock & Backup files
+# KiCad local state, locks, and backups
+*-backups/
 *.bak
+*.kicad_prl
+*.kicad_pro-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
 *.lck
-~*
-*_auto.kicad_sch
-*_auto.kicad_pcb
+~*.lck
+fp-info-cache
 
-# Editor & History files
+# Generated KiCad review/export files
+_as5047_review/
+_final_review/
+_review/
+*.net
+
+# STM32CubeIDE / embedded build output
+Debug/
+Release/
+build/
+cmake-build-*/
+.settings/
+.metadata/
+*.launch
+
+# Editors and operating systems
 .history/
 .vscode/
+.idea/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+~*
+
+# Local migration backup; never publish to GitHub
+.local_backup/
