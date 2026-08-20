@@ -1,6 +1,6 @@
 # STM32G474 FOC firmware baseline
 
-`stm32g474.ioc`는 Rev E5 회로도의 핀맵과 주변장치를 반영한 STM32CubeMX 시작 설정입니다. 아직 생성된 HAL 프로젝트나 완성된 FOC 제어 코드는 포함하지 않습니다.
+`stm32g474.ioc`는 현재 Rev E7 하드웨어의 MCU 핀맵과 주변장치를 반영한 STM32CubeMX 시작 설정입니다. Rev E7의 풋프린트·커넥터 변경은 MCU 핀 할당을 바꾸지 않았습니다. 아직 생성된 HAL 프로젝트나 완성된 FOC 제어 코드는 포함하지 않습니다.
 
 ## 주요 설정
 

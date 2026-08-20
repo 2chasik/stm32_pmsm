@@ -11,7 +11,7 @@ Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV BLDC, 12 V bring-up 
 | 3 | PC14 | Unused / spare |
 | 4 | PC15 | Unused / spare |
 | 5 | PF0-OSC_IN | HSE 8 MHz crystal OSC_IN |
-| 6 | PF1-OSC_OUT | HSE 8 MHz crystal OSC_OUT via R1 TBD |
+| 6 | PF1-OSC_OUT | HSE 8 MHz crystal OSC_OUT via R1 0 ohm initial tuning link |
 | 7 | PG10-NRST | NRST network, reset switch, SWD J1 pin 4 |
 | 8 | PC0 | CUR_U, ADC12_IN6 |
 | 9 | PC1 | CUR_V, ADC12_IN7 |
@@ -25,7 +25,7 @@ Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV BLDC, 12 V bring-up 
 | 17 | PA3 | Unused / spare |
 | 18 | PA4 | DRV_CS -> DRV8323RS nSCS |
 | 19 | PA5 | SPI1_SCK -> DRV8323RS SCLK + AS5047P CLK |
-| 20 | PA6 | SPI1_MISO <- DRV8323RS SDO + AS5047P MISO |
+| 20 | PA6 | SPI1_MISO <- DRV8323RS SDO + AS5047P MISO through R307 100 Ohm |
 | 21 | PA7 | TIM1_CH1N -> DRV8323RS INLA |
 | 22 | PC4 | DRV_EN -> DRV8323RS ENABLE |
 | 23 | PC5 | DRV_nFAULT <- DRV8323RS nFAULT, EXTI |
@@ -140,8 +140,8 @@ Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV BLDC, 12 V bring-up 
 | J2 motor | 1 | PHASE_U |
 | J2 motor | 2 | PHASE_V |
 | J2 motor | 3 | PHASE_W |
-| J5 power input | 1 | 12-25.2 V input / VMOT_RAW |
-| J5 power input | 2 | GND |
+| J5 AMASS XT60PW-M | 1 | GND / connector `-` |
+| J5 AMASS XT60PW-M | 2 | 12-25.2 V input / VMOT_RAW / connector `+` |
 
 ## Board-mounted AS5047P
 
@@ -149,7 +149,7 @@ Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV BLDC, 12 V bring-up 
 |---:|---|
 | 1 CSn | ENC_CS, PA2; 10 kOhm pull-up to +3.3V |
 | 2 CLK | SPI1_SCK, shared with DRV8323RS |
-| 3 MISO | SPI1_MISO, shared tri-state bus with DRV8323RS |
+| 3 MISO | 100 Ohm through R307 to SPI1_MISO, shared with DRV8323RS SDO |
 | 4 MOSI | SPI1_MOSI, shared with DRV8323RS |
 | 5 TEST | GND |
 | 6 B | 100 Ohm -> ENC_B -> PA1/TIM2_CH2 |
@@ -159,13 +159,22 @@ Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV BLDC, 12 V bring-up 
 | 13 GND | GND |
 | 14 I/PWM | 100 Ohm -> ENC_Z -> PA15/GPIO-EXTI |
 
-## Deliberately still TBD before PCB fabrication
+## Resolved package mapping
 
-- Exact CSD18540Q5B symbol/land pattern and multi-pad G/D/S mapping. The current power-stage MOSFET symbol is still a logical placeholder.
-- Exact 2 mOhm shunt part number and footprint / power derating.
-- VMOT and motor connector exact high-current part numbers / footprints.
-- 470 uF / 50 V bulk capacitor exact part and ripple-current rating.
-- Fuse exact part/holder and final rating.
-- HSE crystal exact part, load capacitors C11/C12, and R1 value.
+- CSD18540Q5B uses project footprint `MotorDriver_Footprints:CSD18540Q5B_DNK` based on the TI `SLPS488B` recommended pattern.
+- Logical footprint pads group physical package contacts as `1=Gate(pin 4)`, `2=Drain(pins 5-8)`, and `3=Source(pins 1-3)`.
+- See [`CSD18540Q5B_FOOTPRINT.md`](CSD18540Q5B_FOOTPRINT.md) for dimensions and layout requirements.
+- J5 uses AMASS `XT60PW-M30.G.Y` and `Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal`. The installed footprint marks pad 1 as negative and pad 2 as positive, so the schematic mapping is fixed as `1=GND`, `2=VMOT_RAW`. See [`XT60PW_INPUT.md`](XT60PW_INPUT.md).
+- J2 uses AMASS `MR60PW-M.G.B` and `MotorDriver_Footprints:AMASS_MR60PW-M_1x03_Horizontal`; `1/2/3=PHASE_U/V/W`.
+- J1 uses JST SH `SM05B-SRSS-TB(LF)(SN)`. J3/J4 use JST GH `SM03B-GHS-TB(LF)(SN)` as CAN IN/OUT.
+- F1 is Littelfuse `0463030.ER`; C_BUS1/4/5/6 are Panasonic `EEHZV1H121P`; Y1 is ECS `ECS-080-8-33AQ-JEN-TR3`.
+- See [`FOOTPRINT_SELECTION.md`](FOOTPRINT_SELECTION.md) for all selected packages and manufacturer-drawing dimensions.
+
+## Deliberately still open before PCB fabrication
+
+- Real-sample connector insertion clearance, cable bend radius and contact-temperature validation.
+- C_BUS1/4/5/6 ripple current, 10.2 mm component height and enclosure clearance.
+- C11/C12 10 pF and R1 0 ohm are initial HSE tuning values; verify oscillator margin on hardware.
+- Fuse/copper temperature, interrupting capability and upstream/downstream protection coordination.
 - Reverse-polarity protection, pre-charge/inrush, and sustained regenerative-energy handling for the final 6-axis system.
 - AS5047P footprint-center/shaft-center datum, diametrically magnetized magnet, air gap and magnetic field validation.

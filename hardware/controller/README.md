@@ -1,4 +1,4 @@
-# STM32G474 + DRV8323RS / 5010 360KV motor controller (Rev E5)
+# STM32G474 + DRV8323RS / 5010 360KV motor controller (Rev E7)
 
 This directory is the canonical KiCad source. The matching STM32CubeMX configuration is [`../../firmware/stm32g474_foc/stm32g474.ioc`](../../firmware/stm32g474_foc/stm32g474.ioc). Project-level status and the fabrication blockers are summarized in [`../../docs/PROJECT_STATUS.md`](../../docs/PROJECT_STATUS.md).
 
@@ -8,14 +8,40 @@ This directory is the canonical KiCad source. The matching STM32CubeMX configura
 - PWM: 20 kHz
 - Phase current design target: 20 A continuous, 40 A short peak (must be thermally validated on the real PCB)
 - Gate driver: DRV8323RS
-- MOSFET candidate: CSD18540Q5B, 60 V
-- Current shunts: 2 mOhm, >=3 W, 2512 low-TCR; CSA gain start at 10 V/V
+- MOSFET: CSD18540Q5B, 60 V, project-local TI DNK footprint verified
+- Current shunts: Bourns CRE2512-FZ-R002E-3, 2 mOhm, 3 W, 1%, 50 ppm/degC; CSA gain must be set to 10 V/V before PWM
+- Detachable DC input: AMASS XT60PW-M30.G.Y, horizontal board male, KiCad pad 1=GND(-), pad 2=VMOT_RAW(+)
+- Detachable motor output: AMASS MR60PW-M.G.B, horizontal board male, pads 1/2/3=PHASE_U/V/W
+- CAN daisy chain: two JST GH 3-pin horizontal connectors, pins 1/2/3=CANH/CANL/GND
+
+## Finalized CSD18540Q5B package mapping
+
+- Q1-Q6 use `MotorDriver_Footprints:CSD18540Q5B_DNK`, a project-local footprint based on the TI SLPS488B recommended PCB pattern.
+- Schematic logical pads map as `1=Gate`, `2=Drain`, `3=Source`; the package contacts are grouped as physical `4=Gate`, `5-8=Drain`, and `1-3=Source`.
+- The copper pattern and paste apertures are documented in [`docs/CSD18540Q5B_FOOTPRINT.md`](docs/CSD18540Q5B_FOOTPRINT.md).
+- Final layout still requires switch-node, gate-loop, copper-current-density, thermal-via and assembly-voiding review.
+
+## Finalized phase-current shunts
+
+- R207-R209 use `MotorDriver_Footprints:CRE2512_R002_3W`, based on the Bourns CRE2512 R001-R004 recommended land pattern.
+- The selected order code is `CRE2512-FZ-R002E-3` (LCSC `C840614`): 2 mOhm, 3 W at 70 degC, 1%, 50 ppm/degC, AEC-Q200.
+- At 20 A the loss is 0.8 W. At 40 A it is 3.2 W, so 40 A remains a short-peak condition requiring measured PCB thermal validation.
+- Pad 1 is the low-side MOSFET source / `SPx`; pad 2 is GND / `SNx`. High-current copper enters the outer pad edges and the matched Kelvin pair leaves the inner pad edges.
+- DRV8323RS resets to 20 V/V. Firmware must select `CSA_GAIN=01b` (10 V/V), calibrate the CSA offsets, and verify the setting before enabling PWM. Details are in [`docs/CRE2512_SHUNT.md`](docs/CRE2512_SHUNT.md).
 
 ## Sheets
 - `stm32G474.kicad_sch`: MCU + DRV8323RS + buck + SWD + clock, plus VBUS ADC input on PC3/ADC1_IN9
 - `power_stage.kicad_sch`: six MOSFET bridge, 3 shunts, gate resistors, local DC-link capacitors, motor connector
-- `interfaces.kicad_sch`: TCAN3413, 120-ohm optional termination, CAN ESD, and board-mounted AS5047P encoder with SPI + A/B/I outputs
-- `power_input.kicad_sch`: input connector, 30 A fuse placeholder, SMCJ28A TVS, input ceramics and bus-voltage divider
+- `interfaces.kicad_sch`: TCAN3413, CAN IN/OUT JST GH connectors, 120-ohm optional termination, CAN ESD, and board-mounted AS5047P encoder with SPI + A/B/I outputs
+- `power_input.kicad_sch`: input connector, Littelfuse 0463 30 A fuse, SMCJ28A TVS, input ceramics and bus-voltage divider
+
+## Finalized detachable power input
+
+- J5 uses AMASS `XT60PW-M30.G.Y` with `Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal`.
+- The connector is a right-angle board male, intended to mate with a cable-side XT60 female.
+- The installed footprint marks pad 1 as `-` and pad 2 as `+`. J5 is therefore wired as `1=GND`, `2=VMOT_RAW`; this corrects the opposite numbering used by the previous generic connector.
+- AMASS lists the series at 35 A maximum and 80 VDC. Actual worst-case DC-bus current, cable gauge, contact temperature and insertion clearance still require system validation.
+- Selection, pad dimensions and layout requirements are documented in [`docs/XT60PW_INPUT.md`](docs/XT60PW_INPUT.md).
 
 ## Added in Rev D: board indicators
 - `D2 PWR_GREEN` + `R13 1k`: +3.3 V power indicator. No firmware/CubeMX setup is required.
@@ -37,13 +63,17 @@ The repository IOC already configures `PC6` as:
 - ESD2CANFD24 SOT-23 added on CANH/CANL; place it physically close to the CAN connector.
 - AS5047P is powered from 3.3 V with local 100 nF + 1 uF decoupling; A/B/I use 100-ohm series damping.
 
-## Intentionally NOT finalized yet
-1. **CSD18540Q5B exact PCB land pattern / pin grouping.** The schematic still uses a 3-pin placeholder and the footprint remains blank. Before PCB layout, make/verify the TI DNK 5x6 SON footprint and grouped source/drain pad mapping against the TI package drawing.
-2. **High-current power and motor connector footprints.** Mechanical connector choice depends on cable gauge, assembly style and target current. Use keyed / touch-safe connectors with sufficient current rating.
-3. **Bulk 470 uF / 50 V exact capacitor part and footprint.** Select by ripple current, ESR, height and JLC availability.
-4. **Encoder magnet/mechanics.** Select a diametrically magnetized magnet and validate its diameter, air gap, centering, and field strength against the AS5047P datasheet before PCB fabrication.
-5. **Reverse-polarity, precharge/inrush and sustained regenerative braking.** These should be sized at system level for the final six-axis supply/distribution once the power supply/battery, harness, arm inertia and deceleration requirements are known. A TVS must not be used as a braking-energy dump.
-6. **Fuse exact part.** `F1=30A SLOW/TBD` is a design placeholder, not a final protection rating. Coordinate it with the cable, connector and supply fault current.
+## PCB/mechanical items intentionally not finalized yet
+
+All 96 schematic components now have assigned, resolvable footprints. The remaining gates are physical or system-level:
+
+1. **PCB outline and actuator datum.** Extract the final outline, mounting holes and AS5047P shaft center from the user's final 67 mm-class actuator model.
+2. **Connector/enclosure clearance.** Check real MR60/XT60/JST parts or trusted STEP models against cover openings, mating travel and cable bend radius.
+3. **Encoder magnet/mechanics.** Select a diametrically magnetized magnet and validate diameter, air gap, centering and field strength before fabrication.
+4. **Thermal/current proof.** Validate MOSFET, shunt, fuse, connector, copper and via temperatures at 20 A continuous and define the allowed 40 A peak duration.
+5. **Reverse-polarity, precharge/inrush and sustained regenerative braking.** Size these at system level for the final six-axis supply/distribution. A TVS is transient protection, not a braking-energy dump.
+
+Exact footprint selection, mates, custom pad dimensions and official sources are in [`docs/FOOTPRINT_SELECTION.md`](docs/FOOTPRINT_SELECTION.md).
 
 ## Bring-up
 1. First power at 12 V with a current-limited bench supply (2-3 A limit).
@@ -95,7 +125,34 @@ The remaining warnings are generated-library/footprint-table notices, off-grid e
 ## Rev E5 on-board AS5047P
 
 - Replaced the external J4 encoder front end with a board-mounted AS5047P in TSSOP-14.
-- Shared SPI1 with the DRV8323RS: PA5=SCK, PA6=MISO and PB5=MOSI. Each device has its own chip select; AS5047P `ENC_CS` uses PA2 and has a 10 kOhm pull-up.
+- Shared SPI1 with the DRV8323RS: PA5=SCK, PA6=MISO and PB5=MOSI. R307 adds 100-ohm series isolation between the AS5047P MISO output and the shared bus. Each device has its own chip select; AS5047P `ENC_CS` uses PA2 and has a 10 kOhm pull-up.
 - Kept incremental feedback available: AS5047P A/B/I feed PA0/PA1/PA15 through 100-ohm series resistors.
 - Wired 3.3-V mode per the datasheet: VDD and VDD3V3 together, 100 nF + 1 uF local bypass, TEST and GND tied to GND; U/V/W are intentionally unused.
-- The hierarchical netlist passes 27 critical-net assertions, including the encoder power, SPI, CS and ABI paths. ERC reports 0 errors.
+- The hierarchical netlist passes 28 critical-net assertions, including both sides of R307 plus the encoder power, SPI, CS and ABI paths. ERC reports 0 errors and 0 warnings.
+
+## ERC warning cleanup
+
+- Synchronized the embedded PWR_FLAG, LED and generic connector definitions with the installed KiCad 10 libraries and corrected the obsolete R13/R14 footprint link.
+- Put all electrical objects on the 50 mil connection grid and removed only redundant wire tails; the hierarchical netlist was unchanged by those geometry edits.
+- Replaced local labels that collided with global SPI/VMOT labels with equivalent global labels.
+- Connected D301 to the actual CANH/CANL bus; the previous isolated labels left the ESD device electrically separate from U3, J3 and R301.
+- Added R307 = 100 Ohm between U4 MISO and the shared SPI1_MISO bus to separate the AS5047P tri-state output from the DRV8323RS open-drain SDO.
+- KiCad 10.0.5 ERC now reports **0 errors and 0 warnings**. [`docs/ERC_REPORT.json`](docs/ERC_REPORT.json) is the machine-readable result.
+
+## Rev E6 detachable-input and design-direction audit
+
+- Selected J5 as AMASS `XT60PW-M30.G.Y` and assigned the installed KiCad horizontal XT60PW-M footprint.
+- Corrected the generic-symbol polarity mismatch before PCB work: J5 pad 1 is now GND/negative and pad 2 is VMOT_RAW/positive.
+- Corrected the unidirectional SMCJ28A orientation so its cathode is on VMOT and its anode is on GND; the previous orientation would have forward-conducted from VMOT to GND.
+- Added J5 polarity to the critical-net verifier and documented the connector/mechanical requirements.
+- Re-audited the full schematic, IOC and BOM against the original 12 V bring-up / 24 V FOC-controller direction. The architecture is aligned, but unresolved production parts and 42 remaining empty footprints still block formal PCB placement/routing.
+
+## Rev E7 production footprint selection
+
+- Selected J2 as detachable AMASS `MR60PW-M.G.B`; verified `1/2/3=PHASE_U/V/W` and created the project-local manufacturer-drawing footprint.
+- Selected J1 JST SH SWD and J3/J4 JST GH CAN IN/OUT connectors. J3 and J4 are parallel CANH/CANL/GND ports for multi-axis daisy chaining.
+- Selected four Panasonic `EEHZV1H121P` 120 uF/50 V hybrid capacitors for 480 uF nominal DC-link bulk capacitance.
+- Selected Littelfuse `0463030.ER`, ECS `ECS-080-8-33AQ-JEN-TR3`, Vishay `IHLP2525CZER220M51`, Diodes `B260A-13-F`, Murata `BLM18AG601SN1D`, E-Switch `TL3301NF160QG` and production package rules for all remaining parts.
+- The hierarchical BOM now contains 96 components with 0 empty footprint links. All 96 links resolve to either project-local or installed KiCad footprint files.
+- KiCad 10.0.5 ERC reports 0 errors and 0 warnings; 32 critical nets pass, including MR60 phase order, both CAN ports and all four polarized bulk capacitors.
+- PCB outline/mechanical datum and initial placement may now begin. Fabrication release still requires the physical, thermal and six-axis protection gates listed above.

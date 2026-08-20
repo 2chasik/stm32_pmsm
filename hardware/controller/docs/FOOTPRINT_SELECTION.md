@@ -1,0 +1,93 @@
+# Rev E7 부품·풋프린트 선정
+
+기준일: 2026-08-21
+
+## 결론
+
+회로도에 실장되는 96개 부품은 모두 풋프린트를 갖는다. 원작의 3상 모터선 직접 납땜 방식 대신 AMASS MR60 수평형 PCB 커넥터를 선택했고, CAN은 입·출력 두 포트로 만들어 관절 간 데이지체인이 가능하게 했다. 전기적인 부품·풋프린트 선정 단계는 완료했으며, 다음 작업은 실제 PCB 외형과 기구 datum을 만든 뒤 배치하는 것이다.
+
+단, 풋프린트가 있다는 사실만으로 제작 승인이 되는 것은 아니다. MR60 실물과 커버의 삽입 공간, 10.5 mm 벌크 커패시터 높이, AS5047P와 자석의 축 정렬, 20 A 열 설계, 역극성·돌입·회생 에너지의 시스템 대책은 PCB/MCAD 단계에서 반드시 닫아야 한다.
+
+## 원작과 현재 설계의 차이
+
+- 참고한 `sirojudinMunir/stm32-FOC` 원작은 STM32F405 + DRV8302 기반이며, 모터 U/V/W는 각각 한 개의 납땜 패드로 PCB에 직접 연결한다.
+- 현재 설계는 STM32G474 + DRV8323RS, 3-션트 센싱, 온보드 AS5047P, CAN FD, 24 V 계통용으로 바뀌었다. 따라서 원작 풋프린트를 그대로 복사하지 않고 현재 전류·정비·기구 요구에 맞춰 다시 선정했다.
+- 원작의 직접 납땜은 가장 작고 접촉저항이 낮지만 모터 또는 PCB 교환 때 재납땜이 필요하다. 현재 사용자가 탈착식을 선호하므로 3극 일체형 MR60이 더 적합하다.
+
+## 핵심 부품 선정표
+
+| 참조 | 주문 부품 / 값 | KiCad 풋프린트 | 선정 근거와 주의점 |
+|---|---|---|---|
+| J2 | AMASS `MR60PW-M.G.B` | `MotorDriver_Footprints:AMASS_MR60PW-M_1x03_Horizontal` | 3상 일체형, 제조사 표기 35 A max. `1=U`, `2=V`, `3=W`. 케이블 측은 MR60 female 사용 |
+| J5 | AMASS `XT60PW-M30.G.Y` | `Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal` | DC 입력. `1=GND(-)`, `2=VMOT_RAW(+)` |
+| J1 | JST `SM05B-SRSS-TB(LF)(SN)` | `Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal` | 저높이 SWD. 케이블 하우징 `SHR-05V-S-B` |
+| J3, J4 | JST `SM03B-GHS-TB(LF)(SN)` | `Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal` | CAN IN/OUT 데이지체인. `1=CANH`, `2=CANL`, `3=GND`; 케이블 하우징 `GHR-03V-S` |
+| F1 | Littelfuse `0463030.ER` | `MotorDriver_Footprints:Fuse_Littelfuse_0463_30A` | 30 A NANO2 고전류 SMD 퓨즈. 20 A 버스 전류에서의 손실·온도와 상위 전원 퓨즈 협조를 PCB에서 검증 |
+| C_BUS1,4,5,6 | Panasonic `EEHZV1H121P`, 120 uF 50 V | `Capacitor_SMD:CP_Elec_10x10.5` | 4개 병렬, 총 480 uF nominal. pin 1이 VMOT 양극. 부품 높이 약 10.2 mm, 커버 내부 여유 11 mm 이상 권장 |
+| Y1 | ECS `ECS-080-8-33AQ-JEN-TR3`, 8 MHz, 8 pF | `MotorDriver_Footprints:Crystal_ECS_ECX-33AQ_2Pad_3.2x2.5mm` | 2패드 3225 자동차 등급 크리스털. C11/C12는 10 pF C0G 시작값이며 측정 후 8.2~12 pF에서 조정 |
+| L1 | Vishay `IHLP2525CZER220M51`, 22 uH | `Inductor_SMD:L_Vishay_IHLP-2525` | DRV8323R 내장 벅의 LMR16006 권장 시작값과 일치. 포화·온도 상승 확인 |
+| D1 | Diodes Inc. `B260A-13-F`, 2 A 60 V | `Diode_SMD:D_SMA` | 벅 캐치 쇼트키. 25.2 V 입력과 스위칭 과도에 대한 역전압 마진 확보 |
+| FB1 | Murata `BLM18AG601SN1D` | `Inductor_SMD:L_0603_1608Metric` | +3.3VA 분리용 600 ohm @ 100 MHz 페라이트 비드 |
+| SW1, SW2 | E-Switch `TL3301NF160QG` | `Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG` | 측면 접근이 쉬운 SMD 택트 스위치 |
+| U1 | `STM32G474RET3` | `Package_QFP:LQFP-64_10x10mm_P0.5mm` | -40~125 degC 등급, LQFP64 |
+| U2 | `DRV8323RSRGZR` | `Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm_ThermalVias` | SPI 버전, RGZ QFN48. 노출 패드와 PGND를 짧고 넓게 연결 |
+| U3 | `TCAN3413DR` | `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm` | 3.3 V CAN FD 송수신기 |
+| U4 | `AS5047P-ATSM` | `Package_SO:TSSOP-14_4.4x5mm_P0.65mm` | PCB 중앙/축 datum이 풋프린트 원점과 일치하도록 배치 |
+
+## 일반 수동소자 패키지 규칙
+
+- 신호 저항과 일반 100 nF/1 nF/10 pF: 0603 metric 1608.
+- 3.3 V 10 uF와 벅 출력 10 uF: 0805 metric 2012.
+- 25.2 V 버스의 2.2 uF/1 uF: 0805, 반드시 50 V X7R 계열을 사용하고 DC-bias 유효용량을 확인한다.
+- 버스의 10 uF/4.7 uF: 1210 metric 3225, 50 V X7R 계열.
+- LED와 표시 저항: 0805로 유지해 수작업 검사·재작업성을 확보한다.
+- Q1~Q6과 R207~R209는 기존 검증된 프로젝트 로컬 풋프린트를 유지한다.
+
+## 사용자 정의 풋프린트 치수
+
+### MR60PW-M
+
+- 전력 핀 3개: 완성 홀 3.0 mm, 5.50 mm pitch, 5.6 mm 원형 동박.
+- 기구 고정 탭 2개: 완성 슬롯 0.9 x 2.0 mm, 중심 간 17.10 mm, 전력 핀 열과 6.00 mm 간격.
+- 고정 탭은 회로도 핀이 아니므로 번호 없는 도금 슬롯으로 만들었다. U/V/W에 합쳐지거나 임의 네트가 생기지 않는다.
+- 제조사 2D 도면을 기준으로 패드와 슬롯을 작성했다. 실제 부품 샘플로 기판 가장자리 위치, 하우징 돌출, 납땜 필렛과 케이블 굽힘 반경을 확인한 뒤 외형을 동결한다.
+
+### Littelfuse 0463
+
+- 양쪽 패드 3.25 x 3.43 mm, 패드 중심 x = +/-4.675 mm, 전체 랜드 길이 12.60 mm.
+- 제조사 권고대로 퓨즈 주변 고전류 동박은 100 um 이상을 우선 검토하고, 목이 좁아지는 구간을 만들지 않는다.
+
+### ECS ECX-33AQ
+
+- 패드 1.5 x 2.7 mm, 중심 간 1.90 mm.
+- OSC_IN/OSC_OUT 배선은 짧고 대칭으로 하고 스위칭 노드, 게이트 배선, CAN에서 떨어뜨린다.
+
+## PCB 배치로 넘어갈 때의 순서
+
+1. 67 mm급 감속기/커버 기준 외형, 장착홀, AS5047P 축 중심, 보드 높이 제한을 먼저 고정한다.
+2. J2 MR60, J5 XT60, J3/J4 CAN, SWD의 삽입 방향과 커버 개구부를 잡는다.
+3. C_BUS1/4/5/6, Q1~Q6, R207~R209와 입력 커패시터를 고전류 루프가 가장 작아지도록 배치한다.
+4. U2와 게이트 저항을 MOSFET 가까이에 두고 각 상 게이트/소스 리턴 루프를 짧고 대칭으로 만든다.
+5. 션트의 전력 경로와 Kelvin 센스 경로를 분리한 뒤 MCU/아날로그, AS5047P, CAN을 배치한다.
+6. 4층 보드, 충분한 동박 두께, 병렬 via와 온도 측정 포인트를 전제로 전류밀도·열·EMI를 검토한다.
+
+## PCB 제작 승인 전 남은 실물 게이트
+
+- MR60 및 XT60 실제 샘플과 3D 커버 간섭 검사.
+- 10.5 mm 풋프린트에 장착되는 10.2 mm급 벌크 캡 4개의 내부 높이와 조립 공차 확인.
+- AS5047P용 직경 방향 자화 자석의 직경, 공극, 중심 편차, 자계 세기 확인.
+- 20 A 연속 / 40 A 단시간의 MOSFET·션트·퓨즈·커넥터·동박 온도와 허용 피크 시간 계산 및 실측 계획.
+- 6축 공용 24 V 전원의 역극성, 돌입/프리차지, 감속 회생 에너지 흡수 방침 확정.
+- CAN 종단 R301은 버스 양 끝의 보드에만 실장하고 중간 관절 보드에서는 DNP로 둔다.
+
+## 제조사 자료
+
+- AMASS MR60: https://www.china-amass.com/public/upload/20240530/b96cfb0ffabb422135a2a15093576222.pdf
+- Littelfuse 0463: https://www.littelfuse.com/assetdocs/littelfuse_fuse_463_datasheet?assetguid=88712508-4e84-47b4-8b7a-48de59683a3a
+- ECS ECX-33AQ: https://ecsxtal.com/store/pdf/ECX-33AQ.pdf
+- Panasonic hybrid capacitor catalog: https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ast-ind-176392.pdf
+- TI DRV8323R: https://www.ti.com/lit/ds/symlink/drv8323r.pdf
+- TI LMR16006: https://www.ti.com/lit/ds/symlink/lmr16006.pdf
+- Vishay IHLP-2525CZ-51: https://www.vishay.com/docs/34344/ihlp-2525cz-51.pdf
+- Diodes Inc. B260A: https://www.diodes.com/part/view/B260A
+- ST AN2867 크리스털 설계 가이드: https://www.st.com/resource/en/application_note/cd00221665-oscillator-design-guide-for-stm8afals-stm32-mcus-and-mpus-stmicroelectronics.pdf

@@ -30,7 +30,7 @@ The generated schematics were re-audited at the net/pin level after the PC8/PC6 
 
 ## Not yet safe to call fabrication-final
 
-The schematic logic is corrected and KiCad 10 CLI ERC/netlist checks have been executed, but the board should not be sent to fabrication yet. The exact CSD18540Q5B multi-pad footprint/pin mapping, shunt part/footprint, high-current connectors, bulk capacitor, fuse, and HSE crystal/load-cap values remain final-selection items. PCB DRC and physical/thermal review remain pending because no finalized PCB is included here.
+The schematic logic is corrected and KiCad 10 CLI ERC/netlist checks have been executed, but the board should not be sent to fabrication yet. At the time of this Rev E audit, the CSD18540Q5B multi-pad footprint/pin mapping and phase shunt selection were still open; the post-Rev E5 passes below resolve those two items. High-current connectors, bulk capacitor, fuse, and HSE crystal/load-cap values remain final-selection items. PCB DRC and physical/thermal review remain pending because no finalized PCB is included here.
 
 ## Encoder Z note
 
@@ -66,7 +66,7 @@ Final ERC summary:
   - 46 footprint-library lookup warnings; several production footprints are also intentionally TBD
   - 1 local/global label-name warning
 
-The warnings were intentionally not suppressed. This schematic is now free of ERC errors, but it is still **not fabrication-final** until the CSD18540Q5B DNK land pattern/pin grouping, shunts, high-current connectors, bulk capacitor, fuse and crystal are selected and verified.
+The warnings were intentionally not suppressed. At this Rev E3 checkpoint the schematic was free of ERC errors, while the CSD18540Q5B DNK land pattern/pin grouping and the other production parts were still open. The post-Rev E5 passes below resolve the MOSFET package mapping and shunt selection; high-current connectors, bulk capacitor, fuse and crystal remain before fabrication.
 
 ## Rev E4 child-sheet functional/layout pass
 
@@ -100,3 +100,60 @@ These warnings remain visible rather than being blanket-excluded. The exported n
 - Marked U/V/W outputs intentionally unconnected and changed MISO's ERC electrical type to tri-state for the shared SPI bus.
 - KiCad hierarchical netlist export passes all 27 critical-net assertions.
 - Final ERC: 0 errors, 409 warnings. Remaining warnings are library/footprint environment notices, inherited generated off-grid/dangling geometry, four same-name local/global labels, two isolated-label notices, and one shared-bus pin-type warning; none indicates a missing encoder connection.
+
+## Post-Rev E5 CSD18540Q5B DNK footprint pass
+
+- Added project-local footprint `MotorDriver_Footprints:CSD18540Q5B_DNK` from the TI `SLPS488B` recommended PCB pattern and assigned it to Q1-Q6.
+- Confirmed grouped mapping from the existing schematic symbol: logical pad 1 is physical gate pin 4, logical pad 2 is physical drain pins 5-8, and logical pad 3 is physical source pins 1-3.
+- Rendered the footprint with KiCad 10.0.5 and visually checked the asymmetric source/gate and drain lands plus divided paste apertures.
+- Re-exported the complete hierarchical netlist and passed all 27 critical-net assertions.
+- ERC remains at 0 errors. On this workstation it reports 199 warnings: 105 off-grid endpoints, 76 unconnected wire ends, 9 library-symbol mismatches, 4 same-name local/global labels, 2 unrelated 0805 footprint-link warnings, 2 isolated labels and 1 shared-bus pin-type warning.
+- The MOSFET package mapping blocker is resolved. PCB-level gate-loop, switch-node, current-density, thermal-via and solder-voiding review is still required after placement.
+
+## Post-Rev E5 CRE2512 phase-shunt selection
+
+- Selected Bourns `CRE2512-FZ-R002E-3` for R207-R209: 2 mOhm, 3 W at 70 degC, 1%, 50 ppm/degC, AEC-Q200, LCSC `C840614`.
+- Added `MotorDriver_Footprints:CRE2512_R002_3W` from the Bourns CRE2512 R001-R004 recommended land pattern: 3.10 x 4.00 mm pads, 1.30 mm copper gap and +/-2.20 mm pad centers.
+- Confirmed the existing net mapping is unchanged: R207/R208/R209 pad 1 is SPA/SPB/SPC and the low-side MOSFET source; pad 2 is GND together with SNA/SNB/SNC.
+- Calculated 0.8 W at the 20 A continuous target and 3.2 W at the 40 A short peak. The continuous point is 26.7% of nominal rating; the short-peak temperature and duration still require measurement on the finished PCB.
+- With 3.3 V VREF and 10 V/V gain, +/-40 A maps to approximately 0.85 V to 2.45 V. Firmware must override the 20 V/V reset default with `CSA_GAIN=01b`, calibrate offsets and verify the register before PWM.
+- The 0.25 V minimum sense-OCP threshold corresponds to 125 A with 2 mOhm, so the intended 40 A limit remains a firmware/ADC control limit; the MOSFET VDS monitor is the fast fault path.
+- PCB release still requires Kelvin pickup from the inner pad edges, high-current copper entering the outer edges, matched phase geometry, and measured shunt/PCB temperature.
+- Rendered `CRE2512_R002_3W` with KiCad 10.0.5 and visually checked the two 3.10 x 4.00 mm lands, 1.30 mm center gap, body outline and courtyard.
+- Re-exported the complete hierarchical netlist and passed all 27 critical-net assertions. The exported BOM fields contain the exact MPN, project-local footprint and Bourns datasheet for R207-R209.
+- ERC remains at 0 errors and the same 199 warnings as the previous pass. No warning references CRE2512, R207-R209 or the project-local footprint library.
+
+## Post-Rev E5 ERC warning cleanup
+
+- Synchronized the embedded PWR_FLAG, LED, Conn_01x02 and Conn_01x03 definitions with the installed KiCad 10.0.5 libraries. J5's VMOT_RAW and GND attachments were moved to the synchronized connector pin positions.
+- Replaced the invalid R13/R14 `R_0805_2012Metric_P0.95mm_HandSolder` link with the installed `R_0805_2012Metric_Pad1.20x1.40mm_HandSolder` footprint.
+- Snapped schematic symbols, labels, junctions and wires to the 1.27 mm connection grid, then shortened 72 redundant wire tails and removed four zero-purpose tails. Netlist comparison before and after geometry cleanup differed only by the export timestamp.
+- Converted same-name local SPI1_SCK/SPI1_MISO/SPI1_MOSI/VMOT labels to global labels without changing their electrical net membership.
+- Connected D301 pins 1/2 to the real CANH/CANL nets. Final CANH/CANL membership is D301 + J3 + R301 + U3.
+- Added R307 = 100 Ohm between U4 pin 3 and SPI1_MISO. This separates the AS5047P tri-state output from U2's open-drain SDO and removes the output-type conflict without an ERC exclusion.
+- The updated verifier checks 28 critical nets, including `SPI1_MISO` on the bus side of R307 and `Net-(U4-MISO)` on the sensor side.
+- Final KiCad 10.0.5 ERC: **0 errors, 0 warnings**.
+
+## Rev E6 detachable power input and design-direction audit
+
+- Selected board-side AMASS `XT60PW-M30.G.Y` and assigned `Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal` to J5. The cable side must use the mating female connector so the energized source contacts are recessed.
+- Corrected the pre-existing connector-to-footprint polarity mismatch. The verified mapping is `J5.1=GND(-)` and `J5.2=VMOT_RAW(+)`.
+- Corrected the pre-existing unidirectional SMCJ28A orientation. The verified mapping is `D_TVS1.1(K)=VMOT` and `D_TVS1.2(A)=GND`; the previous direction would have forward-biased the TVS on normal positive input.
+- Audited the four hierarchical sheets, CubeMX IOC, hierarchical BOM, installed KiCad footprints and primary component data against the original STM32G474RE + DRV8323RS, three-shunt FOC, on-board AS5047P, CAN FD, 12 V bring-up then 24 V/25.2 V design direction. The architecture remains consistent with that direction.
+- KiCad 10.0.5 final ERC: **0 errors, 0 warnings**. The complete hierarchical netlist passes **30 critical-net assertions**, including J5 and TVS pin polarity.
+- The hierarchical BOM contains 92 component rows and 42 rows with no assigned footprint after J5 was resolved. All four hierarchical sheets were exported to SVG and visually reviewed.
+- This is a schematic-structure checkpoint, not PCB-release readiness. J2/J3/J1, C_BUS1, F1, the crystal network, buck-power parts, remaining passives, exact U1/U2/U3 orderable metadata, inrush/reverse-polarity/regeneration handling and the AS5047P mechanical datum remain PCB-entry blockers. J2 is the next component-selection task.
+
+## Rev E7 complete footprint-selection pass
+
+- Compared the design lineage with `sirojudinMunir/stm32-FOC` and `sirojudinMunir/3D-printed-cycloidal-actuator`. The original uses STM32F405 + DRV8302 and three solder pads for the motor phases. The current STM32G474 + DRV8323RS board retains the compact integrated-actuator direction but uses a detachable MR60 connector for serviceability.
+- Selected AMASS `MR60PW-M.G.B` for J2 and created `MotorDriver_Footprints:AMASS_MR60PW-M_1x03_Horizontal` from the manufacturer PCB drawing. Electrical pads are `1/2/3=PHASE_U/V/W`; the two retention slots are unnumbered plated mechanical pads and cannot acquire a phase net.
+- Added J4 so J3/J4 form JST GH CAN IN/OUT ports. Verified both connectors as `1=CANH`, `2=CANL`, `3=GND` with ESD and optional termination on the shared bus.
+- Selected JST SH for J1 SWD, Littelfuse `0463030.ER` for F1, ECS `ECS-080-8-33AQ-JEN-TR3` for Y1, Vishay `IHLP2525CZER220M51` for L1, `B260A-13-F` for D1, `BLM18AG601SN1D` for FB1 and `TL3301NF160QG` for SW1/SW2.
+- Replaced the single unspecified 470 uF DC-link part with four Panasonic `EEHZV1H121P` 120 uF/50 V hybrid capacitors. Verified `C_BUS1/4/5/6.1=VMOT` and `.2=GND`; nominal total is 480 uF.
+- Assigned production footprints to every remaining general passive and populated exact orderable metadata for U1/U2/U3/U4 and the critical power/clock parts.
+- Parsed the complete hierarchical netlist: 96 BOM components, 0 empty footprint links. `tools/verify_footprints.js` resolves all 96 links to project-local or installed KiCad footprint files.
+- `tools/verify_netlist.js` passes 32 critical-net assertions, including the MR60 phase order, both CAN ports, XT60 and TVS polarity, and all four bulk capacitors.
+- KiCad 10.0.5 ERC reports **0 errors and 0 warnings**. All three new local footprints parse with `kicad-cli fp upgrade`; the full local library exports to SVG successfully.
+- Exported and rendered all four schematic sheets. A first-pass overlap between the newly added bulk bank and the phase-A symbols was corrected, the obsolete “J2 footprint TBD” note was removed, and the final power-stage sheet was visually rechecked.
+- Result: PCB outline, mechanical datum and initial placement may begin. Fabrication release remains blocked by enclosure/sample clearance, AS5047P magnet geometry, 20 A thermal/current-density proof and six-axis reverse-polarity/inrush/regeneration decisions.
