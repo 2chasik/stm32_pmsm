@@ -1,6 +1,6 @@
 # 전체 작업 이력
 
-- 기준일: 2026-08-21
+- 기준일: 2026-08-22
 - 현재 하드웨어 기준: Rev E7
 
 ## 1. 프로젝트 가져오기와 작업 기준 확립
@@ -134,12 +134,117 @@ MR60, 0463 퓨즈, ECS 크리스털은 제조사 2D 도면으로 로컬 풋프�
 
 ### 아직 하지 않은 것
 
-- 최종 PCB Edge.Cuts와 장착홀
-- 부품 실제 배치와 배선
+- PCB 배선, copper zone와 thermal via 설계
 - PCB DRC와 3D 간섭 검증
 - 전류밀도·열·EMI·회생 에너지 검증
 - 제조 Gerber/BOM/PnP 생성
 - STM32 HAL 프로젝트와 실제 FOC 제어 코드 생성
 - 실물 보드 bring-up과 모터 시험
 
-따라서 현재 상태는 “PCB 초기 배치를 시작할 수 있는 회로도 기준본”이지 “제작 발주 가능한 컨트롤러”가 아니다.
+따라서 현재 상태는 “기구 외곽과 수정 양면 배치를 가진 PCB-A2 기준본”이지 “제작 발주 가능한 컨트롤러”가 아니다.
+
+## 11. PCB-A0 외곽과 초기 양면 배치
+
+- 사용자가 Fusion 360에서 만든 `pcb.dxf`를 기준으로 R29.5 mm 원호와 straight chord의 최대 59 mm 외곽을 만들었다.
+- Ø3.5 mm NPTH 장착홀 4개를 PCD52에 배치하고, U4 AS5047P를 하단 모터축 중심에 고정했다.
+- PCB를 4층/1.6 mm로 설정하고 Rev E7의 96개 풋프린트와 100개 넷을 불러왔다.
+- MR60/XT60/JST와 4개의 120 uF 벌크 캡은 상단, MOSFET 6개·션트 3개·DRV8323RS·STM32·TCAN3413·AS5047P는 하단으로 나눴다.
+- 하단 전력단은 모터 플레이트 방향 thermal interface를 만들 수 있게 배치했고, U4 중심 주변에는 자동 배치 금지 구역을 적용했다.
+- 실제 KiCad courtyard polygon 기준 0.25 mm 같은 면 충돌, 커넥터 관통홀과 반대면 부품 충돌, 관통 드릴의 Edge.Cuts 침범을 모두 0건으로 정리했다.
+- 모든 전기 핀/넷과 회로도 reference를 다시 대조해 96개 부품과 100개 넷이 보존됐음을 확인했다.
+- 원본 DXF는 `hardware/controller/mechanical/pcb_outline_rev_a.dxf`, 결과는 `hardware/controller/stm32G474.kicad_pcb`, 상세 판단은 `hardware/controller/docs/PCB_LAYOUT_BASELINE.md`에 기록했다.
+
+### 이번 단계에서 발견한 기구 조건
+
+- 기존 하부 공극 4.0 mm보다 TL3301NF160QG actuator height 4.3 mm가 크다.
+- SW1/SW2 위치에 4.8~5.0 mm 국부 pocket을 만들거나 더 낮은 스위치/테스트 패드로 바꿔야 한다.
+- MOSFET 구역은 4 mm 간격과 절연 thermal gap pad 방향을 유지하는 편이 열저항에 유리하므로, 버튼 때문에 하부 전체를 일괄 높이는 것은 우선안이 아니다.
+- 상단 벌크 캡은 약 10.2 mm이므로 조립 공차를 포함한 11 mm 이상, 권장 약 13 mm의 뚜껑 여유가 필요하다.
+
+### KiCad CLI 충돌 대응
+
+- 이 PC의 `kicad-cli.exe`가 `C:\Users\guswn\Documents\KiCad` 설정 폴더 접근 거부 뒤 Windows memory-write 예외 팝업을 발생시켰다.
+- 사용자 파일 손상은 확인되지 않았고 잔류 `kicad-cli.exe` 프로세스도 없었다.
+- 이후 `kicad-cli.exe` 사용을 중단하고 KiCad 10.0.5 내장 Python의 `pcbnew` API로 PCB 생성·파싱·검증·SVG 출력을 수행했다.
+- 같은 팝업 재발을 막기 위해 원인이 해결되기 전 이 PC에서는 CLI를 실행하지 않는 규칙을 인수인계 문서에 추가했다.
+
+## 12. PCB-A1 실제 조립 방향 수정
+
+사용자 Fusion 조립 이미지를 대조한 결과 PCB-A0는 모터면과 뚜껑면을 지나치게 전기/열 기준으로 해석해 다음 문제가 있었다.
+
+- STM32, CAN IC와 4.3 mm RESET/BOOT 스위치가 모터면에 있었다.
+- J3/J4/J5가 직선 절단면을 일관되게 향하지 않았다.
+- 5핀 SWD가 큰 JST 하우징에 가려져 펌웨어 업로드 포트가 설계에서 빠진 것처럼 보였다.
+
+PCB-A1에서 다음과 같이 고쳤다.
+
+- J2 MR60만 모터선 인출 위치의 우측 상단 원형 외곽에 배치했다.
+- J5 XT60과 J3/J4 CAN은 직선 절단면을 향하도록 정렬했다.
+- J1은 `1=3V3`, `2=SWDIO`, `3=SWCLK`, `4=NRST`, `5=GND`를 유지한 1.27 mm 수직 5핀 헤더로 변경했다. USB-C 회로는 추가하지 않았다.
+- SW1/SW2를 높이 1.6 mm급 Omron B3U-1000P로 바꾸고 STM32/TCAN3413과 함께 뚜껑면으로 이동했다.
+- 모터면 중앙은 U4 AS5047P와 12 x 12 mm 금지 영역으로 보호하고, U2·MOSFET·션트와 저높이 수동소자만 외곽 공극 영역에 남겼다.
+- 4개의 120 uF/50 V 벌크 캡과 모든 커넥터·큰 전원 부품은 뚜껑면에 유지했다.
+
+KiCad 내장 Python 검증 결과는 96개 풋프린트, 100개 넷, 닫힌 외곽 1개, 0.25 mm 같은 면 courtyard 충돌 0개, 관통홀/반대면 부품 충돌 0개, Edge.Cuts 침범 0개다. PCB-A1은 미배선이므로 다음 작업은 고전류 입력/하프브리지/션트 Kelvin 라우팅이다.
+
+## 13. PCB-A2 단일 CAN·측면 SWD·전체 재배치
+
+사용 계획이 없는 CAN 데이지체인을 위해 J3/J4 두 커넥터를 유지할 필요가 없다는 결정을 반영했다. `interfaces.kicad_sch`에서 J4 심볼과 전용 CANH/CANL/GND 접속을 제거하고, J3를 `1=CANH`, `2=CANL`, `3=GND` 단일 포트로 남겼다. R301 120 ohm 선택 종단과 D301 ESD 보호는 유지했다.
+
+PCB-A1에서 J3가 직선 절단면에 대해 60도 비뚤어져 보이던 원인은 회전값 240도였다. PCB-A2에서는 절단면 법선과 정확히 일치하는 300도로 수정하고, 한 개의 CAN 하우징이 절단면을 곧게 향하도록 재배치했다.
+
+J1은 임시 수직 1.27 mm 핀헤더에서 JST SH `SM05B-SRSS-TB` 5핀 측면형으로 되돌렸다. 핀 순서는 `3V3/SWDIO/SWCLK/NRST/GND`를 유지하고, 직선 절단면 대신 상단 원형 외곽으로 케이블이 빠지게 했다. USB-C 회로는 추가하지 않았다.
+
+윗면은 서비스/SWD, MCU 제어, CAN, DC-link/입력 전력 구역으로 다시 정리했고 네 벌크 커패시터의 방향을 통일했다. 아랫면은 U2 게이트 드라이버, 중앙 U4 엔코더, Q1~Q6 두 줄과 R207~R209 순으로 읽히게 유지했다. 소형 수동소자 레퍼런스는 BOM/F.Fab에 남기되 양산 실크에서는 숨겨 중첩을 줄였다.
+
+검증 결과는 회로 부품 95개, 넷 100개, 보드 전용 장착홀 4개, 닫힌 외곽 1개, 0.25 mm 같은 면 courtyard 충돌 0개, 관통홀/반대면 충돌 0개, Edge.Cuts 위반 0개다. PCB-A2도 아직 미배선이므로 제작 발주 전 고전류·Kelvin·CAN·센서 라우팅, zone, DRC와 Fusion 3D 확인이 남아 있다.
+
+## 14. PCB-A3 TI 기준 전력 루프 재배치
+
+PCB-A2를 패드 기준으로 다시 측정한 결과 Q1-Q2와 Q3-Q4가 각각 약 20 mm와 22 mm 떨어져 있고, 일부 low-side MOSFET-to-shunt가 14~17 mm, C_BUS2-to-U2가 22 mm인 문제가 확인됐다. 따라서 PCB-A2를 기구 기준으로만 보존하고 전력 배치는 전면 재작성했다.
+
+TI DRV8323R 데이터시트와 `SLVA951` layout guide를 기준으로 다음을 반영했다.
+
+- U2와 여섯 MOSFET, 게이트 저항, 션트, C14~C18/C20/C21을 같은 면에 배치
+- U/V/W 각 상을 QH-QL-shunt 독립 셀로 만들고 실제 source/drain/gate pad 방향에 맞춰 회전
+- Phase U는 J2 인접 우측, V는 상단, W는 좌측으로 배치
+- CPH/CPL, VCP/VM, DVDD, VM 100 nF, CB/SW 커패시터를 담당 U2 핀 쪽에 고정
+- U1 전류센스 RC/디커플링/크리스털, U3 바이패스와 J3 ESD/종단, J5-F1-bulk 입력 경로도 로컬 클러스터로 고정
+
+자동 검증을 center distance가 아닌 pad-center distance로 확장했다. 최종 결과는 QH-source-to-QL-drain 2.453 mm, gate-resistor-to-gate 3.303~3.825 mm, QL-source-to-shunt 3.965~4.163 mm다. C16/CPH-CPL 2.128 mm, C18/DVDD 2.326 mm, C14/VM 2.063 mm이며, 물리 충돌과 전기적 거리 오류는 모두 0개다.
+
+외곽, 장착홀, U4 축 중심, J1/J2/J3/J5 위치와 4층/1.6 mm 구조는 유지했다. PCB-A3는 미배선이므로 다음 작업은 입력/DC-link, 하프브리지, gate/source return, shunt Kelvin, buck, ADC/센서/CAN 순의 라우팅이다.
+
+## 15. PCB-A4 크리스털·로컬 수동소자·내부 벅 재감사
+
+PCB-A3에서 HSE 클러스터와 로컬 수동소자를 다시 패드 기준으로 측정했다. U1-Y1은 약 18 mm, OSC_OUT-R1은 약 17 mm이던 이전 배치가 노이즈에 불리했고, DRV8323R 내부 벅은 U2 SW-L1/D1이 약 19~23 mm로 벌어져 있었다.
+
+U1을 안쪽으로 옮기고 Y1/R1/C11/C12, C13, C1~C9/FB1, 전류센스 U/V/W RC, VBUS divider/filter를 해당 U1 핀 주위에 고정했다. CAN R302/C301/C302는 U3, D301/R301은 J3 쪽에 유지했다. 최종 HSE 거리는 U1-Y1 5.074 mm, U1-R1 2.665 mm, R1-Y1 3.379 mm, load cap-Y1 4.509/4.616 mm다.
+
+기존 L1 `IHLP2525CZER220M51`와 D1 `B260A-13-F` SMA는 크기와 높이 때문에 사용자 4 mm 모터측 공극과 작은 SW 루프에 불리했다. 회로도와 PCB를 Coilcraft `LPS4018-223MRC` 22 uH 및 Nexperia `SS2FH6` 2 A/60 V로 변경했다. L1/D1은 motor side, C22는 같은 면, C5는 바로 맞은편 lid side에 배치했다.
+
+J2의 회전된 5.6 mm 사각 패드는 유효 바운딩박스가 약 7.03 mm라 L1과의 간격을 별도로 확인했다. L1을 회전·미세이동해 J2 패드 및 C21 양쪽 모두 0.25 mm courtyard 규칙을 만족시켰다. 최종 벅 거리는 U2 SW-L1 8.952 mm, U2 SW-D1 7.627 mm, L1-D1 2.749 mm, L1-C5/C22 2.536/4.018 mm다.
+
+`hardware/controller/tools/validate_pcb_a4.py`는 4층/1.6 mm, 외곽/홀/축, J4 부재, 인터페이스, L1/D1 부품·면, 0.25 mm 물리 여유와 66개 전기 거리 계약을 검사한다. 최종 결과는 물리 오류 0개, 전기 거리 오류 0개다. PCB-A4도 미배선이며 다음 작업은 power/buck/Kelvin/HSE/ADC 라우팅과 DRC/열/Fusion 검증이다.
+
+## 16. PCB-A5 회전 DXF 적용
+
+사용자가 직선 절단면을 수직으로 정렬한 `pcb_rotate.dxf`를 제공했다. Rev A와 비교한 결과 크기와 원호는 같고 외곽·장착홀 전체가 축 중심 기준 30도 회전한 형상이었다. 외곽과 홀만 바꾼 첫 시험은 새 홀과 기존 U1/J2/SW2/전력부, J3/J5 주변에서 27건의 충돌을 만들었다.
+
+PCB-A4의 모든 부품, 장착홀과 도면을 축 중심 `(100,100)` 기준으로 강체 회전하는 방식으로 변경했다. 이 방법은 새 DXF와 정확히 일치하면서 전력/HSE/ADC/CAN/벅 상대 배치와 66개 전기 거리를 보존한다. 회전 좌표 반올림으로 0.25 mm 경계에 걸린 C14만 C16에서 멀어지는 방향으로 0.10 mm 이동했다.
+
+최종 PCB-A5는 장착홀 `(±18.384776, ±18.384776) mm`, 수직 절단면, J3/J5 절단면 출구, U4 축 중심을 만족한다. `validate_pcb_a5.py` 결과는 물리 오류 0개, 전기 거리 오류 0개다. 새 DXF는 `hardware/controller/mechanical/pcb_outline_rev_b_rotated.dxf`에 보관한다.
+
+## 17. PCB-A5 전체 라우팅 준비와 자동배선 시험
+
+사용자가 PCB 전체 배선을 요청했다. 먼저 저장소 PCB-A5를 재검증해 95개 회로도 풋프린트, 보드 전용 홀 4개, 넷 100개, 트랙 0개, zone 0개와 물리/전기 거리 오류 0개를 확인했다. 전체 30도 회전 배치는 패드와 로컬 클러스터의 상대 관계를 보존하며 KiCad의 임의각/45도 배선을 막지 않으므로, 장착홀 간섭을 만드는 직교 재배치 대신 현재 배치를 유지하기로 했다.
+
+로컬 복사본에서 Default/SENSITIVE/CAN_DIFF/GATE_DRIVE/POWER/HIGH_CURRENT netclass 시작값과 Specctra DSN을 만들었다. 공식 Freerouting 2.3.0과 휴대용 Adoptium Java 25를 저장소 밖 임시 폴더에서만 사용했다. 첫 시험은 HIGH_CURRENT 1.5 mm까지 maze router에 맡겨 탐색이 지나치게 길어 중단했고, 두 번째는 0.60 mm topology seed로 낮춰 첫 fanout pass에서 238개 SMD 패드를 fanout했다. 사용자의 당일 작업 종료 요청으로 두 번째 시험도 중단했으며 완성 SES는 생성되지 않았다.
+
+자동배선 시험 결과는 저장소 PCB에 import하지 않았다. 따라서 현재 기준본은 계속 트랙/zone이 없는 PCB-A5다. 다음 작업은 `hardware/controller/docs/ROUTING_PLAN.md` 순서에 따라 전력·게이트/source return·Kelvin·벅·HSE를 먼저 수동 고정하고, 자동배선은 나머지 일반 신호 topology 보조에만 사용하는 것이다. 로컬 재개 지점과 도구 주의사항은 `docs/ROUTING_HANDOFF_2026-08-22.md`에 기록했다.
+
+## 18. PCB-A6.1 외곽 인터페이스 정리와 핵심 34트랙 시험
+
+사용자 검토에 따라 J1 SWD를 상단 우측 원형 외곽에서 하우징이 보드 밖을 향하도록 재배치했고, D3 STATUS와 D2 PWR LED를 윗면에서 좌우로 정렬했다. PCB 파일 리비전은 `PCB-A6.1-PLACEMENT`이며 PCB-A5의 회전 외곽, 장착홀, 전력/HSE/ADC/벅 상대 배치는 유지한다. `validate_pcb_a5.py` 재검증 결과 95개 회로도 풋프린트, 보드 전용 홀 4개, 넷 100개와 물리/전기 거리 오류 0개다.
+
+저장소 밖 A7 작업본에서 게이트 저항 이후 MOSFET gate, U/V/W 하프브리지 commutation, low-side source-to-shunt에 총 34트랙을 작성했다. 사용자 정의 clearance/min-width 검사는 위반 0건이지만 미연결 219개, zone 0개 상태다. 0.60 mm 병렬 연결은 topology seed일 뿐 20 A 최종 동박이 아니므로 저장소 기준 PCB에는 반영하지 않았다. 다음 작업은 DRV8323 로컬 루프, Kelvin, 벅, HSE, ADC, CAN과 plane/pour를 KiCad 인터랙티브 라우터로 완성하는 것이다.

@@ -16,7 +16,7 @@ The current expected result is `PASS: 32 critical nets verified.` The AS5047P MI
 - XT60PW polarity: `J5.1=GND`, `J5.2=VMOT_RAW`.
 - Unidirectional TVS polarity: `D_TVS1.1/K=VMOT`, `D_TVS1.2/A=GND`.
 - MR60 phase order: `J2.1=PHASE_U`, `J2.2=PHASE_V`, `J2.3=PHASE_W`.
-- Both CAN connectors: J3/J4 pins 1/2/3 are CANH/CANL/GND.
+- Single CAN connector: J3 pins 1/2/3 are CANH/CANL/GND.
 - All four 120 uF bulk capacitors: pin 1 is VMOT and pin 2 is GND.
 
 ## Footprint completeness
@@ -27,7 +27,7 @@ Verify that every BOM component has a footprint link and that both project-local
 node 'tools\verify_footprints.js' '_review\project.net' 'D:\Program Files\KiCad\10.0\share\kicad\footprints'
 ```
 
-The current expected result is `PASS: 96 components have assigned, resolvable footprints.`
+The current expected result is `PASS: 95 components have assigned, resolvable footprints.`
 
 ## ERC
 

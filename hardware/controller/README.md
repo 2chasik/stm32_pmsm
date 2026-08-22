@@ -32,7 +32,7 @@ This directory is the canonical KiCad source. The matching STM32CubeMX configura
 ## Sheets
 - `stm32G474.kicad_sch`: MCU + DRV8323RS + buck + SWD + clock, plus VBUS ADC input on PC3/ADC1_IN9
 - `power_stage.kicad_sch`: six MOSFET bridge, 3 shunts, gate resistors, local DC-link capacitors, motor connector
-- `interfaces.kicad_sch`: TCAN3413, CAN IN/OUT JST GH connectors, 120-ohm optional termination, CAN ESD, and board-mounted AS5047P encoder with SPI + A/B/I outputs
+- `interfaces.kicad_sch`: TCAN3413, one JST GH CAN connector, 120-ohm optional termination, CAN ESD, and board-mounted AS5047P encoder with SPI + A/B/I outputs
 - `power_input.kicad_sch`: input connector, Littelfuse 0463 30 A fuse, SMCJ28A TVS, input ceramics and bus-voltage divider
 
 ## Finalized detachable power input
@@ -63,14 +63,20 @@ The repository IOC already configures `PC6` as:
 - ESD2CANFD24 SOT-23 added on CANH/CANL; place it physically close to the CAN connector.
 - AS5047P is powered from 3.3 V with local 100 nF + 1 uF decoupling; A/B/I use 100-ohm series damping.
 
-## PCB/mechanical items intentionally not finalized yet
+## PCB-A2 mechanical and placement baseline
 
-All 96 schematic components now have assigned, resolvable footprints. The remaining gates are physical or system-level:
+`stm32G474.kicad_pcb` contains the user-supplied 59 mm DXF outline, four PCD52/3.5 mm mounting holes, a motor-side AS5047P at the shaft center and all 95 schematic footprints. PCB-A2 keeps the STM32, CAN transceiver, service switches, SWD connector, tall connectors and capacitors on the lid side. Only the AS5047P, low-profile driver/MOSFET/shunt power island and low-profile passives remain on the motor side outside the protected shaft-center zone.
 
-1. **PCB outline and actuator datum.** Extract the final outline, mounting holes and AS5047P shaft center from the user's final 67 mm-class actuator model.
-2. **Connector/enclosure clearance.** Check real MR60/XT60/JST parts or trusted STEP models against cover openings, mating travel and cable bend radius.
+J5 power and the single J3 CAN connector face the straight chord; J3 is normal to that edge at 300 degrees. J2 MR60 uses the upper-right round perimeter at the motor-wire opening. Firmware upload/debug uses J1, a side-entry JST SH 1x5 SWD connector on the circular perimeter with `3V3/SWDIO/SWCLK/NRST/GND`; USB-C circuitry is not included.
+
+The board is **not routed and is not fabrication-ready**. Exact coordinates, validation results and the remaining MCAD/thermal gates are in [`docs/PCB_LAYOUT_BASELINE.md`](docs/PCB_LAYOUT_BASELINE.md). The source DXF is preserved in [`mechanical/pcb_outline_rev_a.dxf`](mechanical/pcb_outline_rev_a.dxf).
+
+Remaining gates are physical or system-level:
+
+1. **Connector/enclosure clearance.** Check real MR60/XT60/JST parts or trusted STEP models against cover openings, mating travel and cable bend radius.
+2. **Motor-side clearance.** Verify the U2/MOSFET/shunt/passive power island against the available 4.0 mm gap. RESET/BOOT are now 1.6 mm B3U-1000P parts on the lid side.
 3. **Encoder magnet/mechanics.** Select a diametrically magnetized magnet and validate diameter, air gap, centering and field strength before fabrication.
-4. **Thermal/current proof.** Validate MOSFET, shunt, fuse, connector, copper and via temperatures at 20 A continuous and define the allowed 40 A peak duration.
+4. **Thermal/current proof.** Define the motor-plate thermal interface and validate MOSFET, shunt, fuse, connector, copper and via temperatures at 20 A continuous and the allowed 40 A peak duration.
 5. **Reverse-polarity, precharge/inrush and sustained regenerative braking.** Size these at system level for the final six-axis supply/distribution. A TVS is transient protection, not a braking-energy dump.
 
 Exact footprint selection, mates, custom pad dimensions and official sources are in [`docs/FOOTPRINT_SELECTION.md`](docs/FOOTPRINT_SELECTION.md).
@@ -150,9 +156,38 @@ The remaining warnings are generated-library/footprint-table notices, off-grid e
 ## Rev E7 production footprint selection
 
 - Selected J2 as detachable AMASS `MR60PW-M.G.B`; verified `1/2/3=PHASE_U/V/W` and created the project-local manufacturer-drawing footprint.
-- Selected J1 JST SH SWD and J3/J4 JST GH CAN IN/OUT connectors. J3 and J4 are parallel CANH/CANL/GND ports for multi-axis daisy chaining.
+- Rev E7 initially selected J1 JST SH SWD; PCB-A1 temporarily used a vertical header. PCB-A2 restores the side-entry JST SH footprint at the circular perimeter while preserving the same five SWD nets, and removes the unused parallel J4 CAN port.
 - Selected four Panasonic `EEHZV1H121P` 120 uF/50 V hybrid capacitors for 480 uF nominal DC-link bulk capacitance.
-- Selected Littelfuse `0463030.ER`, ECS `ECS-080-8-33AQ-JEN-TR3`, Vishay `IHLP2525CZER220M51`, Diodes `B260A-13-F`, Murata `BLM18AG601SN1D`, E-Switch `TL3301NF160QG` and production package rules for all remaining parts.
+- Selected Littelfuse `0463030.ER`, ECS `ECS-080-8-33AQ-JEN-TR3`, Vishay `IHLP2525CZER220M51`, Diodes `B260A-13-F`, Murata `BLM18AG601SN1D` and production package rules for all remaining parts. PCB-A1 supersedes the initial TL3301 switch choice with lid-side Omron B3U-1000P parts.
 - The hierarchical BOM now contains 96 components with 0 empty footprint links. All 96 links resolve to either project-local or installed KiCad footprint files.
 - KiCad 10.0.5 ERC reports 0 errors and 0 warnings; 32 critical nets pass, including MR60 phase order, both CAN ports and all four polarized bulk capacitors.
 - PCB outline/mechanical datum and initial placement may now begin. Fabrication release still requires the physical, thermal and six-axis protection gates listed above.
+
+## PCB-A1 corrected mechanical baseline and placement
+
+- Imported the user Fusion 360 DXF as a closed 59 mm-class Edge.Cuts outline with the original straight chord.
+- Added four board-only NPTH Ø3.5 mm holes on PCD52 and fixed U4/AS5047P to the motor-shaft center on the bottom side.
+- Created a 4-layer, 1.6 mm PCB and loaded all 96 Rev E7 footprints with all 100 nets preserved.
+- Corrected PCB-A0's mechanical interpretation: J5/J3/J4 now face the straight chord, J2 uses the upper-right round perimeter, and STM32/CAN/RESET/BOOT moved to the lid side.
+- Replaced J1's horizontal JST-SH footprint with a compact vertical 1.27 mm 1x5 SWD header and replaced both TL3301 switches with lid-side Omron B3U-1000P parts.
+- Kept only AS5047P, DRV8323RS, the six low-profile MOSFETs, shunts and low-profile passives on the motor side; the 12 x 12 mm shaft-center exclusion remains.
+- KiCad 10.0.5 embedded-Python validation reports one closed outline, correct holes/axis, 96 footprints, 100 nets, no same-side courtyard collisions at 0.25 mm and no through-hole/underside component collisions.
+- Routing, copper zones, stack-up/current-density calculation, 3D assembly proof and DRC remain open. See [`docs/PCB_LAYOUT_BASELINE.md`](docs/PCB_LAYOUT_BASELINE.md).
+
+## PCB-A2 single-CAN and cleaned placement
+
+- Removed electrically redundant CAN pass-through J4 from `interfaces.kicad_sch`, the PCB and the critical-net verifier. J3 remains `1/2/3=CANH/CANL/GND` with D301 protection and optional R301 termination.
+- Corrected J3 from the skewed PCB-A1 angle to 300 degrees, exactly normal to the straight chord.
+- Replaced the temporary vertical SWD header with side-entry JST SH `SM05B-SRSS-TB` and moved J1 to the circular perimeter.
+- Reorganized the lid side into service/control, MCU, CAN and DC-link/input zones; unified bulk-cap polarity orientation and reduced silkscreen clutter.
+- Kept the motor-side AS5047P axis exclusion, gate driver, six-MOSFET power island and three shunts in an ordered low-profile arrangement.
+- Embedded-Python validation reports 95 schematic footprints, 100 nets, one closed outline, correct PCD52 holes, 0.25 mm same-side clearance and zero reported placement violations.
+- The PCB remains unrouted and is not fabrication-ready.
+
+## PCB-A6.1 interface cleanup and routing checkpoint
+
+- Kept the PCB-A5 rotated mechanical datum and validated power/HSE/ADC/buck relative placement.
+- Moved J1 to the upper-right circular edge with its side-entry housing facing outward.
+- Aligned D3 STATUS and D2 PWR LEDs together on the lid side.
+- The canonical `stm32G474.kicad_pcb` remains an unrouted placement baseline with 95 schematic footprints, 4 board-only holes and 100 nets.
+- A separate local A7 checkpoint contains 34 verified gate/commutation/source-to-shunt topology tracks, but it is incomplete and intentionally not the canonical board.

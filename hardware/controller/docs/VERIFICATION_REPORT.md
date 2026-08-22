@@ -149,6 +149,13 @@ These warnings remain visible rather than being blanket-excluded. The exported n
 - Compared the design lineage with `sirojudinMunir/stm32-FOC` and `sirojudinMunir/3D-printed-cycloidal-actuator`. The original uses STM32F405 + DRV8302 and three solder pads for the motor phases. The current STM32G474 + DRV8323RS board retains the compact integrated-actuator direction but uses a detachable MR60 connector for serviceability.
 - Selected AMASS `MR60PW-M.G.B` for J2 and created `MotorDriver_Footprints:AMASS_MR60PW-M_1x03_Horizontal` from the manufacturer PCB drawing. Electrical pads are `1/2/3=PHASE_U/V/W`; the two retention slots are unnumbered plated mechanical pads and cannot acquire a phase net.
 - Added J4 so J3/J4 form JST GH CAN IN/OUT ports. Verified both connectors as `1=CANH`, `2=CANL`, `3=GND` with ESD and optional termination on the shared bus.
+
+## PCB-A2 interface supersession
+
+- The earlier dual-connector CAN decision above is historical. PCB-A2 removes the unused parallel J4 branch from the schematic, PCB and critical-net verifier.
+- J3 remains the single protected CAN connector with `1=CANH`, `2=CANL`, `3=GND`; R301 remains an optional physical-bus-end termination.
+- J1 is now the side-entry JST SH 5-pin SWD connector on the circular perimeter rather than the temporary PCB-A1 vertical header.
+- Placement validation reports 95 schematic footprints, 100 nets, one closed outline and zero courtyard/through-pad/edge errors at the placement stage.
 - Selected JST SH for J1 SWD, Littelfuse `0463030.ER` for F1, ECS `ECS-080-8-33AQ-JEN-TR3` for Y1, Vishay `IHLP2525CZER220M51` for L1, `B260A-13-F` for D1, `BLM18AG601SN1D` for FB1 and `TL3301NF160QG` for SW1/SW2.
 - Replaced the single unspecified 470 uF DC-link part with four Panasonic `EEHZV1H121P` 120 uF/50 V hybrid capacitors. Verified `C_BUS1/4/5/6.1=VMOT` and `.2=GND`; nominal total is 480 uF.
 - Assigned production footprints to every remaining general passive and populated exact orderable metadata for U1/U2/U3/U4 and the critical power/clock parts.
@@ -157,3 +164,32 @@ These warnings remain visible rather than being blanket-excluded. The exported n
 - KiCad 10.0.5 ERC reports **0 errors and 0 warnings**. All three new local footprints parse with `kicad-cli fp upgrade`; the full local library exports to SVG successfully.
 - Exported and rendered all four schematic sheets. A first-pass overlap between the newly added bulk bank and the phase-A symbols was corrected, the obsolete “J2 footprint TBD” note was removed, and the final power-stage sheet was visually rechecked.
 - Result: PCB outline, mechanical datum and initial placement may begin. Fabrication release remains blocked by enclosure/sample clearance, AS5047P magnet geometry, 20 A thermal/current-density proof and six-axis reverse-polarity/inrush/regeneration decisions.
+
+## PCB-A3 power-loop placement verification
+
+- Preserved the PCB-A2 outline, four PCD52 holes, shaft datum and J1/J2/J3/J5 mechanical placements.
+- Rebuilt all three half-bridge cells around the actual CSD18540Q5B pad orientation. QH-source to QL-drain is 2.453 mm on U/V/W; gate-resistor to gate is 3.303~3.825 mm; QL-source to shunt pad 1 is 3.965~4.163 mm.
+- Reoriented R207~R209 so pad 1 faces the low-side source and kept SPx as a dedicated Kelvin routing target.
+- Placed C14/C16/C17/C18/C20/C21 on U2's side and checked them against their exact VM, CPH/CPL, VCP, DVDD, VIN and CB/SW pads.
+- Added placement contracts for U1 bypass, current-sense RC, oscillator load parts, CAN bypass/ESD/termination and J5-fuse-bulk input paths.
+- Final automated result: 95 schematic footprints, 100 nets, 4 board-only mounting holes, one closed outline, 0.25 mm same-side clearance, zero edge/through-pad/courtyard errors and zero electrical-distance errors.
+- PCB-A3 remains unrouted. Fabrication is still blocked by routing/zones/vias, DRC, thermal/current-density proof and Fusion assembly verification.
+
+## PCB-A4 low-noise local-placement verification
+
+- Preserved the PCB-A3 half-bridge cells, Fusion outline, four PCD52 holes, shaft datum, single CAN and side-entry SWD interfaces.
+- Moved U1 and fixed Y1/R1/C11/C12, C13, C1-C9/FB1, the three current-sense RC pairs and VBUS filter/divider at their responsible MCU pads.
+- HSE pad-center results are U1-to-Y1 5.074 mm, U1-to-R1 2.665 mm, R1-to-Y1 3.379 mm and load-cap-to-Y1 4.509/4.616 mm.
+- Replaced the oversized IHLP2525/SMA buck parts with Coilcraft `LPS4018-223MRC` and Nexperia `SS2FH6`; updated both schematic and PCB metadata/footprints.
+- Buck pad-center results are U2-SW-to-L1 8.952 mm, U2-SW-to-D1 7.627 mm, L1-to-D1 2.749 mm and L1-output-to-C5/C22 2.536/4.018 mm.
+- `validate_pcb_a4.py` passes 95 schematic footprints, 100 nets, 4 mounting holes, one closed outline, 0.25 mm physical clearance and 66 electrical placement contracts with zero errors.
+- PCB-A4 remains unrouted. The C5/C22 and D1 ground connections require adjacent via pairs/clusters during routing, and Fusion must confirm the local 4 mm motor-side clearance for L1/D1/TVS before fabrication.
+
+## PCB-A5 rotated-mechanical-datum verification
+
+- Imported the user's `pcb_rotate.dxf`, which is the same R29.5 mm/chord profile rigidly rotated by 30 degrees about the shaft center.
+- Rigidly rotated the complete PCB-A4 placement, board-only holes and drawing datum so all electrical relative placement is preserved.
+- The new straight chord is vertical at DXF X=-22.5 mm; four Ø3.5 mm mounting holes are at `(±18.384776, ±18.384776)` mm.
+- J3 CAN and J5 power connector housings face the new straight cut. J1 SWD and J2 motor remain on the circular perimeter.
+- C14 was shifted 0.10 mm away from C16 to restore the 0.25 mm courtyard margin after coordinate rounding; its VM bypass metric improved slightly from 2.063 to 2.057 mm.
+- `validate_pcb_a5.py` passes 95 schematic footprints, 100 nets, 4 rotated mounting holes, one closed outline, 0.25 mm physical clearance and all 66 electrical placement contracts with zero errors.

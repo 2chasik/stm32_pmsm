@@ -166,7 +166,7 @@ Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV BLDC, 12 V bring-up 
 - See [`CSD18540Q5B_FOOTPRINT.md`](CSD18540Q5B_FOOTPRINT.md) for dimensions and layout requirements.
 - J5 uses AMASS `XT60PW-M30.G.Y` and `Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal`. The installed footprint marks pad 1 as negative and pad 2 as positive, so the schematic mapping is fixed as `1=GND`, `2=VMOT_RAW`. See [`XT60PW_INPUT.md`](XT60PW_INPUT.md).
 - J2 uses AMASS `MR60PW-M.G.B` and `MotorDriver_Footprints:AMASS_MR60PW-M_1x03_Horizontal`; `1/2/3=PHASE_U/V/W`.
-- J1 uses JST SH `SM05B-SRSS-TB(LF)(SN)`. J3/J4 use JST GH `SM03B-GHS-TB(LF)(SN)` as CAN IN/OUT.
+- J1 uses side-entry JST SH `SM05B-SRSS-TB(LF)(SN)` on the circular edge. J3 alone uses JST GH `SM03B-GHS-TB(LF)(SN)` as CANH/CANL/GND; the unused parallel J4 port was removed in PCB-A2.
 - F1 is Littelfuse `0463030.ER`; C_BUS1/4/5/6 are Panasonic `EEHZV1H121P`; Y1 is ECS `ECS-080-8-33AQ-JEN-TR3`.
 - See [`FOOTPRINT_SELECTION.md`](FOOTPRINT_SELECTION.md) for all selected packages and manufacturer-drawing dimensions.
 

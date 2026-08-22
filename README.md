@@ -2,7 +2,7 @@
 
 STM32G474RE와 DRV8323RS를 사용해 5010 360KV 모터 한 개를 FOC로 제어하기 위한 하드웨어·펌웨어 프로젝트입니다. 12 V 전류 제한 전원으로 먼저 검증한 뒤 24 V 시스템과 1:20 감속기 기반 매니퓰레이터 관절로 확장하는 것이 목표입니다.
 
-현재 하드웨어 기준은 **Rev E7**입니다. 회로도와 생산 풋프린트 선정은 완료됐고, 다음 단계는 최종 3D 모델에서 PCB 외형·장착홀·AS5047P 축 중심을 가져와 초기 배치를 시작하는 것입니다. 아직 제작 가능한 PCB 레이아웃은 없습니다.
+현재 하드웨어 기준은 **Rev E7 + PCB-A6.1 PLACEMENT**입니다. PCB-A5의 회전 기구 datum과 검증된 전력/HSE/ADC/내부 벅 상대 배치를 유지하면서 J1 측면 SWD와 D2/D3 LED 위치를 사용자 기구 요구에 맞게 정리했습니다. 2026-08-22에 전체 라우팅 규칙과 로컬 부분배선 시험까지 진행했지만, 검증된 34트랙 부분 작업은 저장소 밖 작업본에만 보관하고 저장소 PCB는 안전한 미배선 배치 기준판으로 유지했습니다. 아직 제작 가능한 PCB 레이아웃은 아닙니다.
 
 ## 먼저 읽을 문서
 
@@ -11,6 +11,7 @@ STM32G474RE와 DRV8323RS를 사용해 5010 360KV 모터 한 개를 FOC로 제어
 - [지금까지의 전체 작업 이력](docs/WORK_HISTORY.md)
 - [회로·FOC 학습 가이드](docs/STUDY_GUIDE.md)
 - [다음 세션 작업 인수인계](docs/HANDOFF.md)
+- [2026-08-22 라우팅 인수인계](docs/ROUTING_HANDOFF_2026-08-22.md)
 - [두 PC에서 안전하게 작업하는 Git 절차](docs/GIT_WORKFLOW.md)
 
 ## 현재 기준본
@@ -22,20 +23,24 @@ STM32G474RE와 DRV8323RS를 사용해 5010 360KV 모터 한 개를 FOC로 제어
 - 전체 풋프린트 선정: [`hardware/controller/docs/FOOTPRINT_SELECTION.md`](hardware/controller/docs/FOOTPRINT_SELECTION.md)
 - 설계 방향 감사: [`hardware/controller/docs/DESIGN_DIRECTION_AUDIT.md`](hardware/controller/docs/DESIGN_DIRECTION_AUDIT.md)
 - 검증 이력: [`hardware/controller/docs/VERIFICATION_REPORT.md`](hardware/controller/docs/VERIFICATION_REPORT.md)
+- PCB-A3 전력 루프 배치: [`hardware/controller/docs/POWER_LOOP_PLACEMENT.md`](hardware/controller/docs/POWER_LOOP_PLACEMENT.md)
+- PCB-A4 저노이즈 로컬 배치: [`hardware/controller/docs/LOW_NOISE_PLACEMENT.md`](hardware/controller/docs/LOW_NOISE_PLACEMENT.md)
+- PCB-A5 회전 기구 기준: [`hardware/controller/docs/ROTATED_MECHANICAL_DATUM.md`](hardware/controller/docs/ROTATED_MECHANICAL_DATUM.md)
+- PCB-A5 전체 라우팅 계획: [`hardware/controller/docs/ROUTING_PLAN.md`](hardware/controller/docs/ROUTING_PLAN.md)
 
 ## Rev E7 요약
 
 - STM32G474RET3 + DRV8323RSRGZR + CSD18540Q5B 6개
 - 3개 저측 2 mOhm 션트와 3상 전류 센싱
 - PCB 장착 AS5047P: SPI 절대각 + A/B/I 보조 출력
-- 3.3 V CAN FD 송수신기 TCAN3413, JST GH CAN IN/OUT
+- 3.3 V CAN FD 송수신기 TCAN3413, JST GH 단일 CAN 포트
 - DC 입력: AMASS XT60PW-M, `1=GND`, `2=VMOT_RAW`
 - 모터 출력: AMASS MR60PW-M, `1/2/3=U/V/W`
 - DC 링크: 120 uF/50 V 하이브리드 4개, 총 480 uF nominal
 - Littelfuse 0463 30 A 입력 퓨즈와 SMCJ28A TVS
-- 계층 부품 96개, 풋프린트 미지정 0개
+- 계층 회로 부품 95개, 풋프린트 미지정 0개
 - KiCad 10.0.5 ERC 오류 0개/경고 0개
-- 자동 핵심 네트 32개와 풋프린트 파일 96개 검증 통과
+- 자동 핵심 네트 32개와 풋프린트 파일 95개 검증 통과
 
 ## 저장소 구조
 
@@ -49,7 +54,8 @@ reference/calculations/    설계 계산 자료
 
 ## 중요한 한계
 
-- 풋프린트 완료는 PCB 제작 완료가 아닙니다. Edge.Cuts, 장착홀, 부품 배치·배선, DRC와 3D 간섭 검증이 남아 있습니다.
+- PCB-A6.1은 PCB-A5 회전 외곽·장착홀과 전력/저노이즈 배치를 이어받고 J1·LED를 정리한 미배선 기준판입니다. 배선, zone, thermal via, DRC와 3D 간섭 검증이 남아 있습니다.
+- Freerouting 시험 파일과 Java 런타임은 로컬 임시 작업물이며 저장소/제작 데이터가 아닙니다.
 - MR60·XT60·JST, 10.2 mm급 벌크 커패시터와 커버의 실물 간섭을 확인해야 합니다.
 - AS5047P와 직경 방향 자화 자석의 중심·공극·자계 세기를 확정해야 합니다.
 - 20 A 연속/40 A 단시간 목표는 MOSFET·션트·퓨즈·커넥터·동박·via 열 검증 전까지 제작 정격이 아닙니다.

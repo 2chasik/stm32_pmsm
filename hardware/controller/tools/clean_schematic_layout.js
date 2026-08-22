@@ -88,7 +88,7 @@ function cleanFile(path) {
     'interfaces.kicad_sch': {
       C_CAN_VCC: 'C301', C_CAN_VIO: 'C302', C_ENC_A: 'C303', C_ENC_B: 'C304', C_ENC_Z: 'C305',
       D_CAN_ESD: 'D301', D_ENC_A: 'D302', D_ENC_B: 'D303', D_ENC_Z: 'D304',
-      J_CAN: 'J3', J_ENC: 'J4', RTERM_CAN: 'R301', R_CAN_STB: 'R302', R_ENC_A: 'R303', R_ENC_B: 'R304', R_ENC_Z: 'R305'
+      J_CAN: 'J3', RTERM_CAN: 'R301', R_CAN_STB: 'R302', R_ENC_A: 'R303', R_ENC_B: 'R304', R_ENC_Z: 'R305'
     },
     'power_input.kicad_sch': {
       C_VBUS: 'C401', J_PWR_IN: 'J5', R_VBUS_TOP: 'R401', R_VBUS_BOT: 'R402'

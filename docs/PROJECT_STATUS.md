@@ -1,8 +1,10 @@
 # 프로젝트 현재 상태
 
-기준일: 2026-08-21
+기준일: 2026-08-22
 
 하드웨어 기준 리비전: Rev E7
+
+PCB 배치 기준: PCB-A6.1 PLACEMENT (PCB-A5 회전 datum과 전기 배치를 유지하고 J1·D2·D3를 정리한 미배선 기준판)
 
 ## 목표
 
@@ -35,19 +37,45 @@
 - 전체 계층 회로도, IOC, BOM, 공식 데이터시트를 처음 설계 방향과 다시 대조하고 [`DESIGN_DIRECTION_AUDIT.md`](../hardware/controller/docs/DESIGN_DIRECTION_AUDIT.md)에 결과 기록
 - Rev E6 최종 검증에서 KiCad 10.0.5 ERC 오류 0개/경고 0개, J5와 TVS 극성을 포함한 핵심 네트 30개 통과, 계층 BOM 92개 중 풋프린트 미지정 42개, 네 계층 시트 SVG 육안 검토 완료
 - J2 모터 출력을 탈착식 AMASS `MR60PW-M.G.B`로 확정하고 제조사 PCB 도면 기반 프로젝트 로컬 풋프린트 작성; `J2.1/2/3=PHASE_U/V/W` 검증
-- J1 SWD를 JST SH 5핀, J3/J4 CAN IN/OUT을 JST GH 3핀으로 확정해 다축 데이지체인 배선 지원
+- J1 SWD를 원형 외곽의 JST SH 측면형 5핀으로 확정하고, 사용하지 않을 J4를 제거해 J3 JST GH 단일 CAN으로 단순화
 - DC 링크를 Panasonic `EEHZV1H121P` 120 uF/50 V 4개, 총 480 uF nominal로 확정하고 모든 부품에서 `pin 1=VMOT`, `pin 2=GND` 검증
-- F1을 Littelfuse `0463030.ER` 30 A, Y1을 ECS `ECS-080-8-33AQ-JEN-TR3`, L1을 Vishay `IHLP2525CZER220M51`, D1을 `B260A-13-F`로 확정
+- F1을 Littelfuse `0463030.ER` 30 A, Y1을 ECS `ECS-080-8-33AQ-JEN-TR3`로 확정. L1/D1의 최초 선정은 PCB-A4에서 저상형 Coilcraft `LPS4018-223MRC`와 Nexperia `SS2FH6`로 교체
 - 나머지 일반 수동소자, 버튼, 페라이트 비드, U1~U4의 생산 풋프린트와 BOM 메타데이터 반영
 - Rev E7 최종 검증에서 KiCad ERC 오류 0개/경고 0개, 핵심 네트 32개, 계층 BOM 96개 중 풋프린트 미지정 0개, 96개 풋프린트 파일 존재 확인
+- PCB-A2에서 중복 CAN J4를 제거해 현재 계층 BOM/PCB 회로 부품은 95개이며 핵심 네트 수는 32개로 유지
+- 사용자 Fusion 360 DXF에서 R29.5 mm 원호/straight chord 외곽, Ø3.5 mm 장착홀 4개 PCD52와 축 중심 datum을 PCB-A2에 유지
+- 4층/1.6 mm 보드에 95개 풋프린트와 100개 넷을 불러오고 U4 AS5047P를 하단 축 중심에 고정
+- J5/J3는 직선 절단면이며 J3는 법선 방향 300도, J2 모터 3상과 J1 SWD는 지정 원형 외곽으로 방향 수정
+- STM32/CAN/RESET/BOOT/SWD/큰 커패시터는 뚜껑면, AS5047P와 저높이 드라이버·MOSFET·션트/수동소자는 모터면 외곽에 둔 PCB-A2 배치 완료
+- SW1/SW2를 1.6 mm급 Omron B3U-1000P로 변경해 모터면 버튼 간섭 제거
+- KiCad 10.0.5 내장 Python 검증에서 닫힌 외곽 1개, 장착홀/축 위치 일치, 같은 면 courtyard 0.25 mm 충돌 0개, 관통홀/반대면 부품 충돌 0개 확인
+- PCB-A3에서 세 하프브리지를 QH-QL-shunt 독립 셀로 재구성하고 commutation pad 2.453 mm, gate resistor-to-gate 3.303~3.825 mm, QL-source-to-shunt 3.965~4.163 mm를 달성
+- DRV8323 필수 C14/C16/C17/C18/C20/C21, U1 전류센스 RC/디커플링/크리스털, U3/J3 CAN 로컬 부품과 J5-F1-bulk 입력 경로를 실제 패드 거리로 검증
+- PCB-A3 자동 검증에서 95개 풋프린트/100개 넷/장착홀 4개/닫힌 외곽 1개, 0.25 mm 물리 충돌 0개와 전기적 거리 오류 0개 확인
+- PCB-A4에서 U1-Y1 HSE 클러스터, C1~C9 바이패스, 전류센스/버스 ADC RC, CAN 로컬 부품과 U2 nSHDN을 담당 핀 쪽으로 재배치
+- 내부 벅 L1/D1을 저상형 `LPS4018-223MRC`/`SS2FH6`로 변경하고 U2-SW/L1/D1/output loop를 재구성. SW-L1 8.952 mm, SW-D1 7.627 mm, L1-D1 2.749 mm
+- PCB-A4 자동 검증에서 95개 풋프린트/100개 넷/장착홀 4개/닫힌 외곽 1개, 0.25 mm 물리 충돌 0개와 전기 거리 66개 오류 0개 확인
+- PCB-A5에서 `pcb_rotate.dxf`의 수직 절단면과 `(±18.384776, ±18.384776)` 장착홀을 적용하고 PCB-A4 배치를 축 중심 기준 강체 회전
+- J3/J5 하우징 출구를 새 수직 절단면에 맞추고 전기 거리 66개, 0.25 mm 물리 여유, 외곽/홀 검증 오류 0개 확인
+- PCB-A5의 30도 강체 회전 배치는 라우팅 차단 항목이 아니며, 검증된 상대 배치를 유지한 채 배선하는 것으로 결정
+- PCB-A6.1에서 J1을 상단 우측 원형 외곽의 측면 인출 방향으로 고정하고 D3/D2를 윗면에서 좌우로 정렬
+- 4층 역할, netclass 시작값, 전력/게이트/Kelvin/벅/HSE 고정 순서와 완료 조건을 `ROUTING_PLAN.md`에 통합
+- Freerouting 2.3.0 topology 시험은 로컬 복사본에서만 수행. 완성 세션이 생성되지 않아 저장소 PCB에는 트랙·via·zone·netclass 변경을 반영하지 않음
+- 별도 A7 로컬 작업본에서 MOSFET 게이트 저항 이후, 세 하프브리지 commutation, low-side source-to-shunt의 34트랙을 작성하고 사용자 정의 간격/최소 폭 검사를 통과했지만 전체 라우팅이 아니므로 저장소 PCB에는 반영하지 않음
 
 ## 현재 기준 파일
 
 | 구분 | 경로 | 상태 |
 |---|---|---|
 | KiCad 프로젝트 | `hardware/controller/stm32G474.kicad_pro` | 기준본 |
+| PCB | `hardware/controller/stm32G474.kicad_pcb` | PCB-A6.1 PLACEMENT, 회전 외곽/전력/로컬 배치/J1·LED 정리 완료, 미배선 |
+| PCB 원본 DXF | `hardware/controller/mechanical/pcb_outline_rev_b_rotated.dxf` | Fusion 360 제공 현재 기구 기준 |
+| PCB 배치 문서 | `hardware/controller/docs/PCB_LAYOUT_BASELINE.md` | 좌표/양면 배치/검증/높이 조건 |
+| 저노이즈 배치 문서 | `hardware/controller/docs/LOW_NOISE_PLACEMENT.md` | HSE/바이패스/ADC/CAN/내부 벅 거리와 라우팅 조건 |
+| 회전 기구 문서 | `hardware/controller/docs/ROTATED_MECHANICAL_DATUM.md` | 새 DXF, 홀, 커넥터 좌표와 강체 회전 검증 |
+| 전체 라우팅 계획 | `hardware/controller/docs/ROUTING_PLAN.md` | 층 역할, netclass, 순서, 금지사항과 완료 판정 |
 | 루트 회로도 | `hardware/controller/stm32G474.kicad_sch` | Rev E7, 생산 풋프린트 반영 |
-| 인터페이스/엔코더 | `hardware/controller/interfaces.kicad_sch` | Rev E7, CAN IN/OUT 확정 |
+| 인터페이스/엔코더 | `hardware/controller/interfaces.kicad_sch` | Rev E7 + PCB-A2, 단일 CAN 확정 |
 | 전원 입력 | `hardware/controller/power_input.kicad_sch` | Rev E7, XT60PW-M/0463 확정 |
 | 파워 스테이지 | `hardware/controller/power_stage.kicad_sch` | Rev E7, MR60/480 uF 벌크 확정 |
 | CubeMX 설정 | `firmware/stm32g474_foc/stm32g474.ioc` | 회로도 핀맵 기준 |
@@ -59,17 +87,19 @@
 | 전체 작업 이력 | `docs/WORK_HISTORY.md` | 오류·수정·판단의 시간순 기록 |
 | 학습 자료 | `docs/STUDY_GUIDE.md` | 회로 구조·계산·bring-up 설명과 질문 |
 | 다음 작업 인수인계 | `docs/HANDOFF.md` | 재개 명령·PCB 작업 순서·체크리스트 |
+| 라우팅 시험 인수인계 | `docs/ROUTING_HANDOFF_2026-08-22.md` | 로컬 작업본, 시험 결과와 다음 재개 지점 |
 
 ## 제작 전에 반드시 확정할 항목
 
-1. 사용자 최종 3D 모델의 PCB 외형, 장착홀, AS5047P 축 중심 datum
-2. MR60/XT60/JST 실물 또는 신뢰 가능한 STEP와 커버 개구부, 체결·삽입 거리, 케이블 굽힘 반경
-3. 10.2 mm급 벌크 커패시터 4개와 커버 내부 높이·조립 공차
+1. PCB-A5와 Fusion 조립체의 MR60/XT60/JST 개구부, 체결·삽입 거리, 케이블 굽힘 반경
+2. 10.2 mm급 벌크 커패시터 4개와 커버 내부 높이·조립 공차
+3. 윗면 B3U-1000P RESET/BOOT와 원형 외곽 측면 SWD의 접근 공간
 4. AS5047P용 직경 방향 자화 자석의 직경, 공극, 중심 편차와 자계 세기
-5. 20 A 연속에서 MOSFET·션트·퓨즈·커넥터·동박·via의 온도, 40 A 피크 허용 시간
-6. 24 V 6축 시스템의 역극성, 돌입전류/프리차지와 감속 회생 에너지 처리 방식
-7. PCB 배치 후 션트 Kelvin, 게이트/스위치/입력 고전류 루프, 아날로그 접지와 CAN return path 검토
-8. C11/C12 10 pF 시작값과 R1 0 ohm의 실제 HSE 발진 여유 측정·조정
+5. 모터면 저높이 U2/MOSFET/션트/수동소자와 4 mm 공극의 실물 간섭
+6. 20 A 연속에서 MOSFET·션트·퓨즈·커넥터·동박·via의 온도, 40 A 피크 허용 시간
+7. 24 V 6축 시스템의 역극성, 돌입전류/프리차지와 감속 회생 에너지 처리 방식
+8. 배선 후 션트 Kelvin, 게이트/스위치/입력 고전류 루프, 아날로그 접지와 CAN return path 검토
+9. C11/C12 10 pF 시작값과 R1 0 ohm의 실제 HSE 발진 여유 측정·조정
 
 ## 펌웨어에서 추가 검증할 항목
 
@@ -83,23 +113,24 @@
 
 ## 다음 작업 순서
 
-1. 사용자 최종 3D 모델에서 PCB 외형, 장착홀, AS5047P 축 중심과 커넥터 개구부 datum 확정
-2. PCB에 풋프린트 불러오기 후 MR60/XT60/AS5047P와 10.5 mm 벌크 캡의 3D/높이 배치 검증
-3. 전력단·게이트 드라이버·션트 Kelvin·입력 루프 우선 배치
-4. MCU/아날로그·엔코더·CAN 배치 후 4층 stack-up, 동박 두께, via/current-density/열 검토
-5. PCB 배선, DRC와 3D/mechanical 간섭 검증
-6. CubeMX 코드 생성 및 최소 bring-up 펌웨어 작성
-7. 모터 미연결 상태에서 12 V/2~3 A 제한 전원으로 전원부와 게이트 파형 검증
-8. 전류 제한을 약 2 A부터 시작해 엔코더 및 폐루프 전류 제어 검증
-9. 열과 과도응답을 확인한 뒤 5 A, 10 A 순서로 단계 상승
-10. 충분한 보호 검증 뒤 24 V 및 매니퓰레이터 관절 시험
+1. PCB-A6.1의 배치를 고정하고 입력/DC-link/하프브리지 commutation copper를 수동 라우팅
+2. 게이트/source return, 션트 Kelvin, U2 로컬 커패시터와 벅 SW-D1-L1-output 루프 고정
+3. HSE/ADC/CAN/U4/SWD와 나머지 신호를 라우팅하고 일반 신호에만 자동배선 보조 사용
+4. In1 연속 GND, In2 전원 분배, outer power pour와 병렬/thermal via 추가
+5. 제조사 4층 stack-up·동박 두께·최소 rule에 맞춰 폭/간격/via 재확정
+6. PCB 미배선 0개, DRC 0개, 전류밀도·열과 3D/mechanical 간섭 검증
+7. CubeMX 코드 생성 및 최소 bring-up 펌웨어 작성
+8. 모터 미연결 상태에서 12 V/2~3 A 제한 전원으로 전원부와 게이트 파형 검증
+9. 전류 제한을 약 2 A부터 시작해 엔코더 및 폐루프 전류 제어 검증
+10. 열과 과도응답을 확인한 뒤 5 A, 10 A 순서로 단계 상승
+11. 충분한 보호 검증 뒤 24 V 및 매니퓰레이터 관절 시험
 
-다음 세션에서는 [`HANDOFF.md`](HANDOFF.md)의 순서대로 1번부터 진행한다. 최종 3D 모델 없이 임의로 PCB 외형이나 커넥터 위치를 확정하지 않는다.
+다음 세션에서는 [`ROUTING_HANDOFF_2026-08-22.md`](ROUTING_HANDOFF_2026-08-22.md), [`../hardware/controller/docs/ROUTING_PLAN.md`](../hardware/controller/docs/ROUTING_PLAN.md)와 [`../hardware/controller/docs/LOW_NOISE_PLACEMENT.md`](../hardware/controller/docs/LOW_NOISE_PLACEMENT.md)를 먼저 읽고 PCB-A6.1의 고전류/벅 라우팅부터 진행한다.
 
 ## 알려진 한계
 
-- 이전 저장소의 `stm32G474.kicad_pcb`는 보드 항목만 있는 80바이트짜리 빈 파일이어서 최종 PCB로 사용할 수 없습니다.
+- `stm32G474.kicad_pcb`는 PCB-A6.1 회전 기구/저노이즈 배치 기준판이지만 아직 배선·zone·DRC가 끝나지 않아 최종 PCB로 사용할 수 없습니다.
 - 현재 ERC 오류와 경고는 0개이지만, 부품·풋프린트가 바뀌거나 KiCad 라이브러리 버전이 달라지면 제작 전에 ERC와 핵심 넷 검증을 다시 실행해야 합니다.
 - 회로도 논리 검증이 전력 PCB의 열·EMI·절연·과도응답 안전성을 보장하지는 않습니다.
 - 풋프린트 미지정은 0개이지만 MR60과 0463 로컬 풋프린트에는 검증된 제조사 STEP가 포함되지 않습니다. 2D 제조사 도면 치수는 반영했으므로 실제 샘플 또는 신뢰 가능한 STEP로 커버 간섭을 확인해야 합니다.
-- PCB 초기 배치는 시작할 수 있지만, 열·전류밀도·회생 에너지·기구 공차 검증 전에는 제작 발주하면 안 됩니다.
+- PCB 초기 배치는 완료했지만, 열·전류밀도·회생 에너지·기구 공차·배선/DRC 검증 전에는 제작 발주하면 안 됩니다.
