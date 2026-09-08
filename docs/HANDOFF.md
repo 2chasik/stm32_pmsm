@@ -6,11 +6,13 @@
 
 ## 1. 현재 한 줄 상태
 
-회로도와 95개 부품의 풋프린트 선정, ERC·핵심 넷 검증, PCB-A4 전력/HSE/ADC 배치를 유지한 PCB-A5 회전 DXF 적용과 PCB-A6.1의 J1·LED 정리까지 완료했다. 전체 라우팅 규칙과 로컬 부분배선 인수인계도 작성했지만 저장소 PCB는 아직 트랙/zone이 없는 미배선 기준판이므로 제작 발주 가능한 상태가 아니다.
+회로도와 95개 부품의 풋프린트 선정, ERC·핵심 넷 검증, PCB-A4 전력/HSE/ADC 배치를 유지한 PCB-A5 회전 DXF 적용과 PCB-A6.1의 J1·LED 정리까지 완료했다. 라우팅 네트클래스와 명시적 넷 할당도 프로젝트 파일에 반영했지만 저장소 PCB는 아직 트랙/via/zone이 없는 미배선 기준판이므로 제작 발주 가능한 상태가 아니다.
 
 ## 2. 다음 세션에서 가장 먼저 할 일
 
 `hardware/controller/stm32G474.kicad_pcb`의 고전류 라우팅을 시작한다.
+
+시작 전에 `python hardware/controller/tools/validate_routing_readiness.py`를 실행해 라우팅 클래스와 미배선 기준 상태를 확인한다. 이 검사는 KiCad DRC를 대체하지 않는다.
 
 1. J5-F1-D_TVS1-C_IN/DC-link 입력 루프
 2. C_BUS와 세 하프브리지/J2 경로

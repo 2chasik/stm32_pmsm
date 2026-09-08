@@ -60,8 +60,11 @@ PCB 배치 기준: PCB-A6.1 PLACEMENT (PCB-A5 회전 datum과 전기 배치를 �
 - PCB-A5의 30도 강체 회전 배치는 라우팅 차단 항목이 아니며, 검증된 상대 배치를 유지한 채 배선하는 것으로 결정
 - PCB-A6.1에서 J1을 상단 우측 원형 외곽의 측면 인출 방향으로 고정하고 D3/D2를 윗면에서 좌우로 정렬
 - 4층 역할, netclass 시작값, 전력/게이트/Kelvin/벅/HSE 고정 순서와 완료 조건을 `ROUTING_PLAN.md`에 통합
-- Freerouting 2.3.0 topology 시험은 로컬 복사본에서만 수행. 완성 세션이 생성되지 않아 저장소 PCB에는 트랙·via·zone·netclass 변경을 반영하지 않음
+- Freerouting 2.3.0 topology 시험은 로컬 복사본에서만 수행. 완성 세션이 생성되지 않아 저장소 PCB에는 트랙·via·zone을 반영하지 않았고, 네트클래스만 별도의 라우팅 진입 체크포인트에서 확정
 - 별도 A7 로컬 작업본에서 MOSFET 게이트 저항 이후, 세 하프브리지 commutation, low-side source-to-shunt의 34트랙을 작성하고 사용자 정의 간격/최소 폭 검사를 통과했지만 전체 라우팅이 아니므로 저장소 PCB에는 반영하지 않음
+- PCB-A6.1 라우팅 진입용 `SENSITIVE`, `CAN_DIFF`, `GATE_DRIVE`, `POWER`, `HIGH_CURRENT` 네트클래스와 명시적 넷 할당을 프로젝트 파일에 반영
+- 전역 최소 트랙 폭 0.20 mm와 충돌하지 않도록 Default/SENSITIVE 시작 폭을 0.20 mm로 통일하고, 공통 GND는 클래스 일괄 승격 대신 plane/pour와 국부 라우팅으로 처리하도록 고정
+- KiCad 없이도 네트클래스 값·넷 할당·비제작 경고·트랙/via/zone 수를 확인하는 `tools/validate_routing_readiness.py` 추가; 현재 99개 보드 풋프린트, 트랙 0, via 0, zone 0 통과
 
 ## 현재 기준 파일
 
@@ -113,7 +116,7 @@ PCB 배치 기준: PCB-A6.1 PLACEMENT (PCB-A5 회전 datum과 전기 배치를 �
 
 ## 다음 작업 순서
 
-1. PCB-A6.1의 배치를 고정하고 입력/DC-link/하프브리지 commutation copper를 수동 라우팅
+1. 적용된 네트클래스를 KiCad 10.0.x에서 확인한 뒤 PCB-A6.1 배치를 고정하고 입력/DC-link/하프브리지 commutation copper를 수동 라우팅
 2. 게이트/source return, 션트 Kelvin, U2 로컬 커패시터와 벅 SW-D1-L1-output 루프 고정
 3. HSE/ADC/CAN/U4/SWD와 나머지 신호를 라우팅하고 일반 신호에만 자동배선 보조 사용
 4. In1 연속 GND, In2 전원 분배, outer power pour와 병렬/thermal via 추가

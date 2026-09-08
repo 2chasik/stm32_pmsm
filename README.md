@@ -55,6 +55,7 @@ reference/calculations/    설계 계산 자료
 ## 중요한 한계
 
 - PCB-A6.1은 PCB-A5 회전 외곽·장착홀과 전력/저노이즈 배치를 이어받고 J1·LED를 정리한 미배선 기준판입니다. 배선, zone, thermal via, DRC와 3D 간섭 검증이 남아 있습니다.
+- 라우팅용 네트클래스와 명시적 넷 할당은 프로젝트 파일에 반영되어 있으며, `hardware/controller/tools/validate_routing_readiness.py`로 값과 미배선 상태를 점검할 수 있습니다.
 - Freerouting 시험 파일과 Java 런타임은 로컬 임시 작업물이며 저장소/제작 데이터가 아닙니다.
 - MR60·XT60·JST, 10.2 mm급 벌크 커패시터와 커버의 실물 간섭을 확인해야 합니다.
 - AS5047P와 직경 방향 자화 자석의 중심·공극·자계 세기를 확정해야 합니다.

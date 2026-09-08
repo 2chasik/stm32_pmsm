@@ -39,6 +39,18 @@ HSE 아래에는 스위치 노드나 전력 구리 영역을 두지 않는다. U
 
 20 A 연속/40 A 단시간 목표의 최종 구리 폭과 via 개수는 제조사 동박 두께, 허용 온도 상승, 동박 면적, 병목 구간과 실측 온도를 포함해 계산한다. 자동배선 결과의 폭만으로 정격을 주장하지 않는다.
 
+### PCB-A6.1 라우팅 진입 체크포인트
+
+프로젝트 파일에 `SENSITIVE`, `CAN_DIFF`, `GATE_DRIVE`, `POWER`, `HIGH_CURRENT` 네트클래스와 명시적 넷 할당을 반영했다. 현재 프로젝트의 전역 최소 트랙 폭이 0.20 mm이므로 표의 0.18 mm 시작값은 `Default`와 `SENSITIVE` 모두 0.20 mm로 보수적으로 올렸다. `HIGH_CURRENT`의 0.60 mm는 경로 탐색용 시작 폭일 뿐이며 최종 20 A 정격을 의미하지 않는다.
+
+공통 `GND`는 로직·아날로그·전력 귀환이 한 넷에 함께 있으므로 `HIGH_CURRENT`로 일괄 지정하지 않았다. In1 연속 GND plane, 션트 전력 귀환의 국부 copper pour와 병렬 via, 민감 신호의 귀환 경로를 실제 라우팅에서 구분해야 한다.
+
+KiCad를 열기 전후에 다음 검사로 클래스 값, 넷 할당, 보드의 트랙·via·zone 수와 비제작 경고를 확인한다.
+
+```powershell
+python hardware/controller/tools/validate_routing_readiness.py
+```
+
 ## 4. 고정 라우팅 순서
 
 1. `J5 -> F1 -> DC-link` 입력과 TVS의 VMOT/GND 루프
