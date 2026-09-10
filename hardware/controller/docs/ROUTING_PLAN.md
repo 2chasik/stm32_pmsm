@@ -1,3 +1,11 @@
+# E9 라우팅 보류 / 로컬 소자 추가
+
+A6.1 PCB는 그대로다. E9의 C_BUS7–10과 E8 USB/NTC, R6 값·기존 핀 변경이 아직 보드에 반영되지 않았다. U상=C_BUS2/3, V상=C_BUS7/8, W상=C_BUS9/10을 해당FET/션트의 전력 귀환과 같은 로컬 루프로 배치한다. R6=2.2kΩ는 U2 SDO 가까이 둔다. [전기 보완의 배치 경계](ELECTRICAL_FIXES_E9.md)를 읽고 회로-보드 동기화·최신 ERC·보호/원가 결정을 거친다. 아래는 이전 리비전 이력이다.
+
+# E8 routing hold — 2026-09-10
+
+Do not start routing the current A6.1 file as if it matched the schematic. E8 adds USB-C/NTC and changes D2/D3 polarity, DRV_EN and CAN_STB. Complete [requirements/review](SCHEMATIC_REVIEW_2026-09-10.md), latest ERC and schematic-to-PCB synchronization first. USB needs a stackup-derived 90Ω differential class and a new placement review. The historical rules below remain reference material, not E8 routing clearance.
+
 # PCB-A5 전체 라우팅 계획
 
 - 기준일: 2026-08-22
@@ -94,4 +102,3 @@ python hardware/controller/tools/validate_routing_readiness.py
 - VMOT/PHASE/GND 병목·via array의 전류밀도와 정상상태 온도 검토
 - 제조사 stack-up과 최소 rule 반영
 - Fusion 360에서 커넥터 삽입, 케이블 굽힘, 캡 높이, 모터면 공극 확인
-

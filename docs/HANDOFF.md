@@ -1,198 +1,84 @@
-# 다음 작업 인수인계
+# 다음 작업 인수인계 — P7
 
-- 기준일: 2026-08-22
-- 하드웨어 기준: Rev E7 + PCB-A6.1 PLACEMENT
-- 공개 기준 브랜치: `main`
+> **현재 마감 기준 P7.** native 결과는 [P7 증거](../hardware/controller/verification/p7/P7_AUDIT_EVIDENCE.json), 실제 폴더·Git 반영은 [마감 기록](SESSION_CLOSE_P7.md)을 확인한다. [P6 보류 후 원본 .pro 보존 방침](P6_DEPLOYMENT_HOLD.md)을 유지한다.
 
-## 1. 현재 한 줄 상태
+2026-09-10. README → PROJECT_CHARTER → [PROJECT_STATUS](PROJECT_STATUS.md) → 이 문서 → 분야별 원장을 읽는다.
+주 저장소: D:/__PROJECT/manipulator/stm32_pmsm, origin https://github.com/2chasik/stm32_pmsm.git.
+감속기는 별도 D:/__PROJECT/manipulator/cycloid3D다. dirty 상태에서 pull/reset/덮어쓰지 않는다.
 
-회로도와 95개 부품의 풋프린트 선정, ERC·핵심 넷 검증, PCB-A4 전력/HSE/ADC 배치를 유지한 PCB-A5 회전 DXF 적용과 PCB-A6.1의 J1·LED 정리까지 완료했다. 라우팅 네트클래스와 명시적 넷 할당도 프로젝트 파일에 반영했지만 저장소 PCB는 아직 트랙/via/zone이 없는 미배선 기준판이므로 제작 발주 가능한 상태가 아니다.
+**최신 사용자 종료 지시:** 오늘은 추가 재배치 없이 현재 J2 변경·검증 결과를 문서화하고 실제 폴더/GitHub에 반영한다. 다음 배치에서는 **기존 소자도 이동 가능**하다고 승인했다. 오늘의117개 footprint 보존 결과를 영구 위치 잠금으로 해석하지 않는다. 다음 세션은 이 읽기 순서대로 상태·P7 배포/commit 기록·실제 CAD hash를 확인한 뒤 제2절 S2부터 시작한다.
 
-## 2. 다음 세션에서 가장 먼저 할 일
+## 1. 현재 리비전과 멈춘 정확한 위치
 
-`hardware/controller/stm32G474.kicad_pcb`의 고전류 라우팅을 시작한다.
+- 관절 **E9 5시트114개**, P7 native ERC0. J2 구현 변경 외 전기 연결 유지, IOC 불변.
+- PCB **A8.1-E9-J2-SOLDER 118 footprint=전기 기능114개+홀4개**, P7 native schematic parity0. 신규19개 외부 parking,track/via/zone0. J2는 구매 부품이 아니며 **현재 PCB는 배치 완료도 제조용도 아니다.**
+- J2를 **4×5mm/pitch5.5mm F.Cu 직납 패드3개**로 변경하고 다른117개 footprint를 보존했다. J2는 F.Paste/구멍/커넥터3D가 없고 BOM/실장좌표에서 제외한다. 치수·상순서·조립 경계는 [MOTOR_SOLDER_PADS](../hardware/controller/docs/MOTOR_SOLDER_PADS.md).
+- native DRC가 지적한 **U2 반대면 EP/thermal via와 F.Cu U1 충돌**은 아직 해결 전. QFN thermal via를 없애거나 반대면 pad를 지우지 말고 부품군을 재배치한다.
+- [PCB_CONSTRAINTS](../hardware/controller/docs/PCB_CONSTRAINTS.md)가 현재 배치 요구 원장이다. P7 native DRC224건/미연결296건, J2 관련 위반0건이며 읽기 전용 회귀45개 통과다. 실행 입력·hash·배포 여부는 P7 증거를 확인한다. [P6 결과](../hardware/controller/docs/PRE_PCB_REVIEW_P6.md)는 당시 기록이다.
+- 실제 `.pro`는 보존한다. 이전40개 netclass 할당과 패턴이 없어 현재 Default로 귀결된다. **배선 전에** E9 net/클래스·배선 규칙을 정식 재정의하고 실효 적용을 확인한다. 파일이 왜 달라졌는지는 추정하지 않는다.
+- 공통 전원부 CAD는 **P5,4시트58물리+flag4,31named nets** 그대로다. [P6 입력 보호](../hardware/power_guard/INPUT_PROTECTION_REVIEW.md)와 [PG 보완안](../hardware/power_guard/BRAKE_STARTUP_CLOSURE.md)은 **CAD 미적용 검토**다.
 
-시작 전에 `python hardware/controller/tools/validate_routing_readiness.py`를 실행해 라우팅 클래스와 미배선 기준 상태를 확인한다. 이 검사는 KiCad DRC를 대체하지 않는다.
+## 2. 다음 실제 PCB 작업: S2
 
-1. J5-F1-D_TVS1-C_IN/DC-link 입력 루프
-2. C_BUS와 세 하프브리지/J2 경로
-3. U2-Q1~Q6 게이트/소스 리턴
-4. R207~R209 고전류 경로와 Kelvin 센스
-5. U2 SW-D1-L1-C5/C22와 FB 벅 라우팅
-6. GND plane/return path를 유지한 ADC·HSE·엔코더·CAN 라우팅
+**최신 사용자 결정:** MR60 대신 모터3선 직접 납땜으로 변경하라고 승인했다. P7에 이를 반영했으므로 채택 여부를 다시 묻거나 과거 MR60 지시로 복원하지 않는다. 패드 전류·선 굵기·하우징 고정·수리성 검증은 별개다.
 
-외곽, PCD52 장착홀과 축 중심은 DXF에서 이미 반영했으므로 Fusion 모델이 바뀌지 않는 한 임의로 다시 만들지 않는다.
+1. source hash와 GUI 열림 상태를 확인하고 사본에서 시작. native output과 임시 생성 PCB를 최종 source로 혼동하지 않는다.
+2. Rev-B arc/chord/H1–4 및 U4 (100,100) B.Cu를 보존. 4층/공칭1.6mm. 엔코더축은 가공 구멍이 아니다.
+3. 사용자 승인 범위에서 **기존 소자도 이동**하며, U2 EP/thermal via를 **모든 구리층에서** 고려해 MCU 클러스터와 분리한다. F.Cu tall부품과 B.Cu 저상부품을 단순히 독립 공간으로 보지 않는다. 외곽/장착홀/U4 축 고정과 면·높이 제약은 유지한다.
+4. Q1/2–R207–C_BUS2/3, Q3/4–R208–C_BUS7/8, Q5/6–R209–C_BUS9/10을 먼저 배치. 게이트/source return·Kelvin·U2 CP/VM/VREF·buck 루프를 실제 패드 기준으로 검토한다.
+5. 크리스털/Y1/loadC/MCU bypass/ADC필터/엔코더 로컬 C를 부품군으로 배치. 이전 A6.1 중심거리만 보고 전기적 배치 완료라고 하지 않는다.
+6. **J3 CAN 하나/J5 DC는 절단면 우선**. 삭제된 CAN J4를 복원하지 않는다. J6 USB-C는 좁으면 원형부 허용. J1 SWD는 측면 삽입형(수직 핀 금지), J1과 J2 UVW 직납선 출구는 원형부 허용. 커넥터 탈착 공간과 J2 전선의 하우징 고정·굽힘·B.Cu→F.Cu 상전류 경로를 확인한다. D3는 D2 왼쪽, LED 둘 다 뚜껑면.
+7. 신규19개 parking 해소, 도형/홀/양면 copper·courtyard/기구 간섭 확인 → 사용자 중간 CAD 확인. 0/90°는 기본 정렬 규칙이며 핵심 루프/곡면 커넥터와 충돌하면 근거를 남긴다.
+8. 배선 전에 이전40개 할당의 의도를 대조해 E9 대상 netclass/폭/간격/비아/USB 차동 규칙을 재정의한다. 실제 적용을 확인한 뒤 배선한다. 전체 GND를 고전류 class로 묶어 리턴 경로 설계를 대신하지 않는다.
 
-## 3. 새 PC 또는 새 세션 시작 절차
+**A8.1-E9-J2-SOLDER에서 새 회로를 다시 그릴 필요는 없다.** P7 증거와 실제 파일 hash를 확인하고 S2부터 이어간다. 과거 A7 임시 라우팅/8월 도구를 현재 source 위에 실행하지 않는다.
+
+## 3. 병행할 전원 설계 검토
+
+공통 모듈 U1/Q1/J1과 관절의 같은 ref는 다른 부품이다.
+
+- D4 SMCJ28A-E3/57T, D5 SS10P6-M3/86A는 조건부 시제품 후보. 큰 STPS30M60S는 peak가 필요할 때 대안. **소형D5의10A 시험점을 실제hard-short 최대값으로 가정하지 않는다.**
+- Q1 60V+RAW−24V+TVS clamp의 복합 조건은 부족하다. 무전원 배선/극성 제한은 비용 절감 제안이지 사용자 확정 요구가 아니다. 충전 상태 역접속까지 요구되면 U1/TVS/Q1 전체를 재검토한다.
+- Q3/100nF/Tmb125°C를 승인하지 않는다.47/33/22nF와 온도/tail 민감도는 검토 문서에 있다. Fig.3 hot10ms 판독을1ms로 오정정하지 말고 Fig.5 열응답과 함께 보수 검토한다. 타이머를 자동 축소하지 않는다.
+- PG 보완 후보: **U2.3 READY_REF→BRAKE_REQ, R23=12k, R27=8.2k BRAKE_REQ→PGND**. 새 IC 없이 저항1개. 정상 임계는 유지되지만 REF settling/빠른 brownout/cold-start는 별도다. 아직 CAD 변경하지 않았다.
+- 제동저항 Ω/J/W,분기 fuse/TVS,isolated 관절 회생·중력 낙하,초기12V 보호가 미완료. 예정 LRS-350-24/24.0V는 구매 나중.5mF/9W/12W는 할당값이다.
+
+운전 범위가 달라지는 선택은 명시하고 필요한 사용자 결정을 받는다. 보수적인 조건부 계산은 실측을 대신하지 않으며, 보호 미완료를 감추고 제조 gate를 닫지 않는다.
+
+## 4. 재검사
+
+저장소 루트에서 읽기 전용:
 
 ```powershell
-git clone https://github.com/2chasik/stm32_pmsm.git
-Set-Location stm32_pmsm
-git status
-git pull --rebase
+git status --short
+node hardware/controller/tools/verify_pre_pcb.js
+node hardware/controller/tools/check_pcb_constraints.js --self-test
+node hardware/controller/tools/validate_schematic_requirements.js
+node hardware/controller/tools/check_e9_design_limits.js
+node firmware/stm32g474_foc/tools/validate_ioc.js --self-test
+node hardware/power_guard/tools/check_input_protection.js --self-test
+node hardware/power_guard/tools/check_brake_pg_clamp.js --self-test
+node docs/check_docs.js
 ```
 
-이미 clone이 있다면 `git status`가 clean인지 먼저 보고 `git pull --rebase`한다. KiCad 10.0.x를 사용한다.
+새 도구의 --strict는 현재 미자격으로 exit1이다. P5 이력 재현:
 
-읽을 순서:
-
-1. [`PROJECT_STATUS.md`](PROJECT_STATUS.md)
-2. [`WORK_HISTORY.md`](WORK_HISTORY.md)
-3. [`../hardware/controller/docs/PCB_LAYOUT_BASELINE.md`](../hardware/controller/docs/PCB_LAYOUT_BASELINE.md)
-4. [`../hardware/controller/docs/ROTATED_MECHANICAL_DATUM.md`](../hardware/controller/docs/ROTATED_MECHANICAL_DATUM.md)
-5. [`../hardware/controller/docs/LOW_NOISE_PLACEMENT.md`](../hardware/controller/docs/LOW_NOISE_PLACEMENT.md)
-6. [`../hardware/controller/docs/DESIGN_DIRECTION_AUDIT.md`](../hardware/controller/docs/DESIGN_DIRECTION_AUDIT.md)
-7. [`../hardware/controller/docs/FOOTPRINT_SELECTION.md`](../hardware/controller/docs/FOOTPRINT_SELECTION.md)
-
-## 4. 현재 기준 파일
-
-| 역할 | 파일 |
-|---|---|
-| KiCad 프로젝트 | `hardware/controller/stm32G474.kicad_pro` |
-| PCB-A6.1 | `hardware/controller/stm32G474.kicad_pcb` |
-| PCB-A3 전력 루프 배치 | `hardware/controller/docs/POWER_LOOP_PLACEMENT.md` |
-| PCB-A4 저노이즈 배치 | `hardware/controller/docs/LOW_NOISE_PLACEMENT.md` |
-| PCB-A5 회전 기구 | `hardware/controller/docs/ROTATED_MECHANICAL_DATUM.md` |
-| PCB-A5 전체 라우팅 계획 | `hardware/controller/docs/ROUTING_PLAN.md` |
-| 2026-08-22 라우팅 인수인계 | `docs/ROUTING_HANDOFF_2026-08-22.md` |
-| PCB 원본 DXF | `hardware/controller/mechanical/pcb_outline_rev_b_rotated.dxf` |
-| PCB 배치/기구 문서 | `hardware/controller/docs/PCB_LAYOUT_BASELINE.md` |
-| 루트 회로도 | `hardware/controller/stm32G474.kicad_sch` |
-| 전력단 | `hardware/controller/power_stage.kicad_sch` |
-| CAN/엔코더 | `hardware/controller/interfaces.kicad_sch` |
-| 입력 보호 | `hardware/controller/power_input.kicad_sch` |
-| 로컬 풋프린트 | `hardware/controller/MotorDriver_Footprints.pretty/` |
-| CubeMX | `firmware/stm32g474_foc/stm32g474.ioc` |
-| 핵심 넷 검증 | `hardware/controller/tools/verify_netlist.js` |
-| 풋프린트 검증 | `hardware/controller/tools/verify_footprints.js` |
-| PCB-A4 배치 검증 | `hardware/controller/tools/validate_pcb_a4.py` |
-| PCB-A5 배치 검증 | `hardware/controller/tools/validate_pcb_a5.py` |
-
-## 5. 현재 고정 인터페이스
-
-- DC 입력 J5: XT60PW-M, `1=GND`, `2=VMOT_RAW`
-- 모터 J2: MR60PW-M, `1=U`, `2=V`, `3=W`
-- CAN J3: JST GH 단일 포트, `1=CANH`, `2=CANL`, `3=GND`
-- SWD J1: JST SH 1.0 mm 측면형 1x5, `1=3.3V`, `2=SWDIO`, `3=SWCLK`, `4=NRST`, `5=GND`
-- AS5047P 중심: PCB/shaft alignment datum
-- 벌크 커패시터 C_BUS1/4/5/6: `1=VMOT`, `2=GND`
-
-USB-C 회로는 없다. 펌웨어 업로드/디버깅은 J1과 ST-Link로 한다. USB-C를 추가하려면 D+/D-, ESD, DFU/부트 정책과 펌웨어까지 별도 설계해야 한다.
-
-## 6. PCB-A5 기구·배치 규칙
-
-### 윗면/뚜껑면
-
-- J2, J5, J3, J1
-- U1 STM32, U3 TCAN3413
-- SW1/SW2 Omron B3U-1000P
-- 4개의 120 uF/50 V 벌크 캡
-- F1, C_IN1, C5와 높이가 있는 입력/벅 부품
-
-커넥터 방향:
-
-- J2만 우측 상단 원형 외곽
-- J5/J3는 직선 절단면이며 PCB-A5의 J3 회전값은 `270 deg`
-- J1은 상단 원형 외곽으로 빠지는 측면형 JST SH 서비스 포트
-
-### 아랫면/모터면
-
-- U4 AS5047P는 축 중심 고정
-- U4 주변 12 x 12 mm 자동 배치 금지 영역 유지
-- U2, Q1~Q6, R201~R209, C_BUS2/3, 저상형 L1/D1, D_TVS1과 저높이 수동소자는 중심 밖 전력 구역
-- STM32, CAN IC, 스위치, 큰 커패시터와 커넥터는 모터면에 두지 않는다.
-
-모터면 공극 입력값은 4.0 mm이다. 이 공극에 들어가는 실제 부품 높이는 Fusion 조립체와 실물 부품으로 확인한다. 열전달 구조는 라우팅/손실 계산 뒤 결정한다.
-
-## 7. 라우팅 순서와 핵심 규칙
-
-### 전력단
-
-- C_BUS -> high-side MOSFET -> phase -> low-side MOSFET -> shunt -> GND loop 최소화
-- U2와 R201~R206의 gate/source return을 짧고 대칭으로 구성
-- switch node copper를 필요 이상으로 넓히지 않고 U4/ADC/CAN에서 떨어뜨림
-- shunt 고전류 경로와 Kelvin sense를 물리적으로 분리
-- 반대면 벌크 캡과 전력부 사이에는 충분한 병렬 via와 낮은 loop inductance 확보
-
-### 디지털/통신/센서
-
-- MCU ADC 입력 RC와 VREF/VDDA return을 전력 스위칭 영역에서 분리
-- crystal loop를 짧고 대칭으로 유지
-- U4 SPI/전원은 센서 중심 주위 고전류 via를 피함
-- CANH/CANL은 차동쌍으로 배선하고 D301을 커넥터 쪽에 둠
-- R301은 bus end 옵션임을 실크/BOM에 유지
-
-## 8. 검증 도구 주의사항
-
-이 PC의 `kicad-cli.exe`는 `C:\Users\guswn\Documents\KiCad` 설정 폴더 접근 실패 뒤 Windows memory-write 예외 팝업을 발생시켰다. **원인이 해결되기 전에는 이 PC에서 `kicad-cli.exe`를 실행하지 않는다.**
-
-PCB-A5 생성과 검증에는 `D:\Program Files\KiCad\10.0\bin\python.exe`의 `pcbnew` API를 사용했고 팝업이 발생하지 않았다. KiCad GUI가 같은 파일을 열고 있을 때 스크립트로 수정하지 않는다.
-
-회로도 Rev E7 기준 기대 결과:
-
-```text
-ERC: 0 errors, 0 warnings
-PASS: 32 critical nets verified.
-PASS: 95 components have assigned, resolvable footprints.
+```powershell
+node hardware/power_guard/tools/verify_p5.js --overlay hardware/power_guard/archive/p5_baseline
 ```
 
-PCB-A5 배치 검증 결과:
+P5/P6 evidence를 현재 PCB 보존 증거로 재사용하지 않는다. `verify_pre_pcb.js`의 기본 검사는 P7이며 P6 이력은 `--historical-p6`로 `archive/p6_baseline` 입력을 검사한다. 최신 수치와 배포 여부는 P7 증거를 따른다.
 
-```text
-schematic footprints: 95
-nets: 100
-board-only mounting holes: 4
-closed outlines: 1
-same-side courtyard collisions at 0.25 mm: 0
-through-hole/opposite-side collisions: 0
-Edge.Cuts drill violations: 0
-electrical placement distance errors: 0
-electrical placement metrics checked: 66
-```
+## 5. KiCad와 파일 안전
 
-## 9. 제작 발주 전에 반드시 닫을 항목
+[CLI 격리 절차](../hardware/power_guard/tools/KICAD_CLI_RECOVERY.md) 및 [PCB runner](../hardware/controller/tools/run_kicad_board_isolated.ps1)를 사용한다. runtime은 임시 전용 폴더,DRC output은 새JSON,SVG output은 새폴더,timeout≤60초. source SHA/actual exit/stderr를 기록한다.
 
-1. J2/J5/J3/J1 실물 체결과 하우징 개구부
-2. 10.2 mm 벌크 캡 4개의 뚜껑 여유
-3. J1 측면형 SWD와 SW1/SW2의 서비스 접근
-4. 모터면 저높이 전력부와 4 mm 공극
-5. AS5047P 자석 직경, 공극, 편심과 자계 세기
-6. 20 A 연속에서 connector/fuse/shunt/MOSFET/copper/via 온도
-7. 40 A 피크 허용 시간과 전류 제한/OCP 정책
-8. 6축 감속 회생 에너지 흡수와 역극성/inrush 대책
-9. CAN bus 양 끝과 R301 실장 위치
-10. 배선 후 미배선 0, DRC 0, 3D 간섭 0
+DRC exit5는 위반 발견이며 memory crash가 아니다. HKCU 오류는 sandbox밖 일반 사용자 실행이 필요할 수 있지만 관리자 권한이나 registry삭제로 해결하지 않는다. 예전null-memory crash 근본원인은 미확정이다. 기본 ignore 목록은 보고서에 공개하며 추가 무시로 통과시키지 않는다.
 
-## 10. 하지 말아야 할 것
+sync_native_netlist_to_pcb.py는 **A6.1 immutable baseline→새 output**의 P6 일회성 동기화 도구다. 현재 A8.1 배치를 덮는 일반 업데이터가 아니다. 45초 watchdog/원본hash 검사/새파일만 저장 조건을 유지한다. nativeXML의U4 /PWM2개 net escape는 native parity에서 확인한 정확한alias다.
 
-- 이 PC에서 설정 폴더 문제 해결 전 `kicad-cli.exe`를 실행하지 않는다.
-- KiCad GUI가 같은 파일을 열고 있을 때 스크립트로 저장하지 않는다.
-- PCB-A0의 잘못된 STM32/CAN/스위치 모터면 배치로 되돌리지 않는다.
-- J5/J3의 절단면 방향을 임의로 돌리지 않는다. PCB-A5에서는 J3 `270 deg`, J5 `90 deg`를 유지한다.
-- J1 5핀 핀 순서를 바꾸거나 USB-C가 있다고 가정하지 않는다.
-- ERC 0개만 보고 제작 발주하지 않는다.
-- 40 A를 connector와 shunt의 연속 정격으로 취급하지 않는다.
-- TVS를 회생 제동 저항 대신 사용하지 않는다.
-- 첫 시험부터 24 V 또는 높은 current limit을 사용하지 않는다.
-- 서로 다른 PC에서 같은 `.kicad_sch`/`.kicad_pcb`를 동시에 수정하지 않는다.
+## 6. IOC·범위·종료
 
-## 11. 다음에 Codex에 붙여 넣을 요청
+IOC [FW-01~08](../firmware/stm32g474_foc/docs/IOC_AUDIT_2026-09-10.md)은 아직 미구현. DRV_EN LOW/CAN_STB HIGH → PWM LOW → DRV wake/SPI readback → 센서/offset → 명시적ARM 순서를 지킨다. 로직핀 대조가 실제FOC 코드 생성/빌드를 뜻하지 않는다.
 
-```text
-D:/__PROJECT/manipulator/stm32_pmsm 저장소의 docs/HANDOFF.md,
-docs/ROUTING_HANDOFF_2026-08-22.md와 hardware/controller/docs/ROUTING_PLAN.md를 먼저 읽어줘.
-현재 PCB-A6.1은 회전 DXF와 95개 부품/100개 넷의 기구·전력·HSE·로컬 수동소자 거리 검증 및 J1·LED 정리가 끝난 미배선 보드다. 검증된 34트랙 부분 작업은 저장소 밖 로컬 작업본에만 있으므로 [`ROUTING_HANDOFF_2026-08-22.md`](ROUTING_HANDOFF_2026-08-22.md)를 확인한다.
-J2와 J1은 원형 외곽, J5/J3는 직선 절단면이며 J3는 단일 CAN 포트다.
-외곽과 배치를 임의로 바꾸지 말고 입력/DC-link/하프브리지/션트 Kelvin 순으로 라우팅을 진행해줘.
-이 PC에서는 kicad-cli.exe를 실행하지 말고 KiCad 내장 Python 또는 GUI 검증을 사용해.
-```
-
-## 12. 작업 종료 체크리스트
-
-- [ ] KiCad 파일을 모두 저장하고 GUI를 닫음
-- [ ] ERC/넷/풋프린트 또는 PCB DRC 실행
-- [ ] `PROJECT_STATUS.md`와 이 문서의 다음 작업 갱신
-- [ ] `git status`로 임시·개인 상태 파일이 없는지 확인
-- [ ] 관련 파일만 명시적으로 `git add -- <paths>`
-- [ ] diff와 staged diff를 검토
-- [ ] 설명적인 commit 후 push
+사본 수정→검사→기존 target hash확인→복구 백업→대상파일만 반영. 실제 통전/ARM/로봇 동작·발주·commit/push는 별도 승인 범위다. 문서/증거→DECISIONS/WORK_HISTORY→STATUS/HANDOFF 순서로 갱신한다. 새 작업자는 대화 전체보다 이 경로와 해당 분야 원장을 먼저 읽는다.

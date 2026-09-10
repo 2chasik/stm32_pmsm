@@ -1,0 +1,11 @@
+{
+  "name": "schematic",
+  "args": [
+    "hardware/controller/tools/validate_schematic_requirements.js"
+  ],
+  "exitCode": 0,
+  "expectedExitCode": 0,
+  "stdout": "PASS: 382 schematic requirement/static assertions; 5 sheets; 114 component instances.\nLIMITATION: KiCad ERC, rendering, PCB synchronization, firmware and hardware tests are separate release gates.\n",
+  "stderr": "",
+  "error": null
+}

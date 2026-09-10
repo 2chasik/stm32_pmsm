@@ -73,8 +73,22 @@ def main() -> None:
         "vias": len(re.findall(r'^\s*\(via ', board, re.MULTILINE)),
         "zones": len(re.findall(r'^\s*\(zone ', board, re.MULTILINE)),
     }
-    if counts["footprints"] != 99:
-        failures.append(f"expected 99 board footprints including 4 mounting holes, got {counts['footprints']}")
+    e8 = (ROOT / "usb_service.kicad_sch").exists()
+    e9 = '(property "Reference" "C_BUS10"' in (ROOT / "power_stage.kicad_sch").read_text(encoding="utf-8")
+    expected_count = 118 if e9 else (114 if e8 else 99)
+    if counts["footprints"] != expected_count:
+        failures.append(f"expected {expected_count} board footprints including 4 mounting holes, got {counts['footprints']}")
+    if e8:
+        refs = set(re.findall(r'\(property "Reference" "([^"]+)"', board))
+        needed = {"J6", "U501", "U502", "Q501", "TH501", "C501", "C502", "C503"}
+        needed.update(f"R{n}" for n in range(501, 508))
+        if e9:
+            needed.update({"C_BUS7", "C_BUS8", "C_BUS9", "C_BUS10"})
+        missing = sorted(needed - refs)
+        if missing:
+            failures.append("E8/E9 schematic/PCB NOT synchronized; missing: " + ", ".join(missing))
+        if "USB_DIFF" not in classes:
+            failures.append("E8 USB_DIFF impedance-derived routing class not defined; finish stackup/placement review first")
     if 'INTERMEDIATE REVIEW - UNROUTED - NOT FOR FABRICATION' not in board:
         failures.append("fabrication warning missing from PCB title block")
 

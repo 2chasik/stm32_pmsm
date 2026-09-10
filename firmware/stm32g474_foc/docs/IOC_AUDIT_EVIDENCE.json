@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "status": "PASS_BASELINE_ONLY",
+  "checks": 231,
+  "physicalPins": 32,
+  "virtualPins": 3,
+  "errors": [],
+  "computed": {
+    "sysclk_hz": 170000000,
+    "pwm_hz_approx": 20004.70698987997,
+    "deadtime_ns": 300,
+    "spi_hz": 664062.5,
+    "can_nominal_bps": 1000000,
+    "can_sample_point_percent": 82.3529411764706,
+    "adc_clock_hz": 42500000,
+    "adc_current_conversion_us": 0.588235294117647
+  },
+  "openItems": [
+    {
+      "id": "FW-01",
+      "priority": "P0-before-PWM",
+      "item": "ADC1 scans U/W/VBUS with overwrite + end-of-sequence EOC; no DMA/ADC IRQ/sample-consumption code. ADC1/2 independent: synchronous three-phase acquisition is not proven."
+    },
+    {
+      "id": "FW-02",
+      "priority": "P0-before-PWM",
+      "item": "TIM1 break disabled; nFAULT is EXTI only; no IWDG, fault handler or tested stop/re-arm state machine."
+    },
+    {
+      "id": "FW-03",
+      "priority": "P0-before-PWM",
+      "item": "No runtime code: hold all INHx/INLx LOW, wake DRV with ENABLE HIGH, wait tREADY, configure/read back, calibrate, then explicitly arm. ENABLE LOW disables DRV SPI/CSA."
+    },
+    {
+      "id": "FW-04",
+      "priority": "P1",
+      "item": "PB2 is GPIO_Analog reservation, not ADC2_IN12 conversion; NTC slow sampling/filter/calibration/fault limits unimplemented."
+    },
+    {
+      "id": "FW-05",
+      "priority": "P1",
+      "item": "PA11/PA12 reserved, no application USB peripheral. RCC.USBFreq_Value=170MHz is not a valid running USB FS clock; inactive application clock metadata does not configure ROM DFU."
+    },
+    {
+      "id": "FW-06",
+      "priority": "P0-before-motion",
+      "item": "FDCAN nominal bit timing present; frame mode, filters/FIFO, receive handling, heartbeat, command timeout and bus-off recovery not explicitly completed."
+    },
+    {
+      "id": "FW-07",
+      "priority": "P0-before-generation",
+      "item": "IOC targets EWARM V8.50; installed IDE is STM32CubeIDE. Native CubeMX load/save/build not verified; configured G4 V1.6.3 not found in inspected default package cache (V1.6.2 present)."
+    },
+    {
+      "id": "FW-08",
+      "priority": "P0-before-PWM",
+      "item": "Shared SPI E9 bring-up 0.6640625MHz, open-drain DRV SDO pull-up, CS gaps, parity/error handling and absolute-angle calibration require implementation and waveform verification."
+    }
+  ],
+  "assumptions": [
+    "PLL R divisor 2 and FDCAN clock divider 1 are inferred from cached frequencies; native generated RCC/FDCAN code must confirm.",
+    "Deadtime formula only valid for current DTG<128 and CKD=DIV1. PWM exact frequency/update phase must be measured.",
+    "This contract freezes reservations and known gaps; update report/tests intentionally when implementing them."
+  ],
+  "iocSha256": "66c957202bbd856c6121740927d2909e75eeb2ebf7b04c3662eb023e40c1f20d",
+  "mutationTests": {
+    "passed": 7,
+    "names": [
+      "wrong ENABLE",
+      "wrong CAN standby",
+      "wrong ADC channel",
+      "wrong SPI mode",
+      "unsafe SPI speed",
+      "stale SPI speed cache",
+      "duplicate key"
+    ]
+  }
+}

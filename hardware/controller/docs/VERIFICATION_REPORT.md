@@ -1,3 +1,11 @@
+# E9 검증 경계 — 2026-09-10
+
+382개 회로 정적 assertion,231개 IOC assertion 및 오류주입7개를 통과했다. **새 native KiCad ERC/렌더·CubeMX 생성·빌드·실기 검증은 미실행**이다. 기존488개 핀의 넷/위치와 배치 UUID는 보존했다. [E9 근거·남은 항목](ELECTRICAL_FIXES_E9.md). 아래 E8 및 이전 보고서는 이력이다.
+
+# E8 verification boundary — 2026-09-10
+
+The ERC 0/0 results below belong to earlier schematics. **E8 has not been checked by a new KiCad ERC run.** E8 static connectivity/pad checks and remaining release gates are recorded in [SCHEMATIC_REVIEW_2026-09-10.md](SCHEMATIC_REVIEW_2026-09-10.md). Do not reuse `ERC_REPORT.json` as an E8 approval.
+
 # Rev E Verification Report
 
 ## Scope

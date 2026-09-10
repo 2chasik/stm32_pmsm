@@ -1,0 +1,652 @@
+{
+  "stage": "P6_A8_E9_SYNC",
+  "hardwareQualified": false,
+  "placementReady": false,
+  "sourceSHA256": "6b022b09ee3d82b0e9b16c8a224acc1778593340936331f70a7d248f7e1baa88",
+  "sourceUnchanged": true,
+  "netlistSHA256": "a5311b712174e43d897547f8b86b2fd8fac40b48d7d58c934077644f7afe9cb0",
+  "outputSHA256": "167b76654130e48dc0cbc3266bc8b3e0397c829e609775a33dd902900b9cd697",
+  "kicadVersion": "10.0.5",
+  "components": 114,
+  "footprints": 118,
+  "assignedNumberedPads": 460,
+  "preservedPlacementCount": 99,
+  "addedParked": [
+    "C_BUS7",
+    "C_BUS8",
+    "C_BUS9",
+    "C_BUS10",
+    "C501",
+    "C502",
+    "C503",
+    "J6",
+    "Q501",
+    "R501",
+    "R502",
+    "R503",
+    "R504",
+    "R505",
+    "R506",
+    "R507",
+    "TH501",
+    "U501",
+    "U502"
+  ],
+  "libraries": [
+    {
+      "ref": "C1",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C2",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C3",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C4",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C5",
+      "id": "Capacitor_SMD:C_0805_2012Metric",
+      "sha256": "e890bdf55fa18fc6df6878eb1b5251a991e1b93985509175eb269d3d002880b4"
+    },
+    {
+      "ref": "C6",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C7",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C8",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C9",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C10",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C11",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C12",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C13",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C14",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C15",
+      "id": "Capacitor_SMD:C_1210_3225Metric",
+      "sha256": "c0c3dbbbe623e957a8ee6c0a36f432e06b10ff8bd79fc785bd13dea723a1f20c"
+    },
+    {
+      "ref": "C16",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C17",
+      "id": "Capacitor_SMD:C_0805_2012Metric",
+      "sha256": "e890bdf55fa18fc6df6878eb1b5251a991e1b93985509175eb269d3d002880b4"
+    },
+    {
+      "ref": "C18",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C19",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C20",
+      "id": "Capacitor_SMD:C_0805_2012Metric",
+      "sha256": "e890bdf55fa18fc6df6878eb1b5251a991e1b93985509175eb269d3d002880b4"
+    },
+    {
+      "ref": "C21",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C22",
+      "id": "Capacitor_SMD:C_0805_2012Metric",
+      "sha256": "e890bdf55fa18fc6df6878eb1b5251a991e1b93985509175eb269d3d002880b4"
+    },
+    {
+      "ref": "C23",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C24",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C25",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "D1",
+      "id": "Diode_SMD:D_SOD-123F",
+      "sha256": "bd07ed6c51644ac1addb8e72be12163812e6c0eb6df342efd7a0b842845a4236"
+    },
+    {
+      "ref": "D2",
+      "id": "LED_SMD:LED_0805_2012Metric",
+      "sha256": "ce3a8266ee445b343374e2391b3b931a2bbc27f83d4f06af397cbea91df53178"
+    },
+    {
+      "ref": "D3",
+      "id": "LED_SMD:LED_0805_2012Metric",
+      "sha256": "ce3a8266ee445b343374e2391b3b931a2bbc27f83d4f06af397cbea91df53178"
+    },
+    {
+      "ref": "FB1",
+      "id": "Inductor_SMD:L_0603_1608Metric",
+      "sha256": "3fcbaea27d33b968bc9da19e1fb7973635671eb634e8d84dbc897255cfda1478"
+    },
+    {
+      "ref": "J1",
+      "id": "Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal",
+      "sha256": "b1c84f002aa7215938961043f5192a0fa880e9036c7ec13e300672d22cef06b6"
+    },
+    {
+      "ref": "L1",
+      "id": "Inductor_SMD:L_Coilcraft_LPS4018",
+      "sha256": "b5bd410ffa9a725dea27dc42021f472a2596c97f0309ea160c7ea298ca41e326"
+    },
+    {
+      "ref": "R1",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R2",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R3",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R4",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R5",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R6",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R7",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R8",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R9",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R10",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R11",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R12",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R13",
+      "id": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "sha256": "fb326cf83cae995ce84db4ec340d672042a8496cfa81333f6deda72c8546ba3a"
+    },
+    {
+      "ref": "R14",
+      "id": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+      "sha256": "fb326cf83cae995ce84db4ec340d672042a8496cfa81333f6deda72c8546ba3a"
+    },
+    {
+      "ref": "SW1",
+      "id": "Button_Switch_SMD:SW_SPST_B3U-1000P",
+      "sha256": "6f6ebd30f5a4e845f9209fa2be7b1f383dcb0e531edffd482dbafa7f18ea2763"
+    },
+    {
+      "ref": "SW2",
+      "id": "Button_Switch_SMD:SW_SPST_B3U-1000P",
+      "sha256": "6f6ebd30f5a4e845f9209fa2be7b1f383dcb0e531edffd482dbafa7f18ea2763"
+    },
+    {
+      "ref": "U1",
+      "id": "Package_QFP:LQFP-64_10x10mm_P0.5mm",
+      "sha256": "28c0ecbe064e9b4d50351eff5faeb6fd040d21fe171583468ba406dc7c6f1b28"
+    },
+    {
+      "ref": "U2",
+      "id": "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm_ThermalVias",
+      "sha256": "079c45a982fc3ed0f1895fbd6003564b2c89c7a75dc23fd9d3da8f8a5e00e4ae"
+    },
+    {
+      "ref": "Y1",
+      "id": "MotorDriver_Footprints:Crystal_ECS_ECX-33AQ_2Pad_3.2x2.5mm",
+      "sha256": "07f1a04974128beddcb765984cdd9f27f60cb56363bd211eb7a85ee112febd67"
+    },
+    {
+      "ref": "C_BUS1",
+      "id": "Capacitor_SMD:CP_Elec_10x10.5",
+      "sha256": "9adfed611af8618f3005c45a488d77c7ebcc78947e8125e73f9764681feda8f5"
+    },
+    {
+      "ref": "C_BUS2",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C_BUS3",
+      "id": "Capacitor_SMD:C_1210_3225Metric",
+      "sha256": "c0c3dbbbe623e957a8ee6c0a36f432e06b10ff8bd79fc785bd13dea723a1f20c"
+    },
+    {
+      "ref": "C_BUS4",
+      "id": "Capacitor_SMD:CP_Elec_10x10.5",
+      "sha256": "9adfed611af8618f3005c45a488d77c7ebcc78947e8125e73f9764681feda8f5"
+    },
+    {
+      "ref": "C_BUS5",
+      "id": "Capacitor_SMD:CP_Elec_10x10.5",
+      "sha256": "9adfed611af8618f3005c45a488d77c7ebcc78947e8125e73f9764681feda8f5"
+    },
+    {
+      "ref": "C_BUS6",
+      "id": "Capacitor_SMD:CP_Elec_10x10.5",
+      "sha256": "9adfed611af8618f3005c45a488d77c7ebcc78947e8125e73f9764681feda8f5"
+    },
+    {
+      "ref": "C_BUS7",
+      "id": "Capacitor_SMD:C_1210_3225Metric",
+      "sha256": "c0c3dbbbe623e957a8ee6c0a36f432e06b10ff8bd79fc785bd13dea723a1f20c"
+    },
+    {
+      "ref": "C_BUS8",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C_BUS9",
+      "id": "Capacitor_SMD:C_1210_3225Metric",
+      "sha256": "c0c3dbbbe623e957a8ee6c0a36f432e06b10ff8bd79fc785bd13dea723a1f20c"
+    },
+    {
+      "ref": "C_BUS10",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "J2",
+      "id": "MotorDriver_Footprints:AMASS_MR60PW-M_1x03_Horizontal",
+      "sha256": "8de43ca58a0cc6bedafd77cf49e059013144b9bceb9cf9320c201adfb500cf32"
+    },
+    {
+      "ref": "Q1",
+      "id": "MotorDriver_Footprints:CSD18540Q5B_DNK",
+      "sha256": "24e66c14e34acdbd8ce17f0173934a36e0db552c539136092f6babd44bf76764"
+    },
+    {
+      "ref": "Q2",
+      "id": "MotorDriver_Footprints:CSD18540Q5B_DNK",
+      "sha256": "24e66c14e34acdbd8ce17f0173934a36e0db552c539136092f6babd44bf76764"
+    },
+    {
+      "ref": "Q3",
+      "id": "MotorDriver_Footprints:CSD18540Q5B_DNK",
+      "sha256": "24e66c14e34acdbd8ce17f0173934a36e0db552c539136092f6babd44bf76764"
+    },
+    {
+      "ref": "Q4",
+      "id": "MotorDriver_Footprints:CSD18540Q5B_DNK",
+      "sha256": "24e66c14e34acdbd8ce17f0173934a36e0db552c539136092f6babd44bf76764"
+    },
+    {
+      "ref": "Q5",
+      "id": "MotorDriver_Footprints:CSD18540Q5B_DNK",
+      "sha256": "24e66c14e34acdbd8ce17f0173934a36e0db552c539136092f6babd44bf76764"
+    },
+    {
+      "ref": "Q6",
+      "id": "MotorDriver_Footprints:CSD18540Q5B_DNK",
+      "sha256": "24e66c14e34acdbd8ce17f0173934a36e0db552c539136092f6babd44bf76764"
+    },
+    {
+      "ref": "R201",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R202",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R203",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R204",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R205",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R206",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R207",
+      "id": "MotorDriver_Footprints:CRE2512_R002_3W",
+      "sha256": "dddcb330f726907d220e857e8651339b559eaec4064f912fc9a6637451a6e8e2"
+    },
+    {
+      "ref": "R208",
+      "id": "MotorDriver_Footprints:CRE2512_R002_3W",
+      "sha256": "dddcb330f726907d220e857e8651339b559eaec4064f912fc9a6637451a6e8e2"
+    },
+    {
+      "ref": "R209",
+      "id": "MotorDriver_Footprints:CRE2512_R002_3W",
+      "sha256": "dddcb330f726907d220e857e8651339b559eaec4064f912fc9a6637451a6e8e2"
+    },
+    {
+      "ref": "C301",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C302",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C303",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C304",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "D301",
+      "id": "Package_TO_SOT_SMD:SOT-23",
+      "sha256": "7fb2859c6463f3a37966a1a20c31d8bfe7d4e8459d00bb165d5a7488270816c5"
+    },
+    {
+      "ref": "J3",
+      "id": "Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal",
+      "sha256": "8e8e864284f3ddf33f3de38999f3fb3d5c612286d5b98e25eb84ad94f00bce90"
+    },
+    {
+      "ref": "R301",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R302",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R303",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R304",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R305",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R306",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R307",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "U3",
+      "id": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "sha256": "3c9b63198dd4dbf5e6c28c84702c29fad46a35103b821a19306c4ac888ad8e76"
+    },
+    {
+      "ref": "U4",
+      "id": "Package_SO:TSSOP-14_4.4x5mm_P0.65mm",
+      "sha256": "8da4c0cda07ca9aadbeb33cd860d9bc90a2b382263b25be3609543a6da4a7258"
+    },
+    {
+      "ref": "C401",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C_IN1",
+      "id": "Capacitor_SMD:C_1210_3225Metric",
+      "sha256": "c0c3dbbbe623e957a8ee6c0a36f432e06b10ff8bd79fc785bd13dea723a1f20c"
+    },
+    {
+      "ref": "C_IN2",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "D_TVS1",
+      "id": "Diode_SMD:D_SMC",
+      "sha256": "2c0239221d8f29ae09ba6ab1b5d6b6d70d9017a152de5696dbab6218d35dc7fc"
+    },
+    {
+      "ref": "F1",
+      "id": "MotorDriver_Footprints:Fuse_Littelfuse_0463_30A",
+      "sha256": "c4180dfb2108c7da69736b5fb5b4f214f805280867a6b16af60d66e7e3ff5963"
+    },
+    {
+      "ref": "J5",
+      "id": "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal",
+      "sha256": "22d5cafa20252f9a9cf1d8cfb6de534de4900e78fefb02f6ba440ead64d2f851"
+    },
+    {
+      "ref": "R401",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R402",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "C501",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C502",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "C503",
+      "id": "Capacitor_SMD:C_0603_1608Metric",
+      "sha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857"
+    },
+    {
+      "ref": "J6",
+      "id": "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+      "sha256": "012da5bac71f8e9d4f59d0f7041c3cd8e1e5af3a3d297354b974f61ab24e8691"
+    },
+    {
+      "ref": "Q501",
+      "id": "Package_TO_SOT_SMD:SOT-23",
+      "sha256": "7fb2859c6463f3a37966a1a20c31d8bfe7d4e8459d00bb165d5a7488270816c5"
+    },
+    {
+      "ref": "R501",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R502",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R503",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R504",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R505",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R506",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "R507",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "TH501",
+      "id": "Resistor_SMD:R_0603_1608Metric",
+      "sha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b"
+    },
+    {
+      "ref": "U501",
+      "id": "Package_TO_SOT_SMD:SOT-23-6",
+      "sha256": "ea29040bed73e5dfa455e36f2c9324b0de7782c5a6cf79040b7d885ff766fdb4"
+    },
+    {
+      "ref": "U502",
+      "id": "Package_DFN_QFN:Texas_UQFN-10_1.5x2mm_P0.5mm",
+      "sha256": "a2752b989056edafdd183323ff090d2521b73c967db4e6ff07c6587a29e2d7fa"
+    }
+  ],
+  "nativeXmlToBoardNetEscapes": {
+    "Net-(U4-I/PWM)": "Net-(U4-I{slash}PWM)",
+    "unconnected-(U4-W/PWM-Pad8)": "unconnected-(U4-W{slash}PWM-Pad8)"
+  },
+  "geometryChanges": [
+    {
+      "ref": "J2",
+      "pad": "1",
+      "oldSizeMM": [
+        5.6,
+        5.6
+      ],
+      "newSizeMM": [
+        5,
+        5
+      ],
+      "drillChanged": false
+    },
+    {
+      "ref": "J2",
+      "pad": "2",
+      "oldSizeMM": [
+        5.6,
+        5.6
+      ],
+      "newSizeMM": [
+        5,
+        5
+      ],
+      "drillChanged": false
+    },
+    {
+      "ref": "J2",
+      "pad": "3",
+      "oldSizeMM": [
+        5.6,
+        5.6
+      ],
+      "newSizeMM": [
+        5,
+        5
+      ],
+      "drillChanged": false
+    }
+  ]
+}

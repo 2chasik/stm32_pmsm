@@ -1,30 +1,55 @@
-# 프로젝트 문서 색인
+# 문서 지도
 
-이 디렉터리는 “현재 상태를 확인하는 문서”, “왜 이렇게 설계했는지 공부하는 문서”, “다음 작업자가 바로 이어서 진행하는 문서”를 분리해 관리한다.
+상위: [프로젝트 입구](../README.md). 읽기 쉬운 요약: [VISUAL_OVERVIEW](VISUAL_OVERVIEW.md).
 
-## 처음 볼 때
+## 권장 읽기 순서
 
-1. [`PROJECT_STATUS.md`](PROJECT_STATUS.md): 현재 완료 상태와 제작 차단 항목
-2. [`WORK_HISTORY.md`](WORK_HISTORY.md): 지금까지의 수정 이력과 발견한 오류
-3. [`STUDY_GUIDE.md`](STUDY_GUIDE.md): 회로 구조, 계산, bring-up을 공부하는 자료
-4. [`HANDOFF.md`](HANDOFF.md): 다음 세션에서 실행할 명령과 작업 순서
-5. [`GIT_WORKFLOW.md`](GIT_WORKFLOW.md): 집/작업실 두 PC에서 충돌 없이 작업하는 방법
+```text
+1. PROJECT_CHARTER        최종 목표·유지할 기반·비용 원칙
+2. SYSTEM_ARCHITECTURE   AI / PC / CAN / MCU / 모터 / 기구의 역할
+3. PROJECT_STATUS       현재 완료·미완료 사실
+4. ROADMAP + BUDGET      다음 단계의 조건과 비용
+5. 현재 작업 분야의 요구·검토 보고서
+6. 실제 회로 / IOC / PCB / 모델 / 검사
+```
 
-## 하드웨어 근거 문서
+새 작업자는 [HANDOFF](HANDOFF.md)를 함께 읽는다. 전체 과거 대화를 다시 읽기 전에 현재 문서에서 필요한 세부 근거만 찾는다.
 
-- [`../hardware/controller/docs/PINOUT_AUDIT.md`](../hardware/controller/docs/PINOUT_AUDIT.md): STM32와 DRV8323RS 핀 매핑
-- [`../hardware/controller/docs/DESIGN_DIRECTION_AUDIT.md`](../hardware/controller/docs/DESIGN_DIRECTION_AUDIT.md): 최초 목표와 현재 설계의 일치 여부
-- [`../hardware/controller/docs/FOOTPRINT_SELECTION.md`](../hardware/controller/docs/FOOTPRINT_SELECTION.md): 부품 번호, 풋프린트, 메이트, 기구 조건
-- [`../hardware/controller/docs/VERIFICATION_REPORT.md`](../hardware/controller/docs/VERIFICATION_REPORT.md): Rev별 ERC·넷·풋프린트 검증 이력
-- [`../hardware/controller/docs/ERC_REPORT.json`](../hardware/controller/docs/ERC_REPORT.json): 최신 KiCad ERC 기계 판독 결과
-- [`../hardware/controller/docs/CSD18540Q5B_FOOTPRINT.md`](../hardware/controller/docs/CSD18540Q5B_FOOTPRINT.md): MOSFET DNK 패키지
-- [`../hardware/controller/docs/CRE2512_SHUNT.md`](../hardware/controller/docs/CRE2512_SHUNT.md): 2 mOhm 션트와 Kelvin 배선
-- [`../hardware/controller/docs/XT60PW_INPUT.md`](../hardware/controller/docs/XT60PW_INPUT.md): DC 입력 커넥터
+## 목표 / 구성 / 관리
 
-## 문서 갱신 규칙
+| 문서 | 소유하는 정보 |
+|---|---|
+| [PROJECT_CHARTER](PROJECT_CHARTER.md) | L0 목표·범위·변경 원칙 |
+| [SYSTEM_ARCHITECTURE](SYSTEM_ARCHITECTURE.md) | L1 시스템 블록·제어 책임·상태 전이 |
+| [ROADMAP](ROADMAP.md) | L1 단계별 산출물/통과 기준 |
+| [BUDGET](BUDGET.md) | L1 PCBA 6개 예산·원가/초과 판단 |
+| [DOCUMENTATION_POLICY](DOCUMENTATION_POLICY.md) | 문서 계층·근거·검증 상태·갱신 규칙 |
+| [PROJECT_STATUS](PROJECT_STATUS.md) | 현재 상태 원본 |
+| [HANDOFF](HANDOFF.md) | 다음 작업자 실행 경로·금지사항 |
+| [DECISIONS](DECISIONS.md) | 선택 이유와 대안 |
+| [WORK_HISTORY](WORK_HISTORY.md) | 시간순 변경 이력 |
+| [VISUAL_OVERVIEW](VISUAL_OVERVIEW.md) | 사람용 도식/요약. 세부 사실은 소유 문서 참조 |
 
-- 현재 사실이 바뀌면 `PROJECT_STATUS.md`와 `HANDOFF.md`를 함께 갱신한다.
-- 설계 판단이나 부품이 바뀌면 해당 하드웨어 근거 문서와 `WORK_HISTORY.md`에 이유를 기록한다.
-- 검증 수치가 바뀌면 `VERIFICATION_REPORT.md`, `ERC_REPORT.json`과 자동 검증 스크립트를 함께 갱신한다.
-- PCB 제작 또는 실험 결과는 계산값과 실측값을 구분해 기록한다.
-- 오래된 Rev 기록은 삭제하지 않고 검증 이력에 남기되, 루트 README에는 최신 상태만 적는다.
+## 하드웨어 / 펌웨어 / 기구 / 학습
+
+- [하드웨어 입구](../hardware/controller/README.md) → [현재 요구](../hardware/controller/docs/REQUIREMENTS.md) → [E8 회로 감사](../hardware/controller/docs/SCHEMATIC_REVIEW_2026-09-10.md)
+- [핀맵](../hardware/controller/docs/PINOUT_AUDIT.md), [부품/풋프린트](../hardware/controller/docs/FOOTPRINT_SELECTION.md)
+- [현재 PCB 제약 원장](../hardware/controller/docs/PCB_CONSTRAINTS.md) → [J2 직납·조립 조건](../hardware/controller/docs/MOTOR_SOLDER_PADS.md) → [P7 현재 검사 증거](../hardware/controller/verification/p7/P7_AUDIT_EVIDENCE.json). A8.1은 신규19개 외부 임시 배치/미배선이다. [P6 보고서](../hardware/controller/docs/PRE_PCB_REVIEW_P6.md)는 직납 변경 전 이력이다.
+- [P6 입력 clamp·고온 단락 검토](../hardware/power_guard/INPUT_PROTECTION_REVIEW.md), [P6 PG 기동 보완안](../hardware/power_guard/BRAKE_STARTUP_CLOSURE.md): 공통 전원 CAD P5를 변경하지 않은 조건부 검토.
+- [24V 전원 계약·실제 회로 대조·회생 계산](../hardware/controller/docs/POWER_DESIGN_24V.md): 예정 LRS-350-24, 공통 제동부 경계와 미해결 고장
+- [외부 공통 전원부 P5](../hardware/power_guard/README.md) → [입력 충전·차단 회로/학습](../hardware/power_guard/INPUT_STAGE_DESIGN.md) → [검사 증거](../hardware/power_guard/P5_AUDIT_EVIDENCE.json). [KiCad CLI 복구·재현 절차](../hardware/power_guard/tools/KICAD_CLI_RECOVERY.md).
+- [검증 이력](../hardware/controller/docs/VERIFICATION_REPORT.md); [ERC JSON](../hardware/controller/docs/ERC_REPORT.json)은 **E8 새 결과가 아닌 과거 자료**
+- [펌웨어 입구](../firmware/stm32g474_foc/README.md) → [IOC 감사](../firmware/stm32g474_foc/docs/IOC_AUDIT_2026-09-10.md) → [기계 판독 증거](../firmware/stm32g474_foc/docs/IOC_AUDIT_EVIDENCE.json)
+- [기구 기준과 감속기 원본](MECHANICAL_BASELINE.md), [PCB 기구 자료](../hardware/controller/mechanical/README.md)
+- [학습 가이드](STUDY_GUIDE.md), [Git 작업 절차](GIT_WORKFLOW.md)
+
+## 필요한 때만 읽을 과거 이력
+
+- [과거 상태 문서](archive/PROJECT_STATUS_before_topdown_2026-09-10.md)
+- [과거 인수인계](archive/HANDOFF_before_topdown_2026-09-10.md)
+- [과거 하드웨어 README](../hardware/controller/docs/HISTORY_E7_A6.md)
+- [2026-08-22 라우팅 인수인계](ROUTING_HANDOFF_2026-08-22.md)
+- [기존 PCB 배치](../hardware/controller/docs/PCB_LAYOUT_BASELINE.md), [전력 루프](../hardware/controller/docs/POWER_LOOP_PLACEMENT.md), [저노이즈 배치](../hardware/controller/docs/LOW_NOISE_PLACEMENT.md), [회전 기구](../hardware/controller/docs/ROTATED_MECHANICAL_DATUM.md)
+- [라우팅 계획](../hardware/controller/docs/ROUTING_PLAN.md), [과거 설계 방향 감사](../hardware/controller/docs/DESIGN_DIRECTION_AUDIT.md)
+
+과거의 “USB 없음”, “배선부터 시작”, “ERC 0”은 해당 리비전의 기록이다. 현재 작업 지시로 복사하지 않는다.

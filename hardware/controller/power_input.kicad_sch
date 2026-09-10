@@ -5040,7 +5040,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MotorDriver_Custom:TCAN3413"
+(symbol "MotorDriver_Custom:TCAN3413"
 		(pin_names (offset 0.635))
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5067,9 +5067,327 @@
 		)
 		(embedded_fonts no)
 	)
+(symbol "Device:Fuse"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "F"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuse"
+			(at -1.905 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "fuse"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*Fuse*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Fuse_0_1"
+			(rectangle
+				(start -0.762 -2.54)
+				(end 0.762 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Fuse_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
 	)
-	(text "POWER INPUT / PROTECTION - 5010 360KV, 24V NOMINAL" (exclude_from_sim no) (at 25.4 20.32 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "69944b7f-b33a-4d2c-9a1c-823f2eda9ee1"))
-	(text "Normal input: 12V bench to 24V / 6S-class (25.2V max). F1 is Littelfuse 0463030.ER 30A; verify fuse/copper temperature and system protection coordination." (exclude_from_sim no) (at 25.4 24.13 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "f75d7368-2460-4501-b503-0e615c7aeca3"))
+(symbol "Device:D_Zener"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Zener"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_Zener_0_1"
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Zener_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	)
+(text "POWER INPUT / PROTECTION - INITIAL 12V SMPS; 24V FUTURE / UNQUALIFIED" (exclude_from_sim no) (at 25.4 20.32 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "69944b7f-b33a-4d2c-9a1c-823f2eda9ee1"))
+(text "E8: initial Lumenlux 12V / 9A rated (user label). F1=30A is NOT a 1-2A bring-up current limiter." (exclude_from_sim no) (at 25.4 24.13 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "f75d7368-2460-4501-b503-0e615c7aeca3"))
 	(text "J5: AMASS XT60PW-M30.G.Y, horizontal PCB male. KiCad pad 1 = GND (-), pad 2 = VMOT_RAW (+); mate with a cable-side XT60 female." (exclude_from_sim no) (at 25.4 27.94 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "a830069b-8f98-44f5-a3db-bdb8dbd516f0"))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02") (at 35.56 49.53 0) (unit 1) (body_style 1)
@@ -5096,20 +5414,20 @@
 	)
 	(wire (pts (xy 27.94 49.53) (xy 30.48 49.53)) (stroke (width 0) (type default)) (uuid "d226b342-b2fe-4f77-b73b-abd421a404ae"))
 	(wire (pts (xy 27.94 49.53) (xy 27.94 52.07)) (stroke (width 0) (type default)) (uuid "b50b65fe-cb4c-401d-8dc2-b085cc9b1bc5"))
-	(symbol
-		(lib_id "Device:R") (at 59.69 48.26 90) (unit 1) (body_style 1)
+(symbol
+		(lib_id "Device:Fuse") (at 59.69 48.26 90) (unit 1) (body_style 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "5c37599f-acc1-43ad-8931-a7b0c84a31a8")
 		(property "Reference" "F1" (at 63.5 45.72 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1))))
 		(property "Value" "0463030.ER 30A" (at 63.5 52.07 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1))))
 		(property "Footprint" "MotorDriver_Footprints:Fuse_Littelfuse_0463_30A" (at 59.69 48.26 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_fuse_463_datasheet?assetguid=88712508-4e84-47b4-8b7a-48de59683a3a" (at 59.69 48.26 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Littelfuse 463 Series 30 A high-current SMD fuse; use at least 10 mm wide heavy copper around pads and verify body temperature" (at 59.69 48.26 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "0463030.ER legacy 30A placeholder, NOT selected for 12V SMPS branch protection; rating/time-current/cable/interrupt coordination unresolved. Do not release BOM as-is." (at 59.69 48.26 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1" (uuid "ada3fc24-63a3-4ab7-ae99-4c87d5da7aec")) (pin "2" (uuid "50f5e385-d743-4816-9c66-afdb9e710db4")) (instances (project "stm32G474" (path "/f1a9d93c-ebd0-4542-9e10-e30dc281a4cc/c311c45d-e721-4f98-ac1f-02b264052655" (reference "F1") (unit 1))))
 	)
 	(global_label "VMOT_RAW" (shape bidirectional) (at 55.88 48.26 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "22f57009-0372-4953-a0b9-ebbedc99115f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 63.5 48.26 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes))))
 	(global_label "VMOT" (shape bidirectional) (at 63.5 48.26 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "49ae1c30-a986-47b4-a91c-cb97a729085b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 71.12 48.26 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))))
-	(symbol
-		(lib_id "Device:D_Schottky") (at 82.55 62.23 270) (unit 1) (body_style 1)
+(symbol
+		(lib_id "Device:D_Zener") (at 82.55 62.23 270) (unit 1) (body_style 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "4ce90e5e-1957-4726-8bcd-96afade99caa")
 		(property "Reference" "D_TVS1" (at 86.36 58.42 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1))))
 		(property "Value" "SMCJ28A" (at 86.36 64.77 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1))))
@@ -5231,7 +5549,7 @@
 		(property "Description" "Power symbol" (at 165.1 81.28 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1" (uuid "ad55396e-7f38-461f-b77f-ba65390a5540")) (instances (project "stm32G474" (path "/f1a9d93c-ebd0-4542-9e10-e30dc281a4cc/c311c45d-e721-4f98-ac1f-02b264052655" (reference "#PWR406") (unit 1))))
 	)
-	(text "NOT YET HARD-WIRED: reverse-polarity / precharge / braking resistor. For the final 6-axis system these are best sized at the central 24V distribution after supply, cable, inertia and braking-energy requirements are known." (exclude_from_sim no) (at 25.4 105.41 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "932408e6-c027-429a-9c39-fd4a93b641c0"))
+(text "OPEN RELEASE GATES: reverse-polarity, inrush/current limiting and external regenerative brake/clamp are not implemented." (exclude_from_sim no) (at 25.4 105.41 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "932408e6-c027-429a-9c39-fd4a93b641c0"))
 	(text "Important: a TVS handles transients only. A bench SMPS may not absorb regenerated energy from a decelerating motor." (exclude_from_sim no) (at 25.4 110.49 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "10d3ed77-39c9-4564-965c-64ffdb49d19a"))
 	(text "VBUS divider: R401=150k 1%, R402=10k 1%, C401=10nF" (exclude_from_sim no) (at 129.54 87.63 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "20000000-0000-4000-8000-000000000401"))
 	(wire (pts (xy 73.66 58.42) (xy 144.78 58.42)) (stroke (width 0) (type default)) (uuid "41000000-0000-4000-8000-000000000001"))
@@ -5242,5 +5560,9 @@
 	(junction (at 101.6 58.42) (diameter 0) (color 0 0 0 0) (uuid "41000000-0000-4000-8000-000000000012"))
 	(junction (at 116.84 58.42) (diameter 0) (color 0 0 0 0) (uuid "41000000-0000-4000-8000-000000000013"))
 
+(text "Do not connect a moving motor / start braking tests before the SMPS-side energy sink is specified and validated." (exclude_from_sim no) (at 25.4 117 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "4bbb8c00-1548-4719-8096-9f63392e2968"))
+(text "SMCJ28A + 480uF bulk do NOT protect a 12V SMPS against sustained returned energy. See REQUIREMENTS.md." (exclude_from_sim no) (at 25.4 122 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "da645cd2-a380-4a80-b8a6-d20891892b0d"))
+(text "E9 HOLD: F1=30A and SMCJ28A remain UNQUALIFIED placeholders for the 12V source, not completed input protection." (exclude_from_sim no) (at 25.4 132.08 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "aa1928a8-eb14-41a1-b7c7-737b9b36be2a"))
+(text "No reverse-polarity/inrush/regen circuit is silently assumed present. Motor must stay disconnected for initial logic tests." (exclude_from_sim no) (at 25.4 137.16 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "044756e9-a86c-4691-a39e-a336083c9d85"))
 	(embedded_fonts no)
 )

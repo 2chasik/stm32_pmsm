@@ -1,13 +1,13 @@
-# Rev E Pinout / Connectivity Audit
+# E8 Pinout / Connectivity Audit (2026-09-10)
 
-Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV BLDC, 12 V bring-up / 24 V nominal final bus.
+Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV, initial 12V SMPS. Future 24V remains provisional. [E8 requirements/review](SCHEMATIC_REVIEW_2026-09-10.md) supersedes older pin maps; PCB synchronization is pending.
 
 ## STM32G474RETx LQFP64
 
 | Physical pin | MCU pin | Connection / role |
 |---:|---|---|
 | 1 | VBAT | +3.3V, local 100 nF to GND |
-| 2 | PC13 | Unused / spare |
+| 2 | PC13 | USB_NO_VBUS input; LOW = USB VBUS present |
 | 3 | PC14 | Unused / spare |
 | 4 | PC15 | Unused / spare |
 | 5 | PF0-OSC_IN | HSE 8 MHz crystal OSC_IN |
@@ -27,11 +27,11 @@ Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV BLDC, 12 V bring-up 
 | 19 | PA5 | SPI1_SCK -> DRV8323RS SCLK + AS5047P CLK |
 | 20 | PA6 | SPI1_MISO <- DRV8323RS SDO + AS5047P MISO through R307 100 Ohm |
 | 21 | PA7 | TIM1_CH1N -> DRV8323RS INLA |
-| 22 | PC4 | DRV_EN -> DRV8323RS ENABLE |
+| 22 | PC4 | NC; ROM I2C2_SCL pull-up conflicts with old ENABLE assignment |
 | 23 | PC5 | DRV_nFAULT <- DRV8323RS nFAULT, EXTI |
 | 24 | PB0 | TIM1_CH2N -> DRV8323RS INLB |
 | 25 | PB1 | TIM1_CH3N -> DRV8323RS INLC |
-| 26 | PB2 | Unused / spare |
+| 26 | PB2 | TEMP_BOARD / ADC2_IN12; NTC divider through 1k + 100nF |
 | 27 | VSSA | GND |
 | 28 | VREF+ | +3.3VA, local 100 nF + 1 uF |
 | 29 | VDDA | +3.3VA, local 100 nF + 1 uF |
@@ -50,8 +50,8 @@ Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV BLDC, 12 V bring-up 
 | 42 | PA8 | TIM1_CH1 -> DRV8323RS INHA |
 | 43 | PA9 | TIM1_CH2 -> DRV8323RS INHB |
 | 44 | PA10 | TIM1_CH3 -> DRV8323RS INHC |
-| 45 | PA11 | Spare; reserved if USB D- is added later |
-| 46 | PA12 | Spare; reserved if USB D+ is added later |
+| 45 | PA11 | USB_DM through U502 port switch and U501 ESD to J6 |
+| 46 | PA12 | USB_DP through U502 port switch and U501 ESD to J6 |
 | 47 | VSS | GND |
 | 48 | VDD | +3.3V, local 100 nF |
 | 49 | PA13 | SWDIO, SWD J1 pin 2 |
@@ -64,8 +64,8 @@ Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV BLDC, 12 V bring-up 
 | 56 | PB3 | Unused / spare |
 | 57 | PB4 | Unused / spare |
 | 58 | PB5 | SPI1_MOSI -> DRV8323RS SDI + AS5047P MOSI |
-| 59 | PB6 | Unused / spare |
-| 60 | PB7 | Unused / spare |
+| 59 | PB6 | DRV_EN -> DRV8323RS ENABLE; external 10k pull-down, initial LOW |
+| 60 | PB7 | CAN_STB -> U3.8; 10k pull-up, initial HIGH/standby |
 | 61 | PB8-BOOT0 | BOOT0: 10 kOhm pull-down, pushbutton to +3.3V |
 | 62 | PB9 | Unused / spare |
 | 63 | VSS | GND |
@@ -106,8 +106,8 @@ Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV BLDC, 12 V bring-up 
 | 29 | SDO | SPI MISO, 4.7 kOhm pull-up to +3.3V, -> PA6 |
 | 30 | SDI | SPI MOSI <- PB5 |
 | 31 | SCLK | SPI clock <- PA5 |
-| 32 | nSCS | SPI CS <- PA4, 10 kOhm pull-up |
-| 33 | ENABLE | <- PC4, 10 kOhm pull-down |
+| 32 | nSCS | SPI CS <- PA4, 4.7 kOhm pull-up (ROM NSS pulls down) |
+| 33 | ENABLE | <- PB6, 10 kOhm pull-down; keep LOW during reset/DFU |
 | 34 | CAL | GND; CSA calibration can be controlled through SPI settings |
 | 35 | AGND | GND |
 | 36 | DVDD | Internal regulator output, 1 uF to GND; not MCU supply |
@@ -141,7 +141,9 @@ Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV BLDC, 12 V bring-up 
 | J2 motor | 2 | PHASE_V |
 | J2 motor | 3 | PHASE_W |
 | J5 AMASS XT60PW-M | 1 | GND / connector `-` |
-| J5 AMASS XT60PW-M | 2 | 12-25.2 V input / VMOT_RAW / connector `+` |
+| J5 AMASS XT60PW-M | 2 | Initial 12V / VMOT_RAW / connector `+`; future 24V provisional |
+
+J6 USB-C is present in the E8 schematic, not yet on PCB A6.1. A6/B6=D+, A7/B7=D-, A5/B5=independent CC1/CC2; USB VBUS does not supply MCU power. See [E8 review](SCHEMATIC_REVIEW_2026-09-10.md) and [IOC audit](../../../firmware/stm32g474_foc/docs/IOC_AUDIT_2026-09-10.md).
 
 ## Board-mounted AS5047P
 

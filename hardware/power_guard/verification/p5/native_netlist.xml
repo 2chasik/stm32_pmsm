@@ -1,0 +1,2225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\guswn\OneDrive\문서\ChatGPT\New project\power_guard_p5_20260910\hardware\power_guard\power_guard.kicad_sch</source>
+    <date>2026-09-10T22:09:39</date>
+    <tool>Eeschema 10.0.5</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>SHARED 24V POWER GUARD - SOURCE ISOLATION AND BRAKE POWER</title>
+        <company>stm32_pmsm - external shared module</company>
+        <rev>P5-DRAFT</rev>
+        <date>2026-09-10</date>
+        <source>power_guard.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/">
+      <title_block>
+        <title>MOTOR-SIDE CONTROL BIAS AND REFERENCE</title>
+        <company>stm32_pmsm - external shared module</company>
+        <rev>P2-DRAFT</rev>
+        <date>2026-09-10</date>
+        <source>brake_bias.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/SCHMITT BRAKE REQUEST AND STARTUP INHIBIT/" tstamps="/dab59328-0005-45cc-aa7b-92a4c25948e3/">
+      <title_block>
+        <title>SCHMITT BRAKE REQUEST AND STARTUP INHIBIT</title>
+        <company>stm32_pmsm - external shared module</company>
+        <rev>P2-DRAFT</rev>
+        <date>2026-09-10</date>
+        <source>brake_control.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/">
+      <title_block>
+        <title>SHARED INPUT - P5 DRAFT</title>
+        <company/>
+        <rev>P5-DRAFT</rev>
+        <date>2026-09-10</date>
+        <source>input_control.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>220nF 25V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Exact MPN / DC bias / effective capacitance pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN / DC bias / effective capacitance pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="power_guard"/>
+      <property name="Sheetfile" value="power_guard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6df246af-99ea-4dae-ab4c-b838cd34919b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100nF 63V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Exact MPN / DC bias / effective capacitance pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN / DC bias / effective capacitance pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="power_guard"/>
+      <property name="Sheetfile" value="power_guard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>862134c5-7a43-4ac1-8a6f-2c6d90b8275f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100nF 63V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Exact MPN / DC bias / effective capacitance pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN / DC bias / effective capacitance pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="power_guard"/>
+      <property name="Sheetfile" value="power_guard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f6646913-bb3d-4a32-b916-f50d77d217b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>FLYWHEEL_TBD</value>
+      <description>Anode=BRK_SW/cathode=BUS; current/VRRM/pulse MPN unselected</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Anode=BRK_SW/cathode=BUS; current/VRRM/pulse MPN unselected</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="power_guard"/>
+      <property name="Sheetfile" value="power_guard.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dd395b63-cc28-486f-aa74-b8b8e064146e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>PSU_INPUT_TBD</value>
+      <description>Candidate; native and physical validation pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Candidate; native and physical validation pending</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="power_guard"/>
+      <property name="Sheetfile" value="power_guard.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a6f9de3b-dbcd-47fe-9ba2-3956b1c21761</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>BUS_OUTPUT_TBD</value>
+      <description>Candidate; native and physical validation pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Candidate; native and physical validation pending</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="power_guard"/>
+      <property name="Sheetfile" value="power_guard.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>86d58cb9-9a69-4f57-b7bd-d65ffce482ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>EXTERNAL_BRAKE_R_TBD</value>
+      <description>Candidate; native and physical validation pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Candidate; native and physical validation pending</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="power_guard"/>
+      <property name="Sheetfile" value="power_guard.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>543e839e-4d68-4a96-bffd-96af1df33bb4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>CSD18540Q5B</value>
+      <footprint>Package_TO_SOT_SMD:TDSON-8-1</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf</datasheet>
+      <description>Candidate; native and physical validation pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Package_TO_SOT_SMD:TDSON-8-1</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf</field>
+        <field name="Description">Candidate; native and physical validation pending</field>
+      </fields>
+      <libsource lib="PowerGuard" part="CSD18540Q5B" description=""/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="power_guard"/>
+      <property name="Sheetfile" value="power_guard.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>015942af-f2ea-4318-b0e2-2a823cefec67</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>CSD18540Q5B</value>
+      <footprint>Package_TO_SOT_SMD:TDSON-8-1</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf</datasheet>
+      <description>Candidate; native and physical validation pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Package_TO_SOT_SMD:TDSON-8-1</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf</field>
+        <field name="Description">Candidate; native and physical validation pending</field>
+      </fields>
+      <libsource lib="PowerGuard" part="CSD18540Q5B" description=""/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="power_guard"/>
+      <property name="Sheetfile" value="power_guard.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d1de076-edcc-4ad4-b151-a1f38223b2e1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10R 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Exact MPN and power rating pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN and power rating pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="power_guard"/>
+      <property name="Sheetfile" value="power_guard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe398e86-4954-4e43-8108-22d3ff9ca927</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>100k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Exact MPN and power rating pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN and power rating pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="power_guard"/>
+      <property name="Sheetfile" value="power_guard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b6573c1-0101-4283-ab81-87deecf06c13</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>LM74700QDBVRQ1</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf</datasheet>
+      <description>Candidate; native and physical validation pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf</field>
+        <field name="Description">Candidate; native and physical validation pending</field>
+      </fields>
+      <libsource lib="PowerGuard" part="LM74700QDBVRQ1" description=""/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="power_guard"/>
+      <property name="Sheetfile" value="power_guard.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8593f39c-00b9-45fb-b240-bf8d73fe86a7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>10uF 63V X7R</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <description>Exact MPN / DC bias / effective capacitance pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN / DC bias / effective capacitance pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="MOTOR-SIDE CONTROL BIAS AND REFERENCE"/>
+      <property name="Sheetfile" value="brake_bias.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/"/>
+      <tstamps>c031c437-5c76-4880-ac2c-35e1ec80d30e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>10uF 25V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Exact MPN / DC bias / effective capacitance pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN / DC bias / effective capacitance pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="MOTOR-SIDE CONTROL BIAS AND REFERENCE"/>
+      <property name="Sheetfile" value="brake_bias.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/"/>
+      <tstamps>4b92b699-7144-4d9e-a61b-180a19d0b428</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100pF C0G 50V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Exact MPN / DC bias / effective capacitance pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN / DC bias / effective capacitance pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="MOTOR-SIDE CONTROL BIAS AND REFERENCE"/>
+      <property name="Sheetfile" value="brake_bias.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/"/>
+      <tstamps>afeaee37-6108-490b-bf60-e4cf9c8d241a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>1nF C0G 50V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Exact MPN / DC bias / effective capacitance pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN / DC bias / effective capacitance pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="MOTOR-SIDE CONTROL BIAS AND REFERENCE"/>
+      <property name="Sheetfile" value="brake_bias.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/"/>
+      <tstamps>8762f530-b959-4d61-8968-c620ae494175</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>73.2k 0.1% 25ppm</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Required0.1%25ppm/C; exact MPN pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Required0.1%25ppm/C; exact MPN pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="MOTOR-SIDE CONTROL BIAS AND REFERENCE"/>
+      <property name="Sheetfile" value="brake_bias.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/"/>
+      <tstamps>6be34340-41d2-4095-b775-75f71346caf6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>10k 0.1% 25ppm</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Required0.1%25ppm/C; exact MPN pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Required0.1%25ppm/C; exact MPN pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="MOTOR-SIDE CONTROL BIAS AND REFERENCE"/>
+      <property name="Sheetfile" value="brake_bias.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/"/>
+      <tstamps>b1e46f99-7376-4aff-81ab-90c3c63968a2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>100k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Exact MPN and power rating pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN and power rating pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="MOTOR-SIDE CONTROL BIAS AND REFERENCE"/>
+      <property name="Sheetfile" value="brake_bias.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/"/>
+      <tstamps>7693d801-6a72-4421-9c5f-f8d5e05f38fc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>100k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Exact MPN and power rating pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN and power rating pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="MOTOR-SIDE CONTROL BIAS AND REFERENCE"/>
+      <property name="Sheetfile" value="brake_bias.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/"/>
+      <tstamps>ae62a75b-7c57-4151-992e-04aeff567639</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>10k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Exact MPN and power rating pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN and power rating pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="MOTOR-SIDE CONTROL BIAS AND REFERENCE"/>
+      <property name="Sheetfile" value="brake_bias.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/"/>
+      <tstamps>8a77444e-8143-4c87-b711-f17a45b94c46</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>10k 0.1% 25ppm</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Required0.1%25ppm/C; exact MPN pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Required0.1%25ppm/C; exact MPN pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="MOTOR-SIDE CONTROL BIAS AND REFERENCE"/>
+      <property name="Sheetfile" value="brake_bias.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/"/>
+      <tstamps>ce0da71c-4d63-43d9-93a1-77bde62aa6ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>10k 0.1% 25ppm</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Required0.1%25ppm/C; exact MPN pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Required0.1%25ppm/C; exact MPN pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="MOTOR-SIDE CONTROL BIAS AND REFERENCE"/>
+      <property name="Sheetfile" value="brake_bias.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/"/>
+      <tstamps>41335c49-e5aa-4742-a7ba-8796358604ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TPS7A1601DGNR</value>
+      <footprint>Package_SO:HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps7a16.pdf</datasheet>
+      <description>Candidate; native and physical validation pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Package_SO:HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps7a16.pdf</field>
+        <field name="Description">Candidate; native and physical validation pending</field>
+      </fields>
+      <libsource lib="PowerGuard" part="TPS7A1601DGNR" description=""/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="MOTOR-SIDE CONTROL BIAS AND REFERENCE"/>
+      <property name="Sheetfile" value="brake_bias.kicad_sch"/>
+      <sheetpath names="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/"/>
+      <tstamps>f4aaaa17-b192-4cf8-b323-3e2ce555de77</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="8"/>
+            <pin num="5"/>
+            <pin num="4"/>
+            <pin num="9"/>
+            <pin num="6"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>LM4040A25IDBZR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.ti.com/lit/gpn/lm4040</datasheet>
+      <description>Candidate; native and physical validation pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.ti.com/lit/gpn/lm4040</field>
+        <field name="Description">Candidate; native and physical validation pending</field>
+      </fields>
+      <libsource lib="PowerGuard" part="LM4040A25IDBZR" description=""/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="MOTOR-SIDE CONTROL BIAS AND REFERENCE"/>
+      <property name="Sheetfile" value="brake_bias.kicad_sch"/>
+      <sheetpath names="/MOTOR-SIDE CONTROL BIAS AND REFERENCE/" tstamps="/f9f0e4b2-66fb-46eb-beeb-c04d4566eb93/"/>
+      <tstamps>5d34dc48-fdee-4e76-a43d-0bfc09b43026</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>100pF C0G 50V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Exact MPN / DC bias / effective capacitance pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN / DC bias / effective capacitance pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="SCHMITT BRAKE REQUEST AND STARTUP INHIBIT"/>
+      <property name="Sheetfile" value="brake_control.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/SCHMITT BRAKE REQUEST AND STARTUP INHIBIT/" tstamps="/dab59328-0005-45cc-aa7b-92a4c25948e3/"/>
+      <tstamps>5e87d59a-5573-40c3-8fae-4e84e443d3d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>100nF 25V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Exact MPN / DC bias / effective capacitance pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN / DC bias / effective capacitance pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="SCHMITT BRAKE REQUEST AND STARTUP INHIBIT"/>
+      <property name="Sheetfile" value="brake_control.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/SCHMITT BRAKE REQUEST AND STARTUP INHIBIT/" tstamps="/dab59328-0005-45cc-aa7b-92a4c25948e3/"/>
+      <tstamps>973e0abc-8fb7-4720-8bb9-9ba40343a837</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>1uF 25V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Exact MPN / DC bias / effective capacitance pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN / DC bias / effective capacitance pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="SCHMITT BRAKE REQUEST AND STARTUP INHIBIT"/>
+      <property name="Sheetfile" value="brake_control.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/SCHMITT BRAKE REQUEST AND STARTUP INHIBIT/" tstamps="/dab59328-0005-45cc-aa7b-92a4c25948e3/"/>
+      <tstamps>2f7b9e07-1e5f-41c0-bd65-d0d358d1bc5f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>100k 0.1% 25ppm</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Required0.1%25ppm/C; exact MPN pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Required0.1%25ppm/C; exact MPN pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="SCHMITT BRAKE REQUEST AND STARTUP INHIBIT"/>
+      <property name="Sheetfile" value="brake_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/SCHMITT BRAKE REQUEST AND STARTUP INHIBIT/" tstamps="/dab59328-0005-45cc-aa7b-92a4c25948e3/"/>
+      <tstamps>dd7b1640-a99e-44ba-8a47-500a61f9db7e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>10.3k 0.1% 25ppm</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Required0.1%25ppm/C; exact MPN pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Required0.1%25ppm/C; exact MPN pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="SCHMITT BRAKE REQUEST AND STARTUP INHIBIT"/>
+      <property name="Sheetfile" value="brake_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/SCHMITT BRAKE REQUEST AND STARTUP INHIBIT/" tstamps="/dab59328-0005-45cc-aa7b-92a4c25948e3/"/>
+      <tstamps>39417b68-fece-4417-bd87-19aeb52db074</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>1M 0.1% 25ppm</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Required0.1%25ppm/C; exact MPN pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Required0.1%25ppm/C; exact MPN pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="SCHMITT BRAKE REQUEST AND STARTUP INHIBIT"/>
+      <property name="Sheetfile" value="brake_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/SCHMITT BRAKE REQUEST AND STARTUP INHIBIT/" tstamps="/dab59328-0005-45cc-aa7b-92a4c25948e3/"/>
+      <tstamps>e03a6841-04c1-44ef-83d4-723b0d348cce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>4.7k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Exact MPN and power rating pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN and power rating pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="SCHMITT BRAKE REQUEST AND STARTUP INHIBIT"/>
+      <property name="Sheetfile" value="brake_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/SCHMITT BRAKE REQUEST AND STARTUP INHIBIT/" tstamps="/dab59328-0005-45cc-aa7b-92a4c25948e3/"/>
+      <tstamps>0741f4ef-dcf4-4a29-811f-261d1675746a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>10k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Exact MPN and power rating pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Exact MPN and power rating pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="SCHMITT BRAKE REQUEST AND STARTUP INHIBIT"/>
+      <property name="Sheetfile" value="brake_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/SCHMITT BRAKE REQUEST AND STARTUP INHIBIT/" tstamps="/dab59328-0005-45cc-aa7b-92a4c25948e3/"/>
+      <tstamps>5b91ffc8-f823-4e9d-b25f-9aad9e106480</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>75k 0.1% 25ppm</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Required0.1%25ppm/C; exact MPN pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Required0.1%25ppm/C; exact MPN pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="SCHMITT BRAKE REQUEST AND STARTUP INHIBIT"/>
+      <property name="Sheetfile" value="brake_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/SCHMITT BRAKE REQUEST AND STARTUP INHIBIT/" tstamps="/dab59328-0005-45cc-aa7b-92a4c25948e3/"/>
+      <tstamps>8e4856ca-b4b0-45d5-86df-21b1f81e0c9d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>10k 0.1% 25ppm</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Required0.1%25ppm/C; exact MPN pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Required0.1%25ppm/C; exact MPN pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="SCHMITT BRAKE REQUEST AND STARTUP INHIBIT"/>
+      <property name="Sheetfile" value="brake_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/SCHMITT BRAKE REQUEST AND STARTUP INHIBIT/" tstamps="/dab59328-0005-45cc-aa7b-92a4c25948e3/"/>
+      <tstamps>546c4a4c-6167-4101-8616-a0878d1c5059</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>LM393BDR</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/lm393.pdf</datasheet>
+      <description>Candidate; native and physical validation pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lm393.pdf</field>
+        <field name="Description">Candidate; native and physical validation pending</field>
+      </fields>
+      <libsource lib="PowerGuard" part="LM393BDR" description=""/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="SCHMITT BRAKE REQUEST AND STARTUP INHIBIT"/>
+      <property name="Sheetfile" value="brake_control.kicad_sch"/>
+      <sheetpath names="/SCHMITT BRAKE REQUEST AND STARTUP INHIBIT/" tstamps="/dab59328-0005-45cc-aa7b-92a4c25948e3/"/>
+      <tstamps>12e3a742-a9f1-4a09-a246-02f78e705a95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="1"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>UCC27517DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.ti.com/lit/gpn/ucc27517</datasheet>
+      <description>Candidate; native and physical validation pending</description>
+      <fields>
+        <field name="DesignStatus">P2_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/gpn/ucc27517</field>
+        <field name="Description">Candidate; native and physical validation pending</field>
+      </fields>
+      <libsource lib="PowerGuard" part="UCC27517DBVR" description=""/>
+      <property name="DesignStatus" value="P2_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="SCHMITT BRAKE REQUEST AND STARTUP INHIBIT"/>
+      <property name="Sheetfile" value="brake_control.kicad_sch"/>
+      <sheetpath names="/SCHMITT BRAKE REQUEST AND STARTUP INHIBIT/" tstamps="/dab59328-0005-45cc-aa7b-92a4c25948e3/"/>
+      <tstamps>0f432c5f-9142-4281-ae35-153340e1d2ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>100nF C0G 50V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>725ec142-d052-4c86-b2cf-01f1d0392a69</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>330nF X7R 100V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>0bd790ef-522c-48da-a502-6750435184e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C32">
+      <value>1uF X7R 63V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>9943e8af-208f-462b-a012-9778b8cbfbad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C33">
+      <value>100nF X7R 63V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>cd4bc8e6-2030-4cae-b5b3-8727cc5650ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>BAS116</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://assets.nexperia.com/documents/data-sheet/BAS116.pdf</datasheet>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://assets.nexperia.com/documents/data-sheet/BAS116.pdf</field>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="InputGuard" part="BAS116" description=""/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>571827d0-70b1-4268-8180-bef0e8627b29</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>1N4148W-7-F</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://www.diodes.com/part/view/1N4148W</datasheet>
+      <description>Cathode band=SLEW_CAP, anode=GATE; charges C31 from gate current</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://www.diodes.com/part/view/1N4148W</field>
+        <field name="Description">Cathode band=SLEW_CAP, anode=GATE; charges C31 from gate current</field>
+      </fields>
+      <libsource lib="Device" part="D" description="Diode"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>ebb45bf2-68f1-4cf7-9ea8-e1283d10645e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>INPUT_X_TVS_TBD</value>
+      <description>TVS stand-off/clamp/pulse and Q1 reverse+BUS stress unresolved; required selection gate</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">TVS stand-off/clamp/pulse and Q1 reverse+BUS stress unresolved; required selection gate</field>
+      </fields>
+      <libsource lib="Device" part="D_TVS" description="Bidirectional transient-voltage-suppression diode"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="diode TVS thyrector"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>38ac61d1-deed-4c44-b34c-685716aa3099</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>BUS_NEG_CLAMP_TBD</value>
+      <description>K=BUS,A=PGND. VF/pulse/OUT negative transient allowance unresolved; not D1 brake flywheel</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">K=BUS,A=PGND. VF/pulse/OUT negative transient allowance unresolved; not D1 brake flywheel</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>38182c2f-e1b7-4e4b-9831-fe3a33d7ab2f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>MAINTAINED_RUN_TBD</value>
+      <description>External maintained dry contact: close permits charging; open/loop break disables; weld/bypass undetected</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">External maintained dry contact: close permits charging; open/loop break disables; weld/bypass undetected</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>67265841-0a9b-4cd2-9585-7283a412f134</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>DIAGNOSTIC_ONLY_TBD</value>
+      <description>External isolated-safe3.3V reference required; PGD is NOT power-good authorization/ARM</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">External isolated-safe3.3V reference required; PGD is NOT power-good authorization/ARM</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>a2517321-8544-47b0-ad3a-6269cb5bcfb2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>PSMN4R8-100YSE</value>
+      <datasheet>https://assets.nexperia.com/documents/data-sheet/PSMN4R8-100YSE.pdf</datasheet>
+      <description>LFPAK56E SOT1023 mounting-base drain mapped as5; land pattern TBD, do not substitute SOT669 blindly</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://assets.nexperia.com/documents/data-sheet/PSMN4R8-100YSE.pdf</field>
+        <field name="Description">LFPAK56E SOT1023 mounting-base drain mapped as5; land pattern TBD, do not substitute SOT669 blindly</field>
+      </fields>
+      <libsource lib="InputGuard" part="PSMN4R8-100YSE" description=""/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>6fd43b9a-2e50-4dd4-a5a6-375f57a6e80e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q4">
+      <value>MMBT5401LT1G</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.onsemi.com/pdf/datasheet/mmbt5401lt1-d.pdf</datasheet>
+      <description>PNP onsemi:1B/2E/3C. Discharge C31 when gate falls; not a gate-to-source pull-down resistor</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.onsemi.com/pdf/datasheet/mmbt5401lt1-d.pdf</field>
+        <field name="Description">PNP onsemi:1B/2E/3C. Discharge C31 when gate falls; not a gate-to-source pull-down resistor</field>
+      </fields>
+      <libsource lib="Transistor_BJT" part="Q_PNP_BEC" description="PNP transistor, base/emitter/collector"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="BJT"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>c82ccf52-fdd8-459d-a657-98344d280245</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>5mR 1% 2W TBD</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>a1b8ea03-f511-47e4-a7b7-bd7e59fa45f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>82k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>55ca0d36-a216-45fc-82e6-45bd03ce272d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>10k 0.1% 25ppm</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>ea941e41-8bf5-4a1e-9e5a-dacac12cb4ec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R33">
+      <value>3.57k 0.1% 25ppm</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>1b4d4267-34e4-4d21-9f52-8dcd8efa3bb4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R34">
+      <value>47k 0.1% 25ppm</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>507531ac-a022-4b6e-9043-609919f2339c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R35">
+      <value>4.87k 0.1% 25ppm</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>0c011fe9-189e-4172-8e17-606fab186b3e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R36">
+      <value>1k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>03b312a8-1f97-400d-96bb-6ec7678eb3b3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R37">
+      <value>10k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>8f6ff243-f65b-4c6f-a729-a141349dbc34</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>LM5069MM-1/NOPB</value>
+      <footprint>Package_SO:MSOP-10_3x3mm_P0.5mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/lm5069.pdf</datasheet>
+      <description>P5 candidate; qualification and exact MPN review pending</description>
+      <fields>
+        <field name="DesignStatus">P5_DRAFT_NOT_RELEASED</field>
+        <field name="Footprint">Package_SO:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lm5069.pdf</field>
+        <field name="Description">P5 candidate; qualification and exact MPN review pending</field>
+      </fields>
+      <libsource lib="InputGuard" part="LM5069MM-1_NOPB" description=""/>
+      <property name="DesignStatus" value="P5_DRAFT_NOT_RELEASED"/>
+      <property name="Sheetname" value="INPUT CONTROL - P5"/>
+      <property name="Sheetfile" value="input_control.kicad_sch"/>
+      <sheetpath names="/INPUT CONTROL - P5/" tstamps="/2d759481-9a01-49b1-bfb4-ed2869704c66/"/>
+      <tstamps>56945b73-ef6f-4fa2-9d55-cae6029a16df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector_Generic" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x03">
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x03</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D">
+      <description>Diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Diode</field>
+        <field name="Sim.Device">D</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_Schottky">
+      <description>Schottky diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_TVS">
+      <description>Bidirectional transient-voltage-suppression diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_TVS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Bidirectional transient-voltage-suppression diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="InputGuard" part="BAS116">
+      <docs>https://assets.nexperia.com/documents/data-sheet/BAS116.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BAS116</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://assets.nexperia.com/documents/data-sheet/BAS116.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A_RAW" type="passive"/>
+        <pin num="2" name="NC" type="no_connect"/>
+        <pin num="3" name="K_SENSE" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="InputGuard" part="LM5069MM-1_NOPB">
+      <docs>https://www.ti.com/lit/ds/symlink/lm5069.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LM5069MM-1_NOPB</field>
+        <field name="Footprint">Package_SO:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lm5069.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SENSE" type="input"/>
+        <pin num="2" name="VIN" type="power_in"/>
+        <pin num="3" name="UVLO" type="input"/>
+        <pin num="4" name="OVLO" type="input"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="TIMER" type="passive"/>
+        <pin num="7" name="PWR" type="passive"/>
+        <pin num="8" name="PGD" type="open_collector"/>
+        <pin num="9" name="OUT" type="input"/>
+        <pin num="10" name="GATE" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="InputGuard" part="PSMN4R8-100YSE">
+      <docs>https://assets.nexperia.com/documents/data-sheet/PSMN4R8-100YSE.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">PSMN4R8-100YSE</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://assets.nexperia.com/documents/data-sheet/PSMN4R8-100YSE.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="S1" type="passive"/>
+        <pin num="2" name="S2" type="passive"/>
+        <pin num="3" name="S3" type="passive"/>
+        <pin num="4" name="G" type="input"/>
+        <pin num="5" name="D_MB" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PowerGuard" part="CSD18540Q5B">
+      <docs>https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">CSD18540Q5B</field>
+        <field name="Footprint">Package_TO_SOT_SMD:TDSON-8-1</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="S1" type="passive"/>
+        <pin num="2" name="S2" type="passive"/>
+        <pin num="3" name="S3" type="passive"/>
+        <pin num="4" name="G" type="input"/>
+        <pin num="5" name="D_5to8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PowerGuard" part="LM393BDR">
+      <docs>https://www.ti.com/lit/ds/symlink/lm393.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LM393BDR</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lm393.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A_OUT" type="open_collector"/>
+        <pin num="2" name="A_IN-" type="input"/>
+        <pin num="3" name="A_IN+" type="input"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="B_IN+" type="input"/>
+        <pin num="6" name="B_IN-" type="input"/>
+        <pin num="7" name="B_OUT" type="open_collector"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="PowerGuard" part="LM4040A25IDBZR">
+      <docs>https://www.ti.com/lit/gpn/lm4040</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LM4040A25IDBZR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.ti.com/lit/gpn/lm4040</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K_2V5" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+        <pin num="3" name="A_RECOMMENDED" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PowerGuard" part="LM74700QDBVRQ1">
+      <docs>https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LM74700QDBVRQ1</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCAP" type="passive"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="CATHODE" type="input"/>
+        <pin num="5" name="GATE" type="output"/>
+        <pin num="6" name="ANODE" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="PowerGuard" part="TPS7A1601DGNR">
+      <docs>https://www.ti.com/lit/ds/symlink/tps7a16.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS7A1601DGNR</field>
+        <field name="Footprint">Package_SO:HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps7a16.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="power_out"/>
+        <pin num="2" name="FB" type="input"/>
+        <pin num="3" name="PG" type="open_collector"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="EN" type="input"/>
+        <pin num="6" name="NC" type="no_connect"/>
+        <pin num="7" name="DELAY" type="passive"/>
+        <pin num="8" name="IN" type="power_in"/>
+        <pin num="9" name="EP_GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="PowerGuard" part="UCC27517DBVR">
+      <docs>https://www.ti.com/lit/gpn/ucc27517</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">UCC27517DBVR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/gpn/ucc27517</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="IN+" type="input"/>
+        <pin num="4" name="IN-" type="input"/>
+        <pin num="5" name="OUT" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_BJT" part="Q_PNP_BEC">
+      <description>PNP transistor, base/emitter/collector</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_PNP_BEC</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">PNP transistor, base/emitter/collector</field>
+        <field name="Sim.Device">PNP</field>
+        <field name="Sim.Pins">1=B 2=E 3=C</field>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="input"/>
+        <pin num="2" name="E" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector_Generic">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="InputGuard">
+      <uri>${KIPRJMOD}/InputGuard.kicad_sym</uri>
+    </library>
+    <library logical="PowerGuard">
+      <uri>${KIPRJMOD}/PowerGuard.kicad_sym</uri>
+    </library>
+    <library logical="Transistor_BJT">
+      <uri>${KICAD10_SYMBOL_DIR}/Transistor_BJT.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="BIAS10" class="Default">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="OUT_1" pintype="power_out"/>
+      <node ref="U4" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U5" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+    </net>
+    <net code="2" name="BIAS_EN" class="Default">
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="EN_5" pintype="input"/>
+    </net>
+    <net code="3" name="BIAS_FB" class="Default">
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="FB_2" pintype="input"/>
+    </net>
+    <net code="4" name="BRAKE_DRIVE" class="Default">
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+      <node ref="U5" pin="5" pinfunction="OUT_5" pintype="output"/>
+    </net>
+    <net code="5" name="BRAKE_GATE" class="Default">
+      <node ref="Q2" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="BRAKE_REQ" class="Default">
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="A_OUT_1" pintype="open_collector"/>
+      <node ref="U5" pin="3" pinfunction="IN+_3" pintype="input"/>
+    </net>
+    <net code="7" name="BRAKE_SUM" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="A_IN+_3" pintype="input"/>
+    </net>
+    <net code="8" name="BRK_SW" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="Q2" pin="5" pinfunction="D_5to8_5" pintype="passive"/>
+    </net>
+    <net code="9" name="DIAG_3V3" class="Default">
+      <node ref="J5" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R37" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="HS_GATE" class="Default">
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="Q3" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="R36" pin="1" pintype="passive"/>
+      <node ref="U6" pin="10" pinfunction="GATE_10" pintype="output"/>
+    </net>
+    <net code="11" name="HS_OVLO" class="Default">
+      <node ref="R34" pin="2" pintype="passive"/>
+      <node ref="R35" pin="1" pintype="passive"/>
+      <node ref="U6" pin="4" pinfunction="OVLO_4" pintype="input"/>
+    </net>
+    <net code="12" name="HS_PGD" class="Default">
+      <node ref="J5" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R37" pin="2" pintype="passive"/>
+      <node ref="U6" pin="8" pinfunction="PGD_8" pintype="open_collector"/>
+    </net>
+    <net code="13" name="HS_PWR" class="Default">
+      <node ref="R31" pin="1" pintype="passive"/>
+      <node ref="U6" pin="7" pinfunction="PWR_7" pintype="passive"/>
+    </net>
+    <net code="14" name="HS_SENSE" class="Default">
+      <node ref="C32" pin="1" pintype="passive"/>
+      <node ref="Q3" pin="5" pinfunction="D_MB_5" pintype="passive"/>
+      <node ref="R30" pin="2" pintype="passive"/>
+      <node ref="U6" pin="1" pinfunction="SENSE_1" pintype="input"/>
+    </net>
+    <net code="15" name="HS_TIMER" class="Default">
+      <node ref="C30" pin="1" pintype="passive"/>
+      <node ref="U6" pin="6" pinfunction="TIMER_6" pintype="passive"/>
+    </net>
+    <net code="16" name="HS_UVLO" class="Default">
+      <node ref="J4" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R33" pin="1" pintype="passive"/>
+      <node ref="U6" pin="3" pinfunction="UVLO_3" pintype="input"/>
+    </net>
+    <net code="17" name="INHIBIT" class="Default">
+      <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="B_OUT_7" pintype="open_collector"/>
+      <node ref="U5" pin="4" pinfunction="IN-_4" pintype="input"/>
+    </net>
+    <net code="18" name="INPUT_X" class="Default">
+      <node ref="C33" pin="1" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="Q1" pin="5" pinfunction="D_5to8_5" pintype="passive"/>
+      <node ref="R30" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="CATHODE_4" pintype="input"/>
+      <node ref="U6" pin="2" pinfunction="VIN_2" pintype="power_in"/>
+    </net>
+    <net code="19" name="ISO_GATE" class="Default">
+      <node ref="Q1" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="U1" pin="5" pinfunction="GATE_5" pintype="output"/>
+    </net>
+    <net code="20" name="ISO_VCAP" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VCAP_1" pintype="passive"/>
+    </net>
+    <net code="21" name="MOTOR_BUS" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="Q3" pin="1" pinfunction="S1_1" pintype="passive"/>
+      <node ref="Q3" pin="2" pinfunction="S2_2" pintype="passive"/>
+      <node ref="Q3" pin="3" pinfunction="S3_3" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="IN_8" pintype="power_in"/>
+      <node ref="U6" pin="9" pinfunction="OUT_9" pintype="input"/>
+    </net>
+    <net code="22" name="PGND" class="Default">
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C30" pin="2" pintype="passive"/>
+      <node ref="C31" pin="2" pintype="passive"/>
+      <node ref="C32" pin="2" pintype="passive"/>
+      <node ref="C33" pin="2" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="A2_2" pintype="passive"/>
+      <node ref="D5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J5" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="Q2" pin="1" pinfunction="S1_1" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="S2_2" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="S3_3" pintype="passive"/>
+      <node ref="Q4" pin="3" pinfunction="C_3" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="R26" pin="2" pintype="passive"/>
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="R33" pin="2" pintype="passive"/>
+      <node ref="R35" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U2" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U2" pin="9" pinfunction="EP_GND_9" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="A_RECOMMENDED_3" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U6" pin="5" pinfunction="GND_5" pintype="power_in"/>
+    </net>
+    <net code="23" name="PG_DELAY" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="DELAY_7" pintype="passive"/>
+    </net>
+    <net code="24" name="PSU_POS_FUSED" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="A_RAW_1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="S1_1" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S2_2" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="S3_3" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U1" pin="6" pinfunction="ANODE_6" pintype="power_in"/>
+    </net>
+    <net code="25" name="QUAL_LOW" class="Default">
+      <node ref="R25" pin="2" pintype="passive"/>
+      <node ref="R26" pin="1" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="B_IN+_5" pintype="input"/>
+    </net>
+    <net code="26" name="RAW_SENSE" class="Default">
+      <node ref="D2" pin="3" pinfunction="K_SENSE_3" pintype="passive"/>
+      <node ref="R32" pin="1" pintype="passive"/>
+      <node ref="R34" pin="1" pintype="passive"/>
+    </net>
+    <net code="27" name="READY_REF" class="Default">
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="PG_3" pintype="open_collector"/>
+      <node ref="U4" pin="6" pinfunction="B_IN-_6" pintype="input"/>
+    </net>
+    <net code="28" name="RUN_FEED" class="Default">
+      <node ref="J4" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R32" pin="2" pintype="passive"/>
+    </net>
+    <net code="29" name="SLEW_BASE" class="Default">
+      <node ref="Q4" pin="1" pinfunction="B_1" pintype="input"/>
+      <node ref="R36" pin="2" pintype="passive"/>
+    </net>
+    <net code="30" name="SLEW_CAP" class="Default">
+      <node ref="C31" pin="1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="Q4" pin="2" pinfunction="E_2" pintype="passive"/>
+    </net>
+    <net code="31" name="VREF2V5" class="Default">
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="K_2V5_1" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="A_IN-_2" pintype="input"/>
+    </net>
+    <net code="32" name="unconnected-(D2-NC-Pad2)" class="Default">
+      <node ref="D2" pin="2" pinfunction="NC_2" pintype="no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(U2-NC-Pad6)" class="Default">
+      <node ref="U2" pin="6" pinfunction="NC_6" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

@@ -1,3 +1,7 @@
+# E8 superseding review — 2026-09-10
+
+This file is the historical E7 audit. The current initial supply is a user-owned 12V SMPS; USB-C, bootloader-safe defaults and board temperature sensing were added in E8. Use [REQUIREMENTS.md](REQUIREMENTS.md) and [the E8 review](SCHEMATIC_REVIEW_2026-09-10.md) for current decisions and open protection/current/thermal gates. Prior claims of direction alignment are not a current fabrication approval.
+
 # 설계 방향 전체 감사
 
 - 기준일: 2026-08-21

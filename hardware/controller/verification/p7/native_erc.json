@@ -1,0 +1,57 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-10T23:41:38",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/f1a9d93c-ebd0-4542-9e10-e30dc281a4cc",
+            "violations": []
+        },
+        {
+            "path": "/PowerStage/",
+            "uuid_path": "/f1a9d93c-ebd0-4542-9e10-e30dc281a4cc/ffa230f9-df80-478d-a705-803d26188b62",
+            "violations": []
+        },
+        {
+            "path": "/Interfaces/",
+            "uuid_path": "/f1a9d93c-ebd0-4542-9e10-e30dc281a4cc/b397a8dd-71c5-4f39-ad20-af39b00f7fe5",
+            "violations": []
+        },
+        {
+            "path": "/PowerInput/",
+            "uuid_path": "/f1a9d93c-ebd0-4542-9e10-e30dc281a4cc/c311c45d-e721-4f98-ac1f-02b264052655",
+            "violations": []
+        },
+        {
+            "path": "/USB_Temperature/",
+            "uuid_path": "/f1a9d93c-ebd0-4542-9e10-e30dc281a4cc/02dab17f-0a41-45a3-b21d-d1b3a8a4d58c",
+            "violations": []
+        }
+    ],
+    "source": "stm32G474.kicad_sch"
+}

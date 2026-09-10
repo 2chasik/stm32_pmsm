@@ -1,13 +1,40 @@
 # 회로와 FOC 공부 가이드
 
+2026-09-10: 최종 목적은 [AI 로봇팔](PROJECT_CHARTER.md)이다. 먼저 [시각적 안내](VISUAL_OVERVIEW.md)를 보고, 아래 회로 원리를 공부한다. 부품/전류 계산 예시는 검증된 운전 정격이 아니며 실제 상태는 [PROJECT_STATUS](PROJECT_STATUS.md), IOC의 부족한 설정은 [감사 보고서](../firmware/stm32g474_foc/docs/IOC_AUDIT_2026-09-10.md)를 따른다.
+
 이 문서는 나중에 “왜 이렇게 연결했는지”, “PCB에서 무엇을 조심해야 하는지”, “실물 시험은 어떤 순서인지”를 다시 공부하기 위한 출발점이다. 세부 핀과 부품 번호는 링크된 근거 문서를 함께 본다.
+
+**현재 학습: [공통24V 전원부 P5](../hardware/power_guard/README.md)** → [입력 충전·차단 설명](../hardware/power_guard/INPUT_STAGE_DESIGN.md). 정상 충전 속도와 고장 타이머를 왜 분리하는지, raw PSU/역급전/PGD/RUN/ARM을 어떻게 구별하는지 읽는다. 아래 초기12V와 단계별 전류 예시는 과거 개념 설명이며 확정 운전 절차가 아니다.
+
+**후속 P3 학습: [전원 기동과 예비 충전](../hardware/power_guard/STARTUP_INPUT_REVIEW.md)**. 이번에는 “정상 상태 계산이 맞음”과 “전원을 켜는 과정까지 검증됨”의 차이를 공부한다. CAD 변경 없이 계산/가정을 정리했다.
+
+| 다시 물어볼 질문 | 연결되는 개념 |
+|---|---|
+| 비교기가 동작 가능한 전압과 정확도가 보증되는 전압은 왜 다르지? | 조건부 데이터시트 수치, UVLO/POR, 미보증 구간 |
+| 모터를 끄고 충전하는데 왜 MCU 때문에 버스가 덜 올라가지? | 대기 전력, 정전력 부하, 최대 전달 전력 Vs²/(4R) |
+| 큰 프리차지 저항을 쓰면 무조건 안전하지 않나? | 돌입 감소와 기동 실패/지속 발열의 상충 |
+| 1초 기다린 뒤 스위치를 켜면 안 되는 이유는? | 시간과 충전 완료의 차이, 전압차·투입 전류·고장 중단 |
+| 이상 다이오드, hot-swap, 브레이크는 각각 뭘 담당하지? | 역류 차단 / 정방향 전류·전력 제한·차단 / 회생 에너지 소모 |
+| 전원을 껐다 켰는데 왜 모터를 자동으로 돌리면 안 되지? | 전원 복귀와 명시적 ARM 분리, UVLO 이력 |
 
 ## 1. 전체 시스템을 한 문장으로 보기
 
-24 V DC 전원을 3상 인버터가 PWM으로 U/V/W 전압으로 바꾸고, STM32G474가 세 상의 전류와 AS5047P 회전자 각도를 읽어 원하는 토크가 나오도록 전류 벡터를 제어한다.
+**이전 P4 학습: [부하 기반 자동 입력부 보관본](../hardware/power_guard/archive/p4_baseline/hardware/power_guard/INPUT_STAGE_DESIGN.md)**. §4는 실제 부품→전류→입력전력 계산, §5는 당시 충전과 단락의 상충, §3/7은 역급전 경로와 clamp 지도를 설명한다. 아래197ms는 과거 후보의 수치이며 현재 P5 타이머 값이 아니다.
+
+| 다시 물어볼 질문 | 연결되는 개념 |
+|---|---|
+| 왜 명목3.0791mF인데 계산은5mF로 하지? | 초기 공차·내구 변화·온도 할당과 보증 최대의 구분 |
+| 250mA인데 어떻게 여섯 관절이9W가 되지? | rail전압·효율·DRV/raw부하·공통부 합산 |
+| 3V에서 부하를 켜는 계산은 실제buck과 같은가? | CPL 민감도와 실제 soft-start/dropout/UVLO의 차이 |
+| 충전32.6ms인데 왜 MOSFET은197ms 고장을 보나? | 최소 정상시간 여유와 최대 fault-time 공차를 서로 다르게 적용 |
+| MOSFET을 껐는데 왜 전류가 거꾸로 흐르지? | body diode·중간노드 역충전·PGD의 한계 |
+
+아래는 초기12V 회로를 배우기 위한 설명이다. 확정 운전 절차나 최신 보호 승인으로 사용하지 않는다.
+
+초기12V DC 전원을 3상 인버터가 PWM으로 U/V/W 전압으로 바꾸고, STM32G474가 세 상의 전류와 AS5047P 회전자 각도를 읽어 원하는 토크가 나오도록 전류 벡터를 제어한다.
 
 ```text
-24 V 입력
+초기12V 입력 (향후24V는 별도 검증)
   -> XT60 -> 퓨즈 -> TVS/커패시터 -> VMOT
   -> DRV8323RS + MOSFET 6개 -> U/V/W -> 5010 BLDC
                  |                 |
@@ -59,6 +86,10 @@ CAN J3 <------> TCAN3413 <-------------> STM32 FDCAN2
 | Encoder A/B/I | PA0 / PA1 / PA15 | AS5047P A/B/I |
 | CAN RX/TX | PB12 / PB13 | TCAN3413 |
 | Status LED | PC6 | active-low LED |
+| DRV enable | PB6 | 초기 LOW; wake/config/arm 단계 구분 |
+| CAN standby | PB7 | 초기 HIGH; 통신 준비 후 LOW |
+| USB VBUS 감지 | PC13 | LOW=연결됨 |
+| NTC / USB | PB2 / PA11·PA12 | IOC는 analog 예약, 변환/앱 USB 미구현 |
 
 전체 표는 [`../hardware/controller/docs/PINOUT_AUDIT.md`](../hardware/controller/docs/PINOUT_AUDIT.md)에 있다.
 
@@ -185,21 +216,32 @@ ERC 0개는 PCB 열·EMI·전류밀도가 안전하다는 뜻이 아니다. 현�
 
 ## 11. 안전한 bring-up 순서
 
+아래는 원리 설명이며 실행 승인 절차가 아니다. 외부 보호·계측 준비가 선행된다. DRV SPI 검사 전에 6개 PWM 입력 LOW를 확인하고 ENABLE HIGH로 wake/준비 대기해야 한다. ENABLE LOW 상태에서는 SPI도 비활성이다. 상세는 [IOC FW-03](../firmware/stm32g474_foc/docs/IOC_AUDIT_2026-09-10.md).
+
 1. 현미경으로 극성, bridge, QFN/VSON 납땜을 검사한다.
 2. 전원 없이 VMOT-GND, 3.3V-GND 저항을 확인한다.
-3. 모터를 분리하고 12 V, 2~3 A current limit으로 켠다.
+3. 모터를 분리하고12V 저전류 제한 전원으로 켠다. 제한값은 로직 소비전류 예산·돌입·배선과 측정 계획에 따라 정한다. SMPS9A 정격을 첫 시험 제한값으로 쓰지 않는다.
 4. 3.3 V와 소비 전류를 확인한다.
 5. SWD 연결과 MCU ID를 확인한다.
 6. DRV SPI 통신, nFAULT와 fault register를 확인한다.
 7. PWM을 끈 상태에서 CSA offset을 측정·보정한다.
 8. 저 duty/제한 조건에서 gate 파형, deadtime, overshoot를 확인한다.
-9. 낮은 전류 제한 약 2 A에서 motor/encoder 방향을 확인한다.
-10. 5 A, 10 A 순서로 올리며 MOSFET, 션트, 퓨즈, 커넥터 온도를 기록한다.
+9. 모터·회생 보호·기구 조건으로 별도 검증된 낮은 전류 제한에서 motor/encoder 방향을 확인한다. 근거 없는2A를 자동 채택하지 않는다.
+10. 파형/온도/보호 결과를 바탕으로 승인된 단계에서만 전류를 올린다. 기존5A/10A 예시를 시험 허가로 사용하지 않는다.
 11. 충분한 보호 검증 후에만 24 V로 이동한다.
 
 ## 12. 나중에 질문하며 공부하기
 
 다음처럼 파일과 질문을 함께 지정하면 이전 판단을 빠르게 복원할 수 있다.
+
+P6에서는 [PCB 제약 원장](../hardware/controller/docs/PCB_CONSTRAINTS.md)과 [실제 DRC 발견/수정](../hardware/controller/docs/PRE_PCB_REVIEW_P6.md)을 함께 읽는다. 질문 예:
+
+- “배선이0개인데 J2에서 왜 상간 short가 났지? 핀 간격·홀 지름·동박 크기는 어떻게 다르지?”
+- “DRV는 뒷면에 있는데 왜 앞면 MCU와 단락될까? thermal via와 반대면 구리는 어떤 역할이지?”
+- “ERC0/회로 parity0/DRC 통과/실물 동작은 각각 뭘 확인하는 거지?”
+- “벌크와 상별 MLCC는 왜 배치 우선순위가 다르고, 커패시터까지의 왕복 루프를 봐야 하지?”
+- “고온 SOA 그래프 한 점과 과도 열응답 계산을 왜 함께 확인해야 하지?”
+- “PG를 직접 gate 요청에 연결해도 REF 기동 문제는 왜 남지?”
 
 - “`PINOUT_AUDIT.md` 기준으로 TIM1 상보 PWM 핀을 하나씩 설명해줘.”
 - “`CRE2512_SHUNT.md`를 보면서 20 A/40 A 손실 계산을 다시 해보자.”

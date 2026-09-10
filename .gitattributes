@@ -13,3 +13,7 @@
 # Reference documents and calculations are binary artifacts.
 *.pdf binary
 *.xlsx binary
+
+# P7 audit manifests pin exact source/evidence bytes (including historical CRLF).
+# Do not silently rewrite them on add/checkout; formatting is an explicit change.
+* -text

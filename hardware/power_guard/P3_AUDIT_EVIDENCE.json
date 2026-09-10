@@ -1,0 +1,2160 @@
+{
+  "date": "2026-09-10",
+  "revision": "P3-REVIEW-NO-CAD-CHANGE",
+  "nodeVersion": "v22.17.1",
+  "scope": "Startup uncertainty/sequence and precharge algebra. NO SPICE, physical waveforms, new CAD, motor operation, purchase or fabrication qualification.",
+  "inputs": [
+    {
+      "path": "hardware/power_guard/tools/check_startup.js",
+      "sha256": "050f1ec0ab2c1f89a1ab2fe7dfe0fd1951c6c94417735ef4a54313a0b1e21188"
+    },
+    {
+      "path": "hardware/power_guard/tools/check_precharge.js",
+      "sha256": "01b71fb1fde606587bd6a6e161587249f4386e2c1b698a962254226109304115"
+    },
+    {
+      "path": "hardware/power_guard/STARTUP_INPUT_REVIEW.md",
+      "sha256": "cf39c1fb9fc0f2861d8a45ad5ecbfdca92962869f4557b9a99104c4b087415f7"
+    },
+    {
+      "path": "hardware/power_guard/P2_AUDIT_EVIDENCE.json",
+      "sha256": "cbe9d2bd258d89fde99ffe33d08dd196f92e63697579a7feec53172ffcf3adb3"
+    },
+    {
+      "path": "docs/check_docs.js",
+      "sha256": "1900f1b2e851db6609815b61a10c7721b671993a2a67066673564ef20931f79d"
+    },
+    {
+      "path": "hardware/controller/tools/validate_schematic_requirements.js",
+      "sha256": "470e624357e18ce58454a589f85e89872884888b47fe078f9cc72c1d414c3590"
+    },
+    {
+      "path": "firmware/stm32g474_foc/tools/validate_ioc.js",
+      "sha256": "24580fd1a14e20e36b56292128edb02b26b02e7b21ae525bc4555b67dddaced8"
+    },
+    {
+      "path": "hardware/controller/tools/check_e9_design_limits.js",
+      "sha256": "664fc898de722353909e8f73e24526343c47c14c07501ccd749008a4dc245104"
+    },
+    {
+      "path": "hardware/controller/tools/check_power_contract.js",
+      "sha256": "26d3c4ef3528ebded8a5a3e17ba0428a398d7fbef88afdc771087cb5f4cde292"
+    }
+  ],
+  "preservedInputs": [
+    {
+      "path": "hardware/power_guard/power_guard.kicad_sch",
+      "sha256": "6760c24c32d2f72cb6bc61e8576256af22c111838be29674c225ec2303fb8eed"
+    },
+    {
+      "path": "hardware/power_guard/brake_bias.kicad_sch",
+      "sha256": "5fbb421703095fe122b45598586e5756ea9a8fa610a7a3e54301d913c33953a0"
+    },
+    {
+      "path": "hardware/power_guard/brake_control.kicad_sch",
+      "sha256": "37d21c1e61ef22ab8c0b66bdf6d77b893ae937b00e4f2b40ae8b99fba770b094"
+    },
+    {
+      "path": "hardware/power_guard/PowerGuard.kicad_sym",
+      "sha256": "7c5dc9003ecbff8c5509cfae07d86a225c0ac6b4498d1d5a73912a78766bd9a6"
+    },
+    {
+      "path": "hardware/power_guard/sym-lib-table",
+      "sha256": "2aa3a0afb17eedbbe56bc9aabeb774fd2aad2e2f8a1af6beb42feb396e661dd8"
+    },
+    {
+      "path": "hardware/power_guard/tools/calculate_guard.js",
+      "sha256": "e51c52dded54aa6f0e664e2b1edc9456cf4dcfb2bc87101c1af6718b7a4b75ad"
+    },
+    {
+      "path": "hardware/power_guard/tools/validate_guard.js",
+      "sha256": "2f2538cbd4e2ea06e1dd831aafb9912157dee9573ce2c914f1f3ca2e10fa39d0"
+    },
+    {
+      "path": "hardware/controller/tools/schematic_static.js",
+      "sha256": "6a9e8d3fa9e87c05a328b081c1e8046b57104d622632a85ec978921e44736882"
+    },
+    {
+      "path": "hardware/controller/interfaces.kicad_sch",
+      "sha256": "4f9e995c057e7e762741349a143b3fc830084056630ce21169ba62067d0ec31d"
+    },
+    {
+      "path": "hardware/controller/MotorDriver_Custom.kicad_sym",
+      "sha256": "4934de847cf0ec2738111528a0721b6a097dffe310f6613a314b2d72b345365f"
+    },
+    {
+      "path": "hardware/controller/power_input.kicad_sch",
+      "sha256": "2ed9cb4156a08da3bb2abe2a2388592f1fe5424aa25b597d6f91e70a271e5160"
+    },
+    {
+      "path": "hardware/controller/power_stage.kicad_sch",
+      "sha256": "c3e0918806eeedcb458b9e4bcc5e293e2874445e10a99ec17d3c14e312087845"
+    },
+    {
+      "path": "hardware/controller/stm32G474.kicad_pcb",
+      "sha256": "6b022b09ee3d82b0e9b16c8a224acc1778593340936331f70a7d248f7e1baa88"
+    },
+    {
+      "path": "hardware/controller/stm32G474.kicad_pro",
+      "sha256": "cc33c0795f8cc31f5efa6593b8364e3e6dc5d2f08e59de2c3fc5df6e484aea12"
+    },
+    {
+      "path": "hardware/controller/stm32G474.kicad_sch",
+      "sha256": "447ac3dfc7fae572f053617794e595710e442763010ea045eae35ddbc8a13e73"
+    },
+    {
+      "path": "hardware/controller/usb_service.kicad_sch",
+      "sha256": "6b13848f33fe53e9caedf7664b2c26d3e71e94e2bb1607446d5dada0fc047548"
+    },
+    {
+      "path": "firmware/stm32g474_foc/stm32g474.ioc",
+      "sha256": "66c957202bbd856c6121740927d2909e75eeb2ebf7b04c3662eb023e40c1f20d"
+    }
+  ],
+  "startup": {
+    "status": "PASS_REVIEW_MODEL_ONLY_NOT_PROTECTION_READY",
+    "scope": "Read-only algebra and explicit specification gaps; not SPICE, observed faults, or physical timing proof.",
+    "implementedHardwareChange": false,
+    "observedHardwareWaveforms": false,
+    "assumptions": {
+      "p2BiasNominalV": 9.92576,
+      "lm393bOffsetAllocationGuaranteedSupplyMinV": 5,
+      "ucc27517RecommendedSupplyMinV": 4.5,
+      "driverRisingUvLoMinV": 3.7,
+      "driverRisingUvLoMaxV": 4.65,
+      "driverFallingUvLoMinV": 3.45,
+      "driverFallingUvLoMaxV": 4.35,
+      "p2ComparatorOffsetAbsV": 0.004,
+      "lowRailMeaning": "An enabled driver is possible before the P2 offset specification applies; direction alone does not determine UVLO history. INDETERMINATE does not prove a gate pulse.",
+      "conditionalMeaning": "Valid ground, intact gate pulldown/driver, specified pin conditions, and settled P2 allocations required. OFF alone does not protect a regenerating bus."
+    },
+    "cases": [
+      {
+        "id": "supply_off",
+        "input": {
+          "biasV": 0,
+          "busV": 0,
+          "pgLow": false,
+          "referenceValid": true,
+          "edge": "rising"
+        },
+        "result": "UVLO_OFF_CONDITIONAL"
+      },
+      {
+        "id": "rising_4V2_PG_low",
+        "input": {
+          "biasV": 4.2,
+          "busV": 24,
+          "pgLow": true,
+          "referenceValid": true,
+          "edge": "rising"
+        },
+        "result": "INDETERMINATE_LOW_RAIL"
+      },
+      {
+        "id": "normal_bias_PG_low",
+        "input": {
+          "biasV": 9.92576,
+          "busV": 24,
+          "pgLow": true,
+          "referenceValid": true,
+          "edge": "rising"
+        },
+        "result": "INHIBIT_OFF_CONDITIONAL"
+      },
+      {
+        "id": "normal_24V",
+        "input": {
+          "biasV": 9.92576,
+          "busV": 24,
+          "pgLow": false,
+          "referenceValid": true,
+          "edge": "rising"
+        },
+        "result": "BRAKE_OFF_DC_CONDITIONAL"
+      },
+      {
+        "id": "normal_25V2",
+        "input": {
+          "biasV": 9.92576,
+          "busV": 25.2,
+          "pgLow": false,
+          "referenceValid": true,
+          "edge": "rising"
+        },
+        "result": "BRAKE_OFF_DC_CONDITIONAL"
+      },
+      {
+        "id": "regen_27V6",
+        "input": {
+          "biasV": 9.92576,
+          "busV": 27.6,
+          "pgLow": false,
+          "referenceValid": true,
+          "edge": "rising"
+        },
+        "result": "BRAKE_ON_DC_CONDITIONAL"
+      },
+      {
+        "id": "release_25V5",
+        "input": {
+          "biasV": 9.92576,
+          "busV": 25.5,
+          "pgLow": false,
+          "referenceValid": true,
+          "edge": "falling"
+        },
+        "result": "BRAKE_OFF_DC_CONDITIONAL"
+      },
+      {
+        "id": "hysteresis_26V8",
+        "input": {
+          "biasV": 9.92576,
+          "busV": 26.8,
+          "pgLow": false,
+          "referenceValid": true,
+          "edge": "rising"
+        },
+        "result": "HISTORY_OR_CORNERS_REQUIRED"
+      },
+      {
+        "id": "brownout_4V4_PG_low",
+        "input": {
+          "biasV": 4.4,
+          "busV": 24,
+          "pgLow": true,
+          "referenceValid": true,
+          "edge": "falling"
+        },
+        "result": "INDETERMINATE_LOW_RAIL"
+      },
+      {
+        "id": "brownout_3V4",
+        "input": {
+          "biasV": 3.4,
+          "busV": 24,
+          "pgLow": false,
+          "referenceValid": true,
+          "edge": "falling"
+        },
+        "result": "UVLO_OFF_CONDITIONAL"
+      },
+      {
+        "id": "partial_brownout_rebound_3V6",
+        "input": {
+          "biasV": 3.6,
+          "busV": 24,
+          "pgLow": true,
+          "referenceValid": true,
+          "edge": "rising"
+        },
+        "result": "INDETERMINATE_LOW_RAIL"
+      },
+      {
+        "id": "reference_fault",
+        "input": {
+          "biasV": 9.92576,
+          "busV": 24,
+          "pgLow": false,
+          "referenceValid": false,
+          "edge": "rising"
+        },
+        "result": "INDETERMINATE_REFERENCE"
+      }
+    ],
+    "dividerSensitivity": [
+      {
+        "id": "P2_unchanged",
+        "topOhm": 75000,
+        "inputBiasAbsA": 5e-8,
+        "offsetAbsV": 0.004,
+        "normalReleasedPgMarginV": 0.024023955127197908,
+        "lowRailPgLowMargins": [
+          {
+            "biasV": 3.45,
+            "allocatedMarginV": -0.0004343603396308425
+          },
+          {
+            "biasV": 3.7,
+            "allocatedMarginV": 0.028841431636769447
+          },
+          {
+            "biasV": 4.4,
+            "allocatedMarginV": 0.11081364917069036
+          },
+          {
+            "biasV": 5,
+            "allocatedMarginV": 0.18107554991405117
+          }
+        ],
+        "meaning": "Allocation sensitivity only. Low-rail offset/input bias/PG behavior NOT thereby guaranteed. No CAD substitution."
+      },
+      {
+        "id": "candidate_75k_lowIb_not_applied",
+        "topOhm": 75000,
+        "inputBiasAbsA": 1.2e-9,
+        "offsetAbsV": 0.004,
+        "normalReleasedPgMarginV": 0.02469940478928057,
+        "lowRailPgLowMargins": [
+          {
+            "biasV": 3.45,
+            "allocatedMarginV": -0.000004637676410675778
+          },
+          {
+            "biasV": 3.7,
+            "allocatedMarginV": 0.029271154299989614
+          },
+          {
+            "biasV": 4.4,
+            "allocatedMarginV": 0.11124337183391053
+          },
+          {
+            "biasV": 5,
+            "allocatedMarginV": 0.18150527257727134
+          }
+        ],
+        "meaning": "Allocation sensitivity only. Low-rail offset/input bias/PG behavior NOT thereby guaranteed. No CAD substitution."
+      },
+      {
+        "id": "candidate_74k_lowIb_not_applied",
+        "topOhm": 74000,
+        "inputBiasAbsA": 1.2e-9,
+        "offsetAbsV": 0.004,
+        "normalReleasedPgMarginV": 0.010386616704063604,
+        "lowRailPgLowMargins": [
+          {
+            "biasV": 3.45,
+            "allocatedMarginV": 0.004807973411734504
+          },
+          {
+            "biasV": 3.7,
+            "allocatedMarginV": 0.03443250411223825
+          },
+          {
+            "biasV": 4.4,
+            "allocatedMarginV": 0.11738119007364878
+          },
+          {
+            "biasV": 5,
+            "allocatedMarginV": 0.1884800637548577
+          }
+        ],
+        "meaning": "Allocation sensitivity only. Low-rail offset/input bias/PG behavior NOT thereby guaranteed. No CAD substitution."
+      },
+      {
+        "id": "candidate_74k_5V5mV_budget_not_applied",
+        "topOhm": 74000,
+        "inputBiasAbsA": 1.2e-9,
+        "offsetAbsV": 0.0055,
+        "normalReleasedPgMarginV": 0.008886616704063604,
+        "lowRailPgLowMargins": [
+          {
+            "biasV": 3.45,
+            "allocatedMarginV": 0.0033079734117345046
+          },
+          {
+            "biasV": 3.7,
+            "allocatedMarginV": 0.032932504112238255
+          },
+          {
+            "biasV": 4.4,
+            "allocatedMarginV": 0.11588119007364878
+          },
+          {
+            "biasV": 5,
+            "allocatedMarginV": 0.1869800637548577
+          }
+        ],
+        "meaning": "Allocation sensitivity only. Low-rail offset/input bias/PG behavior NOT thereby guaranteed. No CAD substitution."
+      }
+    ],
+    "illustrativeRampWindows": [
+      {
+        "zeroToNominalBiasLinearRampS": 0.0001,
+        "risingUnboundedWindowS": 0.000013097233864207878,
+        "fallingUnboundedWindowS": 0.000015615932684247856,
+        "meaning": "Invented full rise from zero or full fall from nominal for sensitivity only; NOT an actual LDO trajectory or a partial-brownout rebound."
+      },
+      {
+        "zeroToNominalBiasLinearRampS": 0.001,
+        "risingUnboundedWindowS": 0.0001309723386420788,
+        "fallingUnboundedWindowS": 0.00015615932684247854,
+        "meaning": "Invented full rise from zero or full fall from nominal for sensitivity only; NOT an actual LDO trajectory or a partial-brownout rebound."
+      },
+      {
+        "zeroToNominalBiasLinearRampS": 0.02,
+        "risingUnboundedWindowS": 0.002619446772841575,
+        "fallingUnboundedWindowS": 0.003123186536849571,
+        "meaning": "Invented full rise from zero or full fall from nominal for sensitivity only; NOT an actual LDO trajectory or a partial-brownout rebound."
+      }
+    ],
+    "illustrativeColdStart": {
+      "busCapacitanceF": 0.000384,
+      "netIncomingPowerW": 100,
+      "zeroTo28VTimeS": 0.00150528,
+      "p2OnMaxTo28VTimeS": 0.00006207524733352481,
+      "nominalPgDelayOnlyS": 0.00011930000000000003,
+      "meaning": "Constant net power and ideal C examples. 100pF PG nominal delay excludes LDO/reference/comparator/driver startup; no guaranteed end-to-end maximum."
+    },
+    "openGates": [
+      "Analog cold-start and brownout behavior across ramp, temperature and component corners",
+      "Candidate comparator full-supply offset, input-clamp backpower, and output interface qualification",
+      "Reference/PG fault and re-energization sequences; no uncommanded gate pulse AND sufficient brake response",
+      "Input inrush/disconnect implementation, actual standby load, switch/FET SOA and fault timeout",
+      "Native CAD review, measured waveforms, energy/thermal qualification and controlled hardware release"
+    ],
+    "selfTest": {
+      "pass": true,
+      "testCount": 28,
+      "tests": [
+        {
+          "name": "no fabricated simulation or implementation",
+          "pass": true
+        },
+        {
+          "name": "all open qualification gates retained",
+          "pass": true
+        },
+        {
+          "name": "rising low-rail uncertainty retained despite PG low",
+          "pass": true
+        },
+        {
+          "name": "falling low-rail uncertainty retained despite PG low",
+          "pass": true
+        },
+        {
+          "name": "below falling UVLO minimum conditional off",
+          "pass": true
+        },
+        {
+          "name": "partial brownout rebound below rising UVLO is not necessarily off",
+          "pass": true
+        },
+        {
+          "name": "normal PG low inhibits conditionally",
+          "pass": true
+        },
+        {
+          "name": "normal supplies do not request brake in DC screen",
+          "pass": true
+        },
+        {
+          "name": "above latest ON threshold requests brake in DC screen",
+          "pass": true
+        },
+        {
+          "name": "below earliest OFF threshold releases in DC screen",
+          "pass": true
+        },
+        {
+          "name": "hysteresis cannot omit history/corners",
+          "pass": true
+        },
+        {
+          "name": "reference fault not silently qualified",
+          "pass": true
+        },
+        {
+          "name": "normal P2 margin retained",
+          "pass": true
+        },
+        {
+          "name": "75k brownout allocation has no positive margin at minimum falling UVLO",
+          "pass": true
+        },
+        {
+          "name": "74k trades normal margin for brownout margin",
+          "pass": true
+        },
+        {
+          "name": "qualifier divider manual arithmetic",
+          "pass": true
+        },
+        {
+          "name": "zero-rail minimum uses maximum Thevenin resistance",
+          "pass": true
+        },
+        {
+          "name": "linear ramp formula",
+          "pass": true
+        },
+        {
+          "name": "cold-start energy arithmetic",
+          "pass": true
+        },
+        {
+          "name": "late-ON energy reproduces P2",
+          "pass": true
+        },
+        {
+          "name": "PG nominal delay is only 119.3us",
+          "pass": true
+        },
+        {
+          "name": "outside normal rail not silently qualified",
+          "pass": true
+        },
+        {
+          "name": "reject NaN supply",
+          "pass": true
+        },
+        {
+          "name": "reject zero resistor",
+          "pass": true
+        },
+        {
+          "name": "reject negative current",
+          "pass": true
+        },
+        {
+          "name": "reject reversed ramp",
+          "pass": true
+        },
+        {
+          "name": "reject zero incoming power",
+          "pass": true
+        },
+        {
+          "name": "reject invalid state inputs",
+          "pass": true
+        }
+      ]
+    }
+  },
+  "precharge": {
+    "status": "CALCULATIONS_ONLY_NOT_PRECHARGE_OR_HARDWARE_QUALIFIED",
+    "assumptions": {
+      "sourceVoltagesV": [
+        24,
+        28
+      ],
+      "resistorCandidatesOhm": [
+        33,
+        47
+      ],
+      "resistorTolerance": 0.05,
+      "capacitanceF": 0.004,
+      "jointCount": 6,
+      "logicVoltageV": 3.3,
+      "logicAllocationA": 0.25,
+      "constantPowerLoadsW": [
+        0,
+        4.95,
+        6
+      ],
+      "constantCurrentLoadsA": [
+        0,
+        0.1
+      ],
+      "exampleBypassDeltaV": 0.5,
+      "measuredCapacitance": false,
+      "verifiedLoadProfile": false,
+      "sixJointLogicPowerBeforeBuckLossW": 4.949999999999999,
+      "note": "4mF is an illustrative TOTAL capacitance, not measured or a BOM selection; 28V is a study voltage, not a PSU setpoint."
+    },
+    "equations": {
+      "maxConstantPowerW": "Vs^2/(4R)",
+      "highEquilibriumV": "(Vs+sqrt(Vs^2-4RP))/2, only if discriminant>=0",
+      "noLoadT99S": "ln(100)*R*C = approximately 4.605*R*C",
+      "noLoadCapacitorAndResistorEnergyJ": "0.5*C*Vs^2 EACH for an ideal step from zero voltage",
+      "initialCurrentA": "Vs/R",
+      "initialResistorPowerW": "Vs^2/R",
+      "exampleBypassBound": "R <= delta*(Vs-delta)/P; equality is equilibrium, not finite-time arrival"
+    },
+    "cases": [
+      {
+        "supplyV": 24,
+        "nominalResistanceOhm": 33,
+        "resistanceCorner": "minus_tolerance",
+        "resistanceOhm": 31.349999999999998,
+        "initialCurrentA": 0.7655502392344498,
+        "initialResistorPowerW": 18.373205741626794,
+        "capacitorStoredAtFullVoltageJ": 1.1520000000000001,
+        "zeroLoadResistorChargeEnergyJ": 1.1520000000000001,
+        "zeroLoadT99S": 0.5774883413229066,
+        "constantPower": [
+          {
+            "loadW": 0,
+            "maximumTransferW": 4.5933014354066986,
+            "equilibrium": "zero_load",
+            "highEquilibriumV": 24,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": true
+          },
+          {
+            "loadW": 4.95,
+            "maximumTransferW": 4.5933014354066986,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": false
+          },
+          {
+            "loadW": 6,
+            "maximumTransferW": 4.5933014354066986,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": false
+          }
+        ],
+        "constantCurrent": [
+          {
+            "loadA": 0,
+            "equilibriumV": 24,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": true,
+            "idealTimeToExampleTargetS": 0.48544860676784923
+          },
+          {
+            "loadA": 0.1,
+            "equilibriumV": 20.865000000000002,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": false,
+            "idealTimeToExampleTargetS": null
+          }
+        ]
+      },
+      {
+        "supplyV": 24,
+        "nominalResistanceOhm": 33,
+        "resistanceCorner": "nominal",
+        "resistanceOhm": 33,
+        "initialCurrentA": 0.7272727272727273,
+        "initialResistorPowerW": 17.454545454545453,
+        "capacitorStoredAtFullVoltageJ": 1.1520000000000001,
+        "zeroLoadResistorChargeEnergyJ": 1.1520000000000001,
+        "zeroLoadT99S": 0.6078824645504282,
+        "constantPower": [
+          {
+            "loadW": 0,
+            "maximumTransferW": 4.363636363636363,
+            "equilibrium": "zero_load",
+            "highEquilibriumV": 24,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": true
+          },
+          {
+            "loadW": 4.95,
+            "maximumTransferW": 4.363636363636363,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": false
+          },
+          {
+            "loadW": 6,
+            "maximumTransferW": 4.363636363636363,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": false
+          }
+        ],
+        "constantCurrent": [
+          {
+            "loadA": 0,
+            "equilibriumV": 24,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": true,
+            "idealTimeToExampleTargetS": 0.5109985334398414
+          },
+          {
+            "loadA": 0.1,
+            "equilibriumV": 20.7,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": false,
+            "idealTimeToExampleTargetS": null
+          }
+        ]
+      },
+      {
+        "supplyV": 24,
+        "nominalResistanceOhm": 33,
+        "resistanceCorner": "plus_tolerance",
+        "resistanceOhm": 34.65,
+        "initialCurrentA": 0.6926406926406927,
+        "initialResistorPowerW": 16.623376623376625,
+        "capacitorStoredAtFullVoltageJ": 1.1520000000000001,
+        "zeroLoadResistorChargeEnergyJ": 1.1520000000000001,
+        "zeroLoadT99S": 0.6382765877779496,
+        "constantPower": [
+          {
+            "loadW": 0,
+            "maximumTransferW": 4.155844155844156,
+            "equilibrium": "zero_load",
+            "highEquilibriumV": 24,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": true
+          },
+          {
+            "loadW": 4.95,
+            "maximumTransferW": 4.155844155844156,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": false
+          },
+          {
+            "loadW": 6,
+            "maximumTransferW": 4.155844155844156,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": false
+          }
+        ],
+        "constantCurrent": [
+          {
+            "loadA": 0,
+            "equilibriumV": 24,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": true,
+            "idealTimeToExampleTargetS": 0.5365484601118334
+          },
+          {
+            "loadA": 0.1,
+            "equilibriumV": 20.535,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": false,
+            "idealTimeToExampleTargetS": null
+          }
+        ]
+      },
+      {
+        "supplyV": 24,
+        "nominalResistanceOhm": 47,
+        "resistanceCorner": "minus_tolerance",
+        "resistanceOhm": 44.65,
+        "initialCurrentA": 0.5375139977603584,
+        "initialResistorPowerW": 12.900335946248601,
+        "capacitorStoredAtFullVoltageJ": 1.1520000000000001,
+        "zeroLoadResistorChargeEnergyJ": 1.1520000000000001,
+        "zeroLoadT99S": 0.8224833952174732,
+        "constantPower": [
+          {
+            "loadW": 0,
+            "maximumTransferW": 3.2250839865621503,
+            "equilibrium": "zero_load",
+            "highEquilibriumV": 24,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": true
+          },
+          {
+            "loadW": 4.95,
+            "maximumTransferW": 3.2250839865621503,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": false
+          },
+          {
+            "loadW": 6,
+            "maximumTransferW": 3.2250839865621503,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": false
+          }
+        ],
+        "constantCurrent": [
+          {
+            "loadA": 0,
+            "equilibriumV": 24,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": true,
+            "idealTimeToExampleTargetS": 0.691396500548149
+          },
+          {
+            "loadA": 0.1,
+            "equilibriumV": 19.535,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": false,
+            "idealTimeToExampleTargetS": null
+          }
+        ]
+      },
+      {
+        "supplyV": 24,
+        "nominalResistanceOhm": 47,
+        "resistanceCorner": "nominal",
+        "resistanceOhm": 47,
+        "initialCurrentA": 0.5106382978723404,
+        "initialResistorPowerW": 12.25531914893617,
+        "capacitorStoredAtFullVoltageJ": 1.1520000000000001,
+        "zeroLoadResistorChargeEnergyJ": 1.1520000000000001,
+        "zeroLoadT99S": 0.8657719949657613,
+        "constantPower": [
+          {
+            "loadW": 0,
+            "maximumTransferW": 3.0638297872340425,
+            "equilibrium": "zero_load",
+            "highEquilibriumV": 24,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": true
+          },
+          {
+            "loadW": 4.95,
+            "maximumTransferW": 3.0638297872340425,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": false
+          },
+          {
+            "loadW": 6,
+            "maximumTransferW": 3.0638297872340425,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": false
+          }
+        ],
+        "constantCurrent": [
+          {
+            "loadA": 0,
+            "equilibriumV": 24,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": true,
+            "idealTimeToExampleTargetS": 0.7277857900506831
+          },
+          {
+            "loadA": 0.1,
+            "equilibriumV": 19.3,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": false,
+            "idealTimeToExampleTargetS": null
+          }
+        ]
+      },
+      {
+        "supplyV": 24,
+        "nominalResistanceOhm": 47,
+        "resistanceCorner": "plus_tolerance",
+        "resistanceOhm": 49.35,
+        "initialCurrentA": 0.48632218844984804,
+        "initialResistorPowerW": 11.671732522796352,
+        "capacitorStoredAtFullVoltageJ": 1.1520000000000001,
+        "zeroLoadResistorChargeEnergyJ": 1.1520000000000001,
+        "zeroLoadT99S": 0.9090605947140493,
+        "constantPower": [
+          {
+            "loadW": 0,
+            "maximumTransferW": 2.917933130699088,
+            "equilibrium": "zero_load",
+            "highEquilibriumV": 24,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": true
+          },
+          {
+            "loadW": 4.95,
+            "maximumTransferW": 2.917933130699088,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": false
+          },
+          {
+            "loadW": 6,
+            "maximumTransferW": 2.917933130699088,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 23.5,
+            "equilibriumExceedsExampleTarget": false
+          }
+        ],
+        "constantCurrent": [
+          {
+            "loadA": 0,
+            "equilibriumV": 24,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": true,
+            "idealTimeToExampleTargetS": 0.7641750795532174
+          },
+          {
+            "loadA": 0.1,
+            "equilibriumV": 19.064999999999998,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": false,
+            "idealTimeToExampleTargetS": null
+          }
+        ]
+      },
+      {
+        "supplyV": 28,
+        "nominalResistanceOhm": 33,
+        "resistanceCorner": "minus_tolerance",
+        "resistanceOhm": 31.349999999999998,
+        "initialCurrentA": 0.8931419457735248,
+        "initialResistorPowerW": 25.007974481658692,
+        "capacitorStoredAtFullVoltageJ": 1.568,
+        "zeroLoadResistorChargeEnergyJ": 1.568,
+        "zeroLoadT99S": 0.5774883413229066,
+        "constantPower": [
+          {
+            "loadW": 0,
+            "maximumTransferW": 6.251993620414673,
+            "equilibrium": "zero_load",
+            "highEquilibriumV": 28,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": true
+          },
+          {
+            "loadW": 4.95,
+            "maximumTransferW": 6.251993620414673,
+            "equilibrium": "two_roots",
+            "highEquilibriumV": 20.388857487845538,
+            "lowEquilibriumV": 7.611142512154462,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": false
+          },
+          {
+            "loadW": 6,
+            "maximumTransferW": 6.251993620414673,
+            "equilibrium": "two_roots",
+            "highEquilibriumV": 16.81069386451104,
+            "lowEquilibriumV": 11.189306135488959,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": false
+          }
+        ],
+        "constantCurrent": [
+          {
+            "loadA": 0,
+            "equilibriumV": 28,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": true,
+            "idealTimeToExampleTargetS": 0.5047791020181873
+          },
+          {
+            "loadA": 0.1,
+            "equilibriumV": 24.865000000000002,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": false,
+            "idealTimeToExampleTargetS": null
+          }
+        ]
+      },
+      {
+        "supplyV": 28,
+        "nominalResistanceOhm": 33,
+        "resistanceCorner": "nominal",
+        "resistanceOhm": 33,
+        "initialCurrentA": 0.8484848484848485,
+        "initialResistorPowerW": 23.757575757575758,
+        "capacitorStoredAtFullVoltageJ": 1.568,
+        "zeroLoadResistorChargeEnergyJ": 1.568,
+        "zeroLoadT99S": 0.6078824645504282,
+        "constantPower": [
+          {
+            "loadW": 0,
+            "maximumTransferW": 5.9393939393939394,
+            "equilibrium": "zero_load",
+            "highEquilibriumV": 28,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": true
+          },
+          {
+            "loadW": 4.95,
+            "maximumTransferW": 5.9393939393939394,
+            "equilibrium": "two_roots",
+            "highEquilibriumV": 19.71401785086466,
+            "lowEquilibriumV": 8.28598214913534,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": false
+          },
+          {
+            "loadW": 6,
+            "maximumTransferW": 5.9393939393939394,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": false
+          }
+        ],
+        "constantCurrent": [
+          {
+            "loadA": 0,
+            "equilibriumV": 28,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": true,
+            "idealTimeToExampleTargetS": 0.5313464231770394
+          },
+          {
+            "loadA": 0.1,
+            "equilibriumV": 24.7,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": false,
+            "idealTimeToExampleTargetS": null
+          }
+        ]
+      },
+      {
+        "supplyV": 28,
+        "nominalResistanceOhm": 33,
+        "resistanceCorner": "plus_tolerance",
+        "resistanceOhm": 34.65,
+        "initialCurrentA": 0.8080808080808081,
+        "initialResistorPowerW": 22.626262626262626,
+        "capacitorStoredAtFullVoltageJ": 1.568,
+        "zeroLoadResistorChargeEnergyJ": 1.568,
+        "zeroLoadT99S": 0.6382765877779496,
+        "constantPower": [
+          {
+            "loadW": 0,
+            "maximumTransferW": 5.656565656565657,
+            "equilibrium": "zero_load",
+            "highEquilibriumV": 28,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": true
+          },
+          {
+            "loadW": 4.95,
+            "maximumTransferW": 5.656565656565657,
+            "equilibrium": "two_roots",
+            "highEquilibriumV": 18.947979385567404,
+            "lowEquilibriumV": 9.052020614432596,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": false
+          },
+          {
+            "loadW": 6,
+            "maximumTransferW": 5.656565656565657,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": false
+          }
+        ],
+        "constantCurrent": [
+          {
+            "loadA": 0,
+            "equilibriumV": 28,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": true,
+            "idealTimeToExampleTargetS": 0.5579137443358914
+          },
+          {
+            "loadA": 0.1,
+            "equilibriumV": 24.535,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": false,
+            "idealTimeToExampleTargetS": null
+          }
+        ]
+      },
+      {
+        "supplyV": 28,
+        "nominalResistanceOhm": 47,
+        "resistanceCorner": "minus_tolerance",
+        "resistanceOhm": 44.65,
+        "initialCurrentA": 0.6270996640537514,
+        "initialResistorPowerW": 17.55879059350504,
+        "capacitorStoredAtFullVoltageJ": 1.568,
+        "zeroLoadResistorChargeEnergyJ": 1.568,
+        "zeroLoadT99S": 0.8224833952174732,
+        "constantPower": [
+          {
+            "loadW": 0,
+            "maximumTransferW": 4.38969764837626,
+            "equilibrium": "zero_load",
+            "highEquilibriumV": 28,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": true
+          },
+          {
+            "loadW": 4.95,
+            "maximumTransferW": 4.38969764837626,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": false
+          },
+          {
+            "loadW": 6,
+            "maximumTransferW": 4.38969764837626,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": false
+          }
+        ],
+        "constantCurrent": [
+          {
+            "loadA": 0,
+            "equilibriumV": 28,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": true,
+            "idealTimeToExampleTargetS": 0.7189278119652973
+          },
+          {
+            "loadA": 0.1,
+            "equilibriumV": 23.535,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": false,
+            "idealTimeToExampleTargetS": null
+          }
+        ]
+      },
+      {
+        "supplyV": 28,
+        "nominalResistanceOhm": 47,
+        "resistanceCorner": "nominal",
+        "resistanceOhm": 47,
+        "initialCurrentA": 0.5957446808510638,
+        "initialResistorPowerW": 16.680851063829788,
+        "capacitorStoredAtFullVoltageJ": 1.568,
+        "zeroLoadResistorChargeEnergyJ": 1.568,
+        "zeroLoadT99S": 0.8657719949657613,
+        "constantPower": [
+          {
+            "loadW": 0,
+            "maximumTransferW": 4.170212765957447,
+            "equilibrium": "zero_load",
+            "highEquilibriumV": 28,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": true
+          },
+          {
+            "loadW": 4.95,
+            "maximumTransferW": 4.170212765957447,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": false
+          },
+          {
+            "loadW": 6,
+            "maximumTransferW": 4.170212765957447,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": false
+          }
+        ],
+        "constantCurrent": [
+          {
+            "loadA": 0,
+            "equilibriumV": 28,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": true,
+            "idealTimeToExampleTargetS": 0.7567661178582077
+          },
+          {
+            "loadA": 0.1,
+            "equilibriumV": 23.3,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": false,
+            "idealTimeToExampleTargetS": null
+          }
+        ]
+      },
+      {
+        "supplyV": 28,
+        "nominalResistanceOhm": 47,
+        "resistanceCorner": "plus_tolerance",
+        "resistanceOhm": 49.35,
+        "initialCurrentA": 0.5673758865248226,
+        "initialResistorPowerW": 15.886524822695035,
+        "capacitorStoredAtFullVoltageJ": 1.568,
+        "zeroLoadResistorChargeEnergyJ": 1.568,
+        "zeroLoadT99S": 0.9090605947140493,
+        "constantPower": [
+          {
+            "loadW": 0,
+            "maximumTransferW": 3.971631205673759,
+            "equilibrium": "zero_load",
+            "highEquilibriumV": 28,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": true
+          },
+          {
+            "loadW": 4.95,
+            "maximumTransferW": 3.971631205673759,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": false
+          },
+          {
+            "loadW": 6,
+            "maximumTransferW": 3.971631205673759,
+            "equilibrium": "none",
+            "highEquilibriumV": null,
+            "lowEquilibriumV": null,
+            "exampleBypassTargetV": 27.5,
+            "equilibriumExceedsExampleTarget": false
+          }
+        ],
+        "constantCurrent": [
+          {
+            "loadA": 0,
+            "equilibriumV": 28,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": true,
+            "idealTimeToExampleTargetS": 0.7946044237511181
+          },
+          {
+            "loadA": 0.1,
+            "equilibriumV": 23.064999999999998,
+            "hasPositiveEquilibrium": true,
+            "reachesExampleBypassTarget": false,
+            "idealTimeToExampleTargetS": null
+          }
+        ]
+      }
+    ],
+    "bypassResistanceBounds": [
+      {
+        "supplyV": 24,
+        "loadW": 0,
+        "exampleDeltaV": 0.5,
+        "requiredMaximumActualResistanceOhm": null,
+        "requiredMaximumNominalResistanceWithToleranceOhm": null,
+        "zeroLoadHasNoStaticResistanceBound": true
+      },
+      {
+        "supplyV": 24,
+        "loadW": 4.95,
+        "exampleDeltaV": 0.5,
+        "requiredMaximumActualResistanceOhm": 2.3737373737373737,
+        "requiredMaximumNominalResistanceWithToleranceOhm": 2.2607022607022604,
+        "zeroLoadHasNoStaticResistanceBound": false
+      },
+      {
+        "supplyV": 24,
+        "loadW": 6,
+        "exampleDeltaV": 0.5,
+        "requiredMaximumActualResistanceOhm": 1.9583333333333333,
+        "requiredMaximumNominalResistanceWithToleranceOhm": 1.865079365079365,
+        "zeroLoadHasNoStaticResistanceBound": false
+      },
+      {
+        "supplyV": 28,
+        "loadW": 0,
+        "exampleDeltaV": 0.5,
+        "requiredMaximumActualResistanceOhm": null,
+        "requiredMaximumNominalResistanceWithToleranceOhm": null,
+        "zeroLoadHasNoStaticResistanceBound": true
+      },
+      {
+        "supplyV": 28,
+        "loadW": 4.95,
+        "exampleDeltaV": 0.5,
+        "requiredMaximumActualResistanceOhm": 2.7777777777777777,
+        "requiredMaximumNominalResistanceWithToleranceOhm": 2.645502645502645,
+        "zeroLoadHasNoStaticResistanceBound": false
+      },
+      {
+        "supplyV": 28,
+        "loadW": 6,
+        "exampleDeltaV": 0.5,
+        "requiredMaximumActualResistanceOhm": 2.2916666666666665,
+        "requiredMaximumNominalResistanceWithToleranceOhm": 2.1825396825396823,
+        "zeroLoadHasNoStaticResistanceBound": false
+      }
+    ],
+    "requiredTopology": {
+      "OFF": {
+        "directFeed": false,
+        "resistorFeed": false
+      },
+      "PRE": {
+        "directFeed": false,
+        "resistorFeed": true,
+        "automaticTimeoutToOff": true
+      },
+      "RUN": {
+        "directFeed": true,
+        "resistorFeed": false,
+        "requiresVerifiedPrecharge": true,
+        "requiresQualifiedMakeCurrent": true
+      },
+      "timeoutMayEnterRun": false
+    },
+    "implementation": {
+      "manualStatesOnlyConceptual": true,
+      "automaticAbortImplemented": false,
+      "prechargeVoltageInterlockImplemented": false,
+      "switchingMakeCurrentQualified": false
+    },
+    "hazards": [
+      "Six 3.3V/0.25A logic allocations alone total4.95W before buck loss and other loads. This is a planning allocation, not measured consumption. 33/47ohm cannot be frozen for all six live controllers.",
+      "A constant-power load model is singular at zero volts. Its equilibrium is NOT proof of startup; buck UVLO, startup surge and hiccup require a dynamic model and measurement. The lower CPL root is unstable; the double root has no operating margin.",
+      "R tolerance is evaluated; capacitance tolerance, source resistance, ESR/ESL, cable inductance, regulator efficiency and thermal tolerances are NOT modeled.",
+      "No-load RC timing and0.5CV^2 resistor energy do not include a live load or a stalled PRE state. A precharge resistor can dissipate continuously and overheat if bypass never becomes ready.",
+      "PRE must automatically abort to OFF on excessive duration. A timer alone must never authorize RUN. Manual OFF/PRE/RUN labels do not implement either an interlock or automatic abort.",
+      "OFF must disconnect the source resistor path as well as the direct path. OFF is not proof of a discharged bus: capacitors and motor back-drive can retain or restore voltage.",
+      "The0.5V bypass difference is an example criterion only. Contact/FET make current, bounce, source impedance, cable/ESR and difference between local/remote voltage measurements are unqualified.",
+      "A smaller resistor inferred from the static CPL bound increases initial current and pulse power. It is not a selected resistor, fuse, switch or permitted test condition.",
+      "Automatic abort/isolation must not disconnect the common motor-side brake from the motor bus. A blown joint fuse or disconnected branch still isolates that joint from the common brake.",
+      "No physical output, motor enable, switch actuation, file write, purchase or hardware qualification is performed by this tool."
+    ],
+    "selfTests": [
+      {
+        "name": "baseline_inputs_and_required_topology_valid",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_noninteger_joint_count",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_nonfinite_joint_count",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_nonfinite_supply",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_numeric_string",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_zero_capacitance",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_negative_load",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_nonfinite_current",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_zero_resistor",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_invalid_resistor_tolerance",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_bypass_delta_equal_to_supply",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_hidden_resistor_feed_in_OFF",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_hidden_direct_feed_in_OFF",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_direct_feed_in_PRE",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_missing_automatic_PRE_abort",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_timeout_to_RUN",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_unqualified_RUN_contract",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_direct_OFF_to_RUN",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_RUN_without_precharge_evidence",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_RUN_without_make_current_qualification",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "reject_RUN_after_timeout",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "allow_only_mock_qualified_PRE_to_RUN",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "24V_33ohm_cannot_supply_4_95W_constant_power",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "28V_33ohm_4_95W_has_high_root_below_bypass_target",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "CPL_double_root_is_marginal_not_startup_approval",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "no_load_RC_t99_and_energy",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      },
+      {
+        "name": "constant_current_load_prevents_0_5V_bypass_delta",
+        "result": "PASS_SOFTWARE_CHECK_ONLY"
+      }
+    ]
+  },
+  "regressionResults": [
+    {
+      "command": "node hardware/controller/tools/validate_schematic_requirements.js",
+      "exitCode": 0,
+      "stdout": "PASS: 382 schematic requirement/static assertions; 5 sheets; 114 component instances.\nLIMITATION: KiCad ERC, rendering, PCB synchronization, firmware and hardware tests are separate release gates.",
+      "stderr": ""
+    },
+    {
+      "command": "node firmware/stm32g474_foc/tools/validate_ioc.js --self-test",
+      "exitCode": 0,
+      "stdout": "PASS_BASELINE_ONLY: 231 assertions; 32 physical + 3 virtual pins.\n{\n  \"sysclk_hz\": 170000000,\n  \"pwm_hz_approx\": 20004.70698987997,\n  \"deadtime_ns\": 300,\n  \"spi_hz\": 664062.5,\n  \"can_nominal_bps\": 1000000,\n  \"can_sample_point_percent\": 82.3529411764706,\n  \"adc_clock_hz\": 42500000,\n  \"adc_current_conversion_us\": 0.588235294117647\n}\nOPEN FW-01 [P0-before-PWM]: ADC1 scans U/W/VBUS with overwrite + end-of-sequence EOC; no DMA/ADC IRQ/sample-consumption code. ADC1/2 independent: synchronous three-phase acquisition is not proven.\nOPEN FW-02 [P0-before-PWM]: TIM1 break disabled; nFAULT is EXTI only; no IWDG, fault handler or tested stop/re-arm state machine.\nOPEN FW-03 [P0-before-PWM]: No runtime code: hold all INHx/INLx LOW, wake DRV with ENABLE HIGH, wait tREADY, configure/read back, calibrate, then explicitly arm. ENABLE LOW disables DRV SPI/CSA.\nOPEN FW-04 [P1]: PB2 is GPIO_Analog reservation, not ADC2_IN12 conversion; NTC slow sampling/filter/calibration/fault limits unimplemented.\nOPEN FW-05 [P1]: PA11/PA12 reserved, no application USB peripheral. RCC.USBFreq_Value=170MHz is not a valid running USB FS clock; inactive application clock metadata does not configure ROM DFU.\nOPEN FW-06 [P0-before-motion]: FDCAN nominal bit timing present; frame mode, filters/FIFO, receive handling, heartbeat, command timeout and bus-off recovery not explicitly completed.\nOPEN FW-07 [P0-before-generation]: IOC targets EWARM V8.50; installed IDE is STM32CubeIDE. Native CubeMX load/save/build not verified; configured G4 V1.6.3 not found in inspected default package cache (V1.6.2 present).\nOPEN FW-08 [P0-before-PWM]: Shared SPI E9 bring-up 0.6640625MHz, open-drain DRV SDO pull-up, CS gaps, parity/error handling and absolute-angle calibration require implementation and waveform verification.\nMutation tests: 7 detected.\nNOT CubeMX validation, NOT generated/built firmware, NOT authorization to energize a motor.",
+      "stderr": ""
+    },
+    {
+      "command": "node hardware/controller/tools/check_e9_design_limits.js",
+      "exitCode": 0,
+      "stdout": {
+        "status": "PASS_CONDITIONAL_CALCULATIONS_NOT_HARDWARE",
+        "spi": {
+          "r_ohm_max": 2222,
+          "cap_budget_pf": 100,
+          "threshold_fraction": 0.8,
+          "clock_hz": 664062.5,
+          "rise_to_threshold_ns": 357.61710414285716,
+          "half_period_ns": 752.9411764705883,
+          "remaining_ns": 345.32407232773113,
+          "sink_mA_max": 1.6528925619834711
+        },
+        "buck": {
+          "logic_allocation_A": 0.25,
+          "L_H": 0.00001584,
+          "f_Hz": 595000,
+          "Vout_high": 3.4306892929292934,
+          "Vdiode_assumed": 0.5
+        },
+        "inductor": [
+          {
+            "vin_V": 12,
+            "ripple_pp_A": 0.2859120434943313,
+            "peak_A": 0.39295602174716565,
+            "rms_A": 0.26327199126491224,
+            "copper_loss_25C_W": 0.02495237089845313
+          },
+          {
+            "vin_V": 25.2,
+            "ripple_pp_A": 0.3532711136424484,
+            "peak_A": 0.4266355568212242,
+            "rms_A": 0.27000007403304166,
+            "copper_loss_25C_W": 0.026244014392025273
+          }
+        ],
+        "phases": [
+          {
+            "phase": "U",
+            "caps": [
+              "C_BUS2",
+              "C_BUS3"
+            ],
+            "fet": [
+              "Q1",
+              "Q2"
+            ],
+            "shunt": "R207"
+          },
+          {
+            "phase": "V",
+            "caps": [
+              "C_BUS7",
+              "C_BUS8"
+            ],
+            "fet": [
+              "Q3",
+              "Q4"
+            ],
+            "shunt": "R208"
+          },
+          {
+            "phase": "W",
+            "caps": [
+              "C_BUS9",
+              "C_BUS10"
+            ],
+            "fet": [
+              "Q5",
+              "Q6"
+            ],
+            "shunt": "R209"
+          }
+        ],
+        "ceramic_example": {
+          "Ceff_assumed_uF": 2,
+          "edge_current_example_A": 2,
+          "edge_duration_example_ns": 100,
+          "ideal_step_V": 0.1
+        },
+        "limitations": [
+          "100pF SPI bus capacitance is a design budget; verify assembled bus including probes.",
+          "250mA logic current is an allocation, not a verified worst-case bill of current.",
+          "L1 startup/short-circuit/hot behavior, buck thermals and load transients remain release gates.",
+          "No MLCC bias curve, loop inductance, current rating or regenerative clamp qualification is implied."
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "command": "node hardware/controller/tools/check_power_contract.js --self-test",
+      "exitCode": 0,
+      "stdout": {
+        "studyRevision": "P1 preliminary window retained for comparison; actual external P2 candidate corners: hardware/power_guard/tools/validate_guard.js",
+        "status": "PASS_STATIC_STUDY_ONLY_NOT_PROTECTION_READY",
+        "assertions": 57,
+        "mutationTests": 7,
+        "plannedSupply": {
+          "model": "LRS-350-24",
+          "nominalV": 24,
+          "ratedA": 14.6,
+          "ratedW": 350.4,
+          "purchased": false,
+          "qualifiedSixAxes": false
+        },
+        "studyWindow": {
+          "normalGuardV": 25.2,
+          "onV": 27,
+          "offV": 26,
+          "thresholdBudget": 0.01,
+          "busTargetV": 28
+        },
+        "directBusCapacitors": [
+          "C20",
+          "C14",
+          "C15",
+          "C_BUS1",
+          "C_BUS2",
+          "C_BUS3",
+          "C_BUS4",
+          "C_BUS5",
+          "C_BUS6",
+          "C_BUS7",
+          "C_BUS8",
+          "C_BUS9",
+          "C_BUS10",
+          "C_IN1",
+          "C_IN2"
+        ],
+        "divider": {
+          "rows": [
+            {
+              "busV": 12,
+              "adcMinV": 0.7360594795539034,
+              "adcNomV": 0.75,
+              "adcMaxV": 0.7641866330390921
+            },
+            {
+              "busV": 24,
+              "adcMinV": 1.4721189591078068,
+              "adcNomV": 1.5,
+              "adcMaxV": 1.5283732660781841
+            },
+            {
+              "busV": 25.2,
+              "adcMinV": 1.545724907063197,
+              "adcNomV": 1.575,
+              "adcMaxV": 1.6047919293820934
+            },
+            {
+              "busV": 28,
+              "adcMinV": 1.7174721189591078,
+              "adcNomV": 1.75,
+              "adcMaxV": 1.7831021437578816
+            },
+            {
+              "busV": 30,
+              "adcMinV": 1.8401486988847584,
+              "adcNomV": 1.875,
+              "adcMaxV": 1.9104665825977303
+            },
+            {
+              "busV": 45.4,
+              "adcMinV": 2.7847583643122675,
+              "adcNomV": 2.8375,
+              "adcMaxV": 2.8911727616645653
+            }
+          ],
+          "tauUs": 93.75,
+          "cutoffHz": 1697.6527263135506,
+          "nominalAdcLsbBusV": 0.012890625
+        },
+        "bulk": {
+          "nominalUF": 480,
+          "assumedMinus20PercentUF": 384,
+          "nominal24to27mJ": 36.720000000000006,
+          "nominal24to28mJ": 49.92,
+          "assumedMin24to28mJ": 39.936,
+          "sixBoardsIdeal24to28mJ": 299.52,
+          "delayExamples": [
+            {
+              "netRegenW": 20,
+              "idealOnMaxTo28Us": 387.33216000000067
+            },
+            {
+              "netRegenW": 50,
+              "idealOnMaxTo28Us": 154.93286400000028
+            },
+            {
+              "netRegenW": 100,
+              "idealOnMaxTo28Us": 77.46643200000014
+            }
+          ]
+        },
+        "buckAssumptions": {
+          "logicAllocationA": 0.25,
+          "LH": 0.00001584,
+          "fHz": 595000,
+          "voutHighV": 3.4306892929292934,
+          "vfAssumedV": 0.5
+        },
+        "buckNormal": [
+          {
+            "vinV": 12,
+            "ripplePpA": 0.2859120434943313,
+            "peakA": 0.39295602174716565
+          },
+          {
+            "vinV": 24,
+            "ripplePpA": 0.350146852503853,
+            "peakA": 0.4250734262519265
+          },
+          {
+            "vinV": 25.2,
+            "ripplePpA": 0.3532711136424484,
+            "peakA": 0.4266355568212242
+          },
+          {
+            "vinV": 28,
+            "ripplePpA": 0.3595379064526134,
+            "peakA": 0.4297689532263067
+          },
+          {
+            "vinV": 30,
+            "ripplePpA": 0.36330972320252547,
+            "peakA": 0.43165486160126276
+          }
+        ],
+        "fuse": {
+          "legacyRatedA": 30,
+          "twiceRatedA": 60,
+          "psuRatedA": 14.6,
+          "automaticClearingQualified": false
+        },
+        "tvs": {
+          "standoffV": 28,
+          "breakdownMinV": 31.1,
+          "breakdownMaxV": 34.4,
+          "clampAtSpecifiedPulseV": 45.4,
+          "pulseA": 33.1,
+          "isBrake": false
+        },
+        "openGates": [
+          "External P2 brake/isolation schematic is a static draft; startup/delay/thermal/fault qualification and input inrush/disconnect remain open. P1 window is not the P2 component-corner result.",
+          "Brake resistance/pulse energy/average power need load, speed, deceleration and repetition inputs; not 350W by default.",
+          "Main/branch/F1 fuse, wiring and current-limit coordination remain unselected.",
+          "Isolated joint after fuse/cable break is NOT protected by a common brake.",
+          "L1 startup/short/hot, ADC sampling and unpowered injection, MPN/DC bias, PCB/ERC/DRC and firmware remain unverified."
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "command": "node hardware/power_guard/tools/validate_guard.js --self-test",
+      "exitCode": 0,
+      "stdout": {
+        "status": "PASS_STATIC_DRAFT_ONLY_NOT_PROTECTION_READY",
+        "revision": "P2-DRAFT",
+        "assertions": 289,
+        "errors": [],
+        "sheets": 3,
+        "components": 37,
+        "namedNets": 18,
+        "mutations": [
+          "charge pump wrongly to ground",
+          "isolation FET source/drain reversed",
+          "PG pulled to 10V",
+          "wrong UCC27517 pin map",
+          "positive feedback attached to comparator not driver",
+          "comparator A polarity swapped",
+          "reference grade silently downgraded",
+          "gate pulldown missing",
+          "startup lower divider missing",
+          "feedback resistor decade error"
+        ],
+        "calculationTests": {
+          "pass": true,
+          "testCount": 20,
+          "tests": [
+            {
+              "name": "baseline static screens pass",
+              "pass": true
+            },
+            {
+              "name": "combined precision tolerance",
+              "pass": true
+            },
+            {
+              "name": "independent on-threshold regression",
+              "pass": true
+            },
+            {
+              "name": "independent off-threshold regression",
+              "pass": true
+            },
+            {
+              "name": "TPS divider nominal and corner order",
+              "pass": true
+            },
+            {
+              "name": "shared MOSFET conduction arithmetic",
+              "pass": true
+            },
+            {
+              "name": "energy example is E/P, not a power rating",
+              "pass": true
+            },
+            {
+              "name": "mutation: inadequate hysteresis rejected",
+              "pass": true
+            },
+            {
+              "name": "mutation: excessive normal PSU voltage rejected",
+              "pass": true
+            },
+            {
+              "name": "mutation: lost upper headroom rejected",
+              "pass": true
+            },
+            {
+              "name": "mutation: reference-starving feed rejected",
+              "pass": true
+            },
+            {
+              "name": "mutation: excessive reference current rejected",
+              "pass": true
+            },
+            {
+              "name": "mutation: incorrect qualifier divider rejected",
+              "pass": true
+            },
+            {
+              "name": "mutation: open-reference PG overvoltage rejected",
+              "pass": true
+            },
+            {
+              "name": "mutation: insufficient effective pump capacitance rejected",
+              "pass": true
+            },
+            {
+              "name": "mutation: inadequately rated isolation MOSFET rejected",
+              "pass": true
+            },
+            {
+              "name": "mutation: bias and leakage are not omitted",
+              "pass": true
+            },
+            {
+              "name": "unknown overrides rejected",
+              "pass": true
+            },
+            {
+              "name": "nonfinite input rejected",
+              "pass": true
+            },
+            {
+              "name": "zero resistance rejected",
+              "pass": true
+            }
+          ]
+        },
+        "calculation": {
+          "scope": "P2 independent DC/corner calculations; NOT power-qualified",
+          "assumptions": {
+            "parameters": {
+              "precisionInitialTolerance": 0.001,
+              "precisionTcrPerC": 0.000025,
+              "precisionDeltaC": 65,
+              "schmittTopOhm": 100000,
+              "schmittBottomOhm": 10300,
+              "schmittFeedbackOhm": 1000000,
+              "referenceNominalV": 2.5,
+              "referenceErrorV": 0.02,
+              "comparatorOffsetAbsV": 0.004,
+              "comparatorInputBiasAbsA": 5e-8,
+              "feedbackLowMinV": 0,
+              "feedbackLowMaxV": 0.1,
+              "feedbackHighMinV": 9.5,
+              "feedbackHighMaxV": 10.3,
+              "biasReferenceNominalV": 1.193,
+              "biasReferenceTolerance": 0.02,
+              "biasTopOhm": 73200,
+              "biasBottomOhm": 10000,
+              "biasFeedbackCurrentAbsA": 1e-7,
+              "referenceFeedOhm": 10000,
+              "referenceFeedTolerance": 0.01,
+              "readyTopOhm": 10000,
+              "readyBottomOhm": 10000,
+              "qualifierTopOhm": 75000,
+              "qualifierBottomOhm": 10000,
+              "pgLeakageAbsA": 0.000001,
+              "pgScreeningLimitV": 3.5,
+              "referenceMinimumCurrentA": 0.00008,
+              "referenceMaximumScreeningCurrentA": 0.001,
+              "supplyMaximumNormalV": 25.2,
+              "busScreeningCeilingV": 28,
+              "minimumBusCapacitanceF": 0.000384,
+              "sourceRatedCurrentA": 14.6,
+              "sourceFetRdson25COhm": 0.0022,
+              "sourceFetRatedVdsV": 60,
+              "reverseSourceMagnitudeExampleV": 24,
+              "sourceFetCissMaximumF": 4.23e-9,
+              "pumpEffectiveCapacitanceF": 1e-7
+            },
+            "precisionTolerance": 0.002625,
+            "referenceErrorMeaning": "LM4040A25 full-temperature plus selected IZ-change budget",
+            "feedbackMeaning": "Allocated low/high levels, not datasheet-guaranteed driver outputs",
+            "cornerMethod": "Independent endpoint enumeration; conservative separate-node extrema"
+          },
+          "bias": {
+            "nominalV": 9.92576,
+            "supplyV": {
+              "min": 9.67513159739621,
+              "max": 10.178501423196519,
+              "cornerCount": 16,
+              "minCorner": [
+                73007.85,
+                10026.250000000002,
+                1.16914,
+                -1e-7
+              ],
+              "maxCorner": [
+                73392.15000000001,
+                9973.75,
+                1.21686,
+                1e-7
+              ]
+            }
+          },
+          "schmitt": {
+            "onV": {
+              "min": 26.62033047666063,
+              "max": 27.416585163250897,
+              "cornerCount": 128,
+              "minCorner": [
+                99737.5,
+                10327.0375,
+                1002625.0000000001,
+                2.48,
+                -0.004,
+                -5e-8,
+                0.1
+              ],
+              "maxCorner": [
+                100262.50000000001,
+                10272.9625,
+                997375,
+                2.52,
+                0.004,
+                5e-8,
+                0
+              ]
+            },
+            "offV": {
+              "min": 25.601574610808488,
+              "max": 26.4652565757086,
+              "cornerCount": 128,
+              "minCorner": [
+                99737.5,
+                10327.0375,
+                997375,
+                2.48,
+                -0.004,
+                -5e-8,
+                10.3
+              ],
+              "maxCorner": [
+                100262.50000000001,
+                10272.9625,
+                1002625.0000000001,
+                2.52,
+                0.004,
+                5e-8,
+                9.5
+              ]
+            },
+            "envelopeGapV": 0.15507390095202922,
+            "comparatorCornerOrder": [
+              "Rt",
+              "Rb",
+              "Rh",
+              "VREF",
+              "Vos",
+              "Ib",
+              "Vfeedback"
+            ]
+          },
+          "startupQualification": {
+            "readyReleasedV": {
+              "min": 1.2314950361757813,
+              "max": 1.268557463824219,
+              "cornerCount": 32,
+              "minCorner": [
+                10026.250000000002,
+                9973.75,
+                2.48,
+                5e-8,
+                0.000001
+              ],
+              "maxCorner": [
+                9973.75,
+                10026.250000000002,
+                2.52,
+                -5e-8,
+                -0.000001
+              ]
+            },
+            "qualifierV": {
+              "min": 1.1325482703447212,
+              "max": 1.2034710810485834,
+              "cornerCount": 16,
+              "minCorner": [
+                75196.87500000001,
+                9973.75,
+                9.67513159739621,
+                5e-8
+              ],
+              "maxCorner": [
+                74803.125,
+                10026.250000000002,
+                10.178501423196519,
+                -5e-8
+              ]
+            },
+            "validReferenceMarginV": 0.024023955127197908,
+            "referenceOpenPgV": {
+              "min": 3.1987221305829254,
+              "max": 3.420280435896605,
+              "cornerCount": 128,
+              "minCorner": [
+                10100,
+                10026.250000000002,
+                9973.75,
+                9.67513159739621,
+                5e-8,
+                5e-8,
+                0.000001
+              ],
+              "maxCorner": [
+                9900,
+                9973.75,
+                10026.250000000002,
+                10.178501423196519,
+                -5e-8,
+                -5e-8,
+                -0.000001
+              ]
+            },
+            "status": "STATIC SCREEN ONLY; COLD-START DYNAMIC PROOF OPEN"
+          },
+          "reference": {
+            "feedCurrentMinA": 0.0007084288710293276,
+            "pgClampedReferenceLoadMaxA": 0.0002526632410076451,
+            "releasedReferenceLoadMaxA": 0.00012733162050382254,
+            "referenceCurrentMinA": 0.00045566563002168256,
+            "referenceCurrentMaxA": 0.0007787264063834866
+          },
+          "busEnergy": {
+            "energyHeadroomJ": 0.006207524733352482,
+            "examples": [
+              {
+                "netRegeneratedPowerW": 20,
+                "timeToCeilingS": 0.0003103762366676241,
+                "meaning": "Illustrative net incoming power after other loads; not a braking rating"
+              },
+              {
+                "netRegeneratedPowerW": 50,
+                "timeToCeilingS": 0.00012415049466704963,
+                "meaning": "Illustrative net incoming power after other loads; not a braking rating"
+              },
+              {
+                "netRegeneratedPowerW": 100,
+                "timeToCeilingS": 0.00006207524733352481,
+                "meaning": "Illustrative net incoming power after other loads; not a braking rating"
+              }
+            ]
+          },
+          "sourceIsolation": {
+            "sourceConductionLoss25CW": 0.46895200000000004,
+            "reverseExampleVdsV": 52,
+            "reverseExampleStaticHeadroomV": 8,
+            "pumpRequiredEffectiveCapacitanceF": 1e-7,
+            "limitations": [
+              "Hot MOSFET and PCB thermal behavior not calculated",
+              "Ideal diode is neither an inrush limiter nor a forward disconnect",
+              "Transient/reverse-polarity/TVS coordination is not qualified"
+            ]
+          },
+          "checks": [
+            {
+              "id": "normal_supply_below_off_min",
+              "pass": true,
+              "detail": "Normal supply must be below the lowest release threshold"
+            },
+            {
+              "id": "off_max_below_on_min",
+              "pass": true,
+              "detail": "Independent worst-case threshold envelopes must remain separated"
+            },
+            {
+              "id": "on_max_below_screening_ceiling",
+              "pass": true,
+              "detail": "DC threshold headroom only; does not bound transient overshoot"
+            },
+            {
+              "id": "positive_energy_headroom",
+              "pass": true,
+              "detail": "Stored-energy increment from latest turn-on threshold to screening ceiling"
+            },
+            {
+              "id": "reference_current_minimum",
+              "pass": true,
+              "detail": "PG-clamped reference still has the screening minimum shunt current"
+            },
+            {
+              "id": "reference_current_upper_screen",
+              "pass": true,
+              "detail": "Below the chosen reference-current screening window, not its absolute maximum"
+            },
+            {
+              "id": "valid_reference_qualifier_margin",
+              "pass": true,
+              "detail": "Released-PG valid-reference static margin includes divider tolerances, leakage, bias, offset"
+            },
+            {
+              "id": "reference_open_pg_static_limit",
+              "pass": true,
+              "detail": "Open-reference steady-state PG-node screening only; startup/transient proof remains open"
+            },
+            {
+              "id": "feedback_high_allocation_below_bias_min",
+              "pass": true,
+              "detail": "Allocation sanity only; driver loading and VOH require independent verification"
+            },
+            {
+              "id": "reverse_example_below_fet_rating",
+              "pass": true,
+              "detail": "Static reversed-source example excludes cable undershoot and TVS dynamics"
+            },
+            {
+              "id": "pump_effective_capacitance",
+              "pass": true,
+              "detail": "Effective capacitance, after DC bias/tolerance/temperature, is required"
+            }
+          ],
+          "allStaticChecksPassed": true,
+          "unqualified": [
+            "Cold-start timing and reference-open transient response",
+            "Comparator and gate-driver waveform/VOH/VOL behavior",
+            "Brake MOSFET SOA, resistor pulse energy, and thermal behavior",
+            "Input inrush, fuse coordination, and cable/TVS transients",
+            "12 V operating mode",
+            "Any actual hardware or fabrication release"
+          ]
+        },
+        "openGates": [
+          "Native KiCad load/ERC, symbol/footprint land-pattern review not performed",
+          "Startup 3.7..5V comparator region, PG/reference ramp, cold-start and brownout unqualified",
+          "Feedback voltage budgets / comparator delay / switching waveforms unqualified",
+          "External brake resistor ohms/joules/watts/thermal cutoff and D1 unselected",
+          "J1/J2/J3 rating, inrush, forward disconnect and fuse coordination not implemented/selected",
+          "FET thermal/SOA, source reversed-polarity/cable/TVS transients unqualified",
+          "MLCC effective capacitance/MPNs and high-current PCB/return routing not verified",
+          "Open branch/fuse isolated joint regeneration and gravity hazard unresolved",
+          "12V mode, physical tests and fabrication release not authorized/qualified"
+        ]
+      },
+      "stderr": ""
+    }
+  ],
+  "strictResults": [
+    {
+      "command": "node hardware/power_guard/tools/check_startup.js --strict",
+      "exitCode": 1,
+      "stderr": "",
+      "meaning": "Expected failure: qualification/implementation gates remain open; not a software assertion failure."
+    },
+    {
+      "command": "node hardware/power_guard/tools/check_precharge.js --strict",
+      "exitCode": 1,
+      "stderr": "NOT READY: precharge hardware, load profile, automatic abort and RUN interlocks remain unqualified.",
+      "meaning": "Expected failure: qualification/implementation gates remain open; not a software assertion failure."
+    },
+    {
+      "command": "node hardware/power_guard/tools/validate_guard.js --strict",
+      "exitCode": 1,
+      "stderr": "",
+      "meaning": "Expected failure: qualification/implementation gates remain open; not a software assertion failure."
+    },
+    {
+      "command": "node firmware/stm32g474_foc/tools/validate_ioc.js --strict",
+      "exitCode": 1,
+      "stderr": "",
+      "meaning": "Expected failure: qualification/implementation gates remain open; not a software assertion failure."
+    }
+  ],
+  "independentReview": [
+    "UVLO direction-only state bug fixed: partial brownout rebound retains uncertainty",
+    "Qualifier resistor corners enumerated, including zero-rail input-bias corner",
+    "Actual driver is UCC27517; similar-driver name removed from draft documentation"
+  ],
+  "nativeKiCadExecuted": false,
+  "physicalTestsExecuted": false,
+  "costImpact": {
+    "jointBomChanges": 0,
+    "sharedBomChanges": 0,
+    "purchases": 0,
+    "futureInputProtectionCost": "Unquoted candidate only; one shared module, not six copies."
+  }
+}

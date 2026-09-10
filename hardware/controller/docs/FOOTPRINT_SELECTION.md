@@ -1,3 +1,21 @@
+# P7 풋프린트 결정 — 현재 기준
+
+사용자 명시 승인으로 **J2 MR60 커넥터를 직접 납땜 패드로 대체**했다. E9 전기 연결과 다른117개 footprint는 유지한다. 아래 E9/E8/E7 내용은 전기 선정 및 당시 이력이며, 과거 ‘MR60 유지’ 지시는 현재 J2 선택에 적용하지 않는다.
+
+| 대상 | P7 선택 | 경계 |
+|---|---|---|
+| J2 | `MotorDriver_Footprints:Motor_UVW_SolderPads_3x_4x5mm_P5.5mm` | 1=U/2=V/3=W, F.Cu/F.Mask의4×5mm roundrect3개, pitch5.5mm. F.Paste/구멍/커넥터3D 없음. BOM/실장좌표 제외 |
+
+정격·전선 굵기·하우징 고정은 미확정이며 [모터 직납 패드 근거](MOTOR_SOLDER_PADS.md)를 따른다. 현재 PCB는 **A8.1-E9-J2-SOLDER, 전기 기능114개+홀4개=118 footprint**로 신규19개가 보드 밖 임시 배치, 배선0이다. 114개는 구매 부품 수가 아니다. **스테이지 검증 / 실제 작업 폴더 배포 대기**이며 최종 결과는 [P7 증거](../verification/p7/P7_AUDIT_EVIDENCE.json)를 따른다. 보존한 실제 `.pro`의40개 할당 부재는 배선 전 별도 netclass 재정의로 처리한다.
+
+## E9 추가·유지 결정
+
+C_BUS7/C_BUS9는4.7µF50V X7R/1210, C_BUS8/C_BUS10은100nF50V/0603를 추가했다. 기존 C_BUS2/3는 U상, 신규 pair는 V/W상에 배정한다. R6는 같은0603에서2.2kΩ으로 변경했다. L1은 정상250mA 예산에서 조건부 유지하며600mA/단락 검증 완료가 아니다. 정확한 MLCC MPN·DC bias·조달·높이, L1 시동/고온/단락 시험은 미완료. [E9 근거](ELECTRICAL_FIXES_E9.md). 이 추가분의 PCB 연결 동기화는 P6에서 수행했고 P7에 유지한다. 아래 과거 부품 수와 배치 완료 주장은 당시 기록이지 현재 제작 승인 근거가 아니다.
+
+# E8 addendum — 2026-09-10
+
+The tables below describe the historical E7/placement baseline. E8 adds **J6, U501, U502, Q501, R501–R507, C501–C503, TH501** (15 instances). Exact selected values/footprints are in `usb_service.kicad_sch`; [the E8 review](SCHEMATIC_REVIEW_2026-09-10.md) explains their role. R7 is now **4.7kΩ**, not 10kΩ. Existing power-part choices remain conditional on current/thermal qualification. All 110 schematic instances have footprint files and matching electrical pad-number sets; this is not a PCBA availability or manufacturer land-pattern approval. The PCB is not yet updated.
+
 # Rev E7 부품·풋프린트 선정
 
 기준일: 2026-08-21

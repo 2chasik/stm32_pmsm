@@ -1,139 +1,46 @@
-# 프로젝트 현재 상태
+# 현재 상태 — 하나의 기준표
 
-기준일: 2026-08-22
+> **현재 마감 기준 P7.** native 검사는 [P7 증거](../hardware/controller/verification/p7/P7_AUDIT_EVIDENCE.json), 실제 폴더·Git 반영은 [마감 기록](SESSION_CLOSE_P7.md)을 확인한다. [P6 보류와 P7 처리 경계](P6_DEPLOYMENT_HOLD.md).
 
-하드웨어 기준 리비전: Rev E7
+2026-09-10 P7 · **관절 회로 E9 / PCB A8.1-E9-J2-SOLDER / 공통 전원부 CAD P5**.
+목표는 [헌장](PROJECT_CHARTER.md), 다음 실행은 [HANDOFF](HANDOFF.md)를 따른다.
+G1 보호·부품 검토와 G2의 되돌릴 수 있는 PCB 준비를 병행한다. **배치·배선·제작·운전 완료가 아니다.**
 
-PCB 배치 기준: PCB-A6.1 PLACEMENT (PCB-A5 회전 datum과 전기 배치를 유지하고 J1·D2·D3를 정리한 미배선 기준판)
-
-## 목표
-
-- STM32G474RE + DRV8323RS 기반 3상 PMSM/BLDC FOC 제어기
-- 대상 모터: 5010 360KV
-- 감속기: 1:20, 사용자 설계 3D 프린팅 구조
-- 초기 시험 전원: 12 V 전류 제한 벤치 전원
-- 최종 확장 전원: 24 V 계통(정상 최대 입력 25.2 V 가정)
-- 위치 센서: PCB 장착 AS5047P, 모터축 중심과 센서 중심 정렬
-
-## 완료된 항목
-
-- MCU, 게이트 드라이버, 전력 입력, 3상 파워 스테이지, CAN과 인터페이스 계층 회로도 정리
-- AS5047P TSSOP-14의 PCB 직접 장착 회로 추가
-- DRV8323RS와 AS5047P가 SPI1 SCK/MISO/MOSI를 공유하고 별도 CS를 사용하도록 구성
-- AS5047P `ENC_CS=PA2`, `A=PA0/TIM2_CH1`, `B=PA1/TIM2_CH2`, `I/Z=PA15/EXTI` 구성
-- `STATUS_LED=PC6`, `VBUS_SENSE=PC3/ADC1_IN9`, SWD와 전원 핀 오류 수정
-- 계층 회로도 핵심 네트 28개 검증과 KiCad 10.0.5 ERC 오류 0개/경고 0개 확인
-- CubeMX IOC를 회로도 핀맵에 맞게 갱신
-- IOC에 20 kHz 중심 정렬 PWM, 상보 출력/데드타임, SPI1 Mode 1 16-bit, TIM2 엔코더 모드, FDCAN2 및 ADC 입력의 시작 설정 반영
-- CSD18540Q5B의 TI DNK VSON-CLIP-8 공식 권장 동박 패턴을 프로젝트 로컬 풋프린트로 작성하고 Q1-Q6에 지정
-- DNK 물리 핀 `1-3=Source`, `4=Gate`, `5-8=Drain`을 회로도 논리 핀 `3=S`, `1=G`, `2=D`에 그룹 매핑하고 KiCad 렌더/ERC/27개 핵심 네트 재검증 완료
-- R207-R209를 Bourns `CRE2512-FZ-R002E-3`(2 mOhm, 3 W, 1%, 50 ppm/degC)으로 확정하고 제조사 권장 랜드 패턴의 프로젝트 로컬 풋프린트 지정
-- 20 A 연속 시 0.8 W, 40 A 피크 시 3.2 W를 확인하고 DRV8323RS `CSA_GAIN=01b`(10 V/V) 적용 필요성 문서화
-- KiCad 10.0.5에서 CRE2512 풋프린트를 렌더하고, 이후 ERC 경고 199개를 회로·라이브러리·좌표 수정으로 모두 정리해 최종 오류 0개/경고 0개와 핵심 네트 28개 재검증 완료
-- D301 CAN ESD 보호소자를 실제 CANH/CANL 본선에 연결하고, AS5047P MISO에 R307 100 Ohm 직렬저항을 추가해 DRV8323RS SDO와의 출력형 충돌을 제거
-- J5 전원 입력을 탈착식 AMASS `XT60PW-M30.G.Y` 수평형 PCB male로 확정하고 KiCad 표준 풋프린트 지정
-- 기존 generic J5의 핀 순서가 XT60 풋프린트 극성과 반대인 문제를 발견해 `J5.1=GND(-)`, `J5.2=VMOT_RAW(+)`로 수정하고 핵심 네트 검증에 포함
-- 단방향 SMCJ28A의 캐소드/애노드가 반대로 연결된 문제를 발견해 `K=VMOT`, `A=GND`로 수정하고 VMOT/GND 핵심 네트 검증에 포함
-- 전체 계층 회로도, IOC, BOM, 공식 데이터시트를 처음 설계 방향과 다시 대조하고 [`DESIGN_DIRECTION_AUDIT.md`](../hardware/controller/docs/DESIGN_DIRECTION_AUDIT.md)에 결과 기록
-- Rev E6 최종 검증에서 KiCad 10.0.5 ERC 오류 0개/경고 0개, J5와 TVS 극성을 포함한 핵심 네트 30개 통과, 계층 BOM 92개 중 풋프린트 미지정 42개, 네 계층 시트 SVG 육안 검토 완료
-- J2 모터 출력을 탈착식 AMASS `MR60PW-M.G.B`로 확정하고 제조사 PCB 도면 기반 프로젝트 로컬 풋프린트 작성; `J2.1/2/3=PHASE_U/V/W` 검증
-- J1 SWD를 원형 외곽의 JST SH 측면형 5핀으로 확정하고, 사용하지 않을 J4를 제거해 J3 JST GH 단일 CAN으로 단순화
-- DC 링크를 Panasonic `EEHZV1H121P` 120 uF/50 V 4개, 총 480 uF nominal로 확정하고 모든 부품에서 `pin 1=VMOT`, `pin 2=GND` 검증
-- F1을 Littelfuse `0463030.ER` 30 A, Y1을 ECS `ECS-080-8-33AQ-JEN-TR3`로 확정. L1/D1의 최초 선정은 PCB-A4에서 저상형 Coilcraft `LPS4018-223MRC`와 Nexperia `SS2FH6`로 교체
-- 나머지 일반 수동소자, 버튼, 페라이트 비드, U1~U4의 생산 풋프린트와 BOM 메타데이터 반영
-- Rev E7 최종 검증에서 KiCad ERC 오류 0개/경고 0개, 핵심 네트 32개, 계층 BOM 96개 중 풋프린트 미지정 0개, 96개 풋프린트 파일 존재 확인
-- PCB-A2에서 중복 CAN J4를 제거해 현재 계층 BOM/PCB 회로 부품은 95개이며 핵심 네트 수는 32개로 유지
-- 사용자 Fusion 360 DXF에서 R29.5 mm 원호/straight chord 외곽, Ø3.5 mm 장착홀 4개 PCD52와 축 중심 datum을 PCB-A2에 유지
-- 4층/1.6 mm 보드에 95개 풋프린트와 100개 넷을 불러오고 U4 AS5047P를 하단 축 중심에 고정
-- J5/J3는 직선 절단면이며 J3는 법선 방향 300도, J2 모터 3상과 J1 SWD는 지정 원형 외곽으로 방향 수정
-- STM32/CAN/RESET/BOOT/SWD/큰 커패시터는 뚜껑면, AS5047P와 저높이 드라이버·MOSFET·션트/수동소자는 모터면 외곽에 둔 PCB-A2 배치 완료
-- SW1/SW2를 1.6 mm급 Omron B3U-1000P로 변경해 모터면 버튼 간섭 제거
-- KiCad 10.0.5 내장 Python 검증에서 닫힌 외곽 1개, 장착홀/축 위치 일치, 같은 면 courtyard 0.25 mm 충돌 0개, 관통홀/반대면 부품 충돌 0개 확인
-- PCB-A3에서 세 하프브리지를 QH-QL-shunt 독립 셀로 재구성하고 commutation pad 2.453 mm, gate resistor-to-gate 3.303~3.825 mm, QL-source-to-shunt 3.965~4.163 mm를 달성
-- DRV8323 필수 C14/C16/C17/C18/C20/C21, U1 전류센스 RC/디커플링/크리스털, U3/J3 CAN 로컬 부품과 J5-F1-bulk 입력 경로를 실제 패드 거리로 검증
-- PCB-A3 자동 검증에서 95개 풋프린트/100개 넷/장착홀 4개/닫힌 외곽 1개, 0.25 mm 물리 충돌 0개와 전기적 거리 오류 0개 확인
-- PCB-A4에서 U1-Y1 HSE 클러스터, C1~C9 바이패스, 전류센스/버스 ADC RC, CAN 로컬 부품과 U2 nSHDN을 담당 핀 쪽으로 재배치
-- 내부 벅 L1/D1을 저상형 `LPS4018-223MRC`/`SS2FH6`로 변경하고 U2-SW/L1/D1/output loop를 재구성. SW-L1 8.952 mm, SW-D1 7.627 mm, L1-D1 2.749 mm
-- PCB-A4 자동 검증에서 95개 풋프린트/100개 넷/장착홀 4개/닫힌 외곽 1개, 0.25 mm 물리 충돌 0개와 전기 거리 66개 오류 0개 확인
-- PCB-A5에서 `pcb_rotate.dxf`의 수직 절단면과 `(±18.384776, ±18.384776)` 장착홀을 적용하고 PCB-A4 배치를 축 중심 기준 강체 회전
-- J3/J5 하우징 출구를 새 수직 절단면에 맞추고 전기 거리 66개, 0.25 mm 물리 여유, 외곽/홀 검증 오류 0개 확인
-- PCB-A5의 30도 강체 회전 배치는 라우팅 차단 항목이 아니며, 검증된 상대 배치를 유지한 채 배선하는 것으로 결정
-- PCB-A6.1에서 J1을 상단 우측 원형 외곽의 측면 인출 방향으로 고정하고 D3/D2를 윗면에서 좌우로 정렬
-- 4층 역할, netclass 시작값, 전력/게이트/Kelvin/벅/HSE 고정 순서와 완료 조건을 `ROUTING_PLAN.md`에 통합
-- Freerouting 2.3.0 topology 시험은 로컬 복사본에서만 수행. 완성 세션이 생성되지 않아 저장소 PCB에는 트랙·via·zone을 반영하지 않았고, 네트클래스만 별도의 라우팅 진입 체크포인트에서 확정
-- 별도 A7 로컬 작업본에서 MOSFET 게이트 저항 이후, 세 하프브리지 commutation, low-side source-to-shunt의 34트랙을 작성하고 사용자 정의 간격/최소 폭 검사를 통과했지만 전체 라우팅이 아니므로 저장소 PCB에는 반영하지 않음
-- PCB-A6.1 라우팅 진입용 `SENSITIVE`, `CAN_DIFF`, `GATE_DRIVE`, `POWER`, `HIGH_CURRENT` 네트클래스와 명시적 넷 할당을 프로젝트 파일에 반영
-- 전역 최소 트랙 폭 0.20 mm와 충돌하지 않도록 Default/SENSITIVE 시작 폭을 0.20 mm로 통일하고, 공통 GND는 클래스 일괄 승격 대신 plane/pour와 국부 라우팅으로 처리하도록 고정
-- KiCad 없이도 네트클래스 값·넷 할당·비제작 경고·트랙/via/zone 수를 확인하는 `tools/validate_routing_readiness.py` 추가; 현재 99개 보드 풋프린트, 트랙 0, via 0, zone 0 통과
-
-## 현재 기준 파일
-
-| 구분 | 경로 | 상태 |
+| 영역 | 확인된 상태 | 다음 조건 |
 |---|---|---|
-| KiCad 프로젝트 | `hardware/controller/stm32G474.kicad_pro` | 기준본 |
-| PCB | `hardware/controller/stm32G474.kicad_pcb` | PCB-A6.1 PLACEMENT, 회전 외곽/전력/로컬 배치/J1·LED 정리 완료, 미배선 |
-| PCB 원본 DXF | `hardware/controller/mechanical/pcb_outline_rev_b_rotated.dxf` | Fusion 360 제공 현재 기구 기준 |
-| PCB 배치 문서 | `hardware/controller/docs/PCB_LAYOUT_BASELINE.md` | 좌표/양면 배치/검증/높이 조건 |
-| 저노이즈 배치 문서 | `hardware/controller/docs/LOW_NOISE_PLACEMENT.md` | HSE/바이패스/ADC/CAN/내부 벅 거리와 라우팅 조건 |
-| 회전 기구 문서 | `hardware/controller/docs/ROTATED_MECHANICAL_DATUM.md` | 새 DXF, 홀, 커넥터 좌표와 강체 회전 검증 |
-| 전체 라우팅 계획 | `hardware/controller/docs/ROUTING_PLAN.md` | 층 역할, netclass, 순서, 금지사항과 완료 판정 |
-| 루트 회로도 | `hardware/controller/stm32G474.kicad_sch` | Rev E7, 생산 풋프린트 반영 |
-| 인터페이스/엔코더 | `hardware/controller/interfaces.kicad_sch` | Rev E7 + PCB-A2, 단일 CAN 확정 |
-| 전원 입력 | `hardware/controller/power_input.kicad_sch` | Rev E7, XT60PW-M/0463 확정 |
-| 파워 스테이지 | `hardware/controller/power_stage.kicad_sch` | Rev E7, MR60/480 uF 벌크 확정 |
-| CubeMX 설정 | `firmware/stm32g474_foc/stm32g474.ioc` | 회로도 핀맵 기준 |
-| 핀맵 검토 | `hardware/controller/docs/PINOUT_AUDIT.md` | 기준 문서 |
-| 검증 보고서 | `hardware/controller/docs/VERIFICATION_REPORT.md` | ERC/네트 결과 |
-| 설계 방향 감사 | `hardware/controller/docs/DESIGN_DIRECTION_AUDIT.md` | PCB 진입 조건/남은 차단 항목 |
-| J5 선정 문서 | `hardware/controller/docs/XT60PW_INPUT.md` | MPN/풋프린트/극성/배치 기준 |
-| 전체 풋프린트 선정 | `hardware/controller/docs/FOOTPRINT_SELECTION.md` | MPN/메이트/패드/기구·배치 기준 |
-| 전체 작업 이력 | `docs/WORK_HISTORY.md` | 오류·수정·판단의 시간순 기록 |
-| 학습 자료 | `docs/STUDY_GUIDE.md` | 회로 구조·계산·bring-up 설명과 질문 |
-| 다음 작업 인수인계 | `docs/HANDOFF.md` | 재개 명령·PCB 작업 순서·체크리스트 |
-| 라우팅 시험 인수인계 | `docs/ROUTING_HANDOFF_2026-08-22.md` | 로컬 작업본, 시험 결과와 다음 재개 지점 |
+| 목표·예산 | 감독하 AI 팔, G4/DRV8323R/5010/AS5047P/기존1:20 유지. PCBA6개20만 원 목표 | 하중·속도·정밀도·실제 견적 |
+| 관절 회로 | E9 5시트114개, 전기 연결 유지. J2의 구현을 직납 패드로 변경 | 최종 native 결과는 P7 증거. 전류/회생 보호·부품·실물 검증 |
+| PCB 연결 | A8.1-E9-J2-SOLDER 118 footprint=전기 기능114개+홀4개. 구매 부품 수와 다름 | 연결 일치와 실제 배치/배선은 별도 |
+| PCB 배치 | J2 외117개 footprint 보존, 신규19개 외부 parking. J2는 F.Cu 직납 패드3개 | U2 반대면 방열부–U1 충돌부터 해결, 신규19개 배치 |
+| PCB 배선 | track/via/zone0. **DRC 미통과 / 배선 전 단계** | footprint 내부 thermal via는 track/via count와 별개. 최신 위반 수는 P7 증거 |
+| 프로젝트 규칙 | 실제 .pro 보존. 기존40개 netclass 할당이 없고 패턴도 없어 Default로 귀결 | **배선 전에** 대상 net/클래스·폭/간격·비아/차동 규칙을 공식 재정의하고 적용 확인 |
+| 모터 접속 | J2 1=U/2=V/3=W,4×5mm/pitch5.5mm 직납. BOM/실장좌표 제외 | [패드 근거·전선 고정·남은 검증](../hardware/controller/docs/MOTOR_SOLDER_PADS.md) |
+| 기구 | Rev-B 외곽·홀·U4축/모터면 보존. 직선부 CAN/DC 우선, USB는 원형부 허용 | 나사/플러그/전선/높이/자석의 실제 조립 검증 |
+| IOC·펌웨어 | 핀 정적 감사 유지, 이번 파일 불변 | native CubeMX 생성·FOC·고장·timeout 등8그룹 미완료 |
+| USB | J6 회로와 PCB 존재. 외부 DC self-powered, 앱USB 없음 | 위치/ESD/리턴·ROM DFU/옵션바이트 실물 검증 |
+| 예정 전원 | LRS-350-24 한 대,24.0V, 구매는 나중 | 실제6축 부하·케이블·설치/열 |
+| 공통 전원 CAD | P5 4시트58물리부품+flag4,31named nets. 이번 CAD 불변 | D4/D5·Q3/TIMER·기동 보완의 최종 채택 |
+| P6 입력 보호 검토 | D4/D5 작은 후보/대안, 복합 역접속과 고온 단락 경계 수치화 | **100nF/125°C 단락 승인 불가**, 후보 clamp peak/파형/열 미확인 |
+| P6 제동 기동 검토 | PG 직접 BRAKE_REQ clamp+저항1개 보완 후보, IC 유지 | CAD 미적용. REF settling/cold-start/brownout 미완료 |
+| 관절 보호·L1 | F1/TVS 미확정, L1 조건부 유지 | MLCC 실효C·L1 시동/단락/고온·분리된 관절 회생 |
 
-## 제작 전에 반드시 확정할 항목
+## 이번 작업의 핵심
 
-1. PCB-A5와 Fusion 조립체의 MR60/XT60/JST 개구부, 체결·삽입 거리, 케이블 굽힘 반경
-2. 10.2 mm급 벌크 커패시터 4개와 커버 내부 높이·조립 공차
-3. 윗면 B3U-1000P RESET/BOOT와 원형 외곽 측면 SWD의 접근 공간
-4. AS5047P용 직경 방향 자화 자석의 직경, 공극, 중심 편차와 자계 세기
-5. 모터면 저높이 U2/MOSFET/션트/수동소자와 4 mm 공극의 실물 간섭
-6. 20 A 연속에서 MOSFET·션트·퓨즈·커넥터·동박·via의 온도, 40 A 피크 허용 시간
-7. 24 V 6축 시스템의 역극성, 돌입전류/프리차지와 감속 회생 에너지 처리 방식
-8. 배선 후 션트 Kelvin, 게이트/스위치/입력 고전류 루프, 아날로그 접지와 CAN return path 검토
-9. C11/C12 10 pF 시작값과 R1 0 ohm의 실제 HSE 발진 여유 측정·조정
+1. 사용자 조건을 [PCB 제약 원장](../hardware/controller/docs/PCB_CONSTRAINTS.md)에 고정했다. 외곽/축/면 → 커넥터 출구 → 상별 전력/gate/Kelvin → buck/MCU/센서/USB 순서다.
+2. P6의 E9 연결 동기화를 유지하고 P7에서 J2 구현만 변경했다. R6/R7 값, R301 DNP, ENABLE/CAN/LED/USB/NTC/추가 캡 연결은 유지한다. IOC·기구 형상은 변경하지 않았다.
+3. 사용자 명시 승인에 따라 MR60을 제거하고 J2를 **F.Cu/F.Mask 직납 패드**로 바꿨다. 구멍·F.Paste·커넥터3D가 없으며 납땜선 굵기·전류·열·고정 강도는 아직 미검증이다. 다른117개 footprint를 보존했다.
+4. **U2 방열 풋프린트는 양면 구리와 관통 thermal via가 있다.** 반대면의 U1과 겹치는 문제는 재배치에서 풀어야 한다. 도형/방열 via를 지워 DRC를 통과시키지 않는다.
+5. 공통 전원부는 [입력 보호 검토](../hardware/power_guard/INPUT_PROTECTION_REVIEW.md), [제동 기동 보완안](../hardware/power_guard/BRAKE_STARTUP_CLOSURE.md)으로 구체화했다. 조건부 후보를 검증된 부품으로 몰래 확정하지 않았다.
 
-## 펌웨어에서 추가 검증할 항목
+## 검증의 경계
 
-- 현재 IOC는 핀맵과 주변장치의 시작점이며 완성된 FOC 설정이 아닙니다.
-- PWM 중앙점에 맞춘 전류 ADC 샘플링과 ADC1/ADC2 동기화 방식을 오실로스코프로 검증해야 합니다.
-- ADC injected/regular 변환, DMA, ISR 우선순위는 실제 제어 루프 구조에 맞춰 확정해야 합니다.
-- DRV8323RS 초기 레지스터에서 PWM 활성화 전 `CSA_GAIN=01b`(10 V/V) 설정과 오프셋 보정을 수행하고, OCP·게이트 전류·nFAULT 복구 정책을 확정해야 합니다.
-- AS5047P SPI 패리티/에러 비트 확인, 영점 오프셋, 회전 방향과 전기각 정렬이 필요합니다.
-- 과전류, 과전압, 저전압, 과열과 통신 상실 시 PWM을 즉시 차단하는 상태 머신이 필요합니다.
-- IOC의 코드 생성 대상은 기존 설정인 `EWARM V8.50`으로 남아 있습니다. 실제 펌웨어 작업을 시작할 때 IAR 또는 STM32CubeIDE 중 사용할 툴체인을 정하고 한 번만 변경해야 합니다.
+- 최신 파일 hash·native 실행/회귀·배포 결과는 [P7 증거](../hardware/controller/verification/p7/P7_AUDIT_EVIDENCE.json)를 따른다. [P6 보고서](../hardware/controller/docs/PRE_PCB_REVIEW_P6.md)의 수치는 당시 이력이다. 정적 pin-number 통과는 패드 도형·간섭 통과가 아니다.
+- native DRC의 exit5는 발견된 위반이다. 초기30초 timeout, sandbox HKCU 거부, 일반 사용자 격리 재검사의 정상 종료를 구분해 기록한다. 추가 ignore는 설정하지 않았다.
+- P5 native ERC0과 계산 기록은 해당 시점 이력이다. P6에서 바뀐 P5 pinned 파일은 [P5 보관 안내](../hardware/power_guard/archive/p5_baseline/ARCHIVE.md)로 재현하며 옛 JSON을 새 결과로 덮어쓰지 않는다.
+- 실측·SPICE·CubeMX 생성/FOC 빌드·구동·구매·발주는 하지 않았다. GitHub 업로드는 최신 사용자 승인으로 마감 범위에 포함하며 결과는 마감 기록/Git 이력으로 확인한다. 첫 제작 성공이나 정격을 보장하지 않는다.
 
-## 다음 작업 순서
+## 바로 다음 작업
 
-1. 적용된 네트클래스를 KiCad 10.0.x에서 확인한 뒤 PCB-A6.1 배치를 고정하고 입력/DC-link/하프브리지 commutation copper를 수동 라우팅
-2. 게이트/source return, 션트 Kelvin, U2 로컬 커패시터와 벅 SW-D1-L1-output 루프 고정
-3. HSE/ADC/CAN/U4/SWD와 나머지 신호를 라우팅하고 일반 신호에만 자동배선 보조 사용
-4. In1 연속 GND, In2 전원 분배, outer power pour와 병렬/thermal via 추가
-5. 제조사 4층 stack-up·동박 두께·최소 rule에 맞춰 폭/간격/via 재확정
-6. PCB 미배선 0개, DRC 0개, 전류밀도·열과 3D/mechanical 간섭 검증
-7. CubeMX 코드 생성 및 최소 bring-up 펌웨어 작성
-8. 모터 미연결 상태에서 12 V/2~3 A 제한 전원으로 전원부와 게이트 파형 검증
-9. 전류 제한을 약 2 A부터 시작해 엔코더 및 폐루프 전류 제어 검증
-10. 열과 과도응답을 확인한 뒤 5 A, 10 A 순서로 단계 상승
-11. 충분한 보호 검증 뒤 24 V 및 매니퓰레이터 관절 시험
+**S2 배치 초안:** DRV thermal pad의 양면 공간을 먼저 예약하고 MCU/로컬 수동소자 묶음과 분리한다. 세 상 MLCC–MOSFET–션트의 왕복 루프, gate/source 및 Kelvin를 묶어 배치한다. J2 직납선 출구·하우징 고정과 B.Cu→F.Cu 상전류 경로도 확보한다. 이후 USB/NTC 신규부품과 CAN/서비스 부품을 넣는다. **netclass 할당/규칙을 재정의하고 사용자가 CAD 중간 배치를 확인한 다음 배선한다.**
 
-다음 세션에서는 [`ROUTING_HANDOFF_2026-08-22.md`](ROUTING_HANDOFF_2026-08-22.md), [`../hardware/controller/docs/ROUTING_PLAN.md`](../hardware/controller/docs/ROUTING_PLAN.md)와 [`../hardware/controller/docs/LOW_NOISE_PLACEMENT.md`](../hardware/controller/docs/LOW_NOISE_PLACEMENT.md)를 먼저 읽고 PCB-A6.1의 고전류/벅 라우팅부터 진행한다.
-
-## 알려진 한계
-
-- `stm32G474.kicad_pcb`는 PCB-A6.1 회전 기구/저노이즈 배치 기준판이지만 아직 배선·zone·DRC가 끝나지 않아 최종 PCB로 사용할 수 없습니다.
-- 현재 ERC 오류와 경고는 0개이지만, 부품·풋프린트가 바뀌거나 KiCad 라이브러리 버전이 달라지면 제작 전에 ERC와 핵심 넷 검증을 다시 실행해야 합니다.
-- 회로도 논리 검증이 전력 PCB의 열·EMI·절연·과도응답 안전성을 보장하지는 않습니다.
-- 풋프린트 미지정은 0개이지만 MR60과 0463 로컬 풋프린트에는 검증된 제조사 STEP가 포함되지 않습니다. 2D 제조사 도면 치수는 반영했으므로 실제 샘플 또는 신뢰 가능한 STEP로 커버 간섭을 확인해야 합니다.
-- PCB 초기 배치는 완료했지만, 열·전류밀도·회생 에너지·기구 공차·배선/DRC 검증 전에는 제작 발주하면 안 됩니다.
+공통 전원부는 입력 clamp/단락 peak·Q3 온도/TIMER·PG/REF 기동 보완을 병행한다. 설계 미정을 숨기거나 모든 실측이 끝날 때까지 어떤 PCB도 편집하지 못하는 순환 조건을 만들지 않는다. **시험용 PCB 준비, 최종 제조 승인, 통전/ARM은 서로 다른 단계**다.
