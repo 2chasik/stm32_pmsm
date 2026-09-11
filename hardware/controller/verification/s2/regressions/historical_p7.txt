@@ -1,0 +1,9 @@
+{
+  "status": "PASS_HISTORICAL_P7_PROVENANCE_ONLY",
+  "checks": 121,
+  "errors": [],
+  "qualified": false,
+  "placementReady": false,
+  "routingReady": false,
+  "fabricationReady": false
+}

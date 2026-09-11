@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "board": "hardware/controller/verification/s3/candidate10/stm32G474.kicad_pcb",
+  "boardSha256": "9de40ec7965a04888823062f617961ae99c7cae537c21550c170c2421724c5f8",
+  "reviewedDate": "2026-09-11",
+  "reviewedImages": [
+    "svg10/stm32G474-F_Cu.png",
+    "svg10/stm32G474-B_Cu.png"
+  ],
+  "scope": "Model visual inspection of native F/B copper exports: partial tracks, outlets, pad rows and four mounting holes inspected. Internal copper and completed return planes are not shown.",
+  "findings": [
+    "Motor outlets remain at right edge. Partial routes and many unconnected pads are visible.",
+    "No GND zones are filled. Visual review does not qualify electrical performance or manufacturing."
+  ],
+  "qualified": false,
+  "fabricationReady": false
+}

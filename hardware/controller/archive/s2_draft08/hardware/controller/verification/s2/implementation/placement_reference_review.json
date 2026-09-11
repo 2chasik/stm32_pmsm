@@ -1,0 +1,244 @@
+{
+  "source": "_review/s2_next/placement/candidate04.kicad_pcb",
+  "references": {
+    "J2": {
+      "from": [
+        122.8,
+        110.0,
+        0.0
+      ],
+      "to": [
+        121.8,
+        108.25,
+        0.0
+      ],
+      "moveMM": 2.0155644370746373,
+      "sizeMM": [
+        1.0,
+        1.0
+      ],
+      "strokeMM": 0.15,
+      "mirrored": true,
+      "visible": true,
+      "layer": "B.Silkscreen"
+    },
+    "Q2": {
+      "from": [
+        117.25,
+        104.05,
+        90.0
+      ],
+      "to": [
+        116.0,
+        102.8,
+        0
+      ],
+      "moveMM": 1.7677669529663689,
+      "sizeMM": [
+        0.75,
+        0.75
+      ],
+      "strokeMM": 0.12,
+      "mirrored": true,
+      "visible": true,
+      "layer": "B.Silkscreen"
+    },
+    "C_BUS7": {
+      "from": [
+        127.8,
+        113.45,
+        270.0
+      ],
+      "to": [
+        113.55,
+        116.7,
+        270.0
+      ],
+      "moveMM": 14.615915982243466,
+      "sizeMM": [
+        1.0,
+        1.0
+      ],
+      "strokeMM": 0.15,
+      "mirrored": true,
+      "visible": true,
+      "layer": "B.Silkscreen"
+    },
+    "C_BUS8": {
+      "from": [
+        116.57,
+        118.25,
+        0.0
+      ],
+      "to": [
+        112.07,
+        117.0,
+        90
+      ],
+      "moveMM": 4.670385423067351,
+      "sizeMM": [
+        1.0,
+        1.0
+      ],
+      "strokeMM": 0.15,
+      "mirrored": true,
+      "visible": true,
+      "layer": "B.Silkscreen"
+    }
+  },
+  "alternatives": {
+    "J2": [
+      [
+        121.8,
+        108.25,
+        0.0,
+        2.016
+      ],
+      [
+        121.8,
+        108.25,
+        0,
+        2.016
+      ],
+      [
+        121.55,
+        108.25,
+        0.0,
+        2.151
+      ],
+      [
+        121.55,
+        108.25,
+        0,
+        2.151
+      ],
+      [
+        121.8,
+        108.0,
+        0.0,
+        2.236
+      ],
+      [
+        121.8,
+        108.0,
+        0,
+        2.236
+      ]
+    ],
+    "Q2": [
+      [
+        116.0,
+        102.8,
+        0,
+        11.589
+      ],
+      [
+        115.75,
+        102.8,
+        0,
+        12.143
+      ],
+      [
+        120.75,
+        103.8,
+        0,
+        12.665
+      ],
+      [
+        115.5,
+        102.8,
+        0,
+        12.722
+      ],
+      [
+        120.75,
+        104.05,
+        90.0,
+        12.937
+      ],
+      [
+        120.75,
+        104.05,
+        90,
+        12.937
+      ]
+    ],
+    "C_BUS7": [
+      [
+        113.55,
+        116.7,
+        270.0,
+        36.484
+      ],
+      [
+        113.55,
+        116.7,
+        90,
+        36.684
+      ],
+      [
+        113.55,
+        116.95,
+        270.0,
+        36.797
+      ],
+      [
+        113.8,
+        117.45,
+        270.0,
+        36.805
+      ],
+      [
+        113.55,
+        116.95,
+        90,
+        36.997
+      ],
+      [
+        113.8,
+        117.45,
+        90,
+        37.005
+      ]
+    ],
+    "C_BUS8": [
+      [
+        112.07,
+        117.0,
+        90,
+        24.759
+      ],
+      [
+        112.07,
+        117.25,
+        90,
+        25.004
+      ],
+      [
+        112.07,
+        117.5,
+        90,
+        25.269
+      ],
+      [
+        112.07,
+        117.75,
+        90,
+        25.555
+      ],
+      [
+        112.07,
+        118.0,
+        90,
+        25.862
+      ],
+      [
+        111.82,
+        117.5,
+        90,
+        25.905
+      ]
+    ]
+  },
+  "checks": "Native effective text shapes: pad copper by .22 mm; visible fixed B silk by .12 mm; bbox board edge .4 mm. J2 reference and U/V/W included from candidate04. All four mounting-hole front courtyards also reserved for label readability. All other B courtyards excluded by .08 mm; only Q1 may overlap its own courtyard (silk and copper still checked)."
+}

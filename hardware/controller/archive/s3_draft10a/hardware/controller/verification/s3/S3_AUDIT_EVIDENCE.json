@@ -1,0 +1,713 @@
+{
+  "schemaVersion": 1,
+  "revision": "S3-DRAFT-10A",
+  "recordedDate": "2026-09-11",
+  "phase": "PARTIAL_ROUTING_REVIEW_RECORDED",
+  "qualified": false,
+  "routingComplete": false,
+  "fabricationReady": false,
+  "noiseQualified": false,
+  "currentCapacityQualified": false,
+  "authorization": "User authorized actual PCB routing and necessary placement corrections, retaining fixed mechanics and J2 at 3 oclock. No motor operation, purchase or Git publication was performed.",
+  "source": {
+    "board": "hardware/controller/verification/s2/candidate08/stm32G474.kicad_pcb",
+    "project": "hardware/controller/verification/s2/candidate08/stm32G474.kicad_pro"
+  },
+  "candidate": {
+    "board": "hardware/controller/verification/s3/candidate10a/stm32G474.kicad_pcb",
+    "project": "hardware/controller/verification/s3/candidate10a/stm32G474.kicad_pro",
+    "sha256": "87757a82ca570801ee78f285fb145bbdc28a5552334e944d8d62df5f5aea5b91"
+  },
+  "counts": {
+    "footprints": 118,
+    "pads": 582,
+    "nets": 110,
+    "segments": 381,
+    "vias": 36,
+    "zones": 0
+  },
+  "allowedMovedReferences": [
+    "C15",
+    "R201",
+    "R203",
+    "R204",
+    "TH501",
+    "R13",
+    "Q5",
+    "Q6",
+    "R205",
+    "R206",
+    "R209",
+    "C_BUS9",
+    "C_BUS10"
+  ],
+  "remaining": {
+    "violations": 205,
+    "unconnected": 231,
+    "parity": 0,
+    "byType": {
+      "hole_clearance": 4,
+      "drill_out_of_range": 25,
+      "silk_edge_clearance": 2,
+      "lib_footprint_mismatch": 68,
+      "text_height": 25,
+      "silk_overlap": 38,
+      "silk_over_copper": 43
+    }
+  },
+  "implemented": {
+    "powerSegments": 95,
+    "powerVias": 24,
+    "gateKelvinSegments": 234,
+    "gateKelvinVias": 12,
+    "gateKelvinContinuousBranches": 17,
+    "frontSensitiveAndLocalSegments": 52,
+    "gateKelvinUnroutedBranches": [
+      "U_SH",
+      "U_SP",
+      "V_GL",
+      "V_SH",
+      "W_GH",
+      "W_SP",
+      "W_SH"
+    ],
+    "wOutputConnected": false,
+    "zones": 0
+  },
+  "limitations": [
+    "231 native unconnected items remain; this is not a routing completion percentage.",
+    "W phase output to J2 is unconnected. The 09b path below HSE was removed, and longer alternative detours were not adopted.",
+    "Seven gate/SH/SP branches remain unconnected; long V/W gate and Kelvin routes need joint placement and return-loop review.",
+    "VMOT_RAW/F1, VMOT distribution, bulk-cap and high-current GND/PGND returns are incomplete.",
+    "Two V_SN through vias use GND net names but require explicit plane isolation or rerouting. Zone zero is not proof of implemented isolation.",
+    "MCU/driver supply and decoupling, reset, PWM/SPI/encoder/SWD/USB/CAN routes are incomplete.",
+    "The HSE projection audit covers four courtyards, ten current clock traces and two U1 clock pads. It does not establish ground reference continuity or whole-board noise performance.",
+    "5A RMS per phase is a provisional PCB review point, not a qualified board or motor rating. No current, temperature or switching waveform measurements exist.",
+    "The 4-layer nominal 1.6mm stackup is a reviewed candidate, not a supplier-approved order. USB 90-ohm design and current/via thermal qualification remain open.",
+    "205 DRC violations remain: U2 thermal drills25, USB hole clearances4, library mismatches68, silk/text108. No severity reduction or DRC exclusions were introduced.",
+    "F/B SVG previews omit internal layers. Missing Q1-Q6 and XT60 3D models do not prove missing footprints or absence of mechanical interference."
+  ],
+  "reports": {
+    "regressions": "hardware/controller/verification/s3/implementation/regression_summary10a.json",
+    "stackupGuardTests": "hardware/controller/verification/s3/implementation/stackup_guard_tests.json",
+    "priorGateDiagnosis": "hardware/controller/verification/s3/implementation/gate_unrouted_diagnosis.json",
+    "prepare": "hardware/controller/verification/s3/implementation/prepare_record10a.json",
+    "placements": "hardware/controller/verification/s3/implementation/placement_plan10.json",
+    "placementTransform": "hardware/controller/verification/s3/implementation/placement_transform10.json",
+    "placementBase": "hardware/controller/verification/s3/implementation/placement_base10.kicad_pcb",
+    "unroutedBase": "hardware/controller/verification/s3/implementation/unrouted_base10a.kicad_pcb",
+    "plan": "hardware/controller/verification/s3/implementation/routing_plan10a.json",
+    "powerPlan": "hardware/controller/verification/s3/implementation/power_routes10.json",
+    "gatePlan": "hardware/controller/verification/s3/implementation/gate_routes10a.json",
+    "sensitivePlan": "hardware/controller/verification/s3/implementation/sensitive_routes.json",
+    "localPlan": "hardware/controller/verification/s3/implementation/local_routes.json",
+    "contract": "hardware/controller/verification/s3/implementation/routing_contract10a.json",
+    "drc": "hardware/controller/verification/s3/native_drc10a.json",
+    "drcRun": "hardware/controller/verification/s3/run_records/drc10a.json",
+    "write": "hardware/controller/verification/s3/implementation/write_report10a.json",
+    "rules": "hardware/controller/verification/s3/implementation/native_assignment_audit10a.json",
+    "endpoints": "hardware/controller/verification/s3/implementation/gate_endpoints10a.json",
+    "criticalLayers": "hardware/controller/verification/s3/implementation/critical_layers10a.json",
+    "criticalRegression": "hardware/controller/verification/s3/implementation/critical_layer_selftest.json",
+    "appliedRules": "hardware/controller/verification/s3/implementation/applied_rule_record.json",
+    "stackup": "hardware/controller/verification/s3/implementation/stackup_layers_verified.json",
+    "stackupNative": "hardware/controller/verification/s3/implementation/stackup_native_audit.json",
+    "widthCompatibility": "hardware/controller/verification/s3/implementation/width_rule_compatibility.json",
+    "svgRun": "hardware/controller/verification/s3/run_records/svg10a.json",
+    "visualReview": "hardware/controller/verification/s3/implementation/visual_review10a.json"
+  },
+  "provenanceCopies": [
+    {
+      "executedPath": "_review/s3/base10/stm32G474.kicad_pcb",
+      "preservedPath": "hardware/controller/verification/s3/implementation/placement_base10.kicad_pcb",
+      "sha256": "33aeb49688c560d33e16db2e5028c657b8b916a05aaae2471d7e324c1498be94",
+      "sameBytes": true
+    },
+    {
+      "executedPath": "_review/s3/audit_final_rules10a.py",
+      "preservedPath": "hardware/controller/verification/s3/implementation/native_assignment_audit10a.py",
+      "sha256": "5186abd4bfca6e3733e1d6de87e09e1767dfd16d556b89bbf3e5c0d8ada03837",
+      "sameBytes": true
+    },
+    {
+      "executedPath": "_review/s3/rules/critical_layer_selftest.py",
+      "preservedPath": "hardware/controller/verification/s3/implementation/critical_layer_selftest.py",
+      "sha256": "0c19237cbc8e84ce042489dab19ae0616ca57449462686333963b48ea8b2301b",
+      "sameBytes": true
+    },
+    {
+      "executedPath": "_review/s3/rules/critical_layer_selftest_hse_pads.json",
+      "preservedPath": "hardware/controller/verification/s3/implementation/critical_layer_selftest.json",
+      "sha256": "2167a0bb463f70fe3e4c1468af162ef8fc328547b1f174e26183984a2f4b723c",
+      "sameBytes": true
+    },
+    {
+      "executedPath": "_review/s3/prepare_base10.js",
+      "preservedPath": "hardware/controller/verification/s3/implementation/prepare_base10.js",
+      "sha256": "dc664d1a93cf4ea1fe7e25a847ba3523ed10835d09be8ebb115a444db6f2e9e4",
+      "sameBytes": true
+    },
+    {
+      "executedPath": "_review/s3/prepare_candidate10.js",
+      "preservedPath": "hardware/controller/verification/s3/implementation/prepare_candidate10.js",
+      "sha256": "0ff123bb2757121ea99252cdb1283b8ce2192b6632e4ac1fcb0746423bc10b6b",
+      "sameBytes": true
+    },
+    {
+      "executedPath": "_review/s2_next/render_native.js",
+      "preservedPath": "hardware/controller/verification/s3/implementation/render_native.js",
+      "sha256": "f67d0292224efa7d090ee0cbfe911a2d5164ae5411b0f1d9b7671183612709a2",
+      "sameBytes": true
+    }
+  ],
+  "provenanceNotes": [
+    "Read-only native records preserve their actual execution paths and exit codes. Identical helper copies are pinned for traceability; original records were not relabeled.",
+    "S2-08 archived inputs preserve its earlier claims after current entry documents changed. Current five schematics are byte-identical to S2-08 and native parity is zero.",
+    "Intermediate09/09b/10 remain review history. Candidate10 omitted the intended stackup due to a CRLF string replacement defect, detected during final verification. 10A injects and native-verifies that stackup; copper geometry and placement remain unchanged. Reports with10a suffix and this evidence identify the current candidate.",
+    "Documentation checklist update preserved the previous documents, verifier and evidence before repinning only changed documentation, the reviewed verifier and the exact project serialization pair. No board, schematic or native report was rewritten.",
+    "Observed .pro differs only in class array order and empty legacy assignment {} to null. Native project hashes remain bound to the byte-identical audited copy; exact live-pair comparison and 11 negative checks guard actual rule changes. This is not a new native run.",
+    "Local .kicad_prl UI state was incorrectly included in the earlier design inputs. It is omitted from current design inputs; expected and observed hashes and the observed UI bytes are preserved. Original UI bytes are unavailable, so the old manifest is not claimed as fully reproducible including UI state."
+  ],
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "9d674980479d00cf7ea059ac0ff229b8ac408743882a36c70c43bca9c171f201"
+    },
+    {
+      "path": "README.md",
+      "sha256": "db24590300bf51d70e7e1f0bed2381b4bcb63dba33413d60a6223303a2116623"
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "sha256": "9b1f0db28fc7371ef7d0d806d2895a09f5ae0e9277ab95c4c695374798dbd8cc"
+    },
+    {
+      "path": "docs/HANDOFF.md",
+      "sha256": "56f968495534c8ef048ee5d33e5bf956928689a7886dd85f6863c1c76d1d5a80"
+    },
+    {
+      "path": "docs/PROJECT_STATUS.md",
+      "sha256": "8fe825b1bf337fa3479d6dffc88762348b7da69852f7d823166b0c96d8444b27"
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "6887e30e74a8ab28c6bdc6401e5c0249db1bf90dc3fe1fd884de5b6b397ce129"
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "sha256": "e3ba32c9ed92f4d1f8de0db905b9c767e6cae8d7bf937c1e2915aea4093b12f3"
+    },
+    {
+      "path": "docs/WORK_HISTORY.md",
+      "sha256": "dc533a4318680dd1a7d50c3aace2ac0470697d01541dd2ac2f2c3b1282b906c7"
+    },
+    {
+      "path": "docs/check_docs.js",
+      "sha256": "c210861e7d71a368741bec92d1d8912723cfb7371d302118f4d70d47102908d5"
+    },
+    {
+      "path": "firmware/stm32g474_foc/tools/validate_ioc.js",
+      "sha256": "24580fd1a14e20e36b56292128edb02b26b02e7b21ae525bc4555b67dddaced8"
+    },
+    {
+      "path": "hardware/controller/README.md",
+      "sha256": "8bdec3d1ec3294a0c52068ccca22cde5cf7d81ef3e303c49d469bf5bf33385c3"
+    },
+    {
+      "path": "hardware/controller/docs/PCB_CONSTRAINTS.md",
+      "sha256": "edff504e8c27c250fea967e3b6cbceffc99bb951f9786cbfbf8204590bcf23cd"
+    },
+    {
+      "path": "hardware/controller/docs/ROUTING_PLAN.md",
+      "sha256": "451ed256dc1b22315a5c96439fedf45bd053d46b420c9784ef632f21a373e222"
+    },
+    {
+      "path": "hardware/controller/tools/README.md",
+      "sha256": "b2249b5dc3a800e008df3401fe042ad1043e9c7454934d6df388b7c9c67d383a"
+    },
+    {
+      "path": "hardware/controller/tools/apply_routing_plan.py",
+      "sha256": "495ba5757a52d95db08055327d72484b156310cece3a5247654c91b890ea236e"
+    },
+    {
+      "path": "hardware/controller/tools/audit_critical_layers.py",
+      "sha256": "ec94843c35fad497a941cb7b22fb8ac4f4d0f0d8820d660801eabbc1afd11b99"
+    },
+    {
+      "path": "hardware/controller/tools/audit_s3_gate_endpoints.py",
+      "sha256": "51794d2723f01862dc6e85aba4a639966d956ee5bb7d316a50eb979cc86eba6a"
+    },
+    {
+      "path": "hardware/controller/tools/make_s2_placement.py",
+      "sha256": "d044951d37eb89a4b0d57ddc9faa8aa939804696d53f7fadcb26eb00590b9a90"
+    },
+    {
+      "path": "hardware/controller/tools/run_kicad_board_isolated.ps1",
+      "sha256": "ba7fc3eb2035dc032513534a101ad2c000e6942b8b7dac38ab96e22a0e40fcdb"
+    },
+    {
+      "path": "hardware/controller/tools/s3_routing_contract.js",
+      "sha256": "1f3c6ed9cc9b5350a58d960613c351ccdd5bdd2ce534704b9907c22255e8b418"
+    },
+    {
+      "path": "hardware/controller/tools/schematic_static.js",
+      "sha256": "6a9e8d3fa9e87c05a328b081c1e8046b57104d622632a85ec978921e44736882"
+    },
+    {
+      "path": "hardware/controller/tools/validate_schematic_requirements.js",
+      "sha256": "470e624357e18ce58454a589f85e89872884888b47fe078f9cc72c1d414c3590"
+    },
+    {
+      "path": "hardware/controller/tools/verify_pre_pcb.js",
+      "sha256": "086f11b6bb971118d60df79606555a157f527bfdefe0bab686c9250928265c03"
+    },
+    {
+      "path": "hardware/controller/tools/verify_s3_routing.js",
+      "sha256": "65922bfe839d6a0a5680665cab4e81c6a09eddacb7cd728f42ac16d79a26b29f"
+    },
+    {
+      "path": "hardware/controller/verification/s2/README.md",
+      "sha256": "e5b66225a339bb3558f104c738ef5e16507873077e4e50a374a91969ebd94f16"
+    },
+    {
+      "path": "hardware/controller/verification/s3/README.md",
+      "sha256": "283814b646e6a3ae5ecbd6f1305d3436a17675619c341852ed7a07bafc89a616"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/MotorDriver_Custom.kicad_sym",
+      "sha256": "4934de847cf0ec2738111528a0721b6a097dffe310f6613a314b2d72b345365f"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/MotorDriver_Footprints.pretty/AMASS_MR60PW-M_1x03_Horizontal.kicad_mod",
+      "sha256": "8de43ca58a0cc6bedafd77cf49e059013144b9bceb9cf9320c201adfb500cf32"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/MotorDriver_Footprints.pretty/CRE2512_R002_3W.kicad_mod",
+      "sha256": "dddcb330f726907d220e857e8651339b559eaec4064f912fc9a6637451a6e8e2"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/MotorDriver_Footprints.pretty/CSD18540Q5B_DNK.kicad_mod",
+      "sha256": "2e8e0980fa8ebf4d9392e5b81c7a5fbc31c4998a1883b80235dc24b9acb180e2"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/MotorDriver_Footprints.pretty/Crystal_ECS_ECX-33AQ_2Pad_3.2x2.5mm.kicad_mod",
+      "sha256": "07f1a04974128beddcb765984cdd9f27f60cb56363bd211eb7a85ee112febd67"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/MotorDriver_Footprints.pretty/Fuse_Littelfuse_0463_30A.kicad_mod",
+      "sha256": "c4180dfb2108c7da69736b5fb5b4f214f805280867a6b16af60d66e7e3ff5963"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/MotorDriver_Footprints.pretty/Motor_UVW_SolderPads_3x_4x5mm_P5.5mm.kicad_mod",
+      "sha256": "1fcdc0b80da541b9c30192f72e8bab4d70a57a8134b12d30c195bd2796a2ec6f"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/MotorDriver_Footprints.pretty/SWD_SolderHoles_1x05_P2.54mm_D1.0mm_Pad2.0mm.kicad_mod",
+      "sha256": "5359d903d036d3ef8b25555b78fee75d23aade9db49867b5dc95d68155b40d1a"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/fp-lib-table",
+      "sha256": "65cebd8257129eaf70830a5d8a7cc40b281fc1a06c66a96adc968c3d4f98bf9a"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/interfaces.kicad_sch",
+      "sha256": "4f9e995c057e7e762741349a143b3fc830084056630ce21169ba62067d0ec31d"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/power_input.kicad_sch",
+      "sha256": "2ed9cb4156a08da3bb2abe2a2388592f1fe5424aa25b597d6f91e70a271e5160"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/power_stage.kicad_sch",
+      "sha256": "ddfb0f7851df9ae17c7dffe0e9240809cdf33b11cddf7734f1dbfa46dce2bad3"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/stm32G474.kicad_dru",
+      "sha256": "9c0db6208cef4845692b3f4de518766335ebcad9bdbe876a0717db878544af39"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/stm32G474.kicad_pcb",
+      "sha256": "87757a82ca570801ee78f285fb145bbdc28a5552334e944d8d62df5f5aea5b91"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/stm32G474.kicad_pro",
+      "sha256": "bd4c515461fa221ae68330a4e790023c70d1555899fb80ff7d330a09d40a1cd7"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/stm32G474.kicad_sch",
+      "sha256": "45f08cc68c19ef5d0f2eadfe85acd1233da19961a232aacd05b5eaed4110aba3"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/sym-lib-table",
+      "sha256": "3dca871b022d4e963763ee9529be96cfaa26dfde3dcbc5446597d09a6d5b2bb7"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/usb_service.kicad_sch",
+      "sha256": "6b13848f33fe53e9caedf7664b2c26d3e71e94e2bb1607446d5dada0fc047548"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/~stm32G474.kicad_pro.lck",
+      "sha256": "514950e0e625a23bab39a8347c5ab60b051974e42f5cca7eced36b29bbb76e09"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/applied_rule_record.json",
+      "sha256": "fb106263ef76067973360c7437b24e3e1a3b056d34d85f8f75d2357e8d22f07b"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/audited_project10a.kicad_pro",
+      "sha256": "c5a1f717136f976c443aaaaecc12a52358f0d181b8f144d67915b1d741f38a67"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/checklist_validation10a.json",
+      "sha256": "7b5d2ba55e5acd79632aae818db8b6fcd8ee4c8769ae4f54e24022e4c1a9092d"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/critical_layer_selftest.json",
+      "sha256": "2167a0bb463f70fe3e4c1468af162ef8fc328547b1f174e26183984a2f4b723c"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/critical_layer_selftest.py",
+      "sha256": "0c19237cbc8e84ce042489dab19ae0616ca57449462686333963b48ea8b2301b"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/critical_layers10a.json",
+      "sha256": "5ad0f9cb65b2725eeffe969ad96d885f609a4df18c84433729a8285998f47769"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/gate_endpoints10a.json",
+      "sha256": "c419e7df32fe4949998d6a0c7e5ec759670144bd71a899f27cefcd9a35604d13"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/gate_routes10a.json",
+      "sha256": "4fd02accb89c753366f4dea8629be4b59f40d217c34f0270f30048f2cf8b0aa4"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/gate_unrouted_diagnosis.json",
+      "sha256": "bb5ffd969266c14744765e37f03ea1c831b024dd8f08ffc702e876bdb7e8e97f"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/local_routes.json",
+      "sha256": "c3b8f7a83d10502beffbc4b81324e6e80365f83165f44d26632fda73dd7df287"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/native_assignment_audit10a.json",
+      "sha256": "f2a1a3185f74e4369d76f93fa29c9f89fd2875361343e8c1c9d96a5b18fbd815"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/native_assignment_audit10a.py",
+      "sha256": "5186abd4bfca6e3733e1d6de87e09e1767dfd16d556b89bbf3e5c0d8ada03837"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/placement_base10.kicad_pcb",
+      "sha256": "33aeb49688c560d33e16db2e5028c657b8b916a05aaae2471d7e324c1498be94"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/placement_plan10.json",
+      "sha256": "b8eb49ffedba5789e09ec238441f707ee3b3c862f1fc08a9da8128a95f832f20"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/placement_transform10.json",
+      "sha256": "78c4dbe6e8eeff7eb85647b959f2d804dcdd6c2de951335ee58ef7aba1c3f75b"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/power_routes10.json",
+      "sha256": "f4bc76bd18905fac2bf4313e29f127af5c51bfa3cf4474423320901be5b39b57"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/prepare_base10.js",
+      "sha256": "dc664d1a93cf4ea1fe7e25a847ba3523ed10835d09be8ebb115a444db6f2e9e4"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/prepare_candidate10.js",
+      "sha256": "0ff123bb2757121ea99252cdb1283b8ce2192b6632e4ac1fcb0746423bc10b6b"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/prepare_candidate10a.js",
+      "sha256": "2b170bc29a8e092d4bc14af9f3bfd121f9e7c2e4d1da8865986104d38b0c8c41"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/prepare_record10a.json",
+      "sha256": "8cba059aada342d8ad6823663e348df578c4f2f9254861b17607c7af2fb7d3f6"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/project_serialization10a.json",
+      "sha256": "61e81e51147cb3f6db2874c62f8470eaf045450b0491ddc1a429b0c5c41ac6b7"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/regression_summary10a.json",
+      "sha256": "9b0d39b6d108f5c515a8ab3d31ec3ffb240610bec1038ca30f54941e8576e232"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/render_native.js",
+      "sha256": "f67d0292224efa7d090ee0cbfe911a2d5164ae5411b0f1d9b7671183612709a2"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/routing_contract10a.json",
+      "sha256": "de8dd3865c1066e561ab8721a2915c5dc6e1ac1011cbaf283139377956fc660c"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/routing_plan10a.json",
+      "sha256": "4c35a48965c00f5f02efe5a1bbab008880f1108efa5785482fcbb57fbdfd5237"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/sensitive_routes.json",
+      "sha256": "7e6278c57c4f2cde834f3ab23809412603a0de3de74257d07aba38e782190249"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/stackup_guard_tests.json",
+      "sha256": "953ee116914781017d5e7e7fa50b4047441f0547ee563c70874014315dcd7491"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/stackup_layers_verified.json",
+      "sha256": "44f5451bc6513afba0e336e0a14e396a7c74683d38dc8e4fc6c81f954e7f371f"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/stackup_native_audit.json",
+      "sha256": "a5e07fa8a7828e371a4ede957597f61d7d62562edd7f88b5a367035663c8373e"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/stackup_review.sexpr",
+      "sha256": "92d17b18bc671431227049faac691f9ad5f2de812bead3bccd9293b6f1965817"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/unrouted_base10a.kicad_pcb",
+      "sha256": "60dd4462124527ebcdd6038f1869bdcb3de0e80f8a34ad62ef7cf2f48acf67f8"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/visual_review10a.json",
+      "sha256": "ae5c03252d91d738fb4ad818a5f987a81513d779fa7f67bae80901da804df009"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/width_rule_compatibility.json",
+      "sha256": "f48e2e4b60ec149d3b3c95e941ba3a4df09cd60e10bc832576e0c15977afd5f0"
+    },
+    {
+      "path": "hardware/controller/verification/s3/implementation/write_report10a.json",
+      "sha256": "906a7afb72098ad07cbb5670e072b0e2209261eecc55ba01cd063c2ac9547394"
+    },
+    {
+      "path": "hardware/controller/verification/s3/native_drc10a.json",
+      "sha256": "e5aa7511b30763afb476f83c21dbc5e0e2070ea9fa7dea2cae61ea976fd0c579"
+    },
+    {
+      "path": "hardware/controller/verification/s3/run_records/drc10a.json",
+      "sha256": "0a214f593432d5ee53e76eb7b440c54f7faaeb769ad73bd5f9d15e426689ccc3"
+    },
+    {
+      "path": "hardware/controller/verification/s3/run_records/svg10a.json",
+      "sha256": "baf96fe6d94bf04112ef2bbbe15b8f1c42d0466ef6e31ca39abd673bd468feac"
+    },
+    {
+      "path": "hardware/controller/verification/s3/svg10a/stm32G474-B_Cu.png",
+      "sha256": "dcdbd1b96637e00c2b30173833fb1e64d8a12321b7f02e1eaa2c4fac5a2f6a94"
+    },
+    {
+      "path": "hardware/controller/verification/s3/svg10a/stm32G474-B_Cu.svg",
+      "sha256": "f966db9109f28f92c0416198edcc427a4cbdac56330024f2f3a75c5bb87af1a4"
+    },
+    {
+      "path": "hardware/controller/verification/s3/svg10a/stm32G474-B_Fab.png",
+      "sha256": "9e595dbfdc7b4dcbafe575180f502f97e26dee8ef266cf0254d8a74945f07b84"
+    },
+    {
+      "path": "hardware/controller/verification/s3/svg10a/stm32G474-B_Fab.svg",
+      "sha256": "46c8dbe89a4770d2ae9af94410d00de771aba1aa34db0c0be9bed447d2035247"
+    },
+    {
+      "path": "hardware/controller/verification/s3/svg10a/stm32G474-F_Cu.png",
+      "sha256": "f925fa8bdd7bc380179d79cf610dd6c8fbf843c27f3fe46e05526d63d4efb3d2"
+    },
+    {
+      "path": "hardware/controller/verification/s3/svg10a/stm32G474-F_Cu.svg",
+      "sha256": "9fdf798a2386b921ec7e6da81629c584502beed765ff096ae0da44b7a9e26338"
+    },
+    {
+      "path": "hardware/controller/verification/s3/svg10a/stm32G474-F_Fab.png",
+      "sha256": "37c5640116f7feb8df749b4c006733dfb1a859f9391b2c3f5be0d2b73ffa8094"
+    },
+    {
+      "path": "hardware/controller/verification/s3/svg10a/stm32G474-F_Fab.svg",
+      "sha256": "19db51f04e4bae620ae846748bd7a1a43d4df73053ef497ea54ec8e1814ba322"
+    }
+  ],
+  "preservedInputs": [
+    {
+      "path": "firmware/stm32g474_foc/stm32g474.ioc",
+      "sha256": "66c957202bbd856c6121740927d2909e75eeb2ebf7b04c3662eb023e40c1f20d"
+    },
+    {
+      "path": "hardware/controller/archive/s2_draft08/ARCHIVE.md",
+      "sha256": "6910df64aa9356f6cfd76b62b266b75c4de2fb29a4187fbc1ee4ddacf43c71c9"
+    },
+    {
+      "path": "hardware/controller/stm32G474.kicad_pcb",
+      "sha256": "f8bcd9efcb2b1cf26e2a5c2a5f4ecbf8ac86d9a7412e7b04e0e1cb6cbaaf4237"
+    },
+    {
+      "path": "hardware/controller/stm32G474.kicad_pro",
+      "sha256": "444c8a3097b15027c99373e2174263bc33e4b775341c1a201d824d5a50b4cfc2"
+    },
+    {
+      "path": "hardware/controller/verification/s2/S2_AUDIT_EVIDENCE.json",
+      "sha256": "62198876ed6f8ed2550d2584ec4b3891b8cb68d1c421d8995bafec36ed36c9a9"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/MotorDriver_Custom.kicad_sym",
+      "sha256": "4934de847cf0ec2738111528a0721b6a097dffe310f6613a314b2d72b345365f"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/MotorDriver_Footprints.pretty/AMASS_MR60PW-M_1x03_Horizontal.kicad_mod",
+      "sha256": "8de43ca58a0cc6bedafd77cf49e059013144b9bceb9cf9320c201adfb500cf32"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/MotorDriver_Footprints.pretty/CRE2512_R002_3W.kicad_mod",
+      "sha256": "dddcb330f726907d220e857e8651339b559eaec4064f912fc9a6637451a6e8e2"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/MotorDriver_Footprints.pretty/CSD18540Q5B_DNK.kicad_mod",
+      "sha256": "2e8e0980fa8ebf4d9392e5b81c7a5fbc31c4998a1883b80235dc24b9acb180e2"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/MotorDriver_Footprints.pretty/Crystal_ECS_ECX-33AQ_2Pad_3.2x2.5mm.kicad_mod",
+      "sha256": "07f1a04974128beddcb765984cdd9f27f60cb56363bd211eb7a85ee112febd67"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/MotorDriver_Footprints.pretty/Fuse_Littelfuse_0463_30A.kicad_mod",
+      "sha256": "c4180dfb2108c7da69736b5fb5b4f214f805280867a6b16af60d66e7e3ff5963"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/MotorDriver_Footprints.pretty/Motor_UVW_SolderPads_3x_4x5mm_P5.5mm.kicad_mod",
+      "sha256": "1fcdc0b80da541b9c30192f72e8bab4d70a57a8134b12d30c195bd2796a2ec6f"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/MotorDriver_Footprints.pretty/SWD_SolderHoles_1x05_P2.54mm_D1.0mm_Pad2.0mm.kicad_mod",
+      "sha256": "5359d903d036d3ef8b25555b78fee75d23aade9db49867b5dc95d68155b40d1a"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/fp-lib-table",
+      "sha256": "65cebd8257129eaf70830a5d8a7cc40b281fc1a06c66a96adc968c3d4f98bf9a"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/interfaces.kicad_sch",
+      "sha256": "4f9e995c057e7e762741349a143b3fc830084056630ce21169ba62067d0ec31d"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/power_input.kicad_sch",
+      "sha256": "2ed9cb4156a08da3bb2abe2a2388592f1fe5424aa25b597d6f91e70a271e5160"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/power_stage.kicad_sch",
+      "sha256": "ddfb0f7851df9ae17c7dffe0e9240809cdf33b11cddf7734f1dbfa46dce2bad3"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/stm32G474.kicad_pcb",
+      "sha256": "1bda11f1d56c0d90e45a792a1f544e8739de10b7371a77b85464beac2e97af96"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/stm32G474.kicad_pro",
+      "sha256": "444c8a3097b15027c99373e2174263bc33e4b775341c1a201d824d5a50b4cfc2"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/stm32G474.kicad_sch",
+      "sha256": "45f08cc68c19ef5d0f2eadfe85acd1233da19961a232aacd05b5eaed4110aba3"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/sym-lib-table",
+      "sha256": "3dca871b022d4e963763ee9529be96cfaa26dfde3dcbc5446597d09a6d5b2bb7"
+    },
+    {
+      "path": "hardware/controller/verification/s2/candidate08/usb_service.kicad_sch",
+      "sha256": "6b13848f33fe53e9caedf7664b2c26d3e71e94e2bb1607446d5dada0fc047548"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/docs/ROUTING_PLAN.md",
+      "sha256": "8b488f5fd37adcfccaf87c61d127f14e866ab11256c197b34b1b0495ff3607bf"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/README.md",
+      "sha256": "9c5c6a80eb74fe967358349e88d440e02e7220052a3e39c31ac48750a652bec9"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/AGENTS.md",
+      "sha256": "d46087c1e363cf1553d08efea6b1d68ee07087f774496e5c13a4c8a4083879ab"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/docs/PROJECT_STATUS.md",
+      "sha256": "cb869a41312901ceb295c49c2f98b79ffcd4a298f49e39de3452f8bbcfeaf362"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/docs/HANDOFF.md",
+      "sha256": "a0e93dc5d2e0984a3edfa758e399b6d4c2cc6599eeef5f16f799091f2cbdd749"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/docs/ROADMAP.md",
+      "sha256": "85b1584795dc0b28cf1542bf8f6e633d3b731c374e8d9c167ec947613da8cc23"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/docs/DECISIONS.md",
+      "sha256": "33331cc0efad87f842ab71cd1157980f2cea751cee6268a69b60fb02c8d267e3"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/docs/WORK_HISTORY.md",
+      "sha256": "bd09e0680ae82fad30fbc78af5e93687e5cf986c6e4829bb071384776b7a84f0"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/docs/README.md",
+      "sha256": "2fc14353852cb9a2106ace416d5b54b9fc852a1bed86d250e67aa8dff86ddf75"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/README.md",
+      "sha256": "12fbbbe87aab60255d9bce70a93a69756501442e60e7c18940d22f562222bfba"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/verification/s3/README.md",
+      "sha256": "e2275feea97fd7686ce82679320be41f21c0ac1c857c7292fdc3654081db9a1d"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json",
+      "sha256": "e173d08bf184aaad199cefe6f2ff4610569f1cdbd149ce3403874f7dc605a9e9"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/tools/verify_s3_routing.js",
+      "sha256": "dd785ba696291c8dadac7457c20a55d883cc37a1b9ce43528905c46db9b34c62"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/verification/s3/candidate10a/stm32G474.kicad_pro",
+      "sha256": "bd4c515461fa221ae68330a4e790023c70d1555899fb80ff7d330a09d40a1cd7"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/verification/s3/candidate10a/stm32G474.kicad_prl",
+      "sha256": "1abc168bc124a304b7511dc4380b73d2d631a3cf9a0a4cd458770f5b347496d0"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/SNAPSHOT.json",
+      "sha256": "d5acbb20af63f433d4c82cb6046614c75019f1e94277dd5242fa2a30474f0f5f"
+    },
+    {
+      "path": "hardware/controller/archive/s3_10a_before_checklist/ARCHIVE.md",
+      "sha256": "0db10418b81e90d4b9137903bb2856cc6f924c18f1f7dfad775556363c4b519a"
+    }
+  ],
+  "projectSerialization": {
+    "schemaVersion": 1,
+    "kind": "S3_10A_EXACT_PROJECT_SERIALIZATION",
+    "liveProject": "hardware/controller/verification/s3/candidate10a/stm32G474.kicad_pro",
+    "liveSha256": "bd4c515461fa221ae68330a4e790023c70d1555899fb80ff7d330a09d40a1cd7",
+    "auditedProject": "hardware/controller/verification/s3/implementation/audited_project10a.kicad_pro",
+    "auditedSha256": "c5a1f717136f976c443aaaaecc12a52358f0d181b8f144d67915b1d741f38a67",
+    "comparisonReport": "hardware/controller/verification/s3/implementation/project_serialization10a.json"
+  },
+  "documentationUpdate": {
+    "date": "2026-09-11",
+    "reason": "User requested the agreed JLCPCB preflight checklist, tracked in the existing routing owner.",
+    "owner": "hardware/controller/docs/ROUTING_PLAN.md",
+    "anchor": "jlcpcb-preflight",
+    "validationReport": "hardware/controller/verification/s3/implementation/checklist_validation10a.json",
+    "beforeSnapshot": "hardware/controller/archive/s3_10a_before_checklist/SNAPSHOT.json",
+    "priorEvidence": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json",
+    "cadEdited": false,
+    "nativeRerun": false,
+    "checkedHistoricalProgress": 8,
+    "uncheckedPreflightStages": 12
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "revision": "S3-DRAFT-10 local power routing and HSE clearance",
+  "source": "hardware\\controller\\verification\\s2\\candidate08\\stm32G474.kicad_pcb",
+  "sourceSha256": "1bda11f1d56c0d90e45a792a1f544e8739de10b7371a77b85464beac2e97af96",
+  "output": "_review\\s3\\base10\\stm32G474.kicad_pcb",
+  "outputSha256": "33aeb49688c560d33e16db2e5028c657b8b916a05aaae2471d7e324c1498be94",
+  "planSha256": "b8eb49ffedba5789e09ec238441f707ee3b3c862f1fc08a9da8128a95f832f20",
+  "nativeVersion": "10.0.5",
+  "footprints": 118,
+  "tracks": 0,
+  "zones": 0,
+  "sourceUnchanged": true,
+  "sourceProjectUnchanged": true,
+  "electricalAndFootprintContractPreserved": true,
+  "fixedMechanicalDatumsPreserved": true,
+  "movements": [
+    {
+      "ref": "C15",
+      "before": {
+        "at": [
+          107.0,
+          95.0
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          107.0,
+          96.5
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R201",
+      "before": {
+        "at": [
+          108.5,
+          98.4
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          108.5,
+          98.9
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R203",
+      "before": {
+        "at": [
+          111.0,
+          105.6
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          111.0,
+          103.7
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R204",
+      "before": {
+        "at": [
+          109.1,
+          105.6
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          109.1,
+          103.5
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "TH501",
+      "before": {
+        "at": [
+          119.0,
+          100.5
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          118.0,
+          100.5
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R13",
+      "before": {
+        "at": [
+          117.0,
+          100.0
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          108.0,
+          104.0
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "Q5",
+      "before": {
+        "at": [
+          86.5,
+          92.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          85.5,
+          91.5
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "Q6",
+      "before": {
+        "at": [
+          93.0,
+          92.0
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          92.0,
+          91.5
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R205",
+      "before": {
+        "at": [
+          84.6,
+          97.4
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          83.6,
+          96.9
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R206",
+      "before": {
+        "at": [
+          97.0,
+          91.8
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          96.0,
+          91.3
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R209",
+      "before": {
+        "at": [
+          91.9,
+          84.1
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          90.9,
+          83.6
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C_BUS9",
+      "before": {
+        "at": [
+          87.2,
+          85.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          86.2,
+          84.5
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C_BUS10",
+      "before": {
+        "at": [
+          84.6,
+          86.6
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          83.6,
+          86.1
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    }
+  ],
+  "phaseLabelMovements": [],
+  "referenceLabelMovements": [],
+  "placementReady": false,
+  "routingReady": false,
+  "fabricationReady": false
+}

@@ -1,0 +1,782 @@
+{
+  "revision": "TI-SLPS488B-LAND-TRANSCRIPTION-CORRECTION",
+  "qualified": false,
+  "source": "C:\\manipulator\\hardware\\controller\\verification\\s2\\candidate\\stm32G474.kicad_pcb",
+  "sourceSha256": "7ef5cf9bc000e3088a4f3aef8dffe27f1ea9d1e66c5fe8f74d0ea2dae7f7e425",
+  "output": "C:\\manipulator\\_review\\s2_next\\rules\\corrected_fet_base.kicad_pcb",
+  "outputSha256": "16f0bdccb28d12b7098df8cd9c135adde112def04fa15e455db4279829ac11bd",
+  "official_source": "https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf",
+  "section": "7.2 and 7.3",
+  "copper_gap_mm": 1.1,
+  "stencil_overall_x_mm": 6.586,
+  "stencil_gap_rounding_difference_mm": 0.001,
+  "unchanged_other_footprints": 112,
+  "all_footprint_placements_preserved": true,
+  "net_rules_routing_pro_unchanged": true,
+  "changes": {
+    "Q5": {
+      "copper_pads_changed": 4,
+      "paste_apertures_changed": 16,
+      "courtyard_coordinates_changed": 2,
+      "pad_changes": [
+        {
+          "pin": "",
+          "uuid": "d0dac831-5827-444d-ae0f-0ae11ed46645",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "8b58b5ea-0c75-4fa3-9e3f-d25859beba9f",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "2e7e1445-2121-43ae-b898-67b578a389d5",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "7500eabd-2b5d-4e10-8ba0-4e67c2f454b7",
+          "old_local_x_mm": -1.785999,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "d1a9377f-ad94-4189-9ad0-dfa66a8d30dc",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "8f1bac83-ec44-4e2b-82b4-e4aeeb1fcf41",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "0352a3f8-755a-49c3-bf25-ac240e62265a",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "6b7165c7-4b67-46e4-9c99-2ab0a678830f",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "e7b2c9a2-7986-4a57-8b03-9a8530854ba3",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "798148c6-6f43-4444-8cc3-b1231e70bbd2",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "f830fe83-6f38-47f8-a43d-83ccc02c7a2a",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "09ffbd46-b2ce-4b33-aa78-bc3bf5f8a894",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "4257884b-7610-4d0a-bc4c-98523ac41abb",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "907a4207-94c0-4cd4-a6c3-14d92fa4580f",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "6069eb4d-2525-49cb-a77e-c9ac7fd35937",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "420cedbc-c819-49f6-9401-dbec7012ff41",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "1",
+          "uuid": "59e0f4fe-cfd7-45bc-a06c-6a3eea61a4e9",
+          "old_local_x_mm": -1.785999,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "49c01fc5-926f-4c59-9a89-f23b3e38c175",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "f6262854-6367-428d-aa0f-400925dfcee9",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "8cac9fa9-1cb2-485a-b2f2-6ae7d9bc8b71",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        }
+      ]
+    },
+    "Q4": {
+      "copper_pads_changed": 4,
+      "paste_apertures_changed": 16,
+      "courtyard_coordinates_changed": 2,
+      "pad_changes": [
+        {
+          "pin": "",
+          "uuid": "bad81e40-db93-4f74-8430-0c746b0cf998",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "3b376b6d-ab84-4033-9f7e-4a8e2c74aa19",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "d734d434-c7ba-4a1d-9b9b-c41b077bd4d5",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "4808cc46-b62b-46bd-9f9d-6b852d280111",
+          "old_local_x_mm": -1.785999,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "00c2762f-67d6-4f16-a014-22def8fa8086",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "660df1e1-4a2d-493b-abdd-8fd380c1043f",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "a15ee38c-42c3-4886-bf39-d6bb319b662a",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "9d5833f8-e7d1-40b7-8177-f6cf213a4b10",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "e3541990-5c66-483c-a7bc-432042ccb066",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "ebaf1f74-507b-4b29-890b-4ee7bb03982d",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "d1f659f4-dbee-4c8f-a1b1-4196e1ebed2c",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "102798af-21dd-4a4d-9215-161676f90f4c",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "5c511122-b510-4e37-ae00-62e5661a7fe4",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "336909bd-f5e3-49f3-a2e6-450bb3bab184",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "11c8052a-d489-4cd4-8542-094151ea89e8",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "74bcec80-d76d-4389-a68f-75d93b8b2660",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "1",
+          "uuid": "766076cc-a61c-44f5-b156-9351fad41796",
+          "old_local_x_mm": -1.785999,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "399d2f05-d19b-45a1-b46f-04100fd7825b",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "87241b46-4593-46ed-97b5-62621b75272b",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "d7195a3e-babc-40ce-977c-c9ec7d4f97e1",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        }
+      ]
+    },
+    "Q2": {
+      "copper_pads_changed": 4,
+      "paste_apertures_changed": 16,
+      "courtyard_coordinates_changed": 2,
+      "pad_changes": [
+        {
+          "pin": "",
+          "uuid": "e4e4fccc-d5ca-4606-8e17-a701a2a7bf8d",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "64d04f3e-413d-43b4-92a4-527be3b9bf78",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "c56145c3-2f69-4e12-b024-327528653d3d",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "67d04a42-5536-49cb-b8f1-133e530af630",
+          "old_local_x_mm": -1.785999,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "3e6a2167-0176-4b57-83a3-0ec027fe2dbd",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "7dcb2e9c-1bc1-42c2-968c-68def0eaed0a",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "8ac69de0-b3e4-4b0f-8c8d-7cfaf23ae129",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "05ea4d04-7ea8-495f-980a-dbde5a87544f",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "02e6d01c-b0d9-4bb3-ba85-31e7411e61a9",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "b42072a6-c28b-45f6-8965-6350ea78fa2e",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "d215c20a-a0f9-4497-b092-a6c99ca4b991",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "57fdf5a4-9bd0-4117-86d6-0965d580af40",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "f25a93fd-4243-40ee-9621-04dd6f50471a",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "7af602c2-ee64-47d1-8dd2-4f84b1379efc",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "f5e3adb3-42ef-44c5-8da7-95937ab02e41",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "42d347fe-5305-437c-b1f9-8fa2aba6ab72",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "1",
+          "uuid": "6ca13584-e338-47ba-9007-d2f62138ee36",
+          "old_local_x_mm": -1.785999,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "48f888b0-b9ee-4225-b067-63684644fc8d",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "a00553a0-cbe0-4211-94c7-d0ed3f996eca",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "e1ff111f-8ee9-4d66-8388-e287fdd37c14",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        }
+      ]
+    },
+    "Q1": {
+      "copper_pads_changed": 4,
+      "paste_apertures_changed": 16,
+      "courtyard_coordinates_changed": 2,
+      "pad_changes": [
+        {
+          "pin": "",
+          "uuid": "37bf5673-64b7-48d2-ad09-75329ef21a56",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "241b9218-ba44-4111-a16b-5351f723b4bf",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "d18a063e-7745-4d94-868e-583f106fa04e",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "32e58f72-e874-42c8-a0ee-9a4c0b1e8a00",
+          "old_local_x_mm": -1.785999,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "dd2fd1c0-ab11-4ae5-a9e2-a11205912307",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "2503a7d6-e11b-4d7c-b972-752c7d9cf826",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "042f6c03-496c-43de-9efa-553ad4a69f97",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "329e8b41-209c-4395-9cc9-322e08aa7975",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "2a5e5a01-c9f9-4e07-88ad-d3af797fc2eb",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "c75a43b3-069d-4cdb-b2ee-fd36155b0a6d",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "9e0ab49e-af95-4448-80d7-2d1e82f0cd23",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "a96cbaa6-a2ed-45a6-b83f-e0acc1138f13",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "0de04db4-c764-4f75-9ef6-cb75666b54e1",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "96a101be-8d57-4bc3-b88f-2bf53983df4e",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "2f892914-21b0-469a-a2fa-0fae1d83868c",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "b8a58984-766a-4fa6-879f-c70b0ff92b9e",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "1",
+          "uuid": "25ee76af-502f-4554-b548-e5088a199213",
+          "old_local_x_mm": -1.785999,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "f2acecd1-2127-45a9-8837-552f2671cf64",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "9ef665e0-4f1b-4629-b322-5a6bb0ed29b7",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "16922689-70a8-43c4-939d-2ba42b244017",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        }
+      ]
+    },
+    "Q3": {
+      "copper_pads_changed": 4,
+      "paste_apertures_changed": 16,
+      "courtyard_coordinates_changed": 2,
+      "pad_changes": [
+        {
+          "pin": "",
+          "uuid": "40d7f8b0-206b-4074-a02f-72089f95db26",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "e5a609ab-a402-46ff-858d-db965bf8cabb",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "ebe49e4f-c90d-41bd-b99e-ef3a7935ca7c",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "e5fd80cd-bc87-42be-b970-96ea62d6048a",
+          "old_local_x_mm": -1.785999,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "8e9f1736-68ce-4e05-abaf-47f118dc2f74",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "3b7ec05d-99da-4f83-8eae-d262785d88d2",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "253fb62d-9688-49e8-9524-71ed1998d2c2",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "55d50f69-f2d0-44b8-9a5a-afac1ba5b34d",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "dd83a3c9-4b61-4fae-bb5e-1ef623838d6b",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "431a527d-8420-435a-a2f4-ce7f8025a909",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "693b7b3e-aca7-4da8-b07e-a65c7ce90d5e",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "32cd3c14-6dd7-4576-b149-0a93df2b2aa6",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "4a73a46a-cd6d-4516-b16b-3abd9928b62d",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "cfed444b-b3a8-4dea-8612-a2122a7dd526",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "065cbb7f-3f0f-45be-8828-782ed7a18893",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "6191991c-364a-4bda-a637-3e8b0dbb65e6",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "1",
+          "uuid": "1349d9d9-8b41-49c6-ad2a-e36e50b174fe",
+          "old_local_x_mm": -1.785999,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "f7777f49-36ab-4bb6-857f-800111055288",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "e4a0d492-df3e-4116-a5ca-db0d23d18f97",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "bdd1a930-d520-4487-bfec-869bc1505db1",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        }
+      ]
+    },
+    "Q6": {
+      "copper_pads_changed": 4,
+      "paste_apertures_changed": 16,
+      "courtyard_coordinates_changed": 2,
+      "pad_changes": [
+        {
+          "pin": "",
+          "uuid": "b982304d-e01f-490c-9680-f472a4a9ece1",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "812dfdfb-6380-452d-8450-316ae49ab819",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "015ca699-ae71-41de-bc68-75047ad2d826",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "7cea04cf-a315-4c08-bde9-7c17179110d2",
+          "old_local_x_mm": -1.785999,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": "6e9d4f23-175b-4f3f-9ab0-6f1acefc08cf",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "1e0bc423-9252-476a-b2e1-5a109fce1ade",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "d6e64706-4799-45f9-a17d-65482d921144",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "fdfc669f-8d6c-42c0-bbb8-782ebf063bba",
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": "fae7c7d0-ab3a-473c-9dd4-ae9d26e3dd53",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "5d0bcbb3-f830-41e9-a0d9-a03b6a64caed",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "33ab7c45-36fe-4730-940e-f690cd1c7fc3",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "8313bb18-cd87-418e-8e99-373541b4975a",
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": "7226e69b-bb6b-4cb1-abf6-854315adff76",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "ba657b78-da3e-4dd1-a32a-dda3f9640ba1",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "87581da8-ec97-4c18-b3b7-3175b5eebfc2",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": "22434402-068b-489b-aa7e-783dd04aa243",
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "1",
+          "uuid": "81d4c9a9-b928-4053-b474-bca0009c178e",
+          "old_local_x_mm": -1.785999,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "a8b4685c-07f1-4892-95ef-4d32024b6574",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "8e7dc44b-f120-4f6a-b75d-a339488b4451",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": "c96c3fc1-1476-4588-8fd2-7698c3cc857f",
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        }
+      ]
+    }
+  },
+  "corrected_library": "C:\\manipulator\\_review\\s2_next\\rules\\CSD18540Q5B_DNK.kicad_mod",
+  "corrected_library_sha256": "2e8e0980fa8ebf4d9392e5b81c7a5fbc31c4998a1883b80235dc24b9acb180e2"
+}

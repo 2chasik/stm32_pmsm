@@ -34,7 +34,7 @@
 
 - [하드웨어 입구](../hardware/controller/README.md) → [현재 요구](../hardware/controller/docs/REQUIREMENTS.md) → [E8 회로 감사](../hardware/controller/docs/SCHEMATIC_REVIEW_2026-09-10.md)
 - [핀맵](../hardware/controller/docs/PINOUT_AUDIT.md), [부품/풋프린트](../hardware/controller/docs/FOOTPRINT_SELECTION.md)
-- [현재 PCB 제약 원장](../hardware/controller/docs/PCB_CONSTRAINTS.md) → [J2 직납·조립 조건](../hardware/controller/docs/MOTOR_SOLDER_PADS.md) → [P7 현재 검사 증거](../hardware/controller/verification/p7/P7_AUDIT_EVIDENCE.json). A8.1은 신규19개 외부 임시 배치/미배선이다. [P6 보고서](../hardware/controller/docs/PRE_PCB_REVIEW_P6.md)는 직납 변경 전 이력이다.
+- [현재 PCB 제약 원장](../hardware/controller/docs/PCB_CONSTRAINTS.md) → [S3 배선 원장·제작 전 체크리스트](../hardware/controller/docs/ROUTING_PLAN.md#jlcpcb-preflight) → [S3 현재 검사 증거](../hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json). 현재 사본은 S3-DRAFT-11 부분 배선이며 전체 배선·제작 검증은 미완료다. [J2 직납·조립 조건](../hardware/controller/docs/MOTOR_SOLDER_PADS.md)을 함께 확인한다.
 - [P6 입력 clamp·고온 단락 검토](../hardware/power_guard/INPUT_PROTECTION_REVIEW.md), [P6 PG 기동 보완안](../hardware/power_guard/BRAKE_STARTUP_CLOSURE.md): 공통 전원 CAD P5를 변경하지 않은 조건부 검토.
 - [24V 전원 계약·실제 회로 대조·회생 계산](../hardware/controller/docs/POWER_DESIGN_24V.md): 예정 LRS-350-24, 공통 제동부 경계와 미해결 고장
 - [외부 공통 전원부 P5](../hardware/power_guard/README.md) → [입력 충전·차단 회로/학습](../hardware/power_guard/INPUT_STAGE_DESIGN.md) → [검사 증거](../hardware/power_guard/P5_AUDIT_EVIDENCE.json). [KiCad CLI 복구·재현 절차](../hardware/power_guard/tools/KICAD_CLI_RECOVERY.md).
@@ -50,6 +50,6 @@
 - [과거 하드웨어 README](../hardware/controller/docs/HISTORY_E7_A6.md)
 - [2026-08-22 라우팅 인수인계](ROUTING_HANDOFF_2026-08-22.md)
 - [기존 PCB 배치](../hardware/controller/docs/PCB_LAYOUT_BASELINE.md), [전력 루프](../hardware/controller/docs/POWER_LOOP_PLACEMENT.md), [저노이즈 배치](../hardware/controller/docs/LOW_NOISE_PLACEMENT.md), [회전 기구](../hardware/controller/docs/ROTATED_MECHANICAL_DATUM.md)
-- [라우팅 계획](../hardware/controller/docs/ROUTING_PLAN.md), [과거 설계 방향 감사](../hardware/controller/docs/DESIGN_DIRECTION_AUDIT.md)
+- [P7 보존 검사 증거](../hardware/controller/verification/p7/P7_AUDIT_EVIDENCE.json), [P6 보고서](../hardware/controller/docs/PRE_PCB_REVIEW_P6.md), [과거 설계 방향 감사](../hardware/controller/docs/DESIGN_DIRECTION_AUDIT.md)
 
 과거의 “USB 없음”, “배선부터 시작”, “ERC 0”은 해당 리비전의 기록이다. 현재 작업 지시로 복사하지 않는다.

@@ -1,0 +1,107 @@
+{
+  "date": "2026-09-11",
+  "scope": "Before fabrication checklist: exact changed-document and verifier overlay, original evidence, and observed GUI project/local settings. Not a standalone project. Old .prl bytes are unavailable; observed UI file is not evidence of old bytes.",
+  "candidateSha256": "87757a82ca570801ee78f285fb145bbdc28a5552334e944d8d62df5f5aea5b91",
+  "changedDocuments": [
+    "hardware/controller/docs/ROUTING_PLAN.md",
+    "README.md",
+    "AGENTS.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/HANDOFF.md",
+    "docs/ROADMAP.md",
+    "docs/DECISIONS.md",
+    "docs/WORK_HISTORY.md",
+    "docs/README.md",
+    "hardware/controller/README.md",
+    "hardware/controller/verification/s3/README.md"
+  ],
+  "preexistingDrift": [
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/stm32G474.kicad_prl",
+      "expectedSha256": "31abb384af15ec5b6116e5c5acff52a7fca76bc0ea62d1f3a16bf5a88ed4e150",
+      "observedSha256": "1abc168bc124a304b7511dc4380b73d2d631a3cf9a0a4cd458770f5b347496d0"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate10a/stm32G474.kicad_pro",
+      "expectedSha256": "c5a1f717136f976c443aaaaecc12a52358f0d181b8f144d67915b1d741f38a67",
+      "observedSha256": "bd4c515461fa221ae68330a4e790023c70d1555899fb80ff7d330a09d40a1cd7"
+    }
+  ],
+  "files": [
+    {
+      "originalPath": "hardware/controller/docs/ROUTING_PLAN.md",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/docs/ROUTING_PLAN.md",
+      "sha256": "8b488f5fd37adcfccaf87c61d127f14e866ab11256c197b34b1b0495ff3607bf"
+    },
+    {
+      "originalPath": "README.md",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/README.md",
+      "sha256": "9c5c6a80eb74fe967358349e88d440e02e7220052a3e39c31ac48750a652bec9"
+    },
+    {
+      "originalPath": "AGENTS.md",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/AGENTS.md",
+      "sha256": "d46087c1e363cf1553d08efea6b1d68ee07087f774496e5c13a4c8a4083879ab"
+    },
+    {
+      "originalPath": "docs/PROJECT_STATUS.md",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/docs/PROJECT_STATUS.md",
+      "sha256": "cb869a41312901ceb295c49c2f98b79ffcd4a298f49e39de3452f8bbcfeaf362"
+    },
+    {
+      "originalPath": "docs/HANDOFF.md",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/docs/HANDOFF.md",
+      "sha256": "a0e93dc5d2e0984a3edfa758e399b6d4c2cc6599eeef5f16f799091f2cbdd749"
+    },
+    {
+      "originalPath": "docs/ROADMAP.md",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/docs/ROADMAP.md",
+      "sha256": "85b1584795dc0b28cf1542bf8f6e633d3b731c374e8d9c167ec947613da8cc23"
+    },
+    {
+      "originalPath": "docs/DECISIONS.md",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/docs/DECISIONS.md",
+      "sha256": "33331cc0efad87f842ab71cd1157980f2cea751cee6268a69b60fb02c8d267e3"
+    },
+    {
+      "originalPath": "docs/WORK_HISTORY.md",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/docs/WORK_HISTORY.md",
+      "sha256": "bd09e0680ae82fad30fbc78af5e93687e5cf986c6e4829bb071384776b7a84f0"
+    },
+    {
+      "originalPath": "docs/README.md",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/docs/README.md",
+      "sha256": "2fc14353852cb9a2106ace416d5b54b9fc852a1bed86d250e67aa8dff86ddf75"
+    },
+    {
+      "originalPath": "hardware/controller/README.md",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/README.md",
+      "sha256": "12fbbbe87aab60255d9bce70a93a69756501442e60e7c18940d22f562222bfba"
+    },
+    {
+      "originalPath": "hardware/controller/verification/s3/README.md",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/verification/s3/README.md",
+      "sha256": "e2275feea97fd7686ce82679320be41f21c0ac1c857c7292fdc3654081db9a1d"
+    },
+    {
+      "originalPath": "hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json",
+      "sha256": "e173d08bf184aaad199cefe6f2ff4610569f1cdbd149ce3403874f7dc605a9e9"
+    },
+    {
+      "originalPath": "hardware/controller/tools/verify_s3_routing.js",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/tools/verify_s3_routing.js",
+      "sha256": "dd785ba696291c8dadac7457c20a55d883cc37a1b9ce43528905c46db9b34c62"
+    },
+    {
+      "originalPath": "hardware/controller/verification/s3/candidate10a/stm32G474.kicad_pro",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/verification/s3/candidate10a/stm32G474.kicad_pro",
+      "sha256": "bd4c515461fa221ae68330a4e790023c70d1555899fb80ff7d330a09d40a1cd7"
+    },
+    {
+      "originalPath": "hardware/controller/verification/s3/candidate10a/stm32G474.kicad_prl",
+      "archivedPath": "hardware/controller/archive/s3_10a_before_checklist/hardware/controller/verification/s3/candidate10a/stm32G474.kicad_prl",
+      "sha256": "1abc168bc124a304b7511dc4380b73d2d631a3cf9a0a4cd458770f5b347496d0"
+    }
+  ]
+}

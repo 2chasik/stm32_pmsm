@@ -1,4 +1,18 @@
-# 현재 상태 — 하나의 기준표
+# 현재 상태 — S3 배선 진행
+
+2026-09-11. [S3-DRAFT-11 PCB](../hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)를 같은 폴더의 프로젝트·회로·라이브러리와 함께 연다. 수치·파일 해시는 [현재 증거](../hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json), 판단과 대안은 [배선 원장](../hardware/controller/docs/ROUTING_PLAN.md)이 소유한다.
+
+**이번 반영:** W상→J2 출력과 퓨즈–벌크/TVS·입력 접지 일부를 연결하고 드라이버 출구·온도 측정선을 조정했다. 게이트·측정 20/24개 분기 연결 확인; 미연결 U_SH, V_GL, V_GH, W_GH. 선분 607개·비아 70개·zone 0개, native DRC 위반 201건·미연결 218건·회로 parity 0건이다. 전체 배선·제조·구동 검증은 미완료다.
+
+- 부품 종류·구매 수량 변화 0개. S2-08 대비 허용한 배치 변경은 22개이며, 외곽·장착홀·U4 축/면·J2 3시·J1 서비스 홀·패드/넷 계약을 유지했다.
+- 기존 Q6 전력 패드 2개의 엔코더 중앙 영역 침범을 새로 발견했다. W 묶음을 추가로 왼쪽 0.5mm 옮겼고, 패드와 배선까지 범위를 넓힌 native 검사를 기록했다. 이전 HSE 검사로 엔코더 패드까지 확인했다고 하지 않는다.
+- 구리 간격·단락·courtyard·동박 외곽·dangling·회로 parity의 최종 결과와 gate 실제 연결은 증거 파일을 따른다. 이 도형 결과는 게이트 왕복·Kelvin·전류/열·전체 노이즈 합격이 아니다.
+- 110넷/17클래스와 검토용 4층/공칭 1.6mm 적층을 유지했다. 새 PCB·프로젝트·규칙 묶음으로 native 검사를 수행했으며, 이전10A의 프로젝트 저장 표현 예외를 새 파일에 적용하지 않는다.
+- 전체 FET/로컬캡 공급, 션트→벌크→입력 고전류 귀환, 게이트/측정 전기 검토, MCU/DRV 전원·신호·USB/CAN·GND 면과 제조 문제가 남는다. Kelvin 비아의 실제 저장 UUID와 면 분리 미구현 상태는 [쓰기 기록](../hardware/controller/verification/s3/implementation/write_report11.json)에 있다.
+- [제작 체크리스트 FAB-01~12](../hardware/controller/docs/ROUTING_PLAN.md#jlcpcb-preflight)는 모두 미완료다. 일부 배선 진전만으로 체크하지 않았다. 5A RMS/상은 모터 정격이 알려지지 않은 상태의 잠정 PCB 검토점이다.
+- P7/S2-08/IOC와 [S3-10A의 당시 입력·증거](../hardware/controller/archive/s3_draft10a/ARCHIVE.md)를 보존했다. 사용자 요청에 따라 현재 문서·CAD·검증 이력을 기존 GitHub main에 함께 반영한다. [마감 범위·재현 조건](WORK_HISTORY.md#github-s3-checkpoint)과 Git 이력을 확인한다. 제조·통전은 수행하지 않았다.
+
+## 아래는 보존한 P7 원본의 상태와 종료 기록
 
 > **현재 마감 기준 P7.** native 검사는 [P7 증거](../hardware/controller/verification/p7/P7_AUDIT_EVIDENCE.json), 실제 폴더·Git 반영은 [마감 기록](SESSION_CLOSE_P7.md)을 확인한다. [P6 보류와 P7 처리 경계](P6_DEPLOYMENT_HOLD.md).
 

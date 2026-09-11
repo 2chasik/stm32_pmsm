@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "MotorDriver_Footprints")(type "KiCad")(uri "${KIPRJMOD}/MotorDriver_Footprints.pretty")(options "")(descr "Project-local verified motor-controller footprints"))
+)

@@ -7,12 +7,13 @@ const maintained=[
  'README.md','AGENTS.md','docs/README.md','docs/PROJECT_CHARTER.md','docs/SYSTEM_ARCHITECTURE.md','hardware/power_guard/README.md','hardware/power_guard/STARTUP_INPUT_REVIEW.md',
  'hardware/power_guard/INPUT_STAGE_DESIGN.md','hardware/power_guard/tools/KICAD_CLI_RECOVERY.md',
  'hardware/power_guard/INPUT_PROTECTION_REVIEW.md','hardware/power_guard/BRAKE_STARTUP_CLOSURE.md',
- 'hardware/controller/docs/PCB_CONSTRAINTS.md','hardware/controller/docs/PRE_PCB_REVIEW_P6.md','hardware/controller/docs/MOTOR_SOLDER_PADS.md',
+ 'hardware/controller/docs/PCB_CONSTRAINTS.md','hardware/controller/docs/ROUTING_PLAN.md','hardware/controller/verification/s3/README.md','hardware/controller/docs/PRE_PCB_REVIEW_P6.md','hardware/controller/docs/MOTOR_SOLDER_PADS.md',
+ 'hardware/controller/docs/CSD18540Q5B_FOOTPRINT.md','hardware/controller/docs/FOOTPRINT_SELECTION.md',
  'docs/BUDGET.md','docs/ROADMAP.md','docs/DECISIONS.md','docs/DOCUMENTATION_POLICY.md',
  'docs/MECHANICAL_BASELINE.md','docs/VISUAL_OVERVIEW.md','docs/PROJECT_STATUS.md','docs/HANDOFF.md','docs/SESSION_CLOSE_P7.md',
  'docs/STUDY_GUIDE.md','docs/WORK_HISTORY.md','hardware/controller/README.md',
  'hardware/controller/docs/ELECTRICAL_FIXES_E9.md','hardware/controller/docs/POWER_DESIGN_24V.md','hardware/controller/docs/REQUIREMENTS.md','hardware/controller/docs/PINOUT_AUDIT.md',
- 'hardware/controller/tools/README.md','firmware/stm32g474_foc/README.md',
+ 'hardware/controller/tools/README.md','hardware/controller/verification/s2/README.md','firmware/stm32g474_foc/README.md',
  'firmware/stm32g474_foc/docs/IOC_AUDIT_2026-09-10.md'
 ];
 const resolve=rel=>overlay&&fs.existsSync(path.join(overlay,rel))?path.join(overlay,rel):path.join(repo,rel);
@@ -42,7 +43,8 @@ const req=fs.readFileSync(resolve('hardware/controller/docs/REQUIREMENTS.md'),'u
 check(req.includes('PCBA 6개'),'Requirements must use latest six-board target');
 check(req.includes('LRS-350-24') && req.includes('구매는 나중'),'Requirements must preserve planned PSU and deferred purchase');
 const power=fs.readFileSync(resolve('hardware/controller/docs/POWER_DESIGN_24V.md'),'utf8');
-check(power.includes('실제 회로는 **E9 그대로**'),'Power study must not claim a new schematic revision');
+check(power.includes('실제 회로는 **E9 그대로**') || power.includes('관절 전기 토폴로지는 **E9 그대로**'),
+ 'Power study must preserve E9 electrical topology while identifying implementation changes');
 check(power.includes('아직 하드웨어/펌웨어 값이 아님'),'Candidate brake thresholds must remain explicitly tentative');
 const pe=JSON.parse(fs.readFileSync(resolve('hardware/controller/docs/POWER_AUDIT_EVIDENCE.json'),'utf8'));
 check(pe.report.status==='PASS_STATIC_STUDY_ONLY_NOT_PROTECTION_READY','Power evidence must stay static-study-only');
@@ -84,5 +86,5 @@ for(const file of ['docs/HANDOFF.md','hardware/controller/README.md']){
  check(!body.includes('USB-C 회로는 없다')&&!body.includes('USB-C circuitry is not included'),'Stale USB claim in current '+file);
 }
 console.log(`${errors.length?'FAIL':'PASS'}: ${checks} documentation/evidence checks; ${maintained.length} maintained Markdown documents; ${links} local links.`);
-console.log('Scope: current links/fences, IOC and historical P1/P2/P3 hashes and selected stale-claim guards. verify_pre_pcb.js checks live P7; --historical-p6 checks P6 archived input hashes. Historical P5 uses archive/p5_baseline overlay. Not semantic proof, native rendering or web-link availability.');
+console.log('Scope: current links/fences, IOC and historical P1/P2/P3 hashes and selected stale-claim guards. verify_pre_pcb.js checks the S3 partial-routing review when its evidence exists; --historical-s2-08/--historical-p7/--historical-p6 check preserved history. Historical P5 uses archive/p5_baseline overlay. Not semantic proof, native rendering or web-link availability.');
 errors.forEach(e=>console.error(e));if(errors.length)process.exitCode=1;

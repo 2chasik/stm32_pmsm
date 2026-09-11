@@ -1,0 +1,2308 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "id": "FETbaselineOutlineSetupUnchanged",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C13",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R505",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R302",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C503",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C25",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:FB1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C7",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R2",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R503",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R14",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C502",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C_IN1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C_BUS1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C8",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C11",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C501",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:Q501",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C12",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:U1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R401",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R10",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:SW1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C3",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C_BUS5",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C2",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:Y1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:D301",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:J5",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:J1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:H2",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R502",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R507",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:U501",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:TH501",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R501",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C4",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R504",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C6",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C301",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R12",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:F1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:J3",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C_BUS6",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:SW2",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C9",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:J6",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R506",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:D3",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C24",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R11",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C5",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:H4",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:U502",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:H3",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C401",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:U3",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R13",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C23",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:H1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C_BUS4",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:D2",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C10",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C18",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R7",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R205",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C304",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R209",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C302",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R206",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R5",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C14",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C_BUS8",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C_IN2",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C19",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R306",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:D1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R402",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:U4",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C22",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R207",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C_BUS9",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C_BUS3",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C_BUS10",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R304",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R8",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:U2",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R204",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R6",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:D_TVS1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C17",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R201",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:J2",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C21",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R3",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C303",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C16",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C_BUS2",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C_BUS7",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R203",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C20",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R301",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R303",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:L1",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R307",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R202",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R208",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R4",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:C15",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R9",
+      "pass": true
+    },
+    {
+      "id": "FETbaselineOtherFootprint:R305",
+      "pass": true
+    },
+    {
+      "id": "FETonlyDocumentedCoordinates:Q1",
+      "pass": true
+    },
+    {
+      "id": "FETexactExpandedCourtyard:Q1",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:0",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:0",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:1",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:1",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:2",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:2",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:3",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:3",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:4",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:4",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:5",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:5",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:6",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:6",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:7",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:7",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:8",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:8",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:9",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:9",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:10",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:10",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:11",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:11",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:12",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:12",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:13",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:13",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:14",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:14",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q1:15",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:15",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:16",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:17",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:18",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:19",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:20",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:21",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:22",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:23",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q1:24",
+      "pass": true
+    },
+    {
+      "id": "FET4Copper16Stencil:Q1",
+      "pass": true
+    },
+    {
+      "id": "FETonlyDocumentedCoordinates:Q2",
+      "pass": true
+    },
+    {
+      "id": "FETexactExpandedCourtyard:Q2",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:0",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:0",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:1",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:1",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:2",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:2",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:3",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:3",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:4",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:4",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:5",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:5",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:6",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:6",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:7",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:7",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:8",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:8",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:9",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:9",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:10",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:10",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:11",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:11",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:12",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:12",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:13",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:13",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:14",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:14",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q2:15",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:15",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:16",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:17",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:18",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:19",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:20",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:21",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:22",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:23",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q2:24",
+      "pass": true
+    },
+    {
+      "id": "FET4Copper16Stencil:Q2",
+      "pass": true
+    },
+    {
+      "id": "FETonlyDocumentedCoordinates:Q3",
+      "pass": true
+    },
+    {
+      "id": "FETexactExpandedCourtyard:Q3",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:0",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:0",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:1",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:1",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:2",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:2",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:3",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:3",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:4",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:4",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:5",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:5",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:6",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:6",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:7",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:7",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:8",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:8",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:9",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:9",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:10",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:10",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:11",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:11",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:12",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:12",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:13",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:13",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:14",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:14",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q3:15",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:15",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:16",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:17",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:18",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:19",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:20",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:21",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:22",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:23",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q3:24",
+      "pass": true
+    },
+    {
+      "id": "FET4Copper16Stencil:Q3",
+      "pass": true
+    },
+    {
+      "id": "FETonlyDocumentedCoordinates:Q4",
+      "pass": true
+    },
+    {
+      "id": "FETexactExpandedCourtyard:Q4",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:0",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:0",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:1",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:1",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:2",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:2",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:3",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:3",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:4",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:4",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:5",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:5",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:6",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:6",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:7",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:7",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:8",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:8",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:9",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:9",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:10",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:10",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:11",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:11",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:12",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:12",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:13",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:13",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:14",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:14",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q4:15",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:15",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:16",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:17",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:18",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:19",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:20",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:21",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:22",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:23",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q4:24",
+      "pass": true
+    },
+    {
+      "id": "FET4Copper16Stencil:Q4",
+      "pass": true
+    },
+    {
+      "id": "FETonlyDocumentedCoordinates:Q5",
+      "pass": true
+    },
+    {
+      "id": "FETexactExpandedCourtyard:Q5",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:0",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:0",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:1",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:1",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:2",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:2",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:3",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:3",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:4",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:4",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:5",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:5",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:6",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:6",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:7",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:7",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:8",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:8",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:9",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:9",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:10",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:10",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:11",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:11",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:12",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:12",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:13",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:13",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:14",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:14",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q5:15",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:15",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:16",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:17",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:18",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:19",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:20",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:21",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:22",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:23",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q5:24",
+      "pass": true
+    },
+    {
+      "id": "FET4Copper16Stencil:Q5",
+      "pass": true
+    },
+    {
+      "id": "FETonlyDocumentedCoordinates:Q6",
+      "pass": true
+    },
+    {
+      "id": "FETexactExpandedCourtyard:Q6",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:0",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:0",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:1",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:1",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:2",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:2",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:3",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:3",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:4",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:4",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:5",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:5",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:6",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:6",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:7",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:7",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:8",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:8",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:9",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:9",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:10",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:10",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:11",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:11",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:12",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:12",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:13",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:13",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:14",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:14",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:Q6:15",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:15",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:16",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:17",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:18",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:19",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:20",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:21",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:22",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:23",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:Q6:24",
+      "pass": true
+    },
+    {
+      "id": "FET4Copper16Stencil:Q6",
+      "pass": true
+    },
+    {
+      "id": "FETonlyDocumentedCoordinates:localLibrary",
+      "pass": true
+    },
+    {
+      "id": "FETexactExpandedCourtyard:localLibrary",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:0",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:1",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:2",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:3",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:4",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:5",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:6",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:7",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:8",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:9",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:9",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:10",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:10",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:11",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:11",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:12",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:12",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:13",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:13",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:14",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:14",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:15",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:15",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:16",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:16",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:17",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:17",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:18",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:18",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:19",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:19",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:20",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:20",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:21",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:21",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:22",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:22",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:23",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:23",
+      "pass": true
+    },
+    {
+      "id": "FETknownStencilColumn:localLibrary:24",
+      "pass": true
+    },
+    {
+      "id": "FETcorrectedPadX:localLibrary:24",
+      "pass": true
+    },
+    {
+      "id": "FET4Copper16Stencil:localLibrary",
+      "pass": true
+    },
+    {
+      "id": "same118References",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C13",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R505",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R302",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C503",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C25",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:FB1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C7",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R2",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R503",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R14",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C502",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C_IN1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C_BUS1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C8",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C11",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C501",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:Q501",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C12",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:U1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R401",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R10",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:SW1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C3",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C_BUS5",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C2",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:Y1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:D301",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:J5",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:H2",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R502",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R507",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:U501",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:TH501",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R501",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C4",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R504",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C6",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C301",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R12",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:F1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:J3",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C_BUS6",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:SW2",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C9",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:J6",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R506",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:D3",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C24",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R11",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C5",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:H4",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:U502",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:H3",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C401",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:U3",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R13",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C23",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:H1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C_BUS4",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:D2",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C10",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C18",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R7",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R205",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C304",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R209",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:Q5",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C302",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R206",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R5",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C14",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C_BUS8",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:Q4",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C_IN2",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C19",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R306",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:D1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R402",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:U4",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C22",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R207",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C_BUS9",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C_BUS3",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C_BUS10",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R304",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R8",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:U2",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:Q2",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R204",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R6",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:D_TVS1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:Q1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C17",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:Q3",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R201",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:Q6",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:J2",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C21",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R3",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C303",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C16",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C_BUS2",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C_BUS7",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R203",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C20",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R301",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R303",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:L1",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R307",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R202",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R208",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R4",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:C15",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R9",
+      "pass": true
+    },
+    {
+      "id": "preservedElectricalLandPattern:R305",
+      "pass": true
+    },
+    {
+      "id": "fixedMechanicalOrOutlet:H1",
+      "pass": true
+    },
+    {
+      "id": "fixedMechanicalOrOutlet:H2",
+      "pass": true
+    },
+    {
+      "id": "fixedMechanicalOrOutlet:H3",
+      "pass": true
+    },
+    {
+      "id": "fixedMechanicalOrOutlet:H4",
+      "pass": true
+    },
+    {
+      "id": "fixedMechanicalOrOutlet:U4",
+      "pass": true
+    },
+    {
+      "id": "fixedMechanicalOrOutlet:J2",
+      "pass": true
+    },
+    {
+      "id": "boardOutlineSetupAndRoutingUnchanged",
+      "pass": true
+    },
+    {
+      "id": "J1sameIdentityAndSchematicPath",
+      "pass": true
+    },
+    {
+      "id": "J1fiveUniqueNumberedHoles",
+      "pass": true
+    },
+    {
+      "id": "J1pinNetIdentity:1",
+      "pass": true
+    },
+    {
+      "id": "J1platedHoleAndCopper:1",
+      "pass": true
+    },
+    {
+      "id": "J1centered2_54mmRow:1",
+      "pass": true
+    },
+    {
+      "id": "J1pinNetIdentity:2",
+      "pass": true
+    },
+    {
+      "id": "J1platedHoleAndCopper:2",
+      "pass": true
+    },
+    {
+      "id": "J1centered2_54mmRow:2",
+      "pass": true
+    },
+    {
+      "id": "J1pinNetIdentity:3",
+      "pass": true
+    },
+    {
+      "id": "J1platedHoleAndCopper:3",
+      "pass": true
+    },
+    {
+      "id": "J1centered2_54mmRow:3",
+      "pass": true
+    },
+    {
+      "id": "J1pinNetIdentity:4",
+      "pass": true
+    },
+    {
+      "id": "J1platedHoleAndCopper:4",
+      "pass": true
+    },
+    {
+      "id": "J1centered2_54mmRow:4",
+      "pass": true
+    },
+    {
+      "id": "J1pinNetIdentity:5",
+      "pass": true
+    },
+    {
+      "id": "J1platedHoleAndCopper:5",
+      "pass": true
+    },
+    {
+      "id": "J1centered2_54mmRow:5",
+      "pass": true
+    },
+    {
+      "id": "J1frontServiceFace",
+      "pass": true
+    },
+    {
+      "id": "J1notPurchasedOrMachinePlaced",
+      "pass": true
+    },
+    {
+      "id": "J1noConnectorModel",
+      "pass": true
+    },
+    {
+      "id": "J1singleInstance:stm32G474.kicad_sch",
+      "pass": true
+    },
+    {
+      "id": "J1instanceOnlyMetadata:stm32G474.kicad_sch",
+      "pass": true
+    },
+    {
+      "id": "schematicOtherNodesUnchanged:stm32G474.kicad_sch",
+      "pass": true
+    },
+    {
+      "id": "J1schematicExclusions:stm32G474.kicad_sch",
+      "pass": true
+    },
+    {
+      "id": "J1schematicPCBImplementationMatch:stm32G474.kicad_sch",
+      "pass": true
+    },
+    {
+      "id": "exactlyOneSchematicSheetChanged",
+      "pass": true
+    },
+    {
+      "id": "schematicGraphExactlyPreserved",
+      "pass": true
+    },
+    {
+      "id": "J1ProjectLocalFootprint",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "changedSheets": [
+    "stm32G474.kicad_sch"
+  ],
+  "j1Footprint": "MotorDriver_Footprints:SWD_SolderHoles_1x05_P2.54mm_D1.0mm_Pad2.0mm",
+  "electricalGraphPreserved": true,
+  "qualified": false
+}

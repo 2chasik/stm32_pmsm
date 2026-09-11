@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "action": "DRC",
+  "success": false,
+  "wrapperExitCode": 5,
+  "actualExitCode": 5,
+  "timedOut": false,
+  "stdout": "206 개의 위반 발견\r\n296개의 미연결 항목 발견\r\n0 회로도 패리티 문제 발견\r\nDRC 보고서를 C:/manipulator/_review/s2_next/drc05.json에 저장함\r\n",
+  "stderr": "",
+  "source": "C:\\manipulator\\_review\\s2_next\\native05\\stm32G474.kicad_pcb",
+  "sourceSha256Before": "1BDA11F1D56C0D90E45A792A1F544E8739DE10B7371A77B85464BEAC2E97AF96",
+  "sourceSha256After": "1BDA11F1D56C0D90E45A792A1F544E8739DE10B7371A77B85464BEAC2E97AF96",
+  "sourceUnchanged": true,
+  "output": "C:\\manipulator\\_review\\s2_next\\drc05.json",
+  "outputPresent": true,
+  "exe": "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+  "fileVersion": "10.0.5.50609",
+  "productVersion": "10.0.5",
+  "arguments": [
+    "pcb",
+    "drc",
+    "--format",
+    "json",
+    "--severity-all",
+    "--schematic-parity",
+    "--exit-code-violations",
+    "--output",
+    "C:\\manipulator\\_review\\s2_next\\drc05.json",
+    "C:\\manipulator\\_review\\s2_next\\native05\\stm32G474.kicad_pcb"
+  ],
+  "isolatedConfig": "C:\\manipulator\\_review\\s2_next\\runtime-final05\\config",
+  "isolatedDocuments": "C:\\manipulator\\_review\\s2_next\\runtime-final05\\documents",
+  "recordPath": "C:\\manipulator\\_review\\s2_next\\runtime-final05\\runs\\4268c08f2057418dacedbebd0ff7f416\\result.json",
+  "elapsedMilliseconds": 5104,
+  "failureReasons": [
+    "Native CLI exited with code 5"
+  ],
+  "hardwareQualified": false
+}

@@ -1,5 +1,9 @@
 # 실행 계획 — 통과 조건으로 진행하기
 
+G2~G3의 실제 진행표는 **[JLCPCB 제작 전 체크리스트 FAB-01~12](../hardware/controller/docs/ROUTING_PLAN.md#jlcpcb-preflight)**다. 체크의 근거·리비전·확인일은 그 원장에만 기록한다. 제작 전 설계 검토/시험 계획과 시제품 수령 후 G4 실측을 구분한다.
+
+**2026-09-11 진행 갱신:** G2의 S3-DRAFT-11에 W 출력·퓨즈/벌크/TVS·부분 입력 귀환 및 드라이버 배선을 반영했다. 게이트·측정 20/24개 분기 연결 확인; 미연결 U_SH, V_GL, V_GH, W_GH. 전원/귀환·전체 전기 검토와 제작 단계는 미완료다. [현재 상태](PROJECT_STATUS.md)와 [인수인계](HANDOFF.md)가 아래 역사적 순서보다 우선한다.
+
 역할: L1 / 작업 순서와 완료 판정. 날짜: 2026-09-10.
 상위: [헌장](PROJECT_CHARTER.md). 현재 위치: [PROJECT_STATUS](PROJECT_STATUS.md). 담당: 기본적으로 사용자+현재 작업자.
 

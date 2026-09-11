@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "evidenceType": "observed_stackup_guard_regression_results",
+  "recordedFromCompletedRuns": true,
+  "additionalExecutionPerformedForThisRecord": false,
+  "tool": "hardware/controller/tools/apply_routing_plan.py",
+  "toolSha256": "495ba5757a52d95db08055327d72484b156310cece3a5247654c91b890ea236e",
+  "sourceBase10a": "hardware/controller/verification/s3/implementation/unrouted_base10a.kicad_pcb",
+  "sourceBase10aSha256": "60dd4462124527ebcdd6038f1869bdcb3de0e80f8a34ad62ef7cf2f48acf67f8",
+  "scope": "Results observed from in-memory calls to stackup_contract using existing PCB text, plus one actual writer CLI invocation against a source without stackup. This record does not claim a positive routing write or hardware qualification.",
+  "regressionChecks": [
+    {
+      "name": "Native added loss 0.02 and finish None accepted",
+      "pass": true
+    },
+    {
+      "name": "CRLF and LF produce identical layer contract",
+      "pass": true
+    },
+    {
+      "name": "New base10a exact source stackup accepted",
+      "pass": true
+    },
+    {
+      "name": "Old base10 missing stackup fails closed",
+      "pass": true
+    },
+    {
+      "name": "Changed copper thickness rejected",
+      "pass": true
+    },
+    {
+      "name": "Changed material rejected",
+      "pass": true
+    },
+    {
+      "name": "Changed dielectric epsilon rejected",
+      "pass": true
+    },
+    {
+      "name": "Unsupported mask thickness rejected",
+      "pass": true
+    },
+    {
+      "name": "Different native loss value rejected",
+      "pass": true
+    },
+    {
+      "name": "Different finish rejected",
+      "pass": true
+    },
+    {
+      "name": "All input CAD bytes unchanged",
+      "pass": true,
+      "inputs": [
+        "_review/s3/rules/stackup_candidate/stm32G474.kicad_pcb",
+        "_review/s3/rules/stackup_candidate/native_roundtrip.kicad_pcb",
+        "hardware/controller/verification/s3/implementation/unrouted_base10.kicad_pcb",
+        "hardware/controller/verification/s3/implementation/unrouted_base10a.kicad_pcb"
+      ]
+    }
+  ],
+  "regressionSummary": {
+    "passed": 11,
+    "failed": 0
+  },
+  "actualMissingStackupCliProbe": {
+    "source": "hardware/controller/verification/s3/implementation/unrouted_base10.kicad_pcb",
+    "expectedSourceSha256": "20162ab5345d90612638b2580d7590f016b6254937bddcf98321fcf62a15bffc",
+    "project": "hardware/controller/verification/s3/candidate10/stm32G474.kicad_pro",
+    "plan": "hardware/controller/verification/s3/implementation/routing_plan10.json",
+    "requestedOutput": "_review/s3/rules/guard_rejection_should_not_write.kicad_pcb",
+    "requestedReport": "_review/s3/rules/guard_rejection_should_not_write.json",
+    "actualExitCode": 1,
+    "exception": "ValueError: Expected exactly one stackup in PCB stackup contract",
+    "outputCreated": false,
+    "reportCreated": false,
+    "rejectedBeforeNativeLoadOrWrite": true,
+    "pass": true
+  },
+  "pass": true,
+  "qualified": false,
+  "limitations": [
+    "This is an observed-result record, not a standalone executable test harness.",
+    "The native-default compatibility check compared an existing native roundtrip PCB with its original stackup input; it did not perform another native save.",
+    "Positive writer output and native stackup flags belong to the separate final 10A writer report.",
+    "These checks do not qualify impedance, finish, current capacity, thermal performance, noise performance or fabrication."
+  ]
+}

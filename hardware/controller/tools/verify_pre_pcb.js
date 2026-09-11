@@ -2,9 +2,18 @@
 'use strict';
 const fs=require('fs'), path=require('path'), crypto=require('crypto');
 const root=path.resolve(__dirname,'../../..');
-// P7 is the live audit. P6 stays immutable evidence using a changed-input overlay.
+if(process.argv.includes('--historical-s2-08')){
+ require('../archive/s2_draft08/hardware/controller/tools/verify_s2_placement.js');return;
+}
+if(!process.argv.some(a=>/^--historical-/.test(a))&&fs.existsSync(path.join(root,'hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json'))){
+ require('./verify_s3_routing.js');return;
+}
+// S2 is a review copy, never a replacement for the source PCB. Historical
+// P7/P6 audits retain their pinned changed-input overlays.
 if (!process.argv.includes('--historical-p6')) {
- require('./verify_motor_solder.js');
+ const s2=path.join(root,'hardware/controller/verification/s2/S2_AUDIT_EVIDENCE.json');
+ require(!process.argv.includes('--historical-p7')&&fs.existsSync(s2)
+  ? './verify_s2_placement.js' : './verify_motor_solder.js');
  return;
 }
 const historical=p=>{

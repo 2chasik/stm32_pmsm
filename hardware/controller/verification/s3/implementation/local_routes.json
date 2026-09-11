@@ -1,0 +1,493 @@
+{
+  "sourceSha256": "b9dc7e900a80b592d96661dcd7f0db9a4a00ac22e97847cb0ab42e0665ae8088",
+  "qualified": false,
+  "segments": [
+    {
+      "name": "CURRENT_U_FILTER",
+      "net": "/CUR_U",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        96.3,
+        100.075
+      ],
+      "end": [
+        95.5,
+        98.875
+      ]
+    },
+    {
+      "name": "CURRENT_U_FILTER",
+      "net": "/CUR_U",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        95.5,
+        98.875
+      ],
+      "end": [
+        95.5,
+        97.775
+      ]
+    },
+    {
+      "name": "CURRENT_U_FILTER",
+      "net": "/CUR_U",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        95.5,
+        97.775
+      ],
+      "end": [
+        96.3,
+        96.825
+      ]
+    },
+    {
+      "name": "CURRENT_V_FILTER",
+      "net": "/CUR_V",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        98.1,
+        100.075
+      ],
+      "end": [
+        97.3,
+        98.875
+      ]
+    },
+    {
+      "name": "CURRENT_V_FILTER",
+      "net": "/CUR_V",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        97.3,
+        98.875
+      ],
+      "end": [
+        97.3,
+        97.775
+      ]
+    },
+    {
+      "name": "CURRENT_V_FILTER",
+      "net": "/CUR_V",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        97.3,
+        97.775
+      ],
+      "end": [
+        98.1,
+        96.825
+      ]
+    },
+    {
+      "name": "CURRENT_W_FILTER",
+      "net": "/CUR_W",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        102.275,
+        101.1
+      ],
+      "end": [
+        99.9,
+        100.125
+      ]
+    },
+    {
+      "name": "VDD_C1",
+      "net": "+3.3V",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        102.45,
+        83.225
+      ],
+      "end": [
+        102.175,
+        85.45
+      ]
+    },
+    {
+      "name": "VDD_C3",
+      "net": "+3.3V",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        90.725,
+        81.4
+      ],
+      "end": [
+        92.75,
+        83.525
+      ]
+    },
+    {
+      "name": "VDDA_VREF",
+      "net": "+3.3VA",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        102.175,
+        87.45
+      ],
+      "end": [
+        102.175,
+        86.95
+      ]
+    },
+    {
+      "name": "VDDA_C6_C7",
+      "net": "+3.3VA",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        104.0,
+        84.225
+      ],
+      "end": [
+        105.725,
+        84.2
+      ]
+    },
+    {
+      "name": "VDDA_C7_C8",
+      "net": "+3.3VA",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        105.725,
+        84.2
+      ],
+      "end": [
+        106.825,
+        85.0
+      ]
+    },
+    {
+      "name": "VDDA_C7_C8",
+      "net": "+3.3VA",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        106.825,
+        85.0
+      ],
+      "end": [
+        108.125,
+        85.0
+      ]
+    },
+    {
+      "name": "VDDA_C7_C8",
+      "net": "+3.3VA",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        108.125,
+        85.0
+      ],
+      "end": [
+        108.725,
+        84.7
+      ]
+    },
+    {
+      "name": "VDDA_C7_C9",
+      "net": "+3.3VA",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        105.725,
+        84.2
+      ],
+      "end": [
+        107.25,
+        82.725
+      ]
+    },
+    {
+      "name": "NTC_DIV_SENSOR",
+      "net": "NTC_DIV",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        115.325,
+        100.0
+      ],
+      "end": [
+        118.0,
+        101.325
+      ]
+    },
+    {
+      "name": "POWER_LED",
+      "net": "Net-(D2-A)",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        108.0,
+        103.0
+      ],
+      "end": [
+        110.1,
+        103.7
+      ]
+    },
+    {
+      "name": "POWER_LED",
+      "net": "Net-(D2-A)",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        110.1,
+        103.7
+      ],
+      "end": [
+        112.3,
+        103.9
+      ]
+    },
+    {
+      "name": "POWER_LED",
+      "net": "Net-(D2-A)",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        112.3,
+        103.9
+      ],
+      "end": [
+        112.7,
+        103.5
+      ]
+    },
+    {
+      "name": "POWER_LED",
+      "net": "Net-(D2-A)",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        112.7,
+        103.5
+      ],
+      "end": [
+        112.6,
+        102.2
+      ]
+    },
+    {
+      "name": "POWER_LED",
+      "net": "Net-(D2-A)",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        112.6,
+        102.2
+      ],
+      "end": [
+        112.0,
+        100.9375
+      ]
+    }
+  ],
+  "vias": [],
+  "connections": [
+    {
+      "name": "CURRENT_U_FILTER",
+      "from": "R10.2",
+      "to": "C23.1",
+      "net": "/CUR_U",
+      "connected": true,
+      "planner": "maze",
+      "lengthMM": 3.784,
+      "adopted": true
+    },
+    {
+      "name": "CURRENT_V_FILTER",
+      "from": "R11.2",
+      "to": "C24.1",
+      "net": "/CUR_V",
+      "connected": true,
+      "planner": "maze",
+      "lengthMM": 3.784,
+      "adopted": true
+    },
+    {
+      "name": "CURRENT_W_FILTER",
+      "from": "R12.2",
+      "to": "C25.1",
+      "net": "/CUR_W",
+      "connected": true,
+      "planner": "direct",
+      "lengthMM": 2.567,
+      "adopted": true
+    },
+    {
+      "name": "NRST_LOCAL",
+      "from": "C13.1",
+      "to": "U1.7",
+      "net": "/NRST",
+      "connected": true,
+      "planner": "maze",
+      "lengthMM": 21.003,
+      "adopted": false,
+      "reason": "Long detour rejected; reposition/shorten before adoption"
+    },
+    {
+      "name": "VDD_C1",
+      "from": "C1.1",
+      "to": "U1.32",
+      "net": "+3.3V",
+      "connected": true,
+      "planner": "direct",
+      "lengthMM": 2.242,
+      "adopted": true
+    },
+    {
+      "name": "VDD_C2",
+      "from": "C2.1",
+      "to": "U1.16",
+      "net": "+3.3V",
+      "connected": false,
+      "planner": "No path within bounded search",
+      "adopted": false
+    },
+    {
+      "name": "VDD_C3",
+      "from": "C3.1",
+      "to": "U1.48",
+      "net": "+3.3V",
+      "connected": true,
+      "planner": "direct",
+      "lengthMM": 2.935,
+      "adopted": true
+    },
+    {
+      "name": "VDD_C4",
+      "from": "C4.1",
+      "to": "U1.64",
+      "net": "+3.3V",
+      "connected": true,
+      "planner": "maze",
+      "lengthMM": 20.623,
+      "adopted": false,
+      "reason": "Long detour rejected; reposition/shorten before adoption"
+    },
+    {
+      "name": "VDD_VBAT",
+      "from": "C4.1",
+      "to": "U1.1",
+      "net": "+3.3V",
+      "connected": false,
+      "planner": "No path within bounded search",
+      "adopted": false
+    },
+    {
+      "name": "VDDA_C6",
+      "from": "C6.1",
+      "to": "U1.28",
+      "net": "+3.3VA",
+      "connected": true,
+      "planner": "maze",
+      "lengthMM": 11.495,
+      "adopted": false,
+      "reason": "Long detour rejected; reposition/shorten before adoption"
+    },
+    {
+      "name": "VDDA_VREF",
+      "from": "U1.28",
+      "to": "U1.29",
+      "net": "+3.3VA",
+      "connected": true,
+      "planner": "direct",
+      "lengthMM": 0.5,
+      "adopted": true
+    },
+    {
+      "name": "VDD_FILTER_INPUT",
+      "from": "FB1.1",
+      "to": "C5.1",
+      "net": "+3.3V",
+      "connected": false,
+      "planner": "No path within bounded search",
+      "adopted": false
+    },
+    {
+      "name": "VDDA_C6_C7",
+      "from": "C6.1",
+      "to": "C7.1",
+      "net": "+3.3VA",
+      "connected": true,
+      "planner": "direct",
+      "lengthMM": 1.725,
+      "adopted": true
+    },
+    {
+      "name": "VDDA_C7_C8",
+      "from": "C7.1",
+      "to": "C8.1",
+      "net": "+3.3VA",
+      "connected": true,
+      "planner": "maze",
+      "lengthMM": 3.331,
+      "adopted": true
+    },
+    {
+      "name": "VDDA_C7_C9",
+      "from": "C7.1",
+      "to": "C9.1",
+      "net": "+3.3VA",
+      "connected": true,
+      "planner": "direct",
+      "lengthMM": 2.122,
+      "adopted": true
+    },
+    {
+      "name": "NTC_DIV_FILTER",
+      "from": "R507.1",
+      "to": "R506.2",
+      "net": "NTC_DIV",
+      "connected": true,
+      "planner": "maze",
+      "lengthMM": 30.518,
+      "adopted": false,
+      "reason": "Long detour rejected; reposition/shorten before adoption"
+    },
+    {
+      "name": "NTC_DIV_SENSOR",
+      "from": "R506.2",
+      "to": "TH501.1",
+      "net": "NTC_DIV",
+      "connected": true,
+      "planner": "direct",
+      "lengthMM": 2.985,
+      "adopted": true
+    },
+    {
+      "name": "POWER_LED",
+      "from": "R13.2",
+      "to": "D2.2",
+      "net": "Net-(D2-A)",
+      "connected": true,
+      "planner": "maze",
+      "lengthMM": 7.69,
+      "adopted": true
+    },
+    {
+      "name": "STATUS_LED_RESISTOR",
+      "from": "R14.2",
+      "to": "D3.2",
+      "net": "Net-(D3-A)",
+      "connected": false,
+      "planner": "No path within bounded search",
+      "adopted": false
+    }
+  ]
+}

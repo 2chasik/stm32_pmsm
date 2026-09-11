@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "qualified": false,
+  "pass": true,
+  "tool": "C:\\manipulator\\hardware\\controller\\tools\\audit_routing_contacts.py",
+  "toolSha256": "ccf22d80a3ee8e32eea14272d17474476ccfcafe82f0c77310fe4cb6184ee402",
+  "candidate": "C:\\manipulator\\hardware\\controller\\verification\\s3\\candidate11\\stm32G474.kicad_pcb",
+  "candidateSha256": "a3b589b0ff623116508aad31e232457516567ab7bae7cbf3e3510c2c7ff685f5",
+  "errors": [],
+  "limitations": [
+    "No current, thermal, gate-loop, analog-noise, manufacturing, or plane-isolation qualification.",
+    "Cross-layer filter projections are open noise-review findings and do not count as same-layer shorts.",
+    "Explicit PGND-to-PGND shared trunks are permitted; SN/SP contacts with other copper may occur only inside the assigned shunt pad.",
+    "Future GND planes require explicit Kelvin isolation; no zones are accepted by this audit."
+  ],
+  "nativeVersion": "10.0.5",
+  "plannedNativeCopperMatched": 677,
+  "eachNativeObjectChecked": true,
+  "duplicateCopper": [],
+  "explicitPgndDuplicateObjectCount": 0,
+  "gateFilterMembershipChecks": 403,
+  "contactProofMethod": "Native zero-clearance contact; intersection polygons rounded outward at 0.0001mm, assigned shunt pad rounded inward.",
+  "sameNetContacts": [],
+  "unexpectedSameNetContacts": [],
+  "sameNetIsolationPass": true,
+  "localSixContracts": [
+    {
+      "connection": "U_high_gate_local",
+      "segments": 7,
+      "vias": 0,
+      "exactPreservationOrWTranslation": true
+    },
+    {
+      "connection": "U_low_gate_local",
+      "segments": 4,
+      "vias": 0,
+      "exactPreservationOrWTranslation": true
+    },
+    {
+      "connection": "V_high_gate_local",
+      "segments": 19,
+      "vias": 2,
+      "exactPreservationOrWTranslation": true
+    },
+    {
+      "connection": "V_low_gate_local",
+      "segments": 18,
+      "vias": 0,
+      "exactPreservationOrWTranslation": true
+    },
+    {
+      "connection": "W_high_gate_local",
+      "segments": 2,
+      "vias": 0,
+      "exactPreservationOrWTranslation": true
+    },
+    {
+      "connection": "W_low_gate_local",
+      "segments": 7,
+      "vias": 0,
+      "exactPreservationOrWTranslation": true
+    }
+  ],
+  "localSixExactPass": true,
+  "filterLengthChange": [
+    {
+      "connection": "NTC_filter_input11",
+      "oldLengthMM": 1.5033296378372913,
+      "newLengthMM": 1.9260169612480882,
+      "oldVias": 0,
+      "newVias": 0
+    },
+    {
+      "connection": "ADC_NTC_filtered11",
+      "oldLengthMM": 11.837081661269231,
+      "newLengthMM": 12.148905422487687,
+      "oldVias": 0,
+      "newVias": 0
+    }
+  ],
+  "filterCrossLayerCopperProjections": [
+    {
+      "filterSegment": "NTC_filter_input11.0",
+      "other": "V_SP.3",
+      "net": "SPB",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "NTC_filter_input11.0",
+      "other": "V_SP.4",
+      "net": "SPB",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "NTC_filter_input11.1",
+      "other": "V_SP.3",
+      "net": "SPB",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "NTC_filter_input11.2",
+      "other": "V_SP.3",
+      "net": "SPB",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "NTC_filter_input11.4",
+      "other": "V_SH.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "NTC_filter_input11.4",
+      "other": "V_SH.1",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "NTC_filter_input11.5",
+      "other": "V_SH.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "NTC_filter_input11.5",
+      "other": "V_SH.1",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "NTC_filter_input11.5",
+      "other": "V_SH.2",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "NTC_filter_input11.6",
+      "other": "V_SH.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "NTC_filter_input11.6",
+      "other": "V_SH.1",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "NTC_filter_input11.6",
+      "other": "V_SH.2",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "ADC_NTC_filtered11.3",
+      "other": "W_SH.0",
+      "net": "PHASE_W",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "ADC_NTC_filtered11.4",
+      "other": "W_SH.0",
+      "net": "PHASE_W",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "ADC_NTC_filtered11.5",
+      "other": "W_GL.0",
+      "net": "GLC",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "ADC_NTC_filtered11.5",
+      "other": "W_GL.1",
+      "net": "GLC",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "ADC_NTC_filtered11.5",
+      "other": "W_SH.0",
+      "net": "PHASE_W",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "ADC_NTC_filtered11.6",
+      "other": "W_SP.1",
+      "net": "SPC",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "ADC_NTC_filtered11.6",
+      "other": "W_SP.2",
+      "net": "SPC",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "ADC_NTC_filtered11.6",
+      "other": "W_GL.1",
+      "net": "GLC",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "ADC_NTC_filtered11.7",
+      "other": "W_SP.2",
+      "net": "SPC",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "ADC_NTC_filtered11.12",
+      "other": "W_SN.4",
+      "net": "GND",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    },
+    {
+      "filterSegment": "ADC_NTC_filtered11.12",
+      "other": "W_SP.10",
+      "net": "SPC",
+      "layer": "B.Cu",
+      "sameLayerShort": false
+    }
+  ],
+  "inputs": {
+    "candidate": {
+      "path": "C:\\manipulator\\hardware\\controller\\verification\\s3\\candidate11\\stm32G474.kicad_pcb",
+      "sha256Before": "a3b589b0ff623116508aad31e232457516567ab7bae7cbf3e3510c2c7ff685f5",
+      "sha256After": "a3b589b0ff623116508aad31e232457516567ab7bae7cbf3e3510c2c7ff685f5"
+    },
+    "gate-plan": {
+      "path": "C:\\manipulator\\hardware\\controller\\verification\\s3\\implementation\\gate_routes11.json",
+      "sha256Before": "75a84561df84705496feedb134151220263a262fd7547deab22c6cf529679c22",
+      "sha256After": "75a84561df84705496feedb134151220263a262fd7547deab22c6cf529679c22"
+    },
+    "routing-plan": {
+      "path": "C:\\manipulator\\hardware\\controller\\verification\\s3\\implementation\\routing_plan11.json",
+      "sha256Before": "7e9160d0490025d6228affcb88c6319ed97b4c306ae894486c4d756efb9260c7",
+      "sha256After": "7e9160d0490025d6228affcb88c6319ed97b4c306ae894486c4d756efb9260c7"
+    },
+    "old-gate-plan": {
+      "path": "C:\\manipulator\\hardware\\controller\\verification\\s3\\implementation\\gate_routes10a.json",
+      "sha256Before": "4fd02accb89c753366f4dea8629be4b59f40d217c34f0270f30048f2cf8b0aa4",
+      "sha256After": "4fd02accb89c753366f4dea8629be4b59f40d217c34f0270f30048f2cf8b0aa4"
+    },
+    "old-filter-plan": {
+      "path": "C:\\manipulator\\hardware\\controller\\verification\\s3\\implementation\\replaced_filter_segments11.json",
+      "sha256Before": "0786dd36267acc6003130d5c40fcbbb3d52ab1a329541382cf1b90c5457892db",
+      "sha256After": "0786dd36267acc6003130d5c40fcbbb3d52ab1a329541382cf1b90c5457892db"
+    },
+    "filter-plan": {
+      "path": "C:\\manipulator\\hardware\\controller\\verification\\s3\\implementation\\filter_routes11.json",
+      "sha256Before": "441793a5c0d29ff0ef40884a422319d239057f000b221ce095944357f99b1526",
+      "sha256After": "441793a5c0d29ff0ef40884a422319d239057f000b221ce095944357f99b1526"
+    },
+    "tool": {
+      "path": "C:\\manipulator\\hardware\\controller\\tools\\audit_routing_contacts.py",
+      "sha256Before": "ccf22d80a3ee8e32eea14272d17474476ccfcafe82f0c77310fe4cb6184ee402",
+      "sha256After": "ccf22d80a3ee8e32eea14272d17474476ccfcafe82f0c77310fe4cb6184ee402"
+    }
+  },
+  "allInputsUnchanged": true
+}

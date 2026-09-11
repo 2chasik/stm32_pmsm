@@ -1,12 +1,22 @@
-# P7 풋프린트 결정 — 현재 기준
+# S2-DRAFT-08 풋프린트 결정 — 현재 기준
 
-사용자 명시 승인으로 **J2 MR60 커넥터를 직접 납땜 패드로 대체**했다. E9 전기 연결과 다른117개 footprint는 유지한다. 아래 E9/E8/E7 내용은 전기 선정 및 당시 이력이며, 과거 ‘MR60 유지’ 지시는 현재 J2 선택에 적용하지 않는다.
+2026-09-11 / 상위: [요구사항](REQUIREMENTS.md)의 MCU-01, DRV-01, PCB-01, MFG-01, COST-01. 사용자 승인 J2 직납은 유지하고 J1을 SWD 서비스 홀로 바꾸며 TI 도면 전사 오류가 있었던 Q1–Q6 land를 수정한다. 작업 대상은 [S2 검토사본](../verification/s2/candidate08/stm32G474.kicad_pcb)과 그 로컬 library다. **원본 P7 CAD/library는 당시 증거 보존본**이며 새 제작용 형상으로 사용하지 않는다. 전체 배치·제조 합격은 [S2 증거](../verification/s2/S2_AUDIT_EVIDENCE.json)의 최종 대상과 미완료 항목을 확인한다.
 
-| 대상 | P7 선택 | 경계 |
+| 대상 | S2-DRAFT-08 선택 | 경계 |
 |---|---|---|
-| J2 | `MotorDriver_Footprints:Motor_UVW_SolderPads_3x_4x5mm_P5.5mm` | 1=U/2=V/3=W, F.Cu/F.Mask의4×5mm roundrect3개, pitch5.5mm. F.Paste/구멍/커넥터3D 없음. BOM/실장좌표 제외 |
+| J1 | `MotorDriver_Footprints:SWD_SolderHoles_1x05_P2.54mm_D1.0mm_Pad2.0mm` | NE03: F.Cu 기준 `(111.35,75.05),156°`, PTH Ø1.0/copper Ø2.0, pitch2.54 mm. 1=3V3 VTref/2=SWDIO/3=SWCLK/4=NRST/5=GND(실크 G). BOM/자동실장 제외 |
+| J2 | `MotorDriver_Footprints:Motor_UVW_SolderPads_3x_4x5mm_P5.5mm` | 1=U/2=V/3=W. 검토사본은 B.Cu/B.Mask 4×5mm roundrect3개, pitch5.5mm, 3시 출구. Paste/구멍/커넥터3D 없음. BOM/실장좌표 제외 |
+| Q1–Q6 | `MotorDriver_Footprints:CSD18540Q5B_DNK`의 수정 local land | Source/gate center x=-2.770 mm, drain gap1.100 mm. Copper4개·paste16개/FET의 x와 courtyard를 수정. [도면·검증 근거](CSD18540Q5B_FOOTPRINT.md) |
 
-정격·전선 굵기·하우징 고정은 미확정이며 [모터 직납 패드 근거](MOTOR_SOLDER_PADS.md)를 따른다. 현재 PCB는 **A8.1-E9-J2-SOLDER, 전기 기능114개+홀4개=118 footprint**로 신규19개가 보드 밖 임시 배치, 배선0이다. 114개는 구매 부품 수가 아니다. **스테이지 검증 / 실제 작업 폴더 배포 대기**이며 최종 결과는 [P7 증거](../verification/p7/P7_AUDIT_EVIDENCE.json)를 따른다. 보존한 실제 `.pro`의40개 할당 부재는 배선 전 별도 netclass 재정의로 처리한다.
+J1은 디버깅/옵션 바이트/복구용5개 net을 보존하고 커넥터 body·고정MP pad를 제거하는 선택이다. 상시 JST 커넥터를 유지하는 안보다 공간을 줄이며, SWD 자체를 없애는 안보다 초기 DFU 미검증 상태의 복구 경로를 남긴다. 홀 납땜/삽입 핀과 전선의 양면 돌출·도구 접근은 기구 검토 대상이다. 핀헤더는 구매·상시 실장 부품으로 추가하지 않았다. USB ROM DFU는 외부 DC 전원과 BOOT 옵션/실제 업로드·복구 검증이 필요하다.
+
+118 footprint는 전기 기능114개+장착홀4개이며 구매 부품 수가 아니다. 원본 P7의 신규19개 외부 임시 배치는 [역사 증거](../verification/p7/P7_AUDIT_EVIDENCE.json)에 보존한다. 현재 검토사본의 배치·미배선 상태와 변경 목록은 S2 증거를 따른다. 실제 `.pro`의40개 할당 부재는 [netclass 제안](../verification/s2/ROUTING_RULE_PROPOSAL.json)을 참고해 **배선 전에 실제 적용**해야 한다.
+
+설계 전류는 [잠정5 A RMS/phase·순간10 A 검토점](POWER_DESIGN_24V.md#10-s2-전류-검토점과-향후-초기-시험-제안)이며 모터 정격/10 A 유지시간은 미확정이다. J2 전선·패드 열·하우징 고정은 [직납 패드 근거](MOTOR_SOLDER_PADS.md)를 따른다. Q1–Q6 수정은 BOM 추가 없이 도면 오독을 고친 것이며 clearance 예외를 채택하지 않았다. J6 NPTH 간격과 U2 thermal drill 공정은 [제조 검토](../verification/s2/ROUTING_READINESS_REVIEW.md)의 미해결 사항이다. J1 커넥터가 BOM에서 빠져도 서비스 납땜 작업·공정 비용까지 포함한6개 PCBA 비용은 실제 견적으로 확인해야 한다.
+
+## P7 및 이전 선정 이력의 읽는 범위
+
+P7는 사용자 명시 승인으로 J2 MR60을 F.Cu 직접 납땜 패드로 바꾸고 당시 다른117개 footprint를 유지한 단계였다. 그 뒤 S2에서 부품 위치·J2면/J1서비스접속/FET land를 재검토했다. **아래 E9/E8/E7·A2/A4 내용은 당시 선정·배치 기록**이며 ‘MR60 유지’, ‘기존 검증된 FET’, ‘20 A/40 A’, ‘PCB 미갱신’ 등의 당시 표현은 현재 설계 지시나 합격 근거가 아니다.
 
 ## E9 추가·유지 결정
 

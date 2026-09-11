@@ -1,0 +1,2311 @@
+{
+  "revision": "S2-DRAFT-07",
+  "source": "C:\\manipulator\\hardware\\controller\\stm32G474.kicad_pcb",
+  "sourceSha256": "f8bcd9efcb2b1cf26e2a5c2a5f4ecbf8ac86d9a7412e7b04e0e1cb6cbaaf4237",
+  "output": "C:\\manipulator\\_review\\s2_j2east\\metadata_final.kicad_pcb",
+  "outputSha256": "7ef5cf9bc000e3088a4f3aef8dffe27f1ea9d1e66c5fe8f74d0ea2dae7f7e425",
+  "planSha256": "2472ebd4e1bae1088f8e34cdfa9c6e8e961d20f121160f1d09d79a36c350dc13",
+  "nativeVersion": "10.0.5",
+  "footprints": 118,
+  "tracks": 0,
+  "zones": 0,
+  "sourceUnchanged": true,
+  "sourceProjectUnchanged": true,
+  "electricalAndFootprintContractPreserved": true,
+  "fixedMechanicalDatumsPreserved": true,
+  "movements": [
+    {
+      "ref": "C1",
+      "before": {
+        "at": [
+          90.1,
+          94.8
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          102.45,
+          82.45
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C11",
+      "before": {
+        "at": [
+          101.999999,
+          77.8
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          89.2,
+          96.75
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C12",
+      "before": {
+        "at": [
+          94.899999,
+          76.3
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          91.9,
+          101.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C13",
+      "before": {
+        "at": [
+          95.199999,
+          79.175
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          94.5,
+          100.8
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C2",
+      "before": {
+        "at": [
+          104.349999,
+          80.300001
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          102.55,
+          96.0
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C23",
+      "before": {
+        "at": [
+          87.949999,
+          77.125
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          96.3,
+          97.6
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C24",
+      "before": {
+        "at": [
+          87.949999,
+          80.725
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          98.1,
+          97.6
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C25",
+      "before": {
+        "at": [
+          87.949999,
+          84.325
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          99.9,
+          100.9
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C3",
+      "before": {
+        "at": [
+          99.499999,
+          94.8
+        ],
+        "angle": 180.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          91.5,
+          81.4
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C4",
+      "before": {
+        "at": [
+          104.349998,
+          83.6
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          89.0,
+          94.3
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C401",
+      "before": {
+        "at": [
+          91.5,
+          78.8
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          99.9,
+          97.6
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C5",
+      "before": {
+        "at": [
+          110.0,
+          84.0
+        ],
+        "angle": 180.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          105.6,
+          96.75
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C6",
+      "before": {
+        "at": [
+          85.9,
+          87.95
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          104.0,
+          83.45
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C7",
+      "before": {
+        "at": [
+          85.9,
+          89.75
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          106.5,
+          84.2
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C8",
+      "before": {
+        "at": [
+          86.1,
+          91.55
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          109.5,
+          84.7
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C9",
+      "before": {
+        "at": [
+          93.6,
+          94.8
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          107.25,
+          81.95
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "FB1",
+      "before": {
+        "at": [
+          88.5,
+          89.0
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          105.0,
+          93.0
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R1",
+      "before": {
+        "at": [
+          98.499999,
+          79.175
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          94.5,
+          97.6
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R10",
+      "before": {
+        "at": [
+          87.949999,
+          78.925
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          96.3,
+          100.9
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R11",
+      "before": {
+        "at": [
+          87.949999,
+          82.525
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          98.1,
+          100.9
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R12",
+      "before": {
+        "at": [
+          87.949999,
+          86.124999
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          103.1,
+          101.1
+        ],
+        "angle": 180.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R2",
+      "before": {
+        "at": [
+          106.5,
+          83.0
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          105.5,
+          101.8
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R401",
+      "before": {
+        "at": [
+          102.5,
+          74.0
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          82.0,
+          95.7
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "U1",
+      "before": {
+        "at": [
+          96.499999,
+          87.0
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          96.5,
+          89.2
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "Y1",
+      "before": {
+        "at": [
+          98.499999,
+          76.3
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          91.9,
+          98.1
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "J6",
+      "before": {
+        "at": [
+          175.0,
+          88.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          100.0,
+          73.5
+        ],
+        "angle": 180.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "J3",
+      "before": {
+        "at": [
+          79.5,
+          90.732
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          80.7,
+          90.732
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "J5",
+      "before": {
+        "at": [
+          84.072,
+          111.588
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          85.2,
+          109.5
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "J2",
+      "before": {
+        "at": [
+          120.588,
+          100.34
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          125.4,
+          100.0
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C_BUS1",
+      "before": {
+        "at": [
+          110.25,
+          91.25
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          114.5,
+          92.3
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C_BUS4",
+      "before": {
+        "at": [
+          108.99,
+          114.43
+        ],
+        "angle": 60.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          114.5,
+          107.5
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C_BUS5",
+      "before": {
+        "at": [
+          100.62,
+          103.93
+        ],
+        "angle": 60.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          101.0,
+          109.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C_BUS6",
+      "before": {
+        "at": [
+          92.96,
+          120.19
+        ],
+        "angle": -30.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          98.0,
+          122.5
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "F1",
+      "before": {
+        "at": [
+          94.72,
+          111.15
+        ],
+        "angle": -30.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          91.0,
+          108.5
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C_IN1",
+      "before": {
+        "at": [
+          103.12,
+          122.59
+        ],
+        "angle": 60.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          90.0,
+          116.75
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "SW2",
+      "before": {
+        "at": [
+          106.59,
+          124.59
+        ],
+        "angle": 60.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          107.25,
+          123.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "D2",
+      "before": {
+        "at": [
+          115.5,
+          104.5
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          112.0,
+          100.0
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "D3",
+      "before": {
+        "at": [
+          113.0,
+          104.5
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          110.0,
+          100.0
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R13",
+      "before": {
+        "at": [
+          115.5,
+          100.5
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          117.0,
+          100.0
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R14",
+      "before": {
+        "at": [
+          113.0,
+          100.5
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          107.75,
+          100.0
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "SW1",
+      "before": {
+        "at": [
+          120.0,
+          87.5
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          123.0,
+          88.0
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "U3",
+      "before": {
+        "at": [
+          91.1,
+          99.55
+        ],
+        "angle": 180.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          86.9,
+          89.0
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C301",
+      "before": {
+        "at": [
+          96.5,
+          95.6
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          89.0,
+          82.5
+        ],
+        "angle": -90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R302",
+      "before": {
+        "at": [
+          89.8,
+          103.8
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          88.65,
+          100.1
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "D301",
+      "before": {
+        "at": [
+          86.5,
+          94.55
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          85.5,
+          94.5
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R301",
+      "before": {
+        "at": [
+          83.7,
+          94.0
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          81.0,
+          94.5
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "U501",
+      "before": {
+        "at": [
+          175.0,
+          114.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          98.5,
+          80.3
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "U502",
+      "before": {
+        "at": [
+          190.0,
+          114.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          94.5,
+          80.3
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C501",
+      "before": {
+        "at": [
+          205.0,
+          75.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          104.0,
+          80.3
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C502",
+      "before": {
+        "at": [
+          145.0,
+          88.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          93.0,
+          77.5
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R501",
+      "before": {
+        "at": [
+          205.0,
+          88.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          106.25,
+          77.25
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R502",
+      "before": {
+        "at": [
+          145.0,
+          101.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          91.5,
+          75.6
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "Q501",
+      "before": {
+        "at": [
+          190.0,
+          88.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          109.75,
+          82.0
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R503",
+      "before": {
+        "at": [
+          160.0,
+          101.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          106.25,
+          79.5
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R504",
+      "before": {
+        "at": [
+          175.0,
+          101.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          112.8,
+          83.75
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R505",
+      "before": {
+        "at": [
+          190.0,
+          101.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          90.0,
+          77.0
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "TH501",
+      "before": {
+        "at": [
+          160.0,
+          114.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          119.0,
+          100.5
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R506",
+      "before": {
+        "at": [
+          205.0,
+          101.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          114.5,
+          100.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "R507",
+      "before": {
+        "at": [
+          145.0,
+          114.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          104.2,
+          89.5
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C503",
+      "before": {
+        "at": [
+          160.0,
+          88.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          106.5,
+          92.95
+        ],
+        "angle": 90.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "U2",
+      "before": {
+        "at": [
+          99.000001,
+          89.0
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          108.0,
+          88.5
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "Q1",
+      "before": {
+        "at": [
+          114.5,
+          98.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          113.0,
+          98.3
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "Q2",
+      "before": {
+        "at": [
+          114.5,
+          105.4
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          119.5,
+          99.5
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R207",
+      "before": {
+        "at": [
+          112.0,
+          113.3
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          118.5,
+          91.9
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C_BUS3",
+      "before": {
+        "at": [
+          113.2,
+          91.5
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          114.2,
+          92.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C_BUS2",
+      "before": {
+        "at": [
+          106.5,
+          79.8
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          111.05,
+          93.6
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R201",
+      "before": {
+        "at": [
+          109.8,
+          98.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          108.5,
+          98.4
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R202",
+      "before": {
+        "at": [
+          109.8,
+          105.4
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          121.6,
+          94.3
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "Q3",
+      "before": {
+        "at": [
+          99.5,
+          81.600001
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          115.0,
+          111.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "Q4",
+      "before": {
+        "at": [
+          92.1,
+          81.600001
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          108.5,
+          111.0
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R208",
+      "before": {
+        "at": [
+          89.4,
+          88.7
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          107.4,
+          103.4
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C_BUS7",
+      "before": {
+        "at": [
+          145.0,
+          75.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          115.0,
+          104.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C_BUS8",
+      "before": {
+        "at": [
+          160.0,
+          75.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          111.2,
+          102.7
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R203",
+      "before": {
+        "at": [
+          97.5,
+          76.5
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          113.1,
+          116.4
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R204",
+      "before": {
+        "at": [
+          90.3,
+          76.5
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          111.0,
+          105.9
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "Q5",
+      "before": {
+        "at": [
+          84.000001,
+          90.5
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          86.5,
+          92.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "Q6",
+      "before": {
+        "at": [
+          84.000001,
+          97.9
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          93.0,
+          92.0
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R209",
+      "before": {
+        "at": [
+          89.0,
+          105.8
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          91.9,
+          84.4
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C_BUS9",
+      "before": {
+        "at": [
+          175.0,
+          75.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          87.2,
+          85.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C_BUS10",
+      "before": {
+        "at": [
+          190.0,
+          75.0
+        ],
+        "angle": 0.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          84.6,
+          86.6
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R205",
+      "before": {
+        "at": [
+          80.0,
+          90.5
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          84.6,
+          97.2
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R206",
+      "before": {
+        "at": [
+          80.0,
+          97.9
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          97.3,
+          90.2
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C14",
+      "before": {
+        "at": [
+          104.49077,
+          91.100014
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          115.1,
+          88.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C15",
+      "before": {
+        "at": [
+          109.6,
+          93.4
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          107.8,
+          95.1
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C16",
+      "before": {
+        "at": [
+          104.8,
+          87.8
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          113.4,
+          87.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C17",
+      "before": {
+        "at": [
+          106.6,
+          91.35
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          113.6,
+          83.3
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C18",
+      "before": {
+        "at": [
+          93.5,
+          90.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          102.1,
+          84.3
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C19",
+      "before": {
+        "at": [
+          92.499999,
+          94.5
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          102.1,
+          92.8
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C20",
+      "before": {
+        "at": [
+          110.1,
+          79.8
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          113.2,
+          79.5
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C21",
+      "before": {
+        "at": [
+          105.075,
+          83.5
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          105.6,
+          82.75
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "D1",
+      "before": {
+        "at": [
+          109.0,
+          87.6
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          109.4,
+          82.8
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "L1",
+      "before": {
+        "at": [
+          109.2,
+          83.6
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          108.8,
+          79.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C22",
+      "before": {
+        "at": [
+          113.2,
+          80.5
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          108.8,
+          74.5
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R3",
+      "before": {
+        "at": [
+          107.5,
+          97.499999
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          103.2,
+          80.3
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R4",
+      "before": {
+        "at": [
+          107.5,
+          100.999999
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          99.8,
+          80.3
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R5",
+      "before": {
+        "at": [
+          104.9,
+          85.300001
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          103.3,
+          82.65
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R6",
+      "before": {
+        "at": [
+          88.0,
+          112.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          101.8,
+          90.9
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R7",
+      "before": {
+        "at": [
+          90.0,
+          112.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          98.6,
+          83.0
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R8",
+      "before": {
+        "at": [
+          93.0,
+          106.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          101.7,
+          88.4
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R9",
+      "before": {
+        "at": [
+          90.0,
+          95.5
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          97.8,
+          94.6
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C_IN2",
+      "before": {
+        "at": [
+          93.7,
+          113.5
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          90.0,
+          104.8
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "J1",
+      "before": {
+        "at": [
+          111.895,
+          76.656
+        ],
+        "angle": 153.0,
+        "layer": "F.Cu"
+      },
+      "after": {
+        "at": [
+          111.695,
+          77.056
+        ],
+        "angle": 153.0,
+        "layer": "F.Cu"
+      }
+    },
+    {
+      "ref": "C10",
+      "before": {
+        "at": [
+          105.0,
+          78.0
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          101.7,
+          86.5
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C302",
+      "before": {
+        "at": [
+          94.0,
+          97.3
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          88.5,
+          96.9
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C303",
+      "before": {
+        "at": [
+          92.0,
+          100.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          94.7,
+          99.4
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "C304",
+      "before": {
+        "at": [
+          101.0,
+          108.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          94.7,
+          102.9
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R402",
+      "before": {
+        "at": [
+          92.8,
+          86.7
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          91.9,
+          98.5
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R306",
+      "before": {
+        "at": [
+          108.0,
+          105.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          104.7,
+          96.2
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R307",
+      "before": {
+        "at": [
+          93.0,
+          110.8
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          102.1,
+          95.0
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R303",
+      "before": {
+        "at": [
+          99.0,
+          108.0
+        ],
+        "angle": 90.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          104.0,
+          104.5
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R304",
+      "before": {
+        "at": [
+          96.0,
+          108.0
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          102.1,
+          104.5
+        ],
+        "angle": -90.0,
+        "layer": "B.Cu"
+      }
+    },
+    {
+      "ref": "R305",
+      "before": {
+        "at": [
+          104.0,
+          108.0
+        ],
+        "angle": 180.0,
+        "layer": "B.Cu"
+      },
+      "after": {
+        "at": [
+          98.1,
+          96.3
+        ],
+        "angle": 0.0,
+        "layer": "B.Cu"
+      }
+    }
+  ],
+  "phaseLabelMovements": [
+    {
+      "ref": "J2",
+      "text": "U",
+      "before": [
+        121.9,
+        94.5
+      ],
+      "after": [
+        125.4,
+        97.25
+      ],
+      "angle": 0.0
+    },
+    {
+      "ref": "J2",
+      "text": "W",
+      "before": [
+        121.9,
+        105.5
+      ],
+      "after": [
+        125.4,
+        108.25
+      ],
+      "angle": 0.0
+    },
+    {
+      "ref": "J2",
+      "text": "V",
+      "before": [
+        121.9,
+        100.0
+      ],
+      "after": [
+        125.4,
+        102.75
+      ],
+      "angle": 0.0
+    }
+  ],
+  "referenceLabelMovements": [
+    {
+      "ref": "J2",
+      "before": {
+        "at": [
+          120.1,
+          100.0
+        ],
+        "angle": 90.0
+      },
+      "after": {
+        "at": [
+          122.8,
+          110.0
+        ],
+        "angle": 0.0
+      }
+    },
+    {
+      "ref": "C_BUS8",
+      "before": {
+        "at": [
+          111.2,
+          101.27
+        ],
+        "angle": 0.0
+      },
+      "after": {
+        "at": [
+          118.45,
+          106.13
+        ],
+        "angle": 90.0
+      }
+    },
+    {
+      "ref": "C_BUS7",
+      "before": {
+        "at": [
+          117.3,
+          104.0
+        ],
+        "angle": 270.0
+      },
+      "after": {
+        "at": [
+          119.8,
+          106.25
+        ],
+        "angle": 270.0
+      }
+    },
+    {
+      "ref": "R207",
+      "before": {
+        "at": [
+          121.5,
+          91.9
+        ],
+        "angle": 270.0
+      },
+      "after": {
+        "at": [
+          121.5,
+          91.15
+        ],
+        "angle": 270.0
+      }
+    },
+    {
+      "ref": "Q2",
+      "before": {
+        "at": [
+          116.0,
+          99.5
+        ],
+        "angle": 270.0
+      },
+      "after": {
+        "at": [
+          117.25,
+          104.05
+        ],
+        "angle": 90.0
+      }
+    },
+    {
+      "ref": "Q1",
+      "before": {
+        "at": [
+          116.5,
+          98.3
+        ],
+        "angle": 90.0
+      },
+      "after": {
+        "at": [
+          112.75,
+          104.25
+        ],
+        "angle": 270.0
+      }
+    },
+    {
+      "ref": "R208",
+      "before": {
+        "at": [
+          110.4,
+          103.4
+        ],
+        "angle": 270.0
+      },
+      "after": {
+        "at": [
+          104.0,
+          108.2
+        ],
+        "angle": 270.0
+      }
+    }
+  ],
+  "placementReady": false,
+  "routingReady": false,
+  "fabricationReady": false
+}

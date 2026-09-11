@@ -1,0 +1,4648 @@
+{
+  "schema": "s3-critical-layer-projection-v1",
+  "board": "C:\\manipulator\\hardware\\controller\\verification\\s3\\candidate11\\stm32G474.kicad_pcb",
+  "boardSha256Before": "a3b589b0ff623116508aad31e232457516567ab7bae7cbf3e3510c2c7ff685f5",
+  "boardSha256After": "a3b589b0ff623116508aad31e232457516567ab7bae7cbf3e3510c2c7ff685f5",
+  "expectedSha256": "a3b589b0ff623116508aad31e232457516567ab7bae7cbf3e3510c2c7ff685f5",
+  "boardUnchanged": true,
+  "nativeVersion": "10.0.5",
+  "qualified": false,
+  "pass": true,
+  "scope": {
+    "targetCourtyards": [
+      "Y1",
+      "C11",
+      "C12",
+      "R1"
+    ],
+    "targetLayer": "F.Cu",
+    "targetLocalTraceNets": [
+      "/OSC_IN",
+      "/OSC_OUT",
+      "Net-(U1-PF1)"
+    ],
+    "watchedCopperNets": [
+      "/SW",
+      "PHASE_U",
+      "PHASE_V",
+      "PHASE_W"
+    ],
+    "targetFrontHsePads": [
+      {
+        "reference": "U1",
+        "number": "5",
+        "pinName": "PF0",
+        "net": "/OSC_IN"
+      },
+      {
+        "reference": "U1",
+        "number": "6",
+        "pinName": "PF1",
+        "net": "Net-(U1-PF1)"
+      }
+    ],
+    "testedOtherCopperLayers": [
+      "B.Cu",
+      "In1.Cu",
+      "In2.Cu"
+    ],
+    "projectionClearanceMM": 0,
+    "shapeMethod": "native filled courtyard polygons and GetEffectiveShape, Collide at zero clearance",
+    "pairCounting": "One record per source object/target; intersecting copper layers are grouped in overlapLayers",
+    "exclusions": [
+      "Same-layer F.Cu DRC",
+      "Zones",
+      "Unrouted future HSE traces",
+      "Other F.Cu pads outside their critical courtyard",
+      "Return-plane continuity and shielding",
+      "Physical noise performance and current capacity"
+    ]
+  },
+  "failures": [],
+  "frontCourtyards": [
+    {
+      "kind": "frontCourtyard",
+      "reference": "Y1",
+      "uuid": "5b1bacd2-5716-44d6-90f6-0237b347a140",
+      "layer": "F.CrtYd",
+      "projectedCopperLayer": "F.Cu",
+      "polygonsMM": [
+        [
+          [
+            93.645,
+            96.055
+          ],
+          [
+            93.645,
+            100.145
+          ],
+          [
+            90.155,
+            100.145
+          ],
+          [
+            90.155,
+            96.055
+          ]
+        ]
+      ],
+      "boundsMM": [
+        [
+          90.105,
+          96.005
+        ],
+        [
+          93.695,
+          100.195
+        ]
+      ]
+    },
+    {
+      "kind": "frontCourtyard",
+      "reference": "C11",
+      "uuid": "3dc8f504-18f5-4d2a-a3b9-4fb7b93a00bb",
+      "layer": "F.CrtYd",
+      "projectedCopperLayer": "F.Cu",
+      "polygonsMM": [
+        [
+          [
+            89.925,
+            98.225
+          ],
+          [
+            88.474999,
+            98.225
+          ],
+          [
+            88.474999,
+            95.274999
+          ],
+          [
+            89.925,
+            95.274999
+          ]
+        ]
+      ],
+      "boundsMM": [
+        [
+          88.424999,
+          95.224999
+        ],
+        [
+          89.975,
+          98.275
+        ]
+      ]
+    },
+    {
+      "kind": "frontCourtyard",
+      "reference": "C12",
+      "uuid": "43c9a033-e7dd-45d4-94e2-2deeecb8a636",
+      "layer": "F.CrtYd",
+      "projectedCopperLayer": "F.Cu",
+      "polygonsMM": [
+        [
+          [
+            93.375,
+            101.725
+          ],
+          [
+            90.424999,
+            101.725
+          ],
+          [
+            90.424999,
+            100.274999
+          ],
+          [
+            93.375,
+            100.274999
+          ]
+        ]
+      ],
+      "boundsMM": [
+        [
+          90.374999,
+          100.224999
+        ],
+        [
+          93.425,
+          101.775
+        ]
+      ]
+    },
+    {
+      "kind": "frontCourtyard",
+      "reference": "R1",
+      "uuid": "cae11669-d35c-4b6c-af5d-88265947f5c0",
+      "layer": "F.CrtYd",
+      "projectedCopperLayer": "F.Cu",
+      "polygonsMM": [
+        [
+          [
+            95.225,
+            99.075
+          ],
+          [
+            93.774999,
+            99.075
+          ],
+          [
+            93.774999,
+            96.124999
+          ],
+          [
+            95.225,
+            96.124999
+          ]
+        ]
+      ],
+      "boundsMM": [
+        [
+          93.724999,
+          96.074999
+        ],
+        [
+          95.275,
+          99.125
+        ]
+      ]
+    }
+  ],
+  "frontHseTraces": [
+    {
+      "kind": "track",
+      "uuid": "65708212-3cef-417a-ad25-17f783c90f42",
+      "net": "/OSC_IN",
+      "startMM": [
+        94.75,
+        95.775
+      ],
+      "endMM": [
+        94.65,
+        95.975
+      ],
+      "widthMM": 0.2,
+      "layer": "F.Cu",
+      "targetKind": "frontHseTrace"
+    },
+    {
+      "kind": "track",
+      "uuid": "a9cce273-ce77-4a42-a8fb-53cde7d6f50d",
+      "net": "/OSC_IN",
+      "startMM": [
+        94.65,
+        95.975
+      ],
+      "endMM": [
+        94.15,
+        95.975
+      ],
+      "widthMM": 0.2,
+      "layer": "F.Cu",
+      "targetKind": "frontHseTrace"
+    },
+    {
+      "kind": "track",
+      "uuid": "b65d9508-1c50-48d9-a040-2d9a79550f1d",
+      "net": "/OSC_IN",
+      "startMM": [
+        91.9,
+        97.15
+      ],
+      "endMM": [
+        89.2,
+        97.525
+      ],
+      "widthMM": 0.2,
+      "layer": "F.Cu",
+      "targetKind": "frontHseTrace"
+    },
+    {
+      "kind": "track",
+      "uuid": "eae40fe8-d6b0-413b-a267-c2df51d88f46",
+      "net": "/OSC_IN",
+      "startMM": [
+        94.15,
+        95.975
+      ],
+      "endMM": [
+        91.9,
+        97.15
+      ],
+      "widthMM": 0.2,
+      "layer": "F.Cu",
+      "targetKind": "frontHseTrace"
+    },
+    {
+      "kind": "track",
+      "uuid": "f0461159-d57c-4091-9bb2-5dd5289a7aaf",
+      "net": "/OSC_IN",
+      "startMM": [
+        94.75,
+        94.875
+      ],
+      "endMM": [
+        94.75,
+        95.775
+      ],
+      "widthMM": 0.2,
+      "layer": "F.Cu",
+      "targetKind": "frontHseTrace"
+    },
+    {
+      "kind": "track",
+      "uuid": "1099a501-f81e-4b30-b279-a8753e3775b0",
+      "net": "/OSC_OUT",
+      "startMM": [
+        94.5,
+        98.425
+      ],
+      "endMM": [
+        91.9,
+        99.05
+      ],
+      "widthMM": 0.2,
+      "layer": "F.Cu",
+      "targetKind": "frontHseTrace"
+    },
+    {
+      "kind": "track",
+      "uuid": "b1df3f6c-6d3e-4a5a-8d22-546a8fab50e7",
+      "net": "/OSC_OUT",
+      "startMM": [
+        91.9,
+        99.05
+      ],
+      "endMM": [
+        91.125,
+        101.0
+      ],
+      "widthMM": 0.2,
+      "layer": "F.Cu",
+      "targetKind": "frontHseTrace"
+    },
+    {
+      "kind": "track",
+      "uuid": "3d9ffb59-14a1-406a-95dd-7b5367c6db31",
+      "net": "Net-(U1-PF1)",
+      "startMM": [
+        95.25,
+        95.875
+      ],
+      "endMM": [
+        95.05,
+        96.275
+      ],
+      "widthMM": 0.2,
+      "layer": "F.Cu",
+      "targetKind": "frontHseTrace"
+    },
+    {
+      "kind": "track",
+      "uuid": "615c0de9-f17a-4406-b802-cfe18e9c66a0",
+      "net": "Net-(U1-PF1)",
+      "startMM": [
+        95.05,
+        96.275
+      ],
+      "endMM": [
+        94.5,
+        96.775
+      ],
+      "widthMM": 0.2,
+      "layer": "F.Cu",
+      "targetKind": "frontHseTrace"
+    },
+    {
+      "kind": "track",
+      "uuid": "d2380a06-1b36-497f-a6b6-d2bacefff0e2",
+      "net": "Net-(U1-PF1)",
+      "startMM": [
+        95.25,
+        94.875
+      ],
+      "endMM": [
+        95.25,
+        95.875
+      ],
+      "widthMM": 0.2,
+      "layer": "F.Cu",
+      "targetKind": "frontHseTrace"
+    }
+  ],
+  "frontHsePads": [
+    {
+      "kind": "frontHsePad",
+      "reference": "U1",
+      "number": "5",
+      "pinName": "PF0",
+      "net": "/OSC_IN",
+      "uuid": "af7a2f93-e798-4a70-a2ca-22bed1e864ce",
+      "layer": "F.Cu",
+      "atMM": [
+        94.75,
+        94.875
+      ],
+      "sizeMM": [
+        1.55,
+        0.3
+      ],
+      "boundsMM": [
+        [
+          94.6,
+          94.1
+        ],
+        [
+          94.9,
+          95.65
+        ]
+      ]
+    },
+    {
+      "kind": "frontHsePad",
+      "reference": "U1",
+      "number": "6",
+      "pinName": "PF1",
+      "net": "Net-(U1-PF1)",
+      "uuid": "8657ab07-aa6e-45f6-92af-9ad3ef3cc014",
+      "layer": "F.Cu",
+      "atMM": [
+        95.25,
+        94.875
+      ],
+      "sizeMM": [
+        1.55,
+        0.3
+      ],
+      "boundsMM": [
+        [
+          95.1,
+          94.1
+        ],
+        [
+          95.4,
+          95.65
+        ]
+      ]
+    }
+  ],
+  "watchedRoutes": [
+    {
+      "kind": "track",
+      "uuid": "0741ff7d-51e3-4412-b7e3-a190a975fa7e",
+      "net": "PHASE_W",
+      "startMM": [
+        106.15,
+        104.2375
+      ],
+      "endMM": [
+        106.15,
+        106.1375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "0c0fd9a3-b203-4ad7-99ad-41ed6ed7cfef",
+      "net": "PHASE_W",
+      "startMM": [
+        93.85,
+        106.1375
+      ],
+      "endMM": [
+        93.65,
+        105.9375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "2fd8a77c-0613-46aa-889e-99f31bec9667",
+      "net": "PHASE_W",
+      "startMM": [
+        106.15,
+        106.1375
+      ],
+      "endMM": [
+        93.85,
+        106.1375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "cc71d7e8-97b1-479e-a415-9f65635a18f6",
+      "net": "PHASE_W",
+      "startMM": [
+        106.35,
+        104.0375
+      ],
+      "endMM": [
+        106.15,
+        104.2375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "via",
+      "uuid": "19854a2c-fe47-44d1-b062-bf5fccb112e5",
+      "net": "PHASE_W",
+      "atMM": [
+        122.6,
+        104.45
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "2327eced-a69c-4c19-8397-a1d8a417a5fb",
+      "net": "PHASE_W",
+      "atMM": [
+        122.6,
+        105.15
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "3ceb6565-4d55-4fc8-b053-820f6b212a72",
+      "net": "PHASE_W",
+      "atMM": [
+        122.6,
+        103.75
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "3e58e796-a2d8-4583-be5b-422b879291f3",
+      "net": "PHASE_W",
+      "atMM": [
+        93.65,
+        105.9375
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "4294cf8a-3714-495c-a036-6d2f51c0d188",
+      "net": "PHASE_W",
+      "atMM": [
+        122.6,
+        107.25
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "4bbb0e75-a666-4b25-90a4-d4bfe5c4ba5c",
+      "net": "PHASE_W",
+      "atMM": [
+        122.6,
+        105.85
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "64ab56f7-925f-425e-aa41-6f57ab2baf9a",
+      "net": "PHASE_W",
+      "atMM": [
+        94.35,
+        91.4
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "742e6a82-4082-4cbf-8666-6d8e8a97fb40",
+      "net": "PHASE_W",
+      "atMM": [
+        93.65,
+        89.95
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "7823b525-afd2-4c54-a13c-1c76c214f0a6",
+      "net": "PHASE_W",
+      "atMM": [
+        94.35,
+        92.1
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "784ecc8f-ce4e-4df0-b291-2d7f9491befe",
+      "net": "PHASE_W",
+      "atMM": [
+        92.25,
+        89.95
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "8222f6fd-fea2-4737-8667-93a7de4bf533",
+      "net": "PHASE_W",
+      "atMM": [
+        92.95,
+        89.95
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "b350b472-2419-4047-92ba-ba201ed80b11",
+      "net": "PHASE_W",
+      "atMM": [
+        106.35,
+        104.0375
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "d216d8ea-6eb1-4543-ad95-a40e2663e58d",
+      "net": "PHASE_W",
+      "atMM": [
+        122.6,
+        106.55
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "e6ee90b3-972f-43c0-8713-f8b75b12a8d2",
+      "net": "PHASE_W",
+      "atMM": [
+        94.35,
+        92.8
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "0226ff09-6cca-4d49-9bad-3d6677c5c36a",
+      "net": "PHASE_W",
+      "startMM": [
+        83.75,
+        96.9375
+      ],
+      "endMM": [
+        82.45,
+        96.9375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "07e7cd16-b549-4d31-9544-214cb979782a",
+      "net": "PHASE_W",
+      "startMM": [
+        122.6,
+        106.55
+      ],
+      "endMM": [
+        123.55,
+        106.55
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "0d3e65bc-5365-4e8b-852c-df6452cee9d6",
+      "net": "PHASE_W",
+      "startMM": [
+        92.95,
+        91.05
+      ],
+      "endMM": [
+        92.95,
+        89.95
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "0eb69d31-8bc7-4bee-ba46-2ff7ea6a92c3",
+      "net": "PHASE_W",
+      "startMM": [
+        84.25,
+        94.1375
+      ],
+      "endMM": [
+        84.365,
+        94.27
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "0efb0e8c-7721-4afe-a83c-b1ccf168a5a3",
+      "net": "PHASE_W",
+      "startMM": [
+        87.35,
+        99.8375
+      ],
+      "endMM": [
+        86.65,
+        99.8375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "12048c2a-373d-4b87-b74a-51d103dc0e79",
+      "net": "PHASE_W",
+      "startMM": [
+        84.365,
+        94.27
+      ],
+      "endMM": [
+        84.365,
+        95.0
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "12290ab6-4ed3-40ce-9ee7-708b52966eb7",
+      "net": "PHASE_W",
+      "startMM": [
+        82.45,
+        93.2375
+      ],
+      "endMM": [
+        83.75,
+        93.2375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "183d2602-1d37-4826-af45-bca380bf7b2e",
+      "net": "PHASE_W",
+      "startMM": [
+        105.75,
+        91.4375
+      ],
+      "endMM": [
+        105.75,
+        93.2375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "19cc065c-eafe-4d32-8a19-37cae8a1f75e",
+      "net": "PHASE_W",
+      "startMM": [
+        105.75,
+        93.2375
+      ],
+      "endMM": [
+        106.35,
+        93.8375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "1c020028-4da4-4c15-abb4-752058ff0470",
+      "net": "PHASE_W",
+      "startMM": [
+        82.25,
+        96.7375
+      ],
+      "endMM": [
+        82.25,
+        93.4375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "1db1a421-77ed-4c73-b381-846943c5fe27",
+      "net": "PHASE_W",
+      "startMM": [
+        86.904999,
+        94.27
+      ],
+      "endMM": [
+        86.904999,
+        95.0
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "20683211-ce82-49a8-9d12-fb83321cac4f",
+      "net": "PHASE_W",
+      "startMM": [
+        122.6,
+        103.75
+      ],
+      "endMM": [
+        123.55,
+        103.75
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "263ec907-8e13-4f6a-9aeb-bca02a895932",
+      "net": "PHASE_W",
+      "startMM": [
+        122.6,
+        104.45
+      ],
+      "endMM": [
+        123.55,
+        104.45
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "2d414b22-068f-4a1e-9034-1bdead1aa132",
+      "net": "PHASE_W",
+      "startMM": [
+        93.65,
+        91.05
+      ],
+      "endMM": [
+        93.65,
+        89.95
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "32dcec89-d20e-42e3-90ba-b7c108e4a911",
+      "net": "PHASE_W",
+      "startMM": [
+        93.2,
+        91.4
+      ],
+      "endMM": [
+        94.35,
+        91.4
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "33a58a11-1159-4cfd-a1f5-756cdc9fca25",
+      "net": "PHASE_W",
+      "startMM": [
+        85.635,
+        95.0
+      ],
+      "endMM": [
+        91.5,
+        92.441
+      ],
+      "widthMM": 1.5,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "4ea9cb21-b39f-4bf9-ab21-3326b900a733",
+      "net": "PHASE_W",
+      "startMM": [
+        106.45,
+        100.1375
+      ],
+      "endMM": [
+        106.35,
+        100.2375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "50415f38-e936-427a-ba1f-eedd0395c203",
+      "net": "PHASE_W",
+      "startMM": [
+        82.45,
+        96.9375
+      ],
+      "endMM": [
+        82.25,
+        96.7375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "51b4ebc7-780c-4032-b6c7-53c09dc24a4c",
+      "net": "PHASE_W",
+      "startMM": [
+        84.05,
+        93.7375
+      ],
+      "endMM": [
+        84.05,
+        93.9375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "52d1087a-9eac-4dcd-8e2b-d767896dd04a",
+      "net": "PHASE_W",
+      "startMM": [
+        87.55,
+        99.9375
+      ],
+      "endMM": [
+        87.45,
+        99.9375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "55b4050c-bc93-41cf-83b4-111f0cba6999",
+      "net": "PHASE_W",
+      "startMM": [
+        86.65,
+        99.8375
+      ],
+      "endMM": [
+        83.75,
+        96.9375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "5806bd74-7db8-449b-9b8d-5bc0557264ce",
+      "net": "PHASE_W",
+      "startMM": [
+        106.35,
+        94.8375
+      ],
+      "endMM": [
+        106.45,
+        94.9375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "59f893ad-5f1f-4ff0-ba12-470d8208b9fa",
+      "net": "PHASE_W",
+      "startMM": [
+        91.35,
+        103.6375
+      ],
+      "endMM": [
+        91.25,
+        103.6375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "5f4ba5e6-344e-4d4f-8704-5beb794c29b0",
+      "net": "PHASE_W",
+      "startMM": [
+        84.05,
+        93.9375
+      ],
+      "endMM": [
+        84.25,
+        94.1375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "613648b9-e5c8-4aeb-856c-fb6178bc2a67",
+      "net": "PHASE_W",
+      "startMM": [
+        93.65,
+        105.9375
+      ],
+      "endMM": [
+        91.35,
+        103.6375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "777f3c23-e1ca-4f23-863b-ffd93085e93b",
+      "net": "PHASE_W",
+      "startMM": [
+        85.635,
+        94.27
+      ],
+      "endMM": [
+        85.635,
+        95.0
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "7b822903-dbe3-4e9f-8d33-31cc18258ec7",
+      "net": "PHASE_W",
+      "startMM": [
+        92.25,
+        91.05
+      ],
+      "endMM": [
+        92.25,
+        89.95
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "8246ecf7-fdf7-41f6-85ad-7bcc4ecf564f",
+      "net": "PHASE_W",
+      "startMM": [
+        93.2,
+        92.1
+      ],
+      "endMM": [
+        94.35,
+        92.1
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "866b2545-2f3f-4c0c-8f54-fd192af1ab87",
+      "net": "PHASE_W",
+      "startMM": [
+        106.45,
+        94.9375
+      ],
+      "endMM": [
+        106.45,
+        100.1375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "89e3e6aa-06bc-4ca8-a3e5-39b8f4574805",
+      "net": "PHASE_W",
+      "startMM": [
+        87.45,
+        99.9375
+      ],
+      "endMM": [
+        87.35,
+        99.8375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "8f7fa4ef-9295-4e31-9280-093c23528f7f",
+      "net": "PHASE_W",
+      "startMM": [
+        85.635,
+        95.0
+      ],
+      "endMM": [
+        86.904999,
+        95.0
+      ],
+      "widthMM": 1.0,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "91f683c7-4237-4eb8-aeab-c0b00398683a",
+      "net": "PHASE_W",
+      "startMM": [
+        82.25,
+        93.4375
+      ],
+      "endMM": [
+        82.45,
+        93.2375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "a3be8ed7-0a7f-4763-af6b-f876ae2d9639",
+      "net": "PHASE_W",
+      "startMM": [
+        106.35,
+        93.8375
+      ],
+      "endMM": [
+        106.35,
+        94.8375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "a641f8b2-30a5-4cb8-97d1-cb787d141476",
+      "net": "PHASE_W",
+      "startMM": [
+        83.75,
+        93.2375
+      ],
+      "endMM": [
+        83.75,
+        93.3375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "b1846cee-1e2a-44ef-92d3-35bb7d822617",
+      "net": "PHASE_W",
+      "startMM": [
+        83.75,
+        93.3375
+      ],
+      "endMM": [
+        83.85,
+        93.4375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "bafb7dd7-cab2-4a6e-9f2c-212e82ce8073",
+      "net": "PHASE_W",
+      "startMM": [
+        122.6,
+        107.25
+      ],
+      "endMM": [
+        123.55,
+        107.25
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "d9ffcdc1-6aee-4004-aa5f-2e023ec8bca2",
+      "net": "PHASE_W",
+      "startMM": [
+        83.85,
+        93.5375
+      ],
+      "endMM": [
+        84.05,
+        93.7375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "debd64d5-fb5d-422b-97b9-a3670fb57ce6",
+      "net": "PHASE_W",
+      "startMM": [
+        83.85,
+        93.4375
+      ],
+      "endMM": [
+        83.85,
+        93.5375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "e18e6428-cc34-4d06-a4aa-5a0cbde50426",
+      "net": "PHASE_W",
+      "startMM": [
+        93.2,
+        92.8
+      ],
+      "endMM": [
+        94.35,
+        92.8
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "eb882515-5570-4ab0-8256-2127a25c43b6",
+      "net": "PHASE_W",
+      "startMM": [
+        122.6,
+        105.15
+      ],
+      "endMM": [
+        123.55,
+        105.15
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "ed2f37a6-6eaf-4c27-ba63-ac9e8127ed4c",
+      "net": "PHASE_W",
+      "startMM": [
+        106.35,
+        100.2375
+      ],
+      "endMM": [
+        106.35,
+        104.0375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "ee7faf83-f7fc-4b65-a424-f6b032ecaf4f",
+      "net": "PHASE_W",
+      "startMM": [
+        122.6,
+        105.85
+      ],
+      "endMM": [
+        123.55,
+        105.85
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "eebd3fcd-1d3a-482c-888a-08331aa8ea04",
+      "net": "PHASE_W",
+      "startMM": [
+        91.25,
+        103.6375
+      ],
+      "endMM": [
+        87.55,
+        99.9375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "f3b4f791-3b31-4048-bcf6-997787f50f06",
+      "net": "PHASE_W",
+      "startMM": [
+        84.365,
+        95.0
+      ],
+      "endMM": [
+        85.635,
+        95.0
+      ],
+      "widthMM": 1.0,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "04038b19-baa3-4176-9e65-4db265f1a730",
+      "net": "PHASE_W",
+      "startMM": [
+        103.25,
+        83.5
+      ],
+      "endMM": [
+        109.5,
+        83.75
+      ],
+      "widthMM": 3.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "18aa2adb-9d31-4a1b-98e7-8802fac367e0",
+      "net": "PHASE_W",
+      "startMM": [
+        94.35,
+        92.1
+      ],
+      "endMM": [
+        94.35,
+        92.8
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "289de107-8c36-4d1c-9639-cf40546068d6",
+      "net": "PHASE_W",
+      "startMM": [
+        124.75,
+        92.75
+      ],
+      "endMM": [
+        126.0,
+        100.75
+      ],
+      "widthMM": 3.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "34109770-466b-4698-91fa-0db015ccc86d",
+      "net": "PHASE_W",
+      "startMM": [
+        126.0,
+        100.75
+      ],
+      "endMM": [
+        124.25,
+        103.25
+      ],
+      "widthMM": 3.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "38c2acf7-f514-444e-9510-166093fb8176",
+      "net": "PHASE_W",
+      "startMM": [
+        92.95,
+        89.95
+      ],
+      "endMM": [
+        93.65,
+        89.95
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "41f1aa76-9c4a-474b-8ee9-b7c5aeb00cb8",
+      "net": "PHASE_W",
+      "startMM": [
+        92.95,
+        89.95
+      ],
+      "endMM": [
+        93.0,
+        91.75
+      ],
+      "widthMM": 1.5,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "58de87c6-ce4a-4436-8ae6-3aa16537c831",
+      "net": "PHASE_W",
+      "startMM": [
+        122.6,
+        103.75
+      ],
+      "endMM": [
+        122.6,
+        104.45
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "5934c1d2-a637-474c-b533-de021184544d",
+      "net": "PHASE_W",
+      "startMM": [
+        122.6,
+        104.45
+      ],
+      "endMM": [
+        122.6,
+        105.15
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "60c30f07-262d-4d3b-921b-c554d3da3071",
+      "net": "PHASE_W",
+      "startMM": [
+        122.6,
+        105.85
+      ],
+      "endMM": [
+        122.6,
+        106.55
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "68d9842b-9ada-454a-8c9b-02abd0c1c22c",
+      "net": "PHASE_W",
+      "startMM": [
+        94.35,
+        91.4
+      ],
+      "endMM": [
+        94.35,
+        92.1
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "85e6b6ae-3a7c-426d-9a1c-ec602b6bc24f",
+      "net": "PHASE_W",
+      "startMM": [
+        124.25,
+        91.25
+      ],
+      "endMM": [
+        124.75,
+        92.75
+      ],
+      "widthMM": 3.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "975ce2e1-2a94-470d-8781-6ee0b1498749",
+      "net": "PHASE_W",
+      "startMM": [
+        124.25,
+        103.25
+      ],
+      "endMM": [
+        122.6,
+        105.5
+      ],
+      "widthMM": 3.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "aaf93d07-4dbf-4827-9d40-0450d95d3339",
+      "net": "PHASE_W",
+      "startMM": [
+        92.25,
+        89.95
+      ],
+      "endMM": [
+        92.95,
+        89.95
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "c0905eea-762c-4d27-b051-0b92199928fe",
+      "net": "PHASE_W",
+      "startMM": [
+        122.6,
+        106.55
+      ],
+      "endMM": [
+        122.6,
+        107.25
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "cfba5c42-a6b4-4ff7-a278-228e2a740065",
+      "net": "PHASE_W",
+      "startMM": [
+        122.6,
+        105.15
+      ],
+      "endMM": [
+        122.6,
+        105.85
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "d311ca2a-4d8c-4595-8dab-dab1b639927f",
+      "net": "PHASE_W",
+      "startMM": [
+        93.0,
+        91.75
+      ],
+      "endMM": [
+        94.35,
+        92.1
+      ],
+      "widthMM": 1.5,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "d4f21dc5-d8c5-4197-8bb7-f7d5a9028c8f",
+      "net": "PHASE_W",
+      "startMM": [
+        93.0,
+        91.75
+      ],
+      "endMM": [
+        103.25,
+        83.5
+      ],
+      "widthMM": 3.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "f55d7f81-c3cc-4fec-939a-ab46506ec154",
+      "net": "PHASE_W",
+      "startMM": [
+        109.5,
+        83.75
+      ],
+      "endMM": [
+        124.25,
+        91.25
+      ],
+      "widthMM": 3.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "02d6c012-80bc-4f5e-88e7-de1a34e80be0",
+      "net": "PHASE_V",
+      "startMM": [
+        106.95,
+        103.8375
+      ],
+      "endMM": [
+        107.05,
+        103.8375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "0421b8cb-015e-48d3-b65d-702734c67579",
+      "net": "PHASE_V",
+      "startMM": [
+        107.05,
+        103.9375
+      ],
+      "endMM": [
+        107.15,
+        104.0375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "09871097-a2ed-4472-b06e-1de46c51dcd1",
+      "net": "PHASE_V",
+      "startMM": [
+        108.95,
+        104.0375
+      ],
+      "endMM": [
+        109.25,
+        104.3375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "103bfb6e-b795-4c36-af16-c9b519448f09",
+      "net": "PHASE_V",
+      "startMM": [
+        116.35,
+        109.4375
+      ],
+      "endMM": [
+        116.35,
+        113.8375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "1c9045b7-2586-48c2-a767-2aee7e4fc4a0",
+      "net": "PHASE_V",
+      "startMM": [
+        106.75,
+        101.8375
+      ],
+      "endMM": [
+        106.75,
+        101.9375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "241cc297-d05a-4da6-9f66-963bc0def7a1",
+      "net": "PHASE_V",
+      "startMM": [
+        106.75,
+        98.2375
+      ],
+      "endMM": [
+        106.65,
+        98.2375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "26308e5d-5eb7-44e3-8ebb-f81d2812ff2b",
+      "net": "PHASE_V",
+      "startMM": [
+        106.85,
+        93.1375
+      ],
+      "endMM": [
+        106.85,
+        98.0375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "31852436-9e4e-46cc-b626-52901de9d1b0",
+      "net": "PHASE_V",
+      "startMM": [
+        107.05,
+        103.8375
+      ],
+      "endMM": [
+        107.05,
+        103.9375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "56b8b97e-85db-4cb3-8609-e28b62f30ca7",
+      "net": "PHASE_V",
+      "startMM": [
+        106.85,
+        98.0375
+      ],
+      "endMM": [
+        106.75,
+        98.1375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "67c4d48e-8132-45fd-8cf6-94fc19662aae",
+      "net": "PHASE_V",
+      "startMM": [
+        106.65,
+        98.2375
+      ],
+      "endMM": [
+        106.65,
+        101.7375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "7b0b0cbf-5d3e-4787-bb05-ed1b235c7f51",
+      "net": "PHASE_V",
+      "startMM": [
+        111.25,
+        104.3375
+      ],
+      "endMM": [
+        116.35,
+        109.4375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "9aae391b-40a0-471e-8715-6789e3d83716",
+      "net": "PHASE_V",
+      "startMM": [
+        106.95,
+        93.0375
+      ],
+      "endMM": [
+        106.85,
+        93.1375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "9bae4b62-413f-409d-9e61-6cfbda434d74",
+      "net": "PHASE_V",
+      "startMM": [
+        106.95,
+        102.1375
+      ],
+      "endMM": [
+        106.95,
+        103.8375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "c256cb1f-030f-4607-b18b-c021f5024104",
+      "net": "PHASE_V",
+      "startMM": [
+        109.25,
+        104.3375
+      ],
+      "endMM": [
+        111.25,
+        104.3375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "c8aebd9b-c68e-4063-92b8-c7a52ecaaa8d",
+      "net": "PHASE_V",
+      "startMM": [
+        107.15,
+        104.0375
+      ],
+      "endMM": [
+        108.95,
+        104.0375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "ddd68c49-0c0a-4f48-a6cf-74748e3c6327",
+      "net": "PHASE_V",
+      "startMM": [
+        106.65,
+        101.7375
+      ],
+      "endMM": [
+        106.75,
+        101.8375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "e7d8ac65-6dc8-4139-a6c1-7b8fad21edc1",
+      "net": "PHASE_V",
+      "startMM": [
+        106.75,
+        98.1375
+      ],
+      "endMM": [
+        106.75,
+        98.2375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "e900d488-e682-4ade-a5f5-7e5e1ba9cbb6",
+      "net": "PHASE_V",
+      "startMM": [
+        106.75,
+        101.9375
+      ],
+      "endMM": [
+        106.95,
+        102.1375
+      ],
+      "widthMM": 0.25,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "via",
+      "uuid": "060b05e8-713c-413e-8702-469a686d494f",
+      "net": "PHASE_V",
+      "atMM": [
+        106.95,
+        93.0375
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "18206d51-bddc-4a65-9d49-6f3165e64d78",
+      "net": "PHASE_V",
+      "atMM": [
+        109.3,
+        115.1
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "3739762e-2588-44fe-8e17-ad958e740bcd",
+      "net": "PHASE_V",
+      "atMM": [
+        107.9,
+        115.1
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "4368de41-56ec-4bcb-8688-fcad276ffde8",
+      "net": "PHASE_V",
+      "atMM": [
+        108.6,
+        115.1
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "6651bd00-8206-4626-a694-b45d58253d0d",
+      "net": "PHASE_V",
+      "atMM": [
+        106.5,
+        115.1
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "801f5a15-ca82-41b0-9845-1a8c7603edec",
+      "net": "PHASE_V",
+      "atMM": [
+        116.35,
+        113.8375
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "84bbf15f-8edb-4430-96f4-e9ac154d8614",
+      "net": "PHASE_V",
+      "atMM": [
+        110.0,
+        115.1
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "896716eb-3ec2-4174-80a4-4133661b6d4b",
+      "net": "PHASE_V",
+      "atMM": [
+        122.6,
+        99.65
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "8b1e405e-065d-4920-b67b-30e79fced14b",
+      "net": "PHASE_V",
+      "atMM": [
+        122.6,
+        98.95
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "b2c401be-0107-4eab-b43c-60c684a5fa28",
+      "net": "PHASE_V",
+      "atMM": [
+        122.6,
+        101.75
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "c4ea59aa-133e-4c90-9bd4-ac0fdfc9bea3",
+      "net": "PHASE_V",
+      "atMM": [
+        122.6,
+        101.05
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "d47c4a63-10ad-4f9c-89e2-5f7f0144a9a1",
+      "net": "PHASE_V",
+      "atMM": [
+        122.6,
+        100.35
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "f3bc0d5d-c4d7-4bc2-abf3-df5d708526b8",
+      "net": "PHASE_V",
+      "atMM": [
+        122.6,
+        98.25
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "f5280dd5-c2e6-46af-9073-877f68102694",
+      "net": "PHASE_V",
+      "atMM": [
+        107.2,
+        115.1
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "0b360497-66d7-4968-8071-25ada6ccb950",
+      "net": "PHASE_V",
+      "startMM": [
+        108.5,
+        111.941
+      ],
+      "endMM": [
+        109.3,
+        115.1
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "179120be-84fb-44cf-86f4-3669b93b5851",
+      "net": "PHASE_V",
+      "startMM": [
+        113.65,
+        111.4375
+      ],
+      "endMM": [
+        112.85,
+        110.6375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "19f76894-5cc2-491d-b721-54c355fa88dd",
+      "net": "PHASE_V",
+      "startMM": [
+        112.35,
+        110.4375
+      ],
+      "endMM": [
+        112.23,
+        110.365
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "1c7a9de2-aed8-49c9-94d9-ef35e8d3c02a",
+      "net": "PHASE_V",
+      "startMM": [
+        111.0,
+        111.635
+      ],
+      "endMM": [
+        108.5,
+        111.941
+      ],
+      "widthMM": 1.5,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "24c925b9-ad33-472b-8d1a-2882e3cdef12",
+      "net": "PHASE_V",
+      "startMM": [
+        113.75,
+        113.6375
+      ],
+      "endMM": [
+        113.65,
+        113.5375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "26914bb1-b9e7-4838-aabe-746d93c2bd85",
+      "net": "PHASE_V",
+      "startMM": [
+        108.5,
+        111.941
+      ],
+      "endMM": [
+        107.2,
+        115.1
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "42ab0511-0074-4018-b304-c12c33c48ddd",
+      "net": "PHASE_V",
+      "startMM": [
+        112.55,
+        110.6375
+      ],
+      "endMM": [
+        112.35,
+        110.4375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "4e56a40c-1e3c-4f8b-a06e-81f2bc55fcfa",
+      "net": "PHASE_V",
+      "startMM": [
+        122.6,
+        101.05
+      ],
+      "endMM": [
+        125.4,
+        100.0
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "50757543-80c4-4453-b5da-f996245e99a3",
+      "net": "PHASE_V",
+      "startMM": [
+        112.23,
+        111.635
+      ],
+      "endMM": [
+        111.0,
+        111.635
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "6e299a77-e14d-4727-9ef2-bf71a397421b",
+      "net": "PHASE_V",
+      "startMM": [
+        112.85,
+        110.6375
+      ],
+      "endMM": [
+        112.55,
+        110.6375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "73e49fb4-c061-43da-8472-480b24987c93",
+      "net": "PHASE_V",
+      "startMM": [
+        116.35,
+        113.8375
+      ],
+      "endMM": [
+        114.75,
+        113.8375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "77d29178-46d2-4c64-8c2a-a913949eee14",
+      "net": "PHASE_V",
+      "startMM": [
+        108.5,
+        111.941
+      ],
+      "endMM": [
+        108.6,
+        115.1
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "7dae0602-de67-4ec1-b8b7-d3e52e2a8a65",
+      "net": "PHASE_V",
+      "startMM": [
+        122.6,
+        100.35
+      ],
+      "endMM": [
+        125.4,
+        100.0
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "802c2d66-b553-4171-8e59-629719fb990d",
+      "net": "PHASE_V",
+      "startMM": [
+        113.65,
+        113.5375
+      ],
+      "endMM": [
+        113.65,
+        111.4375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "82815db9-2987-4872-9a71-76c03e72dddf",
+      "net": "PHASE_V",
+      "startMM": [
+        108.5,
+        111.941
+      ],
+      "endMM": [
+        110.0,
+        115.1
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "8c7ae1c1-a851-417c-97db-83b86487a47c",
+      "net": "PHASE_V",
+      "startMM": [
+        107.15,
+        92.6375
+      ],
+      "endMM": [
+        106.95,
+        92.8375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "9e3e3ff0-bb86-4e0c-a938-c3444d46715a",
+      "net": "PHASE_V",
+      "startMM": [
+        122.6,
+        101.75
+      ],
+      "endMM": [
+        125.4,
+        100.0
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "9e50c494-ab86-4aef-a5c3-eb48e1df2c37",
+      "net": "PHASE_V",
+      "startMM": [
+        107.15,
+        92.5375
+      ],
+      "endMM": [
+        107.15,
+        92.6375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "9ea8329c-0c97-4368-9ede-9b819913354a",
+      "net": "PHASE_V",
+      "startMM": [
+        111.0,
+        110.365
+      ],
+      "endMM": [
+        111.0,
+        111.635
+      ],
+      "widthMM": 1.0,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "a5807ebd-0d8e-4758-b599-8ec23170502d",
+      "net": "PHASE_V",
+      "startMM": [
+        107.25,
+        92.4375
+      ],
+      "endMM": [
+        107.15,
+        92.5375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "bb3c6e96-efc1-4383-a91f-1435c666367f",
+      "net": "PHASE_V",
+      "startMM": [
+        111.0,
+        111.635
+      ],
+      "endMM": [
+        111.0,
+        112.904999
+      ],
+      "widthMM": 1.0,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "bfb8e4dc-5967-4e39-92a2-c8a8155b6666",
+      "net": "PHASE_V",
+      "startMM": [
+        106.95,
+        92.8375
+      ],
+      "endMM": [
+        106.95,
+        93.0375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "cfde75ff-1360-4e12-8675-1e68a8863b4f",
+      "net": "PHASE_V",
+      "startMM": [
+        108.5,
+        111.941
+      ],
+      "endMM": [
+        106.5,
+        115.1
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "dac7ce21-d254-4f32-b364-df859cdc6c9d",
+      "net": "PHASE_V",
+      "startMM": [
+        122.6,
+        99.65
+      ],
+      "endMM": [
+        125.4,
+        100.0
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "dff29228-e446-432a-bc29-9187a12213ce",
+      "net": "PHASE_V",
+      "startMM": [
+        107.25,
+        91.4375
+      ],
+      "endMM": [
+        107.25,
+        92.4375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "eb7b51b0-04ee-4174-95c6-69a4d1e43ba8",
+      "net": "PHASE_V",
+      "startMM": [
+        108.5,
+        111.941
+      ],
+      "endMM": [
+        107.9,
+        115.1
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "eeb7c0bc-0b1a-42c9-8d5b-4b18af0daa37",
+      "net": "PHASE_V",
+      "startMM": [
+        114.55,
+        113.6375
+      ],
+      "endMM": [
+        113.75,
+        113.6375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "f3511840-67a3-4400-a605-678e594a2dfe",
+      "net": "PHASE_V",
+      "startMM": [
+        112.23,
+        110.365
+      ],
+      "endMM": [
+        111.0,
+        110.365
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "f4ebe924-0462-414e-a932-b1a63a453d38",
+      "net": "PHASE_V",
+      "startMM": [
+        122.6,
+        98.25
+      ],
+      "endMM": [
+        125.4,
+        100.0
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "f8787127-d01a-413f-a9a5-986d3bbbbef4",
+      "net": "PHASE_V",
+      "startMM": [
+        122.6,
+        98.95
+      ],
+      "endMM": [
+        125.4,
+        100.0
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "f891a037-5275-461c-9e90-32143982bf10",
+      "net": "PHASE_V",
+      "startMM": [
+        114.75,
+        113.8375
+      ],
+      "endMM": [
+        114.55,
+        113.6375
+      ],
+      "widthMM": 0.25,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "fcbddc54-5d2a-41c3-9c19-1e3d71f43050",
+      "net": "PHASE_V",
+      "startMM": [
+        112.23,
+        112.904999
+      ],
+      "endMM": [
+        111.0,
+        112.904999
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "0369fb5a-c62e-4cc8-8c8f-2998b5dc20b9",
+      "net": "PHASE_V",
+      "startMM": [
+        106.5,
+        115.1
+      ],
+      "endMM": [
+        107.2,
+        115.1
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "122ecc56-5713-4682-a9b6-d4418216370a",
+      "net": "PHASE_V",
+      "startMM": [
+        107.9,
+        115.1
+      ],
+      "endMM": [
+        108.6,
+        115.1
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "3a5bb69f-bf0b-4e52-914b-5cfb00911d21",
+      "net": "PHASE_V",
+      "startMM": [
+        122.6,
+        101.05
+      ],
+      "endMM": [
+        122.6,
+        101.75
+      ],
+      "widthMM": 0.65,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "49d5c087-602c-434e-adf8-5174936b83cb",
+      "net": "PHASE_V",
+      "startMM": [
+        108.6,
+        115.1
+      ],
+      "endMM": [
+        109.3,
+        115.1
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "607dc9c9-1fad-413a-8bd3-21c058ec3f76",
+      "net": "PHASE_V",
+      "startMM": [
+        109.3,
+        115.1
+      ],
+      "endMM": [
+        110.0,
+        115.1
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "6cd25fe0-9e07-4ed9-b684-089f7e41f5af",
+      "net": "PHASE_V",
+      "startMM": [
+        116.75,
+        101.0
+      ],
+      "endMM": [
+        122.6,
+        100.0
+      ],
+      "widthMM": 3.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "9b19fd69-5519-44a2-91ac-9cd87c5d013b",
+      "net": "PHASE_V",
+      "startMM": [
+        122.6,
+        98.95
+      ],
+      "endMM": [
+        122.6,
+        99.65
+      ],
+      "widthMM": 0.65,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "bf1cc904-432f-44af-8838-3ba9c23251f7",
+      "net": "PHASE_V",
+      "startMM": [
+        122.6,
+        99.65
+      ],
+      "endMM": [
+        122.6,
+        100.35
+      ],
+      "widthMM": 0.65,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "cccfd82a-cc4a-49a8-bb48-e1517af0e312",
+      "net": "PHASE_V",
+      "startMM": [
+        107.2,
+        115.1
+      ],
+      "endMM": [
+        107.9,
+        115.1
+      ],
+      "widthMM": 1.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "e98d85e0-fab6-4320-bb2e-42b9fb06a7d7",
+      "net": "PHASE_V",
+      "startMM": [
+        122.6,
+        100.35
+      ],
+      "endMM": [
+        122.6,
+        101.05
+      ],
+      "widthMM": 0.65,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "ef62b2e2-a9a6-40c7-9153-a370abba4588",
+      "net": "PHASE_V",
+      "startMM": [
+        108.25,
+        115.1
+      ],
+      "endMM": [
+        115.25,
+        101.5
+      ],
+      "widthMM": 3.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "f35d0a84-38e2-4480-b223-399414ccf4e7",
+      "net": "PHASE_V",
+      "startMM": [
+        115.25,
+        101.5
+      ],
+      "endMM": [
+        116.75,
+        101.0
+      ],
+      "widthMM": 3.0,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "f9a1368c-d2b9-4d08-a902-eeb6bfadf068",
+      "net": "PHASE_V",
+      "startMM": [
+        122.6,
+        98.25
+      ],
+      "endMM": [
+        122.6,
+        98.95
+      ],
+      "widthMM": 0.65,
+      "layer": "In2.Cu",
+      "testedLayers": [
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "1f722e81-ef4b-40b7-bdc3-cee9a7a37fe1",
+      "net": "PHASE_U",
+      "startMM": [
+        122.6,
+        94.15
+      ],
+      "endMM": [
+        122.6,
+        94.85
+      ],
+      "widthMM": 0.65,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "4c54cc0f-22f7-4db5-bccf-3f06719b825f",
+      "net": "PHASE_U",
+      "startMM": [
+        118.85,
+        103.15
+      ],
+      "endMM": [
+        119.55,
+        103.15
+      ],
+      "widthMM": 1.0,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "4e28d47b-8dba-45c2-ae6d-c9e98f5dd0cd",
+      "net": "PHASE_U",
+      "startMM": [
+        122.6,
+        95.55
+      ],
+      "endMM": [
+        122.6,
+        96.25
+      ],
+      "widthMM": 0.65,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "5070fef8-b044-4074-9362-9736b4df6f0b",
+      "net": "PHASE_U",
+      "startMM": [
+        120.5,
+        97.25
+      ],
+      "endMM": [
+        122.6,
+        94.5
+      ],
+      "widthMM": 3.0,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "5b39ad0e-d41a-44f0-96e7-0806d41e1104",
+      "net": "PHASE_U",
+      "startMM": [
+        122.6,
+        93.45
+      ],
+      "endMM": [
+        122.6,
+        94.15
+      ],
+      "widthMM": 0.65,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "8c6b240e-3dfa-44c4-a685-40b42f0dbe55",
+      "net": "PHASE_U",
+      "startMM": [
+        120.4,
+        103.15
+      ],
+      "endMM": [
+        120.5,
+        97.25
+      ],
+      "widthMM": 3.0,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "98290330-c20e-4681-9112-596592b65fad",
+      "net": "PHASE_U",
+      "startMM": [
+        116.75,
+        103.15
+      ],
+      "endMM": [
+        117.45,
+        103.15
+      ],
+      "widthMM": 1.0,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "9db93997-c8e0-46cf-a936-e530e58e2865",
+      "net": "PHASE_U",
+      "startMM": [
+        119.55,
+        103.15
+      ],
+      "endMM": [
+        120.25,
+        103.15
+      ],
+      "widthMM": 1.0,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "a4e01282-19eb-4d91-80d6-89b447f1887d",
+      "net": "PHASE_U",
+      "startMM": [
+        118.15,
+        103.15
+      ],
+      "endMM": [
+        118.85,
+        103.15
+      ],
+      "widthMM": 1.0,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "af89ca50-8c43-4719-a645-ff32c9818a2e",
+      "net": "PHASE_U",
+      "startMM": [
+        117.45,
+        103.15
+      ],
+      "endMM": [
+        118.15,
+        103.15
+      ],
+      "widthMM": 1.0,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "d84f80b0-e447-4372-96c8-1725455aeb79",
+      "net": "PHASE_U",
+      "startMM": [
+        122.6,
+        92.75
+      ],
+      "endMM": [
+        122.6,
+        93.45
+      ],
+      "widthMM": 0.65,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "dffa3a22-192c-479d-9d51-d9a147f33e5a",
+      "net": "PHASE_U",
+      "startMM": [
+        122.6,
+        94.85
+      ],
+      "endMM": [
+        122.6,
+        95.55
+      ],
+      "widthMM": 0.65,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "track",
+      "uuid": "e3ae7502-2826-4654-9088-9b45673fc166",
+      "net": "PHASE_U",
+      "startMM": [
+        117.75,
+        103.15
+      ],
+      "endMM": [
+        120.4,
+        103.15
+      ],
+      "widthMM": 2.0,
+      "layer": "F.Cu",
+      "testedLayers": []
+    },
+    {
+      "kind": "via",
+      "uuid": "02d09fcb-0d55-4327-9103-c648ff1abafe",
+      "net": "PHASE_U",
+      "atMM": [
+        117.45,
+        103.15
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "1111cc64-c0c8-4d5c-a569-ac3773e17c96",
+      "net": "PHASE_U",
+      "atMM": [
+        118.85,
+        103.15
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "340ae5cd-145b-4aac-adef-06603a7f7e82",
+      "net": "PHASE_U",
+      "atMM": [
+        122.6,
+        95.55
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "3af5649b-2677-462e-9c42-8b0f88384062",
+      "net": "PHASE_U",
+      "atMM": [
+        120.25,
+        103.15
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "4ada326e-0623-445c-9c90-fda1584d3663",
+      "net": "PHASE_U",
+      "atMM": [
+        122.6,
+        94.15
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "4cab1984-5c08-496c-b50f-736ce927adf5",
+      "net": "PHASE_U",
+      "atMM": [
+        119.55,
+        103.15
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "579c236f-6386-4ab1-89f0-6ee285db175a",
+      "net": "PHASE_U",
+      "atMM": [
+        122.6,
+        94.85
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "a77459c2-be4e-4f41-ac8a-098e9c53be70",
+      "net": "PHASE_U",
+      "atMM": [
+        122.6,
+        93.45
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "c48abff2-3ae4-4d6a-b29b-24c72b554f4d",
+      "net": "PHASE_U",
+      "atMM": [
+        122.6,
+        96.25
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "e4fcd9d6-0d05-4374-adc7-e52b3eee6c70",
+      "net": "PHASE_U",
+      "atMM": [
+        122.6,
+        92.75
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "eb34dc4b-3fd8-4dca-a181-015922477190",
+      "net": "PHASE_U",
+      "atMM": [
+        118.15,
+        103.15
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "via",
+      "uuid": "eec48d37-00fd-4daa-8b5d-6537195b146e",
+      "net": "PHASE_U",
+      "atMM": [
+        116.75,
+        103.15
+      ],
+      "diameterMM": 0.6,
+      "drillMM": 0.3,
+      "testedLayers": [
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "1d879f9a-e64a-4cc0-a01f-dff27e5f9169",
+      "net": "PHASE_U",
+      "startMM": [
+        112.365,
+        102.25
+      ],
+      "endMM": [
+        113.635,
+        102.25
+      ],
+      "widthMM": 1.0,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "25319921-8f33-4ba4-b58e-eb277119278d",
+      "net": "PHASE_U",
+      "startMM": [
+        122.6,
+        93.45
+      ],
+      "endMM": [
+        125.4,
+        94.5
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "44689a38-8d5d-4cdc-80b6-e04cf2e87f0a",
+      "net": "PHASE_U",
+      "startMM": [
+        122.6,
+        95.55
+      ],
+      "endMM": [
+        125.4,
+        94.5
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "64d96347-a7b9-45ce-bd64-b5f5d67c4e8c",
+      "net": "PHASE_U",
+      "startMM": [
+        122.6,
+        94.85
+      ],
+      "endMM": [
+        125.4,
+        94.5
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "73178369-ebdb-4058-bc3d-277c6e715abd",
+      "net": "PHASE_U",
+      "startMM": [
+        113.635,
+        102.25
+      ],
+      "endMM": [
+        119.5,
+        100.441
+      ],
+      "widthMM": 1.5,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "7590ff78-de3c-4b5e-9dff-4e7645db12e5",
+      "net": "PHASE_U",
+      "startMM": [
+        119.5,
+        100.441
+      ],
+      "endMM": [
+        120.25,
+        103.15
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "7d33292c-588b-4ebb-b7e3-86c437c136dc",
+      "net": "PHASE_U",
+      "startMM": [
+        113.635,
+        102.25
+      ],
+      "endMM": [
+        114.904999,
+        102.25
+      ],
+      "widthMM": 1.0,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "9d1cc22c-13cd-4a40-a36c-96a329f27fc6",
+      "net": "PHASE_U",
+      "startMM": [
+        112.365,
+        101.07
+      ],
+      "endMM": [
+        112.365,
+        102.25
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "a4bb33ce-e296-4b7e-af91-f3caa3e47450",
+      "net": "PHASE_U",
+      "startMM": [
+        122.6,
+        96.25
+      ],
+      "endMM": [
+        125.4,
+        94.5
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "a97142f2-fccd-40cd-ad96-f25cfcc70323",
+      "net": "PHASE_U",
+      "startMM": [
+        113.635,
+        101.07
+      ],
+      "endMM": [
+        113.635,
+        102.25
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "ae035bf8-050a-40f6-a13a-1859defc3373",
+      "net": "PHASE_U",
+      "startMM": [
+        119.5,
+        100.441
+      ],
+      "endMM": [
+        119.55,
+        103.15
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "c17fec59-f9b6-436c-a91a-411dbbbf18b1",
+      "net": "PHASE_U",
+      "startMM": [
+        119.5,
+        100.441
+      ],
+      "endMM": [
+        118.85,
+        103.15
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "c35a69e4-be0a-4ac8-ad59-efd3eaf2b78a",
+      "net": "PHASE_U",
+      "startMM": [
+        114.904999,
+        101.07
+      ],
+      "endMM": [
+        114.904999,
+        102.25
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "cdc18f5b-6976-430d-a913-0687cba3d253",
+      "net": "PHASE_U",
+      "startMM": [
+        119.5,
+        100.441
+      ],
+      "endMM": [
+        116.75,
+        103.15
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "e3a56637-457f-4d7d-ad2b-08346e9b00ae",
+      "net": "PHASE_U",
+      "startMM": [
+        119.5,
+        100.441
+      ],
+      "endMM": [
+        117.45,
+        103.15
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "fa7d47c1-7256-43a1-bcac-c359aa403212",
+      "net": "PHASE_U",
+      "startMM": [
+        122.6,
+        92.75
+      ],
+      "endMM": [
+        125.4,
+        94.5
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "fc19e2a5-ee4c-4cfc-9323-2ca597e4e7b0",
+      "net": "PHASE_U",
+      "startMM": [
+        122.6,
+        94.15
+      ],
+      "endMM": [
+        125.4,
+        94.5
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "uuid": "ff41f807-3f4b-440d-adc4-3ecd950f99f6",
+      "net": "PHASE_U",
+      "startMM": [
+        119.5,
+        100.441
+      ],
+      "endMM": [
+        118.15,
+        103.15
+      ],
+      "widthMM": 0.65,
+      "layer": "B.Cu",
+      "testedLayers": [
+        "B.Cu"
+      ]
+    }
+  ],
+  "watchedPads": [
+    {
+      "kind": "pad",
+      "reference": "Q5",
+      "number": "3",
+      "uuid": "49c01fc5-926f-4c59-9a89-f23b3e38c175",
+      "net": "PHASE_W",
+      "atMM": [
+        84.365,
+        94.27
+      ],
+      "sizeMM": [
+        1.372,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q5",
+      "number": "3",
+      "uuid": "f6262854-6367-428d-aa0f-400925dfcee9",
+      "net": "PHASE_W",
+      "atMM": [
+        85.635,
+        94.27
+      ],
+      "sizeMM": [
+        1.372,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q5",
+      "number": "3",
+      "uuid": "8cac9fa9-1cb2-485a-b2f2-6ae7d9bc8b71",
+      "net": "PHASE_W",
+      "atMM": [
+        86.904999,
+        94.27
+      ],
+      "sizeMM": [
+        1.372,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q4",
+      "number": "2",
+      "uuid": "e83084bd-702b-4e33-aae4-9a33f7af252b",
+      "net": "PHASE_V",
+      "atMM": [
+        108.5,
+        111.941
+      ],
+      "sizeMM": [
+        3.85,
+        4.52
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q4",
+      "number": "2",
+      "uuid": "84109463-138f-46f3-843e-39ba6a073f7b",
+      "net": "PHASE_V",
+      "atMM": [
+        110.405,
+        114.161
+      ],
+      "sizeMM": [
+        0.59,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q4",
+      "number": "2",
+      "uuid": "a5eab279-d901-43e4-995f-7406608d7a2d",
+      "net": "PHASE_V",
+      "atMM": [
+        109.135,
+        114.161
+      ],
+      "sizeMM": [
+        0.59,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q4",
+      "number": "2",
+      "uuid": "5ddc3585-a2c8-464e-b6ce-0eb35473a755",
+      "net": "PHASE_V",
+      "atMM": [
+        107.865,
+        114.161
+      ],
+      "sizeMM": [
+        0.59,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q4",
+      "number": "2",
+      "uuid": "2e03b11f-326c-4399-8e82-2125a7ef6116",
+      "net": "PHASE_V",
+      "atMM": [
+        106.595,
+        114.161
+      ],
+      "sizeMM": [
+        0.59,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "D1",
+      "number": "1",
+      "uuid": "5315c923-6305-4bc5-96e3-9da7fa5b1072",
+      "net": "/SW",
+      "atMM": [
+        106.0,
+        82.6
+      ],
+      "sizeMM": [
+        1.1,
+        1.1
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "U2",
+      "number": "9",
+      "uuid": "ec2ee9ab-fff0-4e4e-9b29-4316249f3e5b",
+      "net": "PHASE_U",
+      "atMM": [
+        109.4375,
+        89.25
+      ],
+      "sizeMM": [
+        0.875,
+        0.25
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "U2",
+      "number": "16",
+      "uuid": "73021ed5-0afb-487e-8da9-8be4817776ca",
+      "net": "PHASE_V",
+      "atMM": [
+        107.25,
+        91.4375
+      ],
+      "sizeMM": [
+        0.25,
+        0.875
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "U2",
+      "number": "19",
+      "uuid": "ffdc4c34-0d00-4ff1-8688-a66236241988",
+      "net": "PHASE_W",
+      "atMM": [
+        105.75,
+        91.4375
+      ],
+      "sizeMM": [
+        0.25,
+        0.875
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "U2",
+      "number": "45",
+      "uuid": "e4780f86-5a57-4f1a-aa18-98f8eea06794",
+      "net": "/SW",
+      "atMM": [
+        107.25,
+        84.5625
+      ],
+      "sizeMM": [
+        0.25,
+        0.875
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q2",
+      "number": "2",
+      "uuid": "570e9b16-26d1-4b19-9d79-3fc8f33aa677",
+      "net": "PHASE_U",
+      "atMM": [
+        119.5,
+        100.441
+      ],
+      "sizeMM": [
+        3.85,
+        4.52
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q2",
+      "number": "2",
+      "uuid": "e9db9e73-c5b8-4096-9459-491b8e04d0f3",
+      "net": "PHASE_U",
+      "atMM": [
+        121.405,
+        102.661
+      ],
+      "sizeMM": [
+        0.59,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q2",
+      "number": "2",
+      "uuid": "75f69263-2b3a-4c53-8f99-371d4fe44826",
+      "net": "PHASE_U",
+      "atMM": [
+        120.135,
+        102.661
+      ],
+      "sizeMM": [
+        0.59,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q2",
+      "number": "2",
+      "uuid": "d367f694-92b7-411d-b5bf-2e201f60255f",
+      "net": "PHASE_U",
+      "atMM": [
+        118.865,
+        102.661
+      ],
+      "sizeMM": [
+        0.59,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q2",
+      "number": "2",
+      "uuid": "7bdeef6a-4242-4101-b952-ef3eecc52f0a",
+      "net": "PHASE_U",
+      "atMM": [
+        117.595,
+        102.661
+      ],
+      "sizeMM": [
+        0.59,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q1",
+      "number": "3",
+      "uuid": "f2acecd1-2127-45a9-8837-552f2671cf64",
+      "net": "PHASE_U",
+      "atMM": [
+        112.365,
+        101.07
+      ],
+      "sizeMM": [
+        1.372,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q1",
+      "number": "3",
+      "uuid": "9ef665e0-4f1b-4629-b322-5a6bb0ed29b7",
+      "net": "PHASE_U",
+      "atMM": [
+        113.635,
+        101.07
+      ],
+      "sizeMM": [
+        1.372,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q1",
+      "number": "3",
+      "uuid": "16922689-70a8-43c4-939d-2ba42b244017",
+      "net": "PHASE_U",
+      "atMM": [
+        114.904999,
+        101.07
+      ],
+      "sizeMM": [
+        1.372,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q3",
+      "number": "3",
+      "uuid": "f7777f49-36ab-4bb6-857f-800111055288",
+      "net": "PHASE_V",
+      "atMM": [
+        112.23,
+        110.365
+      ],
+      "sizeMM": [
+        1.372,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q3",
+      "number": "3",
+      "uuid": "e4a0d492-df3e-4116-a5ca-db0d23d18f97",
+      "net": "PHASE_V",
+      "atMM": [
+        112.23,
+        111.635
+      ],
+      "sizeMM": [
+        1.372,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q3",
+      "number": "3",
+      "uuid": "bdd1a930-d520-4487-bfec-869bc1505db1",
+      "net": "PHASE_V",
+      "atMM": [
+        112.23,
+        112.904999
+      ],
+      "sizeMM": [
+        1.372,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q6",
+      "number": "2",
+      "uuid": "be5ce295-3c19-41fe-8486-2717182aeb74",
+      "net": "PHASE_W",
+      "atMM": [
+        91.5,
+        92.441
+      ],
+      "sizeMM": [
+        3.85,
+        4.52
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q6",
+      "number": "2",
+      "uuid": "19c9c5c0-fa71-4f01-a287-22bca66967f4",
+      "net": "PHASE_W",
+      "atMM": [
+        93.405,
+        94.661
+      ],
+      "sizeMM": [
+        0.59,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q6",
+      "number": "2",
+      "uuid": "fef72a18-64ae-433c-b228-27ef0ae95b3f",
+      "net": "PHASE_W",
+      "atMM": [
+        92.135,
+        94.661
+      ],
+      "sizeMM": [
+        0.59,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q6",
+      "number": "2",
+      "uuid": "32b6dcf1-ab8a-4c91-9812-f7814f7c5ae6",
+      "net": "PHASE_W",
+      "atMM": [
+        90.865,
+        94.661
+      ],
+      "sizeMM": [
+        0.59,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "Q6",
+      "number": "2",
+      "uuid": "898b2c2d-bb0d-4fb6-8916-03ef7f9b4f12",
+      "net": "PHASE_W",
+      "atMM": [
+        89.595,
+        94.661
+      ],
+      "sizeMM": [
+        0.59,
+        0.71
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "J2",
+      "number": "1",
+      "uuid": "fa6c2fc6-d6a9-48a4-86dc-ba547b8aff27",
+      "net": "PHASE_U",
+      "atMM": [
+        125.4,
+        94.5
+      ],
+      "sizeMM": [
+        4.0,
+        5.0
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "J2",
+      "number": "2",
+      "uuid": "4d63f5ed-27ee-4d5d-98e2-a51cc6c07ef9",
+      "net": "PHASE_V",
+      "atMM": [
+        125.4,
+        100.0
+      ],
+      "sizeMM": [
+        4.0,
+        5.0
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "J2",
+      "number": "3",
+      "uuid": "b311156c-34ae-44c8-99f8-acd9e31d1545",
+      "net": "PHASE_W",
+      "atMM": [
+        125.4,
+        105.5
+      ],
+      "sizeMM": [
+        4.0,
+        5.0
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "C21",
+      "number": "2",
+      "uuid": "a598dfaf-0703-4ea2-9673-6d78c4860816",
+      "net": "/SW",
+      "atMM": [
+        104.375,
+        82.3
+      ],
+      "sizeMM": [
+        0.9,
+        0.95
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "reference": "L1",
+      "number": "1",
+      "uuid": "1aaab151-5494-4c52-9eda-8c548e01a4e1",
+      "net": "/SW",
+      "atMM": [
+        107.1,
+        80.565
+      ],
+      "sizeMM": [
+        0.87,
+        2.79
+      ],
+      "drillMM": [
+        0.0,
+        0.0
+      ],
+      "testedLayers": [
+        "B.Cu"
+      ]
+    }
+  ],
+  "watchedZonesUnsupported": [],
+  "routeOverlaps": [],
+  "padOverlaps": [],
+  "counts": {
+    "criticalCourtyards": 4,
+    "frontHseTraces": 10,
+    "frontHsePads": 2,
+    "watchedRoutes": 200,
+    "watchedPads": 34,
+    "routeOverlaps": 0,
+    "padOverlaps": 0,
+    "courtyardRouteOverlaps": 0,
+    "courtyardPadOverlaps": 0,
+    "hsePadRouteOverlaps": 0,
+    "hsePadPadOverlaps": 0
+  }
+}

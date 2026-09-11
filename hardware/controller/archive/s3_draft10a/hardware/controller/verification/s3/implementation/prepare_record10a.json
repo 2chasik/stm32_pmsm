@@ -1,0 +1,15 @@
+{
+  "revision": "S3-DRAFT-10A",
+  "placementSource": "hardware\\controller\\verification\\s3\\implementation\\placement_base10.kicad_pcb",
+  "placementSourceSha256": "33aeb49688c560d33e16db2e5028c657b8b916a05aaae2471d7e324c1498be94",
+  "oldUnroutedBase": "20162ab5345d90612638b2580d7590f016b6254937bddcf98321fcf62a15bffc",
+  "unroutedBase": "C:\\manipulator\\hardware\\controller\\verification\\s3\\implementation\\unrouted_base10a.kicad_pcb",
+  "sourceSha256": "60dd4462124527ebcdd6038f1869bdcb3de0e80f8a34ad62ef7cf2f48acf67f8",
+  "stackupSnippetSha256": "92d17b18bc671431227049faac691f9ad5f2de812bead3bccd9293b6f1965817",
+  "stackupLayers": 7,
+  "stackupInjected": true,
+  "reason": "10 CRLF input prevented an LF-only setup replacement. Normalize CRLF and require exact AST insertion before writing.",
+  "routingSegments": 381,
+  "routingVias": 36,
+  "qualified": false
+}

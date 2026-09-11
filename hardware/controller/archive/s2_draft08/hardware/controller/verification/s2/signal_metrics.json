@@ -1,0 +1,289 @@
+{
+  "revision": "S2-DRAFT-08",
+  "newBoard": "hardware/controller/verification/s2/candidate08/stm32G474.kicad_pcb",
+  "verification": "Distances recomputed from final native pad positions. All routed-loop and signal/noise qualification remains open.",
+  "metrics": [
+    {
+      "from": "C23.1",
+      "to": "U1.8",
+      "beforeMM": 7.837,
+      "afterMM": 1.951,
+      "finalPadPositions": {
+        "from": [
+          [
+            96.3,
+            96.825
+          ]
+        ],
+        "to": [
+          [
+            96.25,
+            94.875
+          ]
+        ]
+      },
+      "previous07MM": 1.951
+    },
+    {
+      "from": "C24.1",
+      "to": "U1.9",
+      "beforeMM": 10.649,
+      "afterMM": 2.372,
+      "finalPadPositions": {
+        "from": [
+          [
+            98.1,
+            96.825
+          ]
+        ],
+        "to": [
+          [
+            96.75,
+            94.875
+          ]
+        ]
+      },
+      "previous07MM": 2.372
+    },
+    {
+      "from": "C25.1",
+      "to": "U1.10",
+      "beforeMM": 11.722,
+      "afterMM": 5.881,
+      "finalPadPositions": {
+        "from": [
+          [
+            99.9,
+            100.125
+          ]
+        ],
+        "to": [
+          [
+            97.25,
+            94.875
+          ]
+        ]
+      },
+      "previous07MM": 5.881
+    },
+    {
+      "from": "C401.1",
+      "to": "U1.11",
+      "beforeMM": 4.288,
+      "afterMM": 2.903,
+      "finalPadPositions": {
+        "from": [
+          [
+            99.9,
+            96.825
+          ]
+        ],
+        "to": [
+          [
+            97.75,
+            94.875
+          ]
+        ]
+      },
+      "previous07MM": 2.903
+    },
+    {
+      "from": "R10.2",
+      "to": "C23.1",
+      "beforeMM": 3.947,
+      "afterMM": 3.25,
+      "finalPadPositions": {
+        "from": [
+          [
+            96.3,
+            100.075
+          ]
+        ],
+        "to": [
+          [
+            96.3,
+            96.825
+          ]
+        ]
+      },
+      "previous07MM": 3.25
+    },
+    {
+      "from": "R11.2",
+      "to": "C24.1",
+      "beforeMM": 4.807,
+      "afterMM": 3.25,
+      "finalPadPositions": {
+        "from": [
+          [
+            98.1,
+            100.075
+          ]
+        ],
+        "to": [
+          [
+            98.1,
+            96.825
+          ]
+        ]
+      },
+      "previous07MM": 3.25
+    },
+    {
+      "from": "R12.2",
+      "to": "C25.1",
+      "beforeMM": 4.8,
+      "afterMM": 2.567,
+      "finalPadPositions": {
+        "from": [
+          [
+            102.275,
+            101.1
+          ]
+        ],
+        "to": [
+          [
+            99.9,
+            100.125
+          ]
+        ]
+      },
+      "previous07MM": 2.567
+    },
+    {
+      "from": "Y1.1",
+      "to": "U1.5",
+      "beforeMM": 5.074,
+      "afterMM": 3.647,
+      "finalPadPositions": {
+        "from": [
+          [
+            91.9,
+            97.15
+          ]
+        ],
+        "to": [
+          [
+            94.75,
+            94.875
+          ]
+        ]
+      },
+      "previous07MM": 3.647
+    },
+    {
+      "from": "C11.1",
+      "to": "Y1.1",
+      "beforeMM": 4.517,
+      "afterMM": 2.726,
+      "finalPadPositions": {
+        "from": [
+          [
+            89.2,
+            97.525
+          ]
+        ],
+        "to": [
+          [
+            91.9,
+            97.15
+          ]
+        ]
+      },
+      "previous07MM": 2.726
+    },
+    {
+      "from": "C12.1",
+      "to": "Y1.2",
+      "beforeMM": 4.675,
+      "afterMM": 2.098,
+      "finalPadPositions": {
+        "from": [
+          [
+            91.125,
+            101
+          ]
+        ],
+        "to": [
+          [
+            91.9,
+            99.05
+          ]
+        ]
+      },
+      "previous07MM": 2.098
+    },
+    {
+      "from": "R1.1",
+      "to": "Y1.2",
+      "beforeMM": 3.4,
+      "afterMM": 2.674,
+      "finalPadPositions": {
+        "from": [
+          [
+            94.5,
+            98.425
+          ]
+        ],
+        "to": [
+          [
+            91.9,
+            99.05
+          ]
+        ]
+      },
+      "previous07MM": 2.674
+    },
+    {
+      "from": "R1.2",
+      "to": "U1.6",
+      "beforeMM": 2.645,
+      "afterMM": 2.043,
+      "finalPadPositions": {
+        "from": [
+          [
+            94.5,
+            96.775
+          ]
+        ],
+        "to": [
+          [
+            95.25,
+            94.875
+          ]
+        ]
+      },
+      "previous07MM": 2.043
+    },
+    {
+      "from": "C13.1",
+      "to": "U1.7",
+      "beforeMM": 3.535,
+      "afterMM": 5.3,
+      "finalPadPositions": {
+        "from": [
+          [
+            94.5,
+            100.025
+          ]
+        ],
+        "to": [
+          [
+            95.75,
+            94.875
+          ]
+        ]
+      },
+      "previous07MM": 5.3
+    }
+  ],
+  "remaining": [
+    "All distances are pad-center straight-line separations, not routed lengths or ground-return/loop qualification.",
+    "C25 W-current RC occupies second row; route W node beside the first-row VBUS capacitor, preserving a continuous local ground return.",
+    "For U/V, route series resistor output to the ADC node of its capacitor along the side of the capacitor; do not pass through its GND pad. Pin/net graph is unchanged.",
+    "R401/R402 voltage divider remains physically distributed and needs route-aware review.",
+    "Reset cap C13 moved farther from NRST (see metrics), a tradeoff to reserve the closest positions for HSE/current ADC. C5 bulk3V3 and CAN pullup R302 also move; high-frequency VDD C1-C4 remain in their local sectors.",
+    "No routing, fabrication, arming or powered operation approval."
+  ],
+  "boardSha256": "1bda11f1d56c0d90e45a792a1f544e8739de10b7371a77b85464beac2e97af96"
+}

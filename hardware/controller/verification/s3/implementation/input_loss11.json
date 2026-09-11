@@ -1,0 +1,121 @@
+{
+  "scope": "DC input routing geometry and illustrative copper-only resistance, not a board/motor current rating or temperature prediction.",
+  "assumptions": {
+    "copperResistivityOhmMM2PerMAt20C": 0.01724,
+    "outerCopperThicknessMM": 0.035,
+    "illustrativeDCTraceCurrentA": 5,
+    "note": "5 A DC in an individual input trace is a calculation assumption and is not the same quantity as the provisional 5 A RMS motor phase review point. Via plating/current sharing, pads, connectors, fuse and transient inductance are not qualified."
+  },
+  "sourceSha256": "87757a82ca570801ee78f285fb145bbdc28a5552334e944d8d62df5f5aea5b91",
+  "mainRoutes": [
+    {
+      "name": "RAW_J5_F1",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 5.997134732520188,
+      "resistanceMilliOhmAt20C": 0.9846724075109334,
+      "lossWAtAssumed5ADC": 0.024616810187773334
+    },
+    {
+      "name": "VMOT_F1_CBUS5",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 7.146371456900344,
+      "resistanceMilliOhmAt20C": 1.1733661325424942,
+      "lossWAtAssumed5ADC": 0.02933415331356236
+    },
+    {
+      "name": "VMOT_F1_CBUS6",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 11.029546323153639,
+      "resistanceMilliOhmAt20C": 1.8109464629635112,
+      "lossWAtAssumed5ADC": 0.045273661574087784
+    },
+    {
+      "name": "TVS_VMOT_WIDE_F",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 2.56758641529355,
+      "resistanceMilliOhmAt20C": 0.4215732361872457,
+      "lossWAtAssumed5ADC": 0.01053933090468114
+    },
+    {
+      "name": "TVS_VMOT_WIDE_B",
+      "layer": "B.Cu",
+      "widthMM": 3,
+      "lengthMM": 3.1468237955119136,
+      "resistanceMilliOhmAt20C": 0.5166784974726227,
+      "lossWAtAssumed5ADC": 0.012916962436815567
+    },
+    {
+      "name": "TVS_GND_WIDE_F",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 2.787920371890125,
+      "resistanceMilliOhmAt20C": 0.45774997344176904,
+      "lossWAtAssumed5ADC": 0.011443749336044223
+    },
+    {
+      "name": "TVS_GND_WIDE_B",
+      "layer": "B.Cu",
+      "widthMM": 3,
+      "lengthMM": 3.4003676271838654,
+      "resistanceMilliOhmAt20C": 0.5583079799299984,
+      "lossWAtAssumed5ADC": 0.01395769949824996
+    },
+    {
+      "name": "GND_J5_TVS",
+      "layer": "B.Cu",
+      "widthMM": 3,
+      "lengthMM": 21.038660963872427,
+      "resistanceMilliOhmAt20C": 3.454347762068196,
+      "lossWAtAssumed5ADC": 0.0863586940517049
+    },
+    {
+      "name": "VMOT_F1_CBUS4",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 23.546244392683942,
+      "resistanceMilliOhmAt20C": 3.8660690793321058,
+      "lossWAtAssumed5ADC": 0.09665172698330264
+    },
+    {
+      "name": "CBUS5_GND_WIDE_F",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 3.189435686763418,
+      "resistanceMilliOhmAt20C": 0.523674964188584,
+      "lossWAtAssumed5ADC": 0.0130918741047146
+    },
+    {
+      "name": "CBUS5_GND_J5",
+      "layer": "B.Cu",
+      "widthMM": 3,
+      "lengthMM": 15.30816775450282,
+      "resistanceMilliOhmAt20C": 2.5134553532155106,
+      "lossWAtAssumed5ADC": 0.06283638383038775
+    }
+  ],
+  "viaGroups": [
+    {
+      "name": "TVS VMOT",
+      "count": 6,
+      "diameterMM": 0.6,
+      "drillMM": 0.3
+    },
+    {
+      "name": "TVS GND",
+      "count": 6,
+      "diameterMM": 0.6,
+      "drillMM": 0.3
+    },
+    {
+      "name": "C_BUS5 GND",
+      "count": 6,
+      "diameterMM": 0.6,
+      "drillMM": 0.3
+    }
+  ],
+  "qualified": false
+}

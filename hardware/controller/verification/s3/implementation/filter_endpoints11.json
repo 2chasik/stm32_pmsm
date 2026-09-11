@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "auditTool": "C:\\manipulator\\hardware\\controller\\tools\\audit_s3_gate_endpoints.py",
+  "auditToolSha256": "51794d2723f01862dc6e85aba4a639966d956ee5bb7d316a50eb979cc86eba6a",
+  "qualified": false,
+  "pass": true,
+  "source": "C:\\manipulator\\hardware\\controller\\verification\\s3\\implementation\\unrouted_base11.kicad_pcb",
+  "sourceSha256": "e629e36212d290ab07b6de4dd804b0cda3e5822d4ab136f134284fa76b3e8ace",
+  "candidate": "C:\\manipulator\\hardware\\controller\\verification\\s3\\candidate11\\stm32G474.kicad_pcb",
+  "candidateSha256": "a3b589b0ff623116508aad31e232457516567ab7bae7cbf3e3510c2c7ff685f5",
+  "plan": "C:\\manipulator\\hardware\\controller\\verification\\s3\\implementation\\filter_routes11.json",
+  "planSha256": "441793a5c0d29ff0ef40884a422319d239057f000b221ce095944357f99b1526",
+  "finalBinding": {
+    "routingPlan": "C:\\manipulator\\hardware\\controller\\verification\\s3\\implementation\\routing_plan11.json",
+    "routingPlanSha256": "7e9160d0490025d6228affcb88c6319ed97b4c306ae894486c4d756efb9260c7",
+    "writerReport": "C:\\manipulator\\hardware\\controller\\verification\\s3\\implementation\\write_report11.json",
+    "writerReportSha256": "6ded0ae227274c943e342af367d728a6509e911978b49e0006c7f04ac6258a37",
+    "writerSource": "C:\\manipulator\\hardware\\controller\\verification\\s3\\implementation\\unrouted_base11.kicad_pcb",
+    "writerSourceSha256": "e629e36212d290ab07b6de4dd804b0cda3e5822d4ab136f134284fa76b3e8ace",
+    "writerSourceBytesVerified": true,
+    "branchDefinitionSourceSha256": "e629e36212d290ab07b6de4dd804b0cda3e5822d4ab136f134284fa76b3e8ace",
+    "sourceOutputAndPlanHashesMatch": true,
+    "gatePlanMembershipChecks": 27,
+    "gatePlanMembershipChecksPassed": 27,
+    "rejectedRoutes": [
+      {
+        "name": "Historical W02 shortened output",
+        "reason": "Blocked U2 lower through-via fanout; W03 north detour adopted"
+      },
+      {
+        "name": "U_SH",
+        "reason": "unrouted"
+      },
+      {
+        "name": "V_GL",
+        "reason": "unrouted"
+      },
+      {
+        "name": "V_GH",
+        "reason": "unrouted"
+      },
+      {
+        "name": "W_GH",
+        "reason": "unrouted"
+      }
+    ]
+  },
+  "nativeVersion": "10.0.5",
+  "explicitlyDeferredByFinalPlan": [],
+  "endpointRequestsChecked": 2,
+  "nativeTapPointTests": 8,
+  "claimedConnectedBranches": 2,
+  "provenPhysicallyContinuousBranches": 2,
+  "intentionallyUnroutedBranches": [],
+  "actualKelvinIsolationVias": [],
+  "errors": [],
+  "results": [
+    {
+      "id": "NTC_filter_input11",
+      "status": "proposed",
+      "net": "TEMP_BOARD",
+      "endpoints": {
+        "from": [
+          {
+            "board": "unrouted_base11.kicad_pcb",
+            "identityNetMatch": true,
+            "tapPointInsideNativeCopper": true,
+            "tapAt": [
+              108,
+              92.825
+            ],
+            "padCenter": [
+              108.0,
+              92.825
+            ],
+            "padSize": [
+              0.8,
+              0.95
+            ],
+            "padAngle": 270.0,
+            "padBoundingBox": [
+              [
+                107.525,
+                92.425
+              ],
+              [
+                108.475,
+                93.225
+              ]
+            ],
+            "padUuid": "3f58e835-7238-4a89-a178-46af7c727e6c"
+          },
+          {
+            "board": "candidate11",
+            "identityNetMatch": true,
+            "tapPointInsideNativeCopper": true,
+            "tapAt": [
+              108,
+              92.825
+            ],
+            "padCenter": [
+              108.0,
+              92.825
+            ],
+            "padSize": [
+              0.8,
+              0.95
+            ],
+            "padAngle": 270.0,
+            "padBoundingBox": [
+              [
+                107.525,
+                92.425
+              ],
+              [
+                108.475,
+                93.225
+              ]
+            ],
+            "padUuid": "3f58e835-7238-4a89-a178-46af7c727e6c"
+          }
+        ],
+        "to": [
+          {
+            "board": "unrouted_base11.kicad_pcb",
+            "identityNetMatch": true,
+            "tapPointInsideNativeCopper": true,
+            "tapAt": [
+              106.5,
+              91.775
+            ],
+            "padCenter": [
+              106.5,
+              91.775
+            ],
+            "padSize": [
+              0.9,
+              0.95
+            ],
+            "padAngle": 90.0,
+            "padBoundingBox": [
+              [
+                106.025,
+                91.325
+              ],
+              [
+                106.975,
+                92.225
+              ]
+            ],
+            "padUuid": "6e06f1da-c152-450e-b204-26c324a46c00"
+          },
+          {
+            "board": "candidate11",
+            "identityNetMatch": true,
+            "tapPointInsideNativeCopper": true,
+            "tapAt": [
+              106.5,
+              91.775
+            ],
+            "padCenter": [
+              106.5,
+              91.775
+            ],
+            "padSize": [
+              0.9,
+              0.95
+            ],
+            "padAngle": 90.0,
+            "padBoundingBox": [
+              [
+                106.025,
+                91.325
+              ],
+              [
+                106.975,
+                92.225
+              ]
+            ],
+            "padUuid": "6e06f1da-c152-450e-b204-26c324a46c00"
+          }
+        ]
+      },
+      "copperConnectionClaimed": true,
+      "expectedSegmentCount": 9,
+      "matchedSavedSegments": 9,
+      "expectedViaCount": 0,
+      "matchedSavedVias": 0,
+      "firstTrackContactsAssignedFromPadAtZeroClearance": true,
+      "lastTrackContactsAssignedToPadAtZeroClearance": true,
+      "planFirstLastCoordinatesMatchTap": true,
+      "nativeCopperPathFromAssignedPadToAssignedPad": true,
+      "everyBranchCopperItemConnectedToFromPad": true,
+      "matchingTracks": [
+        {
+          "name": "NTC_filter_input11.0",
+          "actualUuid": "10cbc561-75b9-445b-becf-06b9d5b55438"
+        },
+        {
+          "name": "NTC_filter_input11.1",
+          "actualUuid": "0257d1ed-3ab5-4b9b-9745-e08db1dde2e9"
+        },
+        {
+          "name": "NTC_filter_input11.2",
+          "actualUuid": "b589906d-794c-4081-9ad9-e80366a57663"
+        },
+        {
+          "name": "NTC_filter_input11.3",
+          "actualUuid": "4c11a7af-860f-4af8-96da-bc407b3e24ca"
+        },
+        {
+          "name": "NTC_filter_input11.4",
+          "actualUuid": "0ce07f6d-3392-4005-95d8-a5014d93691e"
+        },
+        {
+          "name": "NTC_filter_input11.5",
+          "actualUuid": "893b41da-3c55-4396-adf6-da4f9fa3a3e8"
+        },
+        {
+          "name": "NTC_filter_input11.6",
+          "actualUuid": "3047feaf-57ef-415c-a66d-62cb8951a0a0"
+        },
+        {
+          "name": "NTC_filter_input11.7",
+          "actualUuid": "64989ece-cb05-4ae7-9fb9-ae24faecebf6"
+        },
+        {
+          "name": "NTC_filter_input11.8",
+          "actualUuid": "c97a72b6-2c21-4bde-bdb8-4512cb1e1ec8"
+        }
+      ],
+      "matchingVias": []
+    },
+    {
+      "id": "ADC_NTC_filtered11",
+      "status": "proposed",
+      "net": "TEMP_BOARD",
+      "endpoints": {
+        "from": [
+          {
+            "board": "unrouted_base11.kicad_pcb",
+            "identityNetMatch": true,
+            "tapPointInsideNativeCopper": true,
+            "tapAt": [
+              106.5,
+              91.775
+            ],
+            "padCenter": [
+              106.5,
+              91.775
+            ],
+            "padSize": [
+              0.9,
+              0.95
+            ],
+            "padAngle": 90.0,
+            "padBoundingBox": [
+              [
+                106.025,
+                91.325
+              ],
+              [
+                106.975,
+                92.225
+              ]
+            ],
+            "padUuid": "6e06f1da-c152-450e-b204-26c324a46c00"
+          },
+          {
+            "board": "candidate11",
+            "identityNetMatch": true,
+            "tapPointInsideNativeCopper": true,
+            "tapAt": [
+              106.5,
+              91.775
+            ],
+            "padCenter": [
+              106.5,
+              91.775
+            ],
+            "padSize": [
+              0.9,
+              0.95
+            ],
+            "padAngle": 90.0,
+            "padBoundingBox": [
+              [
+                106.025,
+                91.325
+              ],
+              [
+                106.975,
+                92.225
+              ]
+            ],
+            "padUuid": "6e06f1da-c152-450e-b204-26c324a46c00"
+          }
+        ],
+        "to": [
+          {
+            "board": "unrouted_base11.kicad_pcb",
+            "identityNetMatch": true,
+            "tapPointInsideNativeCopper": true,
+            "tapAt": [
+              102.175,
+              88.45
+            ],
+            "padCenter": [
+              102.175,
+              88.45
+            ],
+            "padSize": [
+              0.3,
+              1.55
+            ],
+            "padAngle": 90.0,
+            "padBoundingBox": [
+              [
+                101.4,
+                88.3
+              ],
+              [
+                102.95,
+                88.6
+              ]
+            ],
+            "padUuid": "867aa412-c19f-4b92-affa-8b4150b41026"
+          },
+          {
+            "board": "candidate11",
+            "identityNetMatch": true,
+            "tapPointInsideNativeCopper": true,
+            "tapAt": [
+              102.175,
+              88.45
+            ],
+            "padCenter": [
+              102.175,
+              88.45
+            ],
+            "padSize": [
+              0.3,
+              1.55
+            ],
+            "padAngle": 90.0,
+            "padBoundingBox": [
+              [
+                101.4,
+                88.3
+              ],
+              [
+                102.95,
+                88.6
+              ]
+            ],
+            "padUuid": "867aa412-c19f-4b92-affa-8b4150b41026"
+          }
+        ]
+      },
+      "copperConnectionClaimed": true,
+      "expectedSegmentCount": 18,
+      "matchedSavedSegments": 18,
+      "expectedViaCount": 0,
+      "matchedSavedVias": 0,
+      "firstTrackContactsAssignedFromPadAtZeroClearance": true,
+      "lastTrackContactsAssignedToPadAtZeroClearance": true,
+      "planFirstLastCoordinatesMatchTap": true,
+      "nativeCopperPathFromAssignedPadToAssignedPad": true,
+      "everyBranchCopperItemConnectedToFromPad": true,
+      "matchingTracks": [
+        {
+          "name": "ADC_NTC_filtered11.0",
+          "actualUuid": "9a4eea2a-b506-4ee3-8ddb-5a03e8d7fd81"
+        },
+        {
+          "name": "ADC_NTC_filtered11.1",
+          "actualUuid": "071cd637-5500-4eb6-b8f5-7518d68d7794"
+        },
+        {
+          "name": "ADC_NTC_filtered11.2",
+          "actualUuid": "74821526-038a-490e-9083-e6dcd4584e01"
+        },
+        {
+          "name": "ADC_NTC_filtered11.3",
+          "actualUuid": "d944e198-203c-433c-80cc-4bfe40170109"
+        },
+        {
+          "name": "ADC_NTC_filtered11.4",
+          "actualUuid": "b46e4f61-4047-4b0d-8994-44c36566e1e2"
+        },
+        {
+          "name": "ADC_NTC_filtered11.5",
+          "actualUuid": "1e6634b1-73a0-4d9e-b659-cd9631c057e8"
+        },
+        {
+          "name": "ADC_NTC_filtered11.6",
+          "actualUuid": "da14a59a-175d-49ac-bcd9-201b5379d6c0"
+        },
+        {
+          "name": "ADC_NTC_filtered11.7",
+          "actualUuid": "ed806930-376a-4d14-8995-4e9e8668afac"
+        },
+        {
+          "name": "ADC_NTC_filtered11.8",
+          "actualUuid": "d1654b4c-5186-45e8-95c8-e30626bd0e2d"
+        },
+        {
+          "name": "ADC_NTC_filtered11.9",
+          "actualUuid": "33265970-fa0c-4eda-b6b1-dd63433535b3"
+        },
+        {
+          "name": "ADC_NTC_filtered11.10",
+          "actualUuid": "11665d4d-31d2-442e-8248-7f4594958824"
+        },
+        {
+          "name": "ADC_NTC_filtered11.11",
+          "actualUuid": "f8f11581-fb44-4123-9d7e-89e63b4c74bd"
+        },
+        {
+          "name": "ADC_NTC_filtered11.12",
+          "actualUuid": "1b9383f4-c198-4b41-bd4b-c2a1d64476a2"
+        },
+        {
+          "name": "ADC_NTC_filtered11.13",
+          "actualUuid": "d45de663-986b-4ebb-9f43-0efa33d87fbc"
+        },
+        {
+          "name": "ADC_NTC_filtered11.14",
+          "actualUuid": "4975a245-8bc9-4de6-b623-dcdd5789b3d3"
+        },
+        {
+          "name": "ADC_NTC_filtered11.15",
+          "actualUuid": "08d632f5-cd3f-4bff-80c2-6d12e15635d2"
+        },
+        {
+          "name": "ADC_NTC_filtered11.16",
+          "actualUuid": "e5ac2098-0d8e-451d-803f-5756592474c0"
+        },
+        {
+          "name": "ADC_NTC_filtered11.17",
+          "actualUuid": "f0df884d-1022-42f1-9050-ef8c3c9af7c9"
+        }
+      ],
+      "matchingVias": []
+    }
+  ],
+  "sourceUnchanged": true,
+  "candidateUnchanged": true,
+  "limitations": [
+    "Native shape Collide(point,0) proves the specified tap is on actual copper, and track/pad Collide(0) plus a same-branch copper graph proves the claimed paths exist on the saved candidate.",
+    "This proof does not qualify gate-loop inductance, Kelvin coupling/separation from future planes, current capability, thermal performance or fabrication.",
+    "The unrouted and deferred requests have valid terminal locations but no connected-route claim.",
+    "Via requested UUIDs were not assigned by the writer; this report records actual reloaded board UUIDs."
+  ]
+}

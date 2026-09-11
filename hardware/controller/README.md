@@ -1,11 +1,13 @@
 # 관절 제어 하드웨어 — E9
 
-> **현재 마감 기준 P7.** 검사는 [P7 증거](verification/p7/P7_AUDIT_EVIDENCE.json), 실제 폴더·Git 반영은 [마감 기록](../../docs/SESSION_CLOSE_P7.md)을 확인한다.
+> **현재 작업은 S3-DRAFT-11 부분 배선 사본.** [PCB](verification/s3/candidate11/stm32G474.kicad_pcb)와 [증거](verification/s3/S3_AUDIT_EVIDENCE.json)를 확인한다. W 출력·퓨즈/벌크/TVS·부분 입력 귀환 및 드라이버 배선을 추가했다. 전체 배선·전류/열·노이즈·제조 검증은 미완료다. P7/S2-08/S3-10A를 보존했으며 [현재 상태](../../docs/PROJECT_STATUS.md)와 [배선 원장](docs/ROUTING_PLAN.md)이 기준이다.
 
 상위: [프로젝트 헌장](../../docs/PROJECT_CHARTER.md), [시스템 구성](../../docs/SYSTEM_ARCHITECTURE.md).
 현재 상태 원본: [PROJECT_STATUS](../../docs/PROJECT_STATUS.md).
 
 ## 읽는 순서
+
+제작까지의 진행표: [JLCPCB 제작 전 체크리스트](docs/ROUTING_PLAN.md#jlcpcb-preflight). 배선 원장이 단계별 체크와 검사 근거를 소유한다.
 
 1. [하드웨어 요구·수락 조건](docs/REQUIREMENTS.md)
 2. [E9 전기 보완](docs/ELECTRICAL_FIXES_E9.md) / [E8 회로 감사](docs/SCHEMATIC_REVIEW_2026-09-10.md)
@@ -13,7 +15,9 @@
 4. [IOC 감사](../../firmware/stm32g474_foc/docs/IOC_AUDIT_2026-09-10.md)
 5. 실제 회로/PCB와 [검증 도구](tools/README.md)
 
-## 설계 파일
+## 보존한 P7 설계 파일
+
+아래 표와 그 직후의 미배치/규칙 설명은 이 폴더에 보존한 P7 원본의 상태다. 현재 배선 작업은 위 S3 후보와 배선 원장을 따른다.
 
 | 파일 | 역할 |
 |---|---|

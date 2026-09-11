@@ -76,11 +76,19 @@ function footprintData(a) {
     pads: children(a, 'pad').map(p => ({ number: p[1], type: p[2], net: child(p, 'net')?.at(-1), drill: child(p, 'drill')?.slice(1), ast: p })) };
 }
 
-function auditJ2Copper(ast) {
+function expectedJ2Layer(options = {}) {
+  const layer = options.expectedJ2Layer === undefined ? 'F.Cu' : options.expectedJ2Layer;
+  if (!['F.Cu', 'B.Cu'].includes(layer)) throw Error('J2 expected layer must be explicitly F.Cu or B.Cu');
+  return layer;
+}
+
+function auditJ2Copper(ast, options = {}) {
   // Exact project geometry contracts, not a general polygon collision engine.
+  const expectedLayer = expectedJ2Layer(options);
   if (!Array.isArray(ast)) return { pass: false, reason: 'J2 footprint AST missing' };
   const name = canonicalFootprint(ast[1]);
-  if (name === J2_SOLDER_NAME) return auditJ2SolderPads(ast);
+  if (name === J2_SOLDER_NAME) return auditJ2SolderPads(ast, expectedLayer);
+  if (expectedLayer !== 'F.Cu') return { pass: false, reason: 'B.Cu contract applies only to approved UVW solder pads' };
   if (name !== J2_LEGACY_NAME) return { pass: false, reason: 'Unsupported J2 footprint: ' + name };
   const p = ['1', '2', '3'].map(n => children(ast, 'pad').filter(p => p[1] === n));
   if (p.some(a => a.length !== 1)) return { pass: false, reason: 'Expected exactly three numbered MR60 power pads' };
@@ -96,7 +104,7 @@ function auditJ2Copper(ast) {
     note: '5.00 mm copper / 5.50 mm pitch / 3.00 mm nominal drill is a project land choice. AMASS 2023V2 specifies finished holes 2.90 +0.10/-0; fabrication tolerances and current/thermal qualification remain OPEN.' };
 }
 
-function auditJ2SolderPads(ast) {
+function auditJ2SolderPads(ast, expectedLayer = 'F.Cu') {
   const allPads = children(ast, 'pad');
   const numbered = ['1', '2', '3'].map(n => allPads.filter(p => p[1] === n));
   if (allPads.length !== 3 || numbered.some(p => p.length !== 1)) {
@@ -107,25 +115,29 @@ function auditJ2SolderPads(ast) {
     at: xy(p, 'at') || [], size: xy(p, 'size') || [], layers: child(p, 'layers')?.slice(1) || [],
     hasDrill: !!child(p, 'drill'), roundrectRatio: Number(value(p, 'roundrect_rratio')),
     relativeAngle: ((Number(child(p, 'at')?.[3] || 0) - angle) % 180 + 180) % 180 }));
-  const knownGeometry = dimensions.every((p, i) => p.type === 'smd' && p.shape === 'roundrect'
-    && near(p.at[0], (i - 1) * 5.5) && near(p.at[1], 0)
+  // Native footprint Flip can mirror either local axis. The B.Cu contract
+  // accepts only the exact reflected row; F.Cu retains its original pad order.
+  const coordinateSign = (expectedLayer === 'B.Cu' ? [1, -1] : [1])
+    .find(sign => dimensions.every((p, i) => near(p.at[0], sign * (i - 1) * 5.5) && near(p.at[1], 0)));
+  const knownGeometry = coordinateSign !== undefined && dimensions.every(p => p.type === 'smd' && p.shape === 'roundrect'
     && near(p.size[0], 4) && near(p.size[1], 5) && near(p.relativeAngle, 0)
     && near(p.roundrectRatio, 0.15));
-  const layersCorrect = value(ast, 'layer') === 'F.Cu'
-    && dimensions.every(p => same([...p.layers].sort(), ['F.Cu', 'F.Mask']));
+  const expectedMask = expectedLayer === 'B.Cu' ? 'B.Mask' : 'F.Mask';
+  const layersCorrect = value(ast, 'layer') === expectedLayer
+    && dimensions.every(p => same([...p.layers].sort(), [expectedLayer, expectedMask]));
   const hasPasteLayer = a => a.some(x => Array.isArray(x)
-    && ((['layer', 'layers'].includes(x[0]) && x.slice(1).includes('F.Paste')) || hasPasteLayer(x)));
+    && ((['layer', 'layers'].includes(x[0]) && x.slice(1).some(v => ['F.Paste', 'B.Paste', '*.Paste'].includes(v))) || hasPasteLayer(x)));
   const exclusionsCorrect = ['smd', 'exclude_from_bom', 'exclude_from_pos_files'].every(a => attrs.includes(a))
     && !['through_hole', 'board_only', 'dnp'].some(a => attrs.includes(a));
   const noHoles = dimensions.every(p => !p.hasDrill), noModels = children(ast, 'model').length === 0;
   const noPaste = !hasPasteLayer(ast);
-  const gaps = [0, 1].map(i => dimensions[i + 1].at[0] - dimensions[i].at[0]
+  const gaps = [0, 1].map(i => Math.abs(dimensions[i + 1].at[0] - dimensions[i].at[0])
     - (dimensions[i + 1].size[0] + dimensions[i].size[0]) / 2);
   return { kind: 'UVW_SOLDER_PADS', pass: knownGeometry && layersCorrect && exclusionsCorrect && noHoles && noModels && noPaste
-      && gaps.every(g => near(g, 1.5)), knownGeometry, dimensions, layersCorrect,
+      && gaps.every(g => near(g, 1.5)), expectedLayer, coordinateSign, knownGeometry, dimensions, layersCorrect,
     exclusionsCorrect, noHoles, noModels, noPaste, adjacentCopperGapsMM: gaps,
     copperEnvelopeMM: { alongArray: 15, alongWire: 5 }, qualified: false,
-    note: '4x5 mm lands / 5.5 mm pitch / 1.5 mm copper gap are provisional placement geometry only. No paste, connector body or holes. Motor-wire fit, strain relief, B.Cu-to-F.Cu phase-via routing, current and thermal qualification remain OPEN.' };
+    note: '4x5 mm lands / 5.5 mm pitch / 1.5 mm copper gap are provisional placement geometry only. No paste, connector body or holes. Motor-wire fit, strain relief, phase-current routing, current and thermal qualification remain OPEN.' };
 }
 
 function topologyDifferences(schematics, fps) {
@@ -152,7 +164,8 @@ function topologyDifferences(schematics, fps) {
   return differences;
 }
 
-function inspect(boardAst, model, dxf) {
+function inspect(boardAst, model, dxf, options = {}) {
+  const j2Layer = expectedJ2Layer(options);
   const fps = children(boardAst, 'footprint').map(footprintData), byRef = new Map(fps.map(f => [f.ref, f])), sch = physical(model);
   if (byRef.size !== fps.length) throw Error('Duplicate PCB reference');
   const edges = [...children(boardAst, 'gr_arc'), ...children(boardAst, 'gr_line'), ...children(boardAst, 'gr_circle'), ...children(boardAst, 'gr_poly')].filter(x => value(x, 'layer') === 'Edge.Cuts');
@@ -175,8 +188,9 @@ function inspect(boardAst, model, dxf) {
   check('mounting_holes', holes.length === 4 && dxf?.holes.length === 4 && holeIndices.every(i => i >= 0) && new Set(holeIndices).size === 4, 'Four unique Rev-B NPTH holes; screw head / washer envelope not included');
   const enc = byRef.get('U4');
   check('encoder_axis_face', enc && distance(enc.at, [100, 100]) < 1e-5 && enc.layer === 'B.Cu', 'Motor axis footprint origin, not a measured magnetic alignment guarantee');
-  const lidRefs = ['C_BUS1', 'C_BUS4', 'C_BUS5', 'C_BUS6', 'SW1', 'SW2', 'D2', 'D3', 'J1', 'J2', 'J3', 'J5'];
+  const lidRefs = ['C_BUS1', 'C_BUS4', 'C_BUS5', 'C_BUS6', 'SW1', 'SW2', 'D2', 'D3', 'J1', 'J3', 'J5'];
   check('lid_face', lidRefs.every(r => byRef.get(r)?.layer === 'F.Cu'), 'Tall / service components on lid face; J6 when present must also be F.Cu');
+  check('motor_j2_face', byRef.get('J2')?.layer === j2Layer, 'J2 expected ' + j2Layer + '; the default P7 contract remains F.Cu');
   check('usb_lid_face', !byRef.has('J6') || byRef.get('J6').layer === 'F.Cu', 'Missing J6 is separately a synchronization failure');
   const missing = sch.filter(s => !byRef.has(s.ref)).map(s => ({ ref: s.ref, value: s.value, footprint: s.footprint }));
   const unexpected = fps.filter(f => !/^H[1-4]$/.test(f.ref) && !model.components.has(f.ref)).map(f => f.ref);
@@ -218,17 +232,21 @@ function auditLibraries(dir, model, root) {
 
 function run(dir = path.resolve(__dirname, '..'), options = {}) {
   dir = path.resolve(dir); const board = options.board ? path.resolve(options.board) : path.join(dir, 'stm32G474.kicad_pcb');
-  const dxfFile = path.join(dir, 'mechanical', 'pcb_outline_rev_b_rotated.dxf'), model = analyze(dir);
-  const result = inspect(parse(fs.readFileSync(board, 'utf8')), model, readDxf(fs.readFileSync(dxfFile, 'utf8')));
+  // A review revision may explicitly change a connector implementation while
+  // retaining the source mechanical datum. Never infer its schematic location.
+  const schematicDir = options.schematicDir ? path.resolve(options.schematicDir) : dir;
+  const dxfFile = path.join(dir, 'mechanical', 'pcb_outline_rev_b_rotated.dxf'), model = analyze(schematicDir);
+  const result = inspect(parse(fs.readFileSync(board, 'utf8')), model, readDxf(fs.readFileSync(dxfFile, 'utf8')), options);
   result.files = { board, boardSHA256: hash(board), dxf: dxfFile, dxfSHA256: hash(dxfFile), schematicSheets: model.sheets.map(s => ({ file: s.file, sha256: hash(s.file) })) };
   result.schematicStaticErrors = model.errors;
   if (model.errors.length) { result.syncPassed = false; result.status = 'SCHEMATIC_STATIC_ERRORS'; }
-  result.libraries = auditLibraries(dir, model, options.libraryRoot || defaultLibraryRoot());
-  const localJ2 = footprintFile(dir, model.components.get('J2')?.footprint, options.libraryRoot || defaultLibraryRoot());
+  result.libraries = auditLibraries(schematicDir, model, options.libraryRoot || defaultLibraryRoot());
+  const localJ2 = footprintFile(schematicDir, model.components.get('J2')?.footprint, options.libraryRoot || defaultLibraryRoot());
   const embeddedJ2 = children(parse(fs.readFileSync(board, 'utf8')), 'footprint').find(f => prop(f, 'Reference') === 'J2');
   result.footprintIntegrity = { localJ2File: localJ2, localJ2FootprintId: model.components.get('J2')?.footprint,
+    expectedJ2Layer: expectedJ2Layer(options),
     localJ2: localJ2 && fs.existsSync(localJ2) ? auditJ2Copper(parse(fs.readFileSync(localJ2, 'utf8'))) : { pass: false, reason: 'Schematic-selected J2 footprint file missing' },
-    embeddedJ2: embeddedJ2 ? auditJ2Copper(embeddedJ2) : { pass: false, reason: 'J2 missing' },
+    embeddedJ2: embeddedJ2 ? auditJ2Copper(embeddedJ2, options) : { pass: false, reason: 'J2 missing' },
     oppositeSideCopper: 'U2 thermal-via footprint intentionally contains opposite-face pad49 copper and through holes. Existing U1/U2 collision needs placement review; this checker does not run general DRC.' };
   return result;
 }
@@ -237,8 +255,8 @@ function selfTest(dir = path.resolve(__dirname, '..'), options = {}) {
   let tests = 0; const test = (name, fn) => { fn(); tests++; };
   test('circumcircle known radius', () => assert(near(circumcircle([3, 0], [0, 3], [-3, 0]).radius, 3)));
   test('collinear arc rejects', () => assert.throws(() => circumcircle([0, 0], [1, 0], [2, 0])));
-  const boardFile = options.board || path.join(dir, 'stm32G474.kicad_pcb'), original = fs.readFileSync(boardFile, 'utf8'), model = analyze(dir), dxf = readDxf(fs.readFileSync(path.join(dir, 'mechanical/pcb_outline_rev_b_rotated.dxf'), 'utf8'));
-  const mutated = fn => { const ast = parse(original); fn(ast); return inspect(ast, model, dxf); };
+  const boardFile = options.board || path.join(dir, 'stm32G474.kicad_pcb'), original = fs.readFileSync(boardFile, 'utf8'), model = analyze(options.schematicDir ? path.resolve(options.schematicDir) : dir), dxf = readDxf(fs.readFileSync(path.join(dir, 'mechanical/pcb_outline_rev_b_rotated.dxf'), 'utf8'));
+  const mutated = fn => { const ast = parse(original); fn(ast); return inspect(ast, model, dxf, options); };
   const fp = (a, ref) => children(a, 'footprint').find(f => prop(f, 'Reference') === ref);
   test('DXF 2-vertex bulge radius', () => assert(near(dxf.radius, 29.5)));
   test('DXF center axis', () => assert(distance(dxf.center, [0, 0]) < 1e-8));
@@ -262,8 +280,8 @@ function selfTest(dir = path.resolve(__dirname, '..'), options = {}) {
   test('legacy local J2 corrected gap', () => { const r = auditJ2Copper(parse(legacyJ2Text)); assert(r.pass); assert(r.adjacentCopperGapsMM.every(g => near(g, 0.5))); });
   test('legacy local J2 old 5.6 mm copper rejects', () => { const a = parse(legacyJ2Text); for (const p of children(a, 'pad').filter(p => ['1', '2', '3'].includes(p[1]))) { child(p, 'size')[1] = child(p, 'size')[2] = '5.6'; } const r = auditJ2Copper(a); assert(!r.pass); assert(r.adjacentCopperGapsMM.every(g => near(g, -0.1))); });
   test('legacy rotated J2 corrected copper', () => { const a = parse(legacyJ2Text); a.push(['at', '120.588', '100.34', '-90']); assert(auditJ2Copper(a).pass); });
-  test('current embedded J2 follows selected geometry', () => assert(auditJ2Copper(fp(parse(original), 'J2')).pass));
-  const selectedJ2File = footprintFile(dir, model.components.get('J2')?.footprint, options.libraryRoot || defaultLibraryRoot());
+  test('current embedded J2 follows selected geometry and expected face', () => assert(auditJ2Copper(fp(parse(original), 'J2'), options).pass));
+  const selectedJ2File = footprintFile(options.schematicDir ? path.resolve(options.schematicDir) : dir, model.components.get('J2')?.footprint, options.libraryRoot || defaultLibraryRoot());
   test('local J2 follows schematic footprint ID', () => { assert(selectedJ2File); assert(auditJ2Copper(parse(fs.readFileSync(selectedJ2File, 'utf8'))).pass); });
   // Synthetic solder-pad fixture keeps regression coverage independent of which
   // valid J2 revision is currently embedded in the user's board.
@@ -276,6 +294,7 @@ function selfTest(dir = path.resolve(__dirname, '..'), options = {}) {
   test('solder-pad embedded rotation preserves geometry', () => { const a = parse(solderFixture); a[1] = 'MotorDriver_Footprints:' + J2_SOLDER_NAME; a.push(['at', '120.588', '100.34', '-90']); for (const p of children(a, 'pad')) child(p, 'at').push('-90'); assert(auditJ2Copper(a).pass); });
   badSolder('solder pads reject F.Paste', a => child(children(a, 'pad')[0], 'layers').push('F.Paste'));
   badSolder('solder pads reject paste artwork', a => a.push(['fp_rect', ['layer', 'F.Paste']]));
+  badSolder('default solder pads reject B.Paste artwork', a => a.push(['fp_rect', ['layer', 'B.Paste']]));
   badSolder('solder pads reject changed spacing', a => { child(children(a, 'pad')[2], 'at')[1] = '5.4'; });
   badSolder('solder pads reject missing pad', a => { a.splice(a.indexOf(children(a, 'pad')[1]), 1); });
   badSolder('solder pads reject duplicate number', a => { children(a, 'pad')[2][1] = '2'; });
@@ -289,6 +308,25 @@ function selfTest(dir = path.resolve(__dirname, '..'), options = {}) {
   badSolder('solder pads reject altered radius', a => { child(children(a, 'pad')[0], 'roundrect_rratio')[1] = '0.25'; });
   badSolder('solder pads reject local quarter turn', a => child(children(a, 'pad')[0], 'at').push('90'));
   badSolder('solder pads reject wrong size', a => { child(children(a, 'pad')[0], 'size')[1] = '5'; });
+  const bottomSolder = (mirrorX = false) => {
+    const a = parse(solderFixture); child(a, 'layer')[1] = 'B.Cu';
+    for (const p of children(a, 'pad')) {
+      child(p, 'layers').splice(1, 2, 'B.Cu', 'B.Mask');
+      if (mirrorX) child(p, 'at')[1] = String(-Number(child(p, 'at')[1]));
+    }
+    return a;
+  };
+  const bottomOptions = { expectedJ2Layer: 'B.Cu' };
+  test('default F.Cu contract rejects fully flipped B.Cu solder pads', () => assert(!auditJ2Copper(bottomSolder()).pass));
+  test('explicit B.Cu contract accepts exact mirrored-axis pad row', () => assert(auditJ2Copper(bottomSolder(), bottomOptions).pass));
+  test('explicit B.Cu contract accepts exact opposite-axis pad row', () => assert(auditJ2Copper(bottomSolder(true), bottomOptions).pass));
+  test('explicit B.Cu contract rejects F.Cu fixture', () => assert(!auditJ2Copper(parse(solderFixture), bottomOptions).pass));
+  test('B.Cu contract rejects mixed mask layers', () => { const a = bottomSolder(); child(children(a, 'pad')[0], 'layers')[2] = 'F.Mask'; assert(!auditJ2Copper(a, bottomOptions).pass); });
+  test('B.Cu contract rejects paste artwork', () => { const a = bottomSolder(); a.push(['fp_rect', ['layer', 'B.Paste']]); assert(!auditJ2Copper(a, bottomOptions).pass); });
+  test('B.Cu contract rejects local pad order mutation', () => { const a = bottomSolder(); child(children(a, 'pad')[0], 'at')[1] = '5.5'; assert(!auditJ2Copper(a, bottomOptions).pass); });
+  test('invalid expected J2 layer rejected', () => assert.throws(() => auditJ2Copper(parse(solderFixture), { expectedJ2Layer: 'In1.Cu' })));
+  test('mechanical face check keeps default J2 on F.Cu', () => { const a = parse(original); child(fp(a, 'J2'), 'layer')[1] = 'B.Cu'; assert(!inspect(a, model, dxf).checks.find(c => c.id === 'motor_j2_face').pass); });
+  test('mechanical face check requires explicit B.Cu J2', () => { const a = parse(original); child(fp(a, 'J2'), 'layer')[1] = 'B.Cu'; assert(inspect(a, model, dxf, bottomOptions).checks.find(c => c.id === 'motor_j2_face').pass); child(fp(a, 'J2'), 'layer')[1] = 'F.Cu'; assert(!inspect(a, model, dxf, bottomOptions).checks.find(c => c.id === 'motor_j2_face').pass); });
   test('unknown J2 footprint rejected', () => { const a = parse(solderFixture); a[1] = 'Unknown'; assert(!auditJ2Copper(a).pass); });
   test('missing J2 AST rejected', () => assert(!auditJ2Copper(undefined).pass));
   test('invalid footprint path rejected', () => assert.strictEqual(footprintFile(dir, 'MotorDriver_Footprints:../bad'), null));
@@ -298,7 +336,7 @@ module.exports = { run, inspect, readDxf, circumcircle, topologyDifferences, aud
 if (require.main === module) {
   const args = process.argv.slice(2), arg = key => { const i = args.indexOf(key); if (i < 0) return undefined; if (!args[i + 1] || args[i + 1].startsWith('--')) throw Error('Missing argument for ' + key); return args[i + 1]; };
   try {
-    const dir = arg('--dir') || path.resolve(__dirname, '..'), options = { board: arg('--board'), libraryRoot: arg('--library-root') };
+    const dir = arg('--dir') || path.resolve(__dirname, '..'), options = { board: arg('--board'), schematicDir: arg('--schematic-dir'), libraryRoot: arg('--library-root'), expectedJ2Layer: arg('--expected-j2-layer') };
     const result = run(dir, options); if (args.includes('--self-test')) result.selfTest = selfTest(dir, options);
     console.log(JSON.stringify(result, null, 2));
     if (args.includes('--strict')) process.exitCode = 1; // No read-only parser can certify this unrouted board.

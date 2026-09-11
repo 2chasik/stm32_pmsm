@@ -1,0 +1,145 @@
+{
+  "revision": "TI-SLPS488B-LAND-TRANSCRIPTION-CORRECTION",
+  "qualified": false,
+  "source": "C:\\manipulator\\hardware\\controller\\MotorDriver_Footprints.pretty\\CSD18540Q5B_DNK.kicad_mod",
+  "sourceSha256": "24e66c14e34acdbd8ce17f0173934a36e0db552c539136092f6babd44bf76764",
+  "output": "C:\\manipulator\\_review\\s2_next\\rules\\CSD18540Q5B_DNK.kicad_mod",
+  "outputSha256": "2e8e0980fa8ebf4d9392e5b81c7a5fbc31c4998a1883b80235dc24b9acb180e2",
+  "official_source": "https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf",
+  "section": "7.2 and 7.3",
+  "copper_gap_mm": 1.1,
+  "stencil_overall_x_mm": 6.586,
+  "stencil_gap_rounding_difference_mm": 0.001,
+  "unchanged_other_footprints": null,
+  "all_footprint_placements_preserved": true,
+  "net_rules_routing_pro_unchanged": true,
+  "changes": {
+    "library": {
+      "copper_pads_changed": 4,
+      "paste_apertures_changed": 16,
+      "courtyard_coordinates_changed": 1,
+      "pad_changes": [
+        {
+          "pin": "3",
+          "uuid": null,
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": null,
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "3",
+          "uuid": null,
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "1",
+          "uuid": null,
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.77
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": -1.786,
+          "new_local_x_mm": -2.757
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": 3.073,
+          "new_local_x_mm": 2.91
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": 1.757,
+          "new_local_x_mm": 1.594
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        },
+        {
+          "pin": "",
+          "uuid": null,
+          "old_local_x_mm": 0.113,
+          "new_local_x_mm": -0.05
+        }
+      ]
+    }
+  }
+}

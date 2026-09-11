@@ -1,12 +1,14 @@
 # AI 로봇팔 / STM32G4 PMSM 관절 제어기
 
-> **현재 마감 기준: P7 / PCB A8.1-E9-J2-SOLDER.** [P7 검증 증거](hardware/controller/verification/p7/P7_AUDIT_EVIDENCE.json)와 이 저장소의 실제 CAD hash가 일치하는지 확인한다. 배포·Git 결과는 [마감 기록](docs/SESSION_CLOSE_P7.md), 이전 중단 경위는 [P6 기록](docs/P6_DEPLOYMENT_HOLD.md)을 본다. 기존 프로젝트 설정은 보존한다.
+> **현재 작업: S3-DRAFT-11 전력·드라이버 부분 배선.** [배선 사본](hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)과 [검증 증거](hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json)를 본다. 전체 배선·전류/노이즈·제조 검증은 미완료이며 [상태표](docs/PROJECT_STATUS.md)가 현재 기준이다.
 
 ## 완료 / 남은 일 / 다음 시작
 
-- **완료:** E9 회로·IOC 검토, 공통 전원부 P5 초안과 P6 보호 검토, 회로–PCB 동기화, J2 직납 변경, native 검사와 계층형 기록. 오늘 추가 재배치는 하지 않았다.
-- **미완료:** U1/U2 양면 간섭, 신규19개 배치, netclass 재정의, 전체 배선·제작 검토. 실제 FOC·구동·보호 검증도 남아 있다.
-- **다음:** [상태표](docs/PROJECT_STATUS.md) → [다음 세션 절차](docs/HANDOFF.md) → [기구·전기 배치 원장](hardware/controller/docs/PCB_CONSTRAINTS.md)을 확인한 뒤 **전력 루프와 배선 통로를 고려한 S2 재배치**. 기존 소자 이동도 사용자 승인 범위다. 중간 배치를 먼저 보여준다.
+제작 전 진행표: **[JLCPCB 체크리스트](hardware/controller/docs/ROUTING_PLAN.md#jlcpcb-preflight)**. 완료 조건·검사 근거·확인일을 기록하며 하나씩 체크한다. [S2·S3 문서/GitHub 반영 기록](docs/WORK_HISTORY.md#github-s3-checkpoint).
+
+- **이번 반영:** W상 출력, 퓨즈–벌크/TVS 및 입력 접지 일부, 드라이버 출구와 측정선 조정. 게이트·측정 20/24개 분기 연결 확인; 미연결 U_SH, V_GL, V_GH, W_GH. 기구·J2·SWD·패드/넷 계약을 보존했다.
+- **미완료:** 전체 전원 분배·고전류 귀환·게이트 왕복/측정 검토·접지층·통신과 제조 문제. 위반 201건·미연결 218건·회로 parity 0건. 제작 체크리스트는 진행 중이다.
+- **다음:** [인수인계](docs/HANDOFF.md) → [배선 원장](hardware/controller/docs/ROUTING_PLAN.md)의 S3 사본에서 이어간다. 회로 동기화나 J2 교체를 다시 실행하지 않는다.
 
 사용자가 지시하면 AI가 실제 팔로 작은 작업을 수행하는 매니퓰레이터를 만든다.
 기반은 **STM32G4 + DRV8323R + 5010 360KV + AS5047P + 기존 1:20 사이클로이드 감속기**다. AI는 기존 PC에서 목표를 제안하고, 로컬 제어기와 관절 MCU가 제한된 동작을 실행하도록 설계한다.
@@ -21,7 +23,7 @@
 | 회로·IOC를 자세히 보고 싶다 | [하드웨어 요구](hardware/controller/docs/REQUIREMENTS.md), [IOC 감사](firmware/stm32g474_foc/docs/IOC_AUDIT_2026-09-10.md) |
 | 다음 세션에서 이어서 작업한다 | [인수인계](docs/HANDOFF.md), [문서 색인](docs/README.md) |
 
-## 현재 경계
+## 보존한 원본 P7의 경계
 
 2026-09-10 P7: **PCB A8.1-E9-J2-SOLDER**에서 사용자 승인에 따라 J2를 U/V/W 직접 납땜 패드로 바꿨다. E9 전기 연결은 유지하며 **118 footprint=전기 기능114개+홀4개**, 신규19개는 보드 밖 임시 배치, 배선은0개다. 114개는 구매 부품 수가 아니다. 최종 배치·제작·구동 승인 상태가 아니며 실제 FOC 펌웨어와 AI 실행 인터페이스도 없다. 수치·검증 결과의 현재 기준은 [PROJECT_STATUS](docs/PROJECT_STATUS.md)에서 관리한다.
 

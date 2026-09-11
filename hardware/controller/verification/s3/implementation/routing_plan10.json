@@ -1,0 +1,6549 @@
+{
+  "revision": "S3-DRAFT-10",
+  "sourceSha256": "20162ab5345d90612638b2580d7590f016b6254937bddcf98321fcf62a15bffc",
+  "qualified": false,
+  "segments": [
+    {
+      "name": "PHASE_U_source0.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        112.365,
+        101.07
+      ],
+      "end": [
+        112.365,
+        102.25
+      ]
+    },
+    {
+      "name": "PHASE_U_source1.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        113.635,
+        101.07
+      ],
+      "end": [
+        113.635,
+        102.25
+      ]
+    },
+    {
+      "name": "PHASE_U_source2.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        114.904999,
+        101.07
+      ],
+      "end": [
+        114.904999,
+        102.25
+      ]
+    },
+    {
+      "name": "PHASE_U_source_bar.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 1,
+      "start": [
+        112.365,
+        102.25
+      ],
+      "end": [
+        113.635,
+        102.25
+      ]
+    },
+    {
+      "name": "PHASE_U_source_bar.1",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 1,
+      "start": [
+        113.635,
+        102.25
+      ],
+      "end": [
+        114.904999,
+        102.25
+      ]
+    },
+    {
+      "name": "PHASE_U_halfbridge.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 1.5,
+      "start": [
+        113.635,
+        102.25
+      ],
+      "end": [
+        119.5,
+        100.441
+      ]
+    },
+    {
+      "name": "PHASE_V_source0.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        112.23,
+        110.365
+      ],
+      "end": [
+        111,
+        110.365
+      ]
+    },
+    {
+      "name": "PHASE_V_source1.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        112.23,
+        111.635
+      ],
+      "end": [
+        111,
+        111.635
+      ]
+    },
+    {
+      "name": "PHASE_V_source2.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        112.23,
+        112.904999
+      ],
+      "end": [
+        111,
+        112.904999
+      ]
+    },
+    {
+      "name": "PHASE_V_source_bar.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 1,
+      "start": [
+        111,
+        110.365
+      ],
+      "end": [
+        111,
+        111.635
+      ]
+    },
+    {
+      "name": "PHASE_V_source_bar.1",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 1,
+      "start": [
+        111,
+        111.635
+      ],
+      "end": [
+        111,
+        112.904999
+      ]
+    },
+    {
+      "name": "PHASE_V_halfbridge.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 1.5,
+      "start": [
+        111,
+        111.635
+      ],
+      "end": [
+        108.5,
+        111.941
+      ]
+    },
+    {
+      "name": "PHASE_W_source0.0",
+      "net": "PHASE_W",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        84.865,
+        94.27
+      ],
+      "end": [
+        84.865,
+        95
+      ]
+    },
+    {
+      "name": "PHASE_W_source1.0",
+      "net": "PHASE_W",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        86.135,
+        94.27
+      ],
+      "end": [
+        86.135,
+        95
+      ]
+    },
+    {
+      "name": "PHASE_W_source2.0",
+      "net": "PHASE_W",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        87.404999,
+        94.27
+      ],
+      "end": [
+        87.404999,
+        95
+      ]
+    },
+    {
+      "name": "PHASE_W_source_bar.0",
+      "net": "PHASE_W",
+      "layer": "B.Cu",
+      "width": 1,
+      "start": [
+        84.865,
+        95
+      ],
+      "end": [
+        86.135,
+        95
+      ]
+    },
+    {
+      "name": "PHASE_W_source_bar.1",
+      "net": "PHASE_W",
+      "layer": "B.Cu",
+      "width": 1,
+      "start": [
+        86.135,
+        95
+      ],
+      "end": [
+        87.404999,
+        95
+      ]
+    },
+    {
+      "name": "PHASE_W_halfbridge.0",
+      "net": "PHASE_W",
+      "layer": "B.Cu",
+      "width": 1.5,
+      "start": [
+        86.135,
+        95
+      ],
+      "end": [
+        92,
+        92.441
+      ]
+    },
+    {
+      "name": "SPA_source0.0",
+      "net": "SPA",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        120.135,
+        96.73
+      ],
+      "end": [
+        120.135,
+        95.4
+      ]
+    },
+    {
+      "name": "SPA_source1.0",
+      "net": "SPA",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        118.865,
+        96.73
+      ],
+      "end": [
+        118.865,
+        95.4
+      ]
+    },
+    {
+      "name": "SPA_source2.0",
+      "net": "SPA",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        117.595001,
+        96.73
+      ],
+      "end": [
+        117.595001,
+        95.4
+      ]
+    },
+    {
+      "name": "SPA_bar.0",
+      "net": "SPA",
+      "layer": "B.Cu",
+      "width": 1,
+      "start": [
+        120.135,
+        95.4
+      ],
+      "end": [
+        118.865,
+        95.4
+      ]
+    },
+    {
+      "name": "SPA_bar.1",
+      "net": "SPA",
+      "layer": "B.Cu",
+      "width": 1,
+      "start": [
+        118.865,
+        95.4
+      ],
+      "end": [
+        117.595001,
+        95.4
+      ]
+    },
+    {
+      "name": "SPA_shunt.0",
+      "net": "SPA",
+      "layer": "B.Cu",
+      "width": 1.5,
+      "start": [
+        118.865,
+        95.4
+      ],
+      "end": [
+        118.5,
+        93.8
+      ]
+    },
+    {
+      "name": "SPB_source0.0",
+      "net": "SPB",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        109.135,
+        108.23
+      ],
+      "end": [
+        109.135,
+        107.6
+      ]
+    },
+    {
+      "name": "SPB_source1.0",
+      "net": "SPB",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        107.865,
+        108.23
+      ],
+      "end": [
+        107.865,
+        107.6
+      ]
+    },
+    {
+      "name": "SPB_source2.0",
+      "net": "SPB",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        106.595001,
+        108.23
+      ],
+      "end": [
+        106.595001,
+        107.6
+      ]
+    },
+    {
+      "name": "SPB_bar.0",
+      "net": "SPB",
+      "layer": "B.Cu",
+      "width": 1,
+      "start": [
+        109.135,
+        107.6
+      ],
+      "end": [
+        107.865,
+        107.6
+      ]
+    },
+    {
+      "name": "SPB_bar.1",
+      "net": "SPB",
+      "layer": "B.Cu",
+      "width": 1,
+      "start": [
+        107.865,
+        107.6
+      ],
+      "end": [
+        106.595001,
+        107.6
+      ]
+    },
+    {
+      "name": "SPB_shunt.0",
+      "net": "SPB",
+      "layer": "B.Cu",
+      "width": 1.5,
+      "start": [
+        107.865,
+        107.6
+      ],
+      "end": [
+        110,
+        106.5
+      ]
+    },
+    {
+      "name": "SPB_shunt.1",
+      "net": "SPB",
+      "layer": "B.Cu",
+      "width": 1.5,
+      "start": [
+        110,
+        106.5
+      ],
+      "end": [
+        113.8,
+        105.7
+      ]
+    },
+    {
+      "name": "SPC_source0.0",
+      "net": "SPC",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        92.635,
+        88.73
+      ],
+      "end": [
+        92.635,
+        87.5
+      ]
+    },
+    {
+      "name": "SPC_source1.0",
+      "net": "SPC",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        91.365,
+        88.73
+      ],
+      "end": [
+        91.365,
+        87.5
+      ]
+    },
+    {
+      "name": "SPC_source2.0",
+      "net": "SPC",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        90.095001,
+        88.73
+      ],
+      "end": [
+        90.095001,
+        87.5
+      ]
+    },
+    {
+      "name": "SPC_bar.0",
+      "net": "SPC",
+      "layer": "B.Cu",
+      "width": 1,
+      "start": [
+        92.635,
+        87.5
+      ],
+      "end": [
+        91.365,
+        87.5
+      ]
+    },
+    {
+      "name": "SPC_bar.1",
+      "net": "SPC",
+      "layer": "B.Cu",
+      "width": 1,
+      "start": [
+        91.365,
+        87.5
+      ],
+      "end": [
+        90.095001,
+        87.5
+      ]
+    },
+    {
+      "name": "SPC_shunt.0",
+      "net": "SPC",
+      "layer": "B.Cu",
+      "width": 1.5,
+      "start": [
+        91.365,
+        87.5
+      ],
+      "end": [
+        90.9,
+        85.8
+      ]
+    },
+    {
+      "name": "Q1_local_VMOT.0",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 1.5,
+      "start": [
+        114.2,
+        93.475
+      ],
+      "end": [
+        113,
+        97.359
+      ]
+    },
+    {
+      "name": "C_BUS2_local_VMOT.0",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 0.5,
+      "start": [
+        110.275,
+        93.6
+      ],
+      "end": [
+        111.5,
+        92.5
+      ]
+    },
+    {
+      "name": "C_BUS2_local_VMOT.1",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 0.5,
+      "start": [
+        111.5,
+        92.5
+      ],
+      "end": [
+        112.75,
+        92.75
+      ]
+    },
+    {
+      "name": "C_BUS2_local_VMOT.2",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 0.5,
+      "start": [
+        112.75,
+        92.75
+      ],
+      "end": [
+        114.2,
+        93.475
+      ]
+    },
+    {
+      "name": "Q3_local_VMOT.0",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 1.5,
+      "start": [
+        123,
+        112.675
+      ],
+      "end": [
+        115.941,
+        111
+      ]
+    },
+    {
+      "name": "C_BUS8_local_VMOT.0",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 0.5,
+      "start": [
+        120,
+        111.775
+      ],
+      "end": [
+        123,
+        112.675
+      ]
+    },
+    {
+      "name": "Q5_local_VMOT.0",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 1.5,
+      "start": [
+        86.2,
+        85.975
+      ],
+      "end": [
+        85.5,
+        90.559
+      ]
+    },
+    {
+      "name": "C_BUS10_local_VMOT.0",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 0.5,
+      "start": [
+        83.6,
+        86.875
+      ],
+      "end": [
+        86.2,
+        85.975
+      ]
+    },
+    {
+      "name": "U_via_bond_source_0.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        119.5,
+        100.441
+      ],
+      "end": [
+        116.75,
+        103.15
+      ]
+    },
+    {
+      "name": "U_via_bond_source_1.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        119.5,
+        100.441
+      ],
+      "end": [
+        117.45,
+        103.15
+      ]
+    },
+    {
+      "name": "U_via_bond_source_2.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        119.5,
+        100.441
+      ],
+      "end": [
+        118.15,
+        103.15
+      ]
+    },
+    {
+      "name": "U_via_bond_source_3.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        119.5,
+        100.441
+      ],
+      "end": [
+        118.85,
+        103.15
+      ]
+    },
+    {
+      "name": "U_via_bond_source_4.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        119.5,
+        100.441
+      ],
+      "end": [
+        119.55,
+        103.15
+      ]
+    },
+    {
+      "name": "U_via_bond_source_5.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        119.5,
+        100.441
+      ],
+      "end": [
+        120.25,
+        103.15
+      ]
+    },
+    {
+      "name": "U_via_bond_destination_0.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        92.75
+      ],
+      "end": [
+        125.4,
+        94.5
+      ]
+    },
+    {
+      "name": "U_via_bond_destination_1.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        93.45
+      ],
+      "end": [
+        125.4,
+        94.5
+      ]
+    },
+    {
+      "name": "U_via_bond_destination_2.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        94.15
+      ],
+      "end": [
+        125.4,
+        94.5
+      ]
+    },
+    {
+      "name": "U_via_bond_destination_3.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        94.85
+      ],
+      "end": [
+        125.4,
+        94.5
+      ]
+    },
+    {
+      "name": "U_via_bond_destination_4.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        95.55
+      ],
+      "end": [
+        125.4,
+        94.5
+      ]
+    },
+    {
+      "name": "U_via_bond_destination_5.0",
+      "net": "PHASE_U",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        96.25
+      ],
+      "end": [
+        125.4,
+        94.5
+      ]
+    },
+    {
+      "name": "V_via_bond_source_0.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        108.5,
+        111.941
+      ],
+      "end": [
+        106.5,
+        115.1
+      ]
+    },
+    {
+      "name": "V_via_bond_source_1.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        108.5,
+        111.941
+      ],
+      "end": [
+        107.2,
+        115.1
+      ]
+    },
+    {
+      "name": "V_via_bond_source_2.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        108.5,
+        111.941
+      ],
+      "end": [
+        107.9,
+        115.1
+      ]
+    },
+    {
+      "name": "V_via_bond_source_3.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        108.5,
+        111.941
+      ],
+      "end": [
+        108.6,
+        115.1
+      ]
+    },
+    {
+      "name": "V_via_bond_source_4.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        108.5,
+        111.941
+      ],
+      "end": [
+        109.3,
+        115.1
+      ]
+    },
+    {
+      "name": "V_via_bond_source_5.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        108.5,
+        111.941
+      ],
+      "end": [
+        110,
+        115.1
+      ]
+    },
+    {
+      "name": "V_via_bond_destination_0.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        98.25
+      ],
+      "end": [
+        125.4,
+        100
+      ]
+    },
+    {
+      "name": "V_via_bond_destination_1.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        98.95
+      ],
+      "end": [
+        125.4,
+        100
+      ]
+    },
+    {
+      "name": "V_via_bond_destination_2.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        99.65
+      ],
+      "end": [
+        125.4,
+        100
+      ]
+    },
+    {
+      "name": "V_via_bond_destination_3.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        100.35
+      ],
+      "end": [
+        125.4,
+        100
+      ]
+    },
+    {
+      "name": "V_via_bond_destination_4.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        101.05
+      ],
+      "end": [
+        125.4,
+        100
+      ]
+    },
+    {
+      "name": "V_via_bond_destination_5.0",
+      "net": "PHASE_V",
+      "layer": "B.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        101.75
+      ],
+      "end": [
+        125.4,
+        100
+      ]
+    },
+    {
+      "name": "U_source_layer_bar.0",
+      "net": "PHASE_U",
+      "layer": "F.Cu",
+      "width": 1,
+      "start": [
+        116.75,
+        103.15
+      ],
+      "end": [
+        117.45,
+        103.15
+      ]
+    },
+    {
+      "name": "U_source_layer_bar.1",
+      "net": "PHASE_U",
+      "layer": "F.Cu",
+      "width": 1,
+      "start": [
+        117.45,
+        103.15
+      ],
+      "end": [
+        118.15,
+        103.15
+      ]
+    },
+    {
+      "name": "U_source_layer_bar.2",
+      "net": "PHASE_U",
+      "layer": "F.Cu",
+      "width": 1,
+      "start": [
+        118.15,
+        103.15
+      ],
+      "end": [
+        118.85,
+        103.15
+      ]
+    },
+    {
+      "name": "U_source_layer_bar.3",
+      "net": "PHASE_U",
+      "layer": "F.Cu",
+      "width": 1,
+      "start": [
+        118.85,
+        103.15
+      ],
+      "end": [
+        119.55,
+        103.15
+      ]
+    },
+    {
+      "name": "U_source_layer_bar.4",
+      "net": "PHASE_U",
+      "layer": "F.Cu",
+      "width": 1,
+      "start": [
+        119.55,
+        103.15
+      ],
+      "end": [
+        120.25,
+        103.15
+      ]
+    },
+    {
+      "name": "U_source_2mm_collector.0",
+      "net": "PHASE_U",
+      "layer": "F.Cu",
+      "width": 2,
+      "start": [
+        117.75,
+        103.15
+      ],
+      "end": [
+        120.4,
+        103.15
+      ]
+    },
+    {
+      "name": "U_destination_layer_bar.0",
+      "net": "PHASE_U",
+      "layer": "F.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        92.75
+      ],
+      "end": [
+        122.6,
+        93.45
+      ]
+    },
+    {
+      "name": "U_destination_layer_bar.1",
+      "net": "PHASE_U",
+      "layer": "F.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        93.45
+      ],
+      "end": [
+        122.6,
+        94.15
+      ]
+    },
+    {
+      "name": "U_destination_layer_bar.2",
+      "net": "PHASE_U",
+      "layer": "F.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        94.15
+      ],
+      "end": [
+        122.6,
+        94.85
+      ]
+    },
+    {
+      "name": "U_destination_layer_bar.3",
+      "net": "PHASE_U",
+      "layer": "F.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        94.85
+      ],
+      "end": [
+        122.6,
+        95.55
+      ]
+    },
+    {
+      "name": "U_destination_layer_bar.4",
+      "net": "PHASE_U",
+      "layer": "F.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        95.55
+      ],
+      "end": [
+        122.6,
+        96.25
+      ]
+    },
+    {
+      "name": "U_3mm_trunk.0",
+      "net": "PHASE_U",
+      "layer": "F.Cu",
+      "width": 3,
+      "start": [
+        120.4,
+        103.15
+      ],
+      "end": [
+        120.5,
+        97.25
+      ]
+    },
+    {
+      "name": "U_3mm_trunk.1",
+      "net": "PHASE_U",
+      "layer": "F.Cu",
+      "width": 3,
+      "start": [
+        120.5,
+        97.25
+      ],
+      "end": [
+        122.6,
+        94.5
+      ]
+    },
+    {
+      "name": "V_source_layer_bar.0",
+      "net": "PHASE_V",
+      "layer": "In2.Cu",
+      "width": 1,
+      "start": [
+        106.5,
+        115.1
+      ],
+      "end": [
+        107.2,
+        115.1
+      ]
+    },
+    {
+      "name": "V_source_layer_bar.1",
+      "net": "PHASE_V",
+      "layer": "In2.Cu",
+      "width": 1,
+      "start": [
+        107.2,
+        115.1
+      ],
+      "end": [
+        107.9,
+        115.1
+      ]
+    },
+    {
+      "name": "V_source_layer_bar.2",
+      "net": "PHASE_V",
+      "layer": "In2.Cu",
+      "width": 1,
+      "start": [
+        107.9,
+        115.1
+      ],
+      "end": [
+        108.6,
+        115.1
+      ]
+    },
+    {
+      "name": "V_source_layer_bar.3",
+      "net": "PHASE_V",
+      "layer": "In2.Cu",
+      "width": 1,
+      "start": [
+        108.6,
+        115.1
+      ],
+      "end": [
+        109.3,
+        115.1
+      ]
+    },
+    {
+      "name": "V_source_layer_bar.4",
+      "net": "PHASE_V",
+      "layer": "In2.Cu",
+      "width": 1,
+      "start": [
+        109.3,
+        115.1
+      ],
+      "end": [
+        110,
+        115.1
+      ]
+    },
+    {
+      "name": "V_destination_layer_bar.0",
+      "net": "PHASE_V",
+      "layer": "In2.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        98.25
+      ],
+      "end": [
+        122.6,
+        98.95
+      ]
+    },
+    {
+      "name": "V_destination_layer_bar.1",
+      "net": "PHASE_V",
+      "layer": "In2.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        98.95
+      ],
+      "end": [
+        122.6,
+        99.65
+      ]
+    },
+    {
+      "name": "V_destination_layer_bar.2",
+      "net": "PHASE_V",
+      "layer": "In2.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        99.65
+      ],
+      "end": [
+        122.6,
+        100.35
+      ]
+    },
+    {
+      "name": "V_destination_layer_bar.3",
+      "net": "PHASE_V",
+      "layer": "In2.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        100.35
+      ],
+      "end": [
+        122.6,
+        101.05
+      ]
+    },
+    {
+      "name": "V_destination_layer_bar.4",
+      "net": "PHASE_V",
+      "layer": "In2.Cu",
+      "width": 0.65,
+      "start": [
+        122.6,
+        101.05
+      ],
+      "end": [
+        122.6,
+        101.75
+      ]
+    },
+    {
+      "name": "V_3mm_trunk.0",
+      "net": "PHASE_V",
+      "layer": "In2.Cu",
+      "width": 3,
+      "start": [
+        108.25,
+        115.1
+      ],
+      "end": [
+        115.25,
+        101.5
+      ]
+    },
+    {
+      "name": "V_3mm_trunk.1",
+      "net": "PHASE_V",
+      "layer": "In2.Cu",
+      "width": 3,
+      "start": [
+        115.25,
+        101.5
+      ],
+      "end": [
+        116.75,
+        101
+      ]
+    },
+    {
+      "name": "V_3mm_trunk.2",
+      "net": "PHASE_V",
+      "layer": "In2.Cu",
+      "width": 3,
+      "start": [
+        116.75,
+        101
+      ],
+      "end": [
+        122.6,
+        100
+      ]
+    },
+    {
+      "start": [
+        109.325,
+        98.9
+      ],
+      "end": [
+        110.825,
+        100.4
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.0",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.825,
+        100.4
+      ],
+      "end": [
+        110.825,
+        100.5
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.1",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.825,
+        100.5
+      ],
+      "end": [
+        110.925,
+        100.6
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.2",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.925,
+        100.6
+      ],
+      "end": [
+        110.925,
+        100.8
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.3",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.925,
+        100.8
+      ],
+      "end": [
+        111.025,
+        100.9
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.4",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        111.025,
+        100.9
+      ],
+      "end": [
+        111.025,
+        101
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.5",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        111.025,
+        101
+      ],
+      "end": [
+        111.095,
+        101.07
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.6",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        121.6,
+        94.925
+      ],
+      "end": [
+        121.6,
+        95.825
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q2-G)",
+      "name": "U_low_gate_local.0",
+      "connection": "U_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        121.6,
+        95.825
+      ],
+      "end": [
+        121.4,
+        96.025
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q2-G)",
+      "name": "U_low_gate_local.1",
+      "connection": "U_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        121.4,
+        96.025
+      ],
+      "end": [
+        121.4,
+        96.625
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q2-G)",
+      "name": "U_low_gate_local.2",
+      "connection": "U_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        121.4,
+        96.625
+      ],
+      "end": [
+        121.405,
+        96.73
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q2-G)",
+      "name": "U_low_gate_local.3",
+      "connection": "U_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        111,
+        104.525
+      ],
+      "end": [
+        110.9,
+        104.625
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.0",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.9,
+        104.625
+      ],
+      "end": [
+        110.8,
+        104.625
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.1",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.8,
+        104.625
+      ],
+      "end": [
+        110.7,
+        104.725
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.2",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.7,
+        104.725
+      ],
+      "end": [
+        110.6,
+        104.725
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.3",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.6,
+        104.725
+      ],
+      "end": [
+        110.3,
+        105.025
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.4",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.3,
+        105.025
+      ],
+      "end": [
+        110.2,
+        105.025
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.5",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.2,
+        105.025
+      ],
+      "end": [
+        110.1,
+        105.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.6",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.1,
+        105.125
+      ],
+      "end": [
+        110,
+        105.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.7",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110,
+        105.125
+      ],
+      "end": [
+        112.7,
+        107.825
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.8",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        112.7,
+        107.825
+      ],
+      "end": [
+        113.6,
+        107.825
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.9",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.6,
+        107.825
+      ],
+      "end": [
+        114,
+        108.225
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.10",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        114,
+        108.225
+      ],
+      "end": [
+        114.1,
+        108.225
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.11",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        114.1,
+        108.225
+      ],
+      "end": [
+        114,
+        108.325
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.12",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        114,
+        108.325
+      ],
+      "end": [
+        113.9,
+        108.325
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.13",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.9,
+        108.325
+      ],
+      "end": [
+        113.8,
+        108.425
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.14",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.8,
+        108.425
+      ],
+      "end": [
+        113.7,
+        108.425
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.15",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.7,
+        108.425
+      ],
+      "end": [
+        113,
+        109.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.16",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113,
+        109.125
+      ],
+      "end": [
+        112.3,
+        109.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.17",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        112.3,
+        109.125
+      ],
+      "end": [
+        112.23,
+        109.095
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.18",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        109.1,
+        104.325
+      ],
+      "end": [
+        107,
+        106.425
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.0",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        107,
+        106.425
+      ],
+      "end": [
+        106.5,
+        106.425
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.1",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.5,
+        106.425
+      ],
+      "end": [
+        105.8,
+        107.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.2",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        105.8,
+        107.125
+      ],
+      "end": [
+        105.8,
+        107.225
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.3",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        105.8,
+        107.225
+      ],
+      "end": [
+        105.7,
+        107.325
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.4",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        105.7,
+        107.325
+      ],
+      "end": [
+        105.7,
+        107.825
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.5",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        105.7,
+        107.825
+      ],
+      "end": [
+        105.8,
+        107.925
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.6",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        105.8,
+        107.925
+      ],
+      "end": [
+        105.8,
+        108.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.7",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        105.8,
+        108.125
+      ],
+      "end": [
+        105.9,
+        108.225
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.8",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        105.9,
+        108.225
+      ],
+      "end": [
+        105.9,
+        109.225
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.9",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        105.9,
+        109.225
+      ],
+      "end": [
+        106,
+        109.225
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.10",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106,
+        109.225
+      ],
+      "end": [
+        106.1,
+        109.325
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.11",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.1,
+        109.325
+      ],
+      "end": [
+        109.6,
+        109.325
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.12",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        109.6,
+        109.325
+      ],
+      "end": [
+        109.7,
+        109.225
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.13",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        109.7,
+        109.225
+      ],
+      "end": [
+        109.8,
+        109.225
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.14",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        109.8,
+        109.225
+      ],
+      "end": [
+        110.4,
+        108.625
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.15",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.4,
+        108.625
+      ],
+      "end": [
+        110.4,
+        108.325
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.16",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.4,
+        108.325
+      ],
+      "end": [
+        110.405,
+        108.23
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.17",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        83.6,
+        96.075
+      ],
+      "end": [
+        83.6,
+        94.375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q5-G)",
+      "name": "W_high_gate_local.0",
+      "connection": "W_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        83.6,
+        94.375
+      ],
+      "end": [
+        83.595,
+        94.27
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q5-G)",
+      "name": "W_high_gate_local.1",
+      "connection": "W_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        96,
+        90.475
+      ],
+      "end": [
+        94.5,
+        88.975
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.0",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        94.5,
+        88.975
+      ],
+      "end": [
+        94.4,
+        88.975
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.1",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        94.4,
+        88.975
+      ],
+      "end": [
+        94.3,
+        88.875
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.2",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        94.3,
+        88.875
+      ],
+      "end": [
+        94.2,
+        88.875
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.3",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        94.2,
+        88.875
+      ],
+      "end": [
+        94.1,
+        88.775
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.4",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        94.1,
+        88.775
+      ],
+      "end": [
+        94,
+        88.775
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.5",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        94,
+        88.775
+      ],
+      "end": [
+        93.905,
+        88.73
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.6",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        104.25,
+        92.437499
+      ],
+      "end": [
+        104.25,
+        93.337499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.0",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        104.25,
+        93.337499
+      ],
+      "end": [
+        103.45,
+        93.337499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.1",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        103.45,
+        93.337499
+      ],
+      "end": [
+        103.35,
+        93.237499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.2",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        103.35,
+        93.237499
+      ],
+      "end": [
+        102.95,
+        93.237499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.3",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        102.95,
+        93.237499
+      ],
+      "end": [
+        101.35,
+        91.637499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.4",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        101.35,
+        91.637499
+      ],
+      "end": [
+        101.35,
+        90.637499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.5",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        101.35,
+        90.637499
+      ],
+      "end": [
+        100.55,
+        89.837499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.6",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        100.55,
+        89.837499
+      ],
+      "end": [
+        98.35,
+        89.837499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.7",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        98.35,
+        89.837499
+      ],
+      "end": [
+        94.25,
+        85.737499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.8",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        94.25,
+        85.737499
+      ],
+      "end": [
+        94.25,
+        84.537499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.9",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        94.25,
+        84.537499
+      ],
+      "end": [
+        93.65,
+        83.937499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.10",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        93.65,
+        83.937499
+      ],
+      "end": [
+        92.65,
+        82.7
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.11",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        108.25,
+        92.4375
+      ],
+      "end": [
+        108.25,
+        93.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.0",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        108.25,
+        93.4375
+      ],
+      "end": [
+        108.15,
+        93.5375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.1",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        108.15,
+        93.5375
+      ],
+      "end": [
+        108.15,
+        93.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.2",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        108.15,
+        93.6375
+      ],
+      "end": [
+        107.85,
+        93.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.3",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        107.85,
+        93.9375
+      ],
+      "end": [
+        107.85,
+        94.0375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.4",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        107.85,
+        94.0375
+      ],
+      "end": [
+        107.05,
+        94.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.5",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        107.05,
+        94.8375
+      ],
+      "end": [
+        107.05,
+        98.0375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.6",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        107.05,
+        98.0375
+      ],
+      "end": [
+        106.95,
+        98.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.7",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.95,
+        98.1375
+      ],
+      "end": [
+        106.95,
+        99.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.8",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.95,
+        99.6375
+      ],
+      "end": [
+        107.45,
+        100.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.9",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        107.45,
+        100.1375
+      ],
+      "end": [
+        107.95,
+        100.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.10",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        107.95,
+        100.1375
+      ],
+      "end": [
+        109.75,
+        101.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.11",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        109.75,
+        101.9375
+      ],
+      "end": [
+        109.85,
+        101.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.12",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        109.85,
+        101.9375
+      ],
+      "end": [
+        110.15,
+        102.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.13",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.15,
+        102.2375
+      ],
+      "end": [
+        110.15,
+        103.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.14",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.15,
+        103.4375
+      ],
+      "end": [
+        110.45,
+        103.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.15",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.45,
+        103.7375
+      ],
+      "end": [
+        111.65,
+        103.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.16",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        111.65,
+        103.7375
+      ],
+      "end": [
+        111.95,
+        104.0375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.17",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        111.95,
+        104.0375
+      ],
+      "end": [
+        113.75,
+        104.0375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.18",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.75,
+        104.0375
+      ],
+      "end": [
+        113.8,
+        104
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.19",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        109.4375,
+        91.75
+      ],
+      "end": [
+        111.2375,
+        91.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.0",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        111.2375,
+        91.75
+      ],
+      "end": [
+        111.4375,
+        91.55
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.1",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        111.4375,
+        91.55
+      ],
+      "end": [
+        114.9375,
+        91.55
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.2",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        114.9375,
+        91.55
+      ],
+      "end": [
+        115.0375,
+        91.45
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.3",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        115.0375,
+        91.45
+      ],
+      "end": [
+        115.7375,
+        91.45
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.4",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        115.7375,
+        91.45
+      ],
+      "end": [
+        116.3375,
+        90.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.5",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        116.3375,
+        90.85
+      ],
+      "end": [
+        116.4375,
+        90.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.6",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        116.4375,
+        90.85
+      ],
+      "end": [
+        116.5375,
+        90.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.7",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        116.5375,
+        90.75
+      ],
+      "end": [
+        116.6375,
+        90.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.8",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        116.6375,
+        90.75
+      ],
+      "end": [
+        116.75,
+        90.7
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.9",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        109.4375,
+        89.75
+      ],
+      "end": [
+        110.3375,
+        89.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.0",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.3375,
+        89.75
+      ],
+      "end": [
+        110.4375,
+        89.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.1",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.4375,
+        89.85
+      ],
+      "end": [
+        110.4375,
+        92.85
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.2",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.4375,
+        92.85
+      ],
+      "end": [
+        110.3375,
+        92.95
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.3",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.3375,
+        92.95
+      ],
+      "end": [
+        110.3375,
+        95.75
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.4",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.3375,
+        95.75
+      ],
+      "end": [
+        108.8375,
+        97.25
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.5",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        108.8375,
+        97.25
+      ],
+      "end": [
+        108.8375,
+        99.95
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.6",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        108.8375,
+        99.95
+      ],
+      "end": [
+        108.1375,
+        99.25
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.7",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        108.1375,
+        99.25
+      ],
+      "end": [
+        107.9375,
+        99.25
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.8",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        107.9375,
+        99.25
+      ],
+      "end": [
+        107.7375,
+        99.05
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.9",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        107.7375,
+        99.05
+      ],
+      "end": [
+        107.675,
+        98.9
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.10",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.75,
+        92.4375
+      ],
+      "end": [
+        106.75,
+        94.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.0",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.75,
+        94.2375
+      ],
+      "end": [
+        106.55,
+        94.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.1",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.55,
+        94.4375
+      ],
+      "end": [
+        106.55,
+        97.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.2",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.55,
+        97.8375
+      ],
+      "end": [
+        106.45,
+        97.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.3",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.45,
+        97.9375
+      ],
+      "end": [
+        106.45,
+        101.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.4",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.45,
+        101.2375
+      ],
+      "end": [
+        106.55,
+        101.3375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.5",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.55,
+        101.3375
+      ],
+      "end": [
+        106.55,
+        101.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.6",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.55,
+        101.6375
+      ],
+      "end": [
+        106.75,
+        101.8375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.7",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.75,
+        101.8375
+      ],
+      "end": [
+        106.75,
+        101.9375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.8",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.75,
+        101.9375
+      ],
+      "end": [
+        106.85,
+        102.0375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.9",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.85,
+        102.0375
+      ],
+      "end": [
+        108.95,
+        102.0375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.10",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        108.95,
+        102.0375
+      ],
+      "end": [
+        110.15,
+        103.2375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.11",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.15,
+        103.2375
+      ],
+      "end": [
+        112.05,
+        103.2375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.12",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        112.05,
+        103.2375
+      ],
+      "end": [
+        111.65,
+        102.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.13",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        111.65,
+        102.8375
+      ],
+      "end": [
+        111.15,
+        102.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.14",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        111.15,
+        102.8375
+      ],
+      "end": [
+        111,
+        102.875
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHB",
+      "name": "V_GH.15",
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        105.25,
+        92.4375
+      ],
+      "end": [
+        105.25,
+        93.3375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.0",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        105.25,
+        93.3375
+      ],
+      "end": [
+        105.15,
+        93.3375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.1",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        105.15,
+        93.3375
+      ],
+      "end": [
+        105.05,
+        93.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.2",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        105.05,
+        93.4375
+      ],
+      "end": [
+        104.95,
+        93.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.3",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        104.95,
+        93.4375
+      ],
+      "end": [
+        104.65,
+        93.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.4",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        104.65,
+        93.7375
+      ],
+      "end": [
+        104.55,
+        93.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.5",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        104.55,
+        93.7375
+      ],
+      "end": [
+        104.15,
+        94.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.6",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        104.15,
+        94.1375
+      ],
+      "end": [
+        98.65,
+        94.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.7",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        98.65,
+        94.1375
+      ],
+      "end": [
+        97.95,
+        93.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.8",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        97.95,
+        93.4375
+      ],
+      "end": [
+        97.85,
+        93.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.9",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        97.85,
+        93.4375
+      ],
+      "end": [
+        97.15,
+        92.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.10",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        97.15,
+        92.7375
+      ],
+      "end": [
+        96,
+        92.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.11",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        109.437499,
+        90.75
+      ],
+      "end": [
+        111.337499,
+        90.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.0",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        111.337499,
+        90.75
+      ],
+      "end": [
+        116.337499,
+        90.75
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.1",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        116.337499,
+        90.75
+      ],
+      "end": [
+        117.937499,
+        92.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.2",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        117.937499,
+        92.35
+      ],
+      "end": [
+        121.037499,
+        92.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.3",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        121.037499,
+        92.35
+      ],
+      "end": [
+        121.637499,
+        92.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.4",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        121.637499,
+        92.95
+      ],
+      "end": [
+        121.637499,
+        93.15
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.5",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        121.637499,
+        93.15
+      ],
+      "end": [
+        121.6,
+        93.275
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.6",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        108.75,
+        92.4375
+      ],
+      "end": [
+        108.75,
+        94.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.0",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        108.75,
+        94.1375
+      ],
+      "end": [
+        108.85,
+        94.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.1",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        108.85,
+        94.2375
+      ],
+      "end": [
+        108.85,
+        94.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.2",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        108.85,
+        94.6375
+      ],
+      "end": [
+        108.85,
+        96.0375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.3",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        108.85,
+        96.0375
+      ],
+      "end": [
+        106.75,
+        98.1375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.4",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        106.75,
+        98.1375
+      ],
+      "end": [
+        106.75,
+        98.2375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.5",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        106.75,
+        98.2375
+      ],
+      "end": [
+        106.65,
+        98.3375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.6",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        106.65,
+        98.3375
+      ],
+      "end": [
+        106.65,
+        98.4375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.7",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        106.65,
+        98.4375
+      ],
+      "end": [
+        104.85,
+        100.2375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.8",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        104.85,
+        100.2375
+      ],
+      "end": [
+        104.75,
+        100.2375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.9",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        104.75,
+        100.2375
+      ],
+      "end": [
+        104.65,
+        100.3375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.10",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        104.65,
+        100.3375
+      ],
+      "end": [
+        104.65,
+        103.2375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.11",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        104.65,
+        103.2375
+      ],
+      "end": [
+        105.45,
+        104.0375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.12",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        105.45,
+        104.0375
+      ],
+      "end": [
+        108.85,
+        104.0375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.13",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        108.85,
+        104.0375
+      ],
+      "end": [
+        108.95,
+        104.1375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.14",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        108.95,
+        104.1375
+      ],
+      "end": [
+        109.05,
+        104.1375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.15",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        109.05,
+        104.1375
+      ],
+      "end": [
+        109.35,
+        104.4375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.16",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        109.35,
+        104.4375
+      ],
+      "end": [
+        110.15,
+        104.4375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.17",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        110.15,
+        104.4375
+      ],
+      "end": [
+        110.25,
+        104.5375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.18",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        110.25,
+        104.5375
+      ],
+      "end": [
+        110.45,
+        104.5375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.19",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        110.45,
+        104.5375
+      ],
+      "end": [
+        111.85,
+        105.9375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.20",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        111.85,
+        105.9375
+      ],
+      "end": [
+        116.05,
+        105.9375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.21",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        116.05,
+        105.9375
+      ],
+      "end": [
+        117.05,
+        104.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.22",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        117.05,
+        104.9375
+      ],
+      "end": [
+        117.05,
+        104.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.23",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        117.05,
+        104.1375
+      ],
+      "end": [
+        117,
+        104
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.24",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true
+    },
+    {
+      "start": [
+        109.4375,
+        86.75
+      ],
+      "end": [
+        110.3375,
+        86.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.0",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.3375,
+        86.75
+      ],
+      "end": [
+        110.3375,
+        86.25
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.1",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.3375,
+        86.25
+      ],
+      "end": [
+        110.6375,
+        85.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.2",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.6375,
+        85.95
+      ],
+      "end": [
+        110.7375,
+        85.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.3",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.7375,
+        85.95
+      ],
+      "end": [
+        110.8375,
+        85.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.4",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.8375,
+        85.85
+      ],
+      "end": [
+        111.9375,
+        85.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.5",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        111.9375,
+        85.85
+      ],
+      "end": [
+        112.0375,
+        85.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.6",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        112.0375,
+        85.95
+      ],
+      "end": [
+        112.1375,
+        85.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.7",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        112.1375,
+        85.95
+      ],
+      "end": [
+        112.4375,
+        86.25
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.8",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        112.4375,
+        86.25
+      ],
+      "end": [
+        113.4375,
+        86.25
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.9",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.4375,
+        86.25
+      ],
+      "end": [
+        113.5375,
+        86.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.10",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.5375,
+        86.35
+      ],
+      "end": [
+        113.6375,
+        86.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.11",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.6375,
+        86.35
+      ],
+      "end": [
+        113.7375,
+        86.45
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.12",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.7375,
+        86.45
+      ],
+      "end": [
+        113.8375,
+        86.45
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.13",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.8375,
+        86.45
+      ],
+      "end": [
+        115.2375,
+        87.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.14",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        115.2375,
+        87.85
+      ],
+      "end": [
+        116.8375,
+        87.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.15",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        116.8375,
+        87.85
+      ],
+      "end": [
+        118.4375,
+        89.45
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.16",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        118.4375,
+        89.45
+      ],
+      "end": [
+        118.5,
+        89.4
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.17",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        109.4375,
+        86.75
+      ],
+      "end": [
+        110.3375,
+        86.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.0",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.3375,
+        86.75
+      ],
+      "end": [
+        110.3375,
+        86.45
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.1",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.3375,
+        86.45
+      ],
+      "end": [
+        110.5375,
+        86.25
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.2",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.5375,
+        86.25
+      ],
+      "end": [
+        110.5375,
+        86.05
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.3",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.5375,
+        86.05
+      ],
+      "end": [
+        110.6375,
+        85.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.4",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.6375,
+        85.95
+      ],
+      "end": [
+        110.7375,
+        85.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.5",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.7375,
+        85.95
+      ],
+      "end": [
+        110.8375,
+        85.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.6",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.8375,
+        85.85
+      ],
+      "end": [
+        111.9375,
+        85.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.7",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        111.9375,
+        85.85
+      ],
+      "end": [
+        112.0375,
+        85.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.8",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        112.0375,
+        85.95
+      ],
+      "end": [
+        112.1375,
+        85.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.9",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        112.1375,
+        85.95
+      ],
+      "end": [
+        112.4375,
+        86.25
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.10",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        112.4375,
+        86.25
+      ],
+      "end": [
+        113.4375,
+        86.25
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.11",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.4375,
+        86.25
+      ],
+      "end": [
+        113.5375,
+        86.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.12",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.5375,
+        86.35
+      ],
+      "end": [
+        113.6375,
+        86.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.13",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.6375,
+        86.35
+      ],
+      "end": [
+        113.7375,
+        86.45
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.14",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.7375,
+        86.45
+      ],
+      "end": [
+        113.8375,
+        86.45
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.15",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        113.8375,
+        86.45
+      ],
+      "end": [
+        114.2375,
+        86.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.16",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        114.2375,
+        86.85
+      ],
+      "end": [
+        117.1375,
+        86.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.17",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        117.1375,
+        86.85
+      ],
+      "end": [
+        121.4375,
+        91.15
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.18",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        121.4375,
+        91.15
+      ],
+      "end": [
+        122.0375,
+        91.15
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.19",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        122.0375,
+        91.15
+      ],
+      "end": [
+        124.4375,
+        93.55
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.20",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        124.4375,
+        93.55
+      ],
+      "end": [
+        124.4375,
+        100.95
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.21",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        124.4375,
+        100.95
+      ],
+      "end": [
+        122.8375,
+        102.55
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.22",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        122.8375,
+        102.55
+      ],
+      "end": [
+        122.6375,
+        102.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.23",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        122.6375,
+        102.75
+      ],
+      "end": [
+        122.5375,
+        102.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.24",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        122.5375,
+        102.75
+      ],
+      "end": [
+        121.9375,
+        103.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.25",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        121.9375,
+        103.35
+      ],
+      "end": [
+        121.1375,
+        103.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.26",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        121.1375,
+        103.35
+      ],
+      "end": [
+        120.7375,
+        103.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.27",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        120.7375,
+        103.75
+      ],
+      "end": [
+        120.6375,
+        103.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.28",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        120.6375,
+        103.75
+      ],
+      "end": [
+        120.5375,
+        103.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.29",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        120.5375,
+        103.85
+      ],
+      "end": [
+        120.1375,
+        103.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.30",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        120.1375,
+        103.85
+      ],
+      "end": [
+        118.3375,
+        105.65
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.31",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        118.3375,
+        105.65
+      ],
+      "end": [
+        118.2,
+        105.7
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.32",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        109.4375,
+        86.75
+      ],
+      "end": [
+        110.3375,
+        86.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.0",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.3375,
+        86.75
+      ],
+      "end": [
+        110.3375,
+        85.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.1",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        110.3375,
+        85.95
+      ],
+      "end": [
+        109.1375,
+        84.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.2",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        109.1375,
+        84.75
+      ],
+      "end": [
+        108.5375,
+        84.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.3",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        108.5375,
+        84.75
+      ],
+      "end": [
+        106.9375,
+        83.15
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.4",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.9375,
+        83.15
+      ],
+      "end": [
+        106.9375,
+        82.55
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.5",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.9375,
+        82.55
+      ],
+      "end": [
+        106.7375,
+        82.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.6",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        106.7375,
+        82.35
+      ],
+      "end": [
+        105.1375,
+        82.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.7",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        105.1375,
+        82.35
+      ],
+      "end": [
+        104.4375,
+        81.65
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.8",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        104.4375,
+        81.65
+      ],
+      "end": [
+        102.9375,
+        81.65
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.9",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        102.9375,
+        81.65
+      ],
+      "end": [
+        102.5375,
+        82.05
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.10",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        102.5375,
+        82.05
+      ],
+      "end": [
+        92.0375,
+        82.05
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.11",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "start": [
+        92.0375,
+        82.05
+      ],
+      "end": [
+        91.9,
+        81.9
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.12",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false
+    },
+    {
+      "name": "HSE input load",
+      "net": "/OSC_IN",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        91.9,
+        97.15
+      ],
+      "end": [
+        89.2,
+        97.525
+      ]
+    },
+    {
+      "name": "HSE input",
+      "net": "/OSC_IN",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        94.75,
+        94.875
+      ],
+      "end": [
+        94.75,
+        95.775
+      ]
+    },
+    {
+      "name": "HSE input",
+      "net": "/OSC_IN",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        94.75,
+        95.775
+      ],
+      "end": [
+        94.65,
+        95.975
+      ]
+    },
+    {
+      "name": "HSE input",
+      "net": "/OSC_IN",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        94.65,
+        95.975
+      ],
+      "end": [
+        94.15,
+        95.975
+      ]
+    },
+    {
+      "name": "HSE input",
+      "net": "/OSC_IN",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        94.15,
+        95.975
+      ],
+      "end": [
+        91.9,
+        97.15
+      ]
+    },
+    {
+      "name": "HSE output load",
+      "net": "/OSC_OUT",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        91.9,
+        99.05
+      ],
+      "end": [
+        91.125,
+        101
+      ]
+    },
+    {
+      "name": "HSE output crystal",
+      "net": "/OSC_OUT",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        94.5,
+        98.425
+      ],
+      "end": [
+        91.9,
+        99.05
+      ]
+    },
+    {
+      "name": "HSE output MCU",
+      "net": "Net-(U1-PF1)",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        95.25,
+        94.875
+      ],
+      "end": [
+        95.25,
+        95.875
+      ]
+    },
+    {
+      "name": "HSE output MCU",
+      "net": "Net-(U1-PF1)",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        95.25,
+        95.875
+      ],
+      "end": [
+        95.05,
+        96.275
+      ]
+    },
+    {
+      "name": "HSE output MCU",
+      "net": "Net-(U1-PF1)",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        95.05,
+        96.275
+      ],
+      "end": [
+        94.5,
+        96.775
+      ]
+    },
+    {
+      "name": "ADC U filtered",
+      "net": "/CUR_U",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        96.3,
+        96.825
+      ],
+      "end": [
+        96.25,
+        94.875
+      ]
+    },
+    {
+      "name": "ADC V filtered",
+      "net": "/CUR_V",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        98.1,
+        96.825
+      ],
+      "end": [
+        96.85,
+        95.975
+      ]
+    },
+    {
+      "name": "ADC V filtered",
+      "net": "/CUR_V",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        96.85,
+        95.975
+      ],
+      "end": [
+        96.75,
+        95.475
+      ]
+    },
+    {
+      "name": "ADC V filtered",
+      "net": "/CUR_V",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        96.75,
+        95.475
+      ],
+      "end": [
+        96.75,
+        94.875
+      ]
+    },
+    {
+      "name": "ADC W filtered",
+      "net": "/CUR_W",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        99.9,
+        100.125
+      ],
+      "end": [
+        100.75,
+        98.775
+      ]
+    },
+    {
+      "name": "ADC W filtered",
+      "net": "/CUR_W",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        100.75,
+        98.775
+      ],
+      "end": [
+        100.75,
+        93.975
+      ]
+    },
+    {
+      "name": "ADC W filtered",
+      "net": "/CUR_W",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        100.75,
+        93.975
+      ],
+      "end": [
+        100.55,
+        93.775
+      ]
+    },
+    {
+      "name": "ADC W filtered",
+      "net": "/CUR_W",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        100.55,
+        93.775
+      ],
+      "end": [
+        97.35,
+        93.775
+      ]
+    },
+    {
+      "name": "ADC W filtered",
+      "net": "/CUR_W",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        97.35,
+        93.775
+      ],
+      "end": [
+        97.25,
+        94.275
+      ]
+    },
+    {
+      "name": "ADC W filtered",
+      "net": "/CUR_W",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        97.25,
+        94.275
+      ],
+      "end": [
+        97.25,
+        94.875
+      ]
+    },
+    {
+      "name": "ADC VBUS filtered",
+      "net": "VBUS_SENSE",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        99.9,
+        96.825
+      ],
+      "end": [
+        98.45,
+        95.975
+      ]
+    },
+    {
+      "name": "ADC VBUS filtered",
+      "net": "VBUS_SENSE",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        98.45,
+        95.975
+      ],
+      "end": [
+        97.85,
+        95.975
+      ]
+    },
+    {
+      "name": "ADC VBUS filtered",
+      "net": "VBUS_SENSE",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        97.85,
+        95.975
+      ],
+      "end": [
+        97.75,
+        95.475
+      ]
+    },
+    {
+      "name": "ADC VBUS filtered",
+      "net": "VBUS_SENSE",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        97.75,
+        95.475
+      ],
+      "end": [
+        97.75,
+        94.875
+      ]
+    },
+    {
+      "name": "NTC filter input",
+      "net": "TEMP_BOARD",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        108,
+        93.825
+      ],
+      "end": [
+        106.5,
+        93.725
+      ]
+    },
+    {
+      "name": "ADC NTC filtered",
+      "net": "TEMP_BOARD",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        106.5,
+        93.725
+      ],
+      "end": [
+        105.475,
+        94.55
+      ]
+    },
+    {
+      "name": "ADC NTC filtered",
+      "net": "TEMP_BOARD",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        105.475,
+        94.55
+      ],
+      "end": [
+        104.375,
+        94.55
+      ]
+    },
+    {
+      "name": "ADC NTC filtered",
+      "net": "TEMP_BOARD",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        104.375,
+        94.55
+      ],
+      "end": [
+        101.075,
+        93.35
+      ]
+    },
+    {
+      "name": "ADC NTC filtered",
+      "net": "TEMP_BOARD",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        101.075,
+        93.35
+      ],
+      "end": [
+        101.075,
+        88.55
+      ]
+    },
+    {
+      "name": "ADC NTC filtered",
+      "net": "TEMP_BOARD",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        101.075,
+        88.55
+      ],
+      "end": [
+        101.575,
+        88.45
+      ]
+    },
+    {
+      "name": "ADC NTC filtered",
+      "net": "TEMP_BOARD",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        101.575,
+        88.45
+      ],
+      "end": [
+        102.175,
+        88.45
+      ]
+    },
+    {
+      "name": "CURRENT_U_FILTER",
+      "net": "/CUR_U",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        96.3,
+        100.075
+      ],
+      "end": [
+        95.5,
+        98.875
+      ]
+    },
+    {
+      "name": "CURRENT_U_FILTER",
+      "net": "/CUR_U",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        95.5,
+        98.875
+      ],
+      "end": [
+        95.5,
+        97.775
+      ]
+    },
+    {
+      "name": "CURRENT_U_FILTER",
+      "net": "/CUR_U",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        95.5,
+        97.775
+      ],
+      "end": [
+        96.3,
+        96.825
+      ]
+    },
+    {
+      "name": "CURRENT_V_FILTER",
+      "net": "/CUR_V",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        98.1,
+        100.075
+      ],
+      "end": [
+        97.3,
+        98.875
+      ]
+    },
+    {
+      "name": "CURRENT_V_FILTER",
+      "net": "/CUR_V",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        97.3,
+        98.875
+      ],
+      "end": [
+        97.3,
+        97.775
+      ]
+    },
+    {
+      "name": "CURRENT_V_FILTER",
+      "net": "/CUR_V",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        97.3,
+        97.775
+      ],
+      "end": [
+        98.1,
+        96.825
+      ]
+    },
+    {
+      "name": "CURRENT_W_FILTER",
+      "net": "/CUR_W",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        102.275,
+        101.1
+      ],
+      "end": [
+        99.9,
+        100.125
+      ]
+    },
+    {
+      "name": "VDD_C1",
+      "net": "+3.3V",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        102.45,
+        83.225
+      ],
+      "end": [
+        102.175,
+        85.45
+      ]
+    },
+    {
+      "name": "VDD_C3",
+      "net": "+3.3V",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        90.725,
+        81.4
+      ],
+      "end": [
+        92.75,
+        83.525
+      ]
+    },
+    {
+      "name": "VDDA_VREF",
+      "net": "+3.3VA",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        102.175,
+        87.45
+      ],
+      "end": [
+        102.175,
+        86.95
+      ]
+    },
+    {
+      "name": "VDDA_C6_C7",
+      "net": "+3.3VA",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        104,
+        84.225
+      ],
+      "end": [
+        105.725,
+        84.2
+      ]
+    },
+    {
+      "name": "VDDA_C7_C8",
+      "net": "+3.3VA",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        105.725,
+        84.2
+      ],
+      "end": [
+        106.825,
+        85
+      ]
+    },
+    {
+      "name": "VDDA_C7_C8",
+      "net": "+3.3VA",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        106.825,
+        85
+      ],
+      "end": [
+        108.125,
+        85
+      ]
+    },
+    {
+      "name": "VDDA_C7_C8",
+      "net": "+3.3VA",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        108.125,
+        85
+      ],
+      "end": [
+        108.725,
+        84.7
+      ]
+    },
+    {
+      "name": "VDDA_C7_C9",
+      "net": "+3.3VA",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        105.725,
+        84.2
+      ],
+      "end": [
+        107.25,
+        82.725
+      ]
+    },
+    {
+      "name": "NTC_DIV_SENSOR",
+      "net": "NTC_DIV",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        115.325,
+        100
+      ],
+      "end": [
+        118,
+        101.325
+      ]
+    },
+    {
+      "name": "POWER_LED",
+      "net": "Net-(D2-A)",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        108,
+        103
+      ],
+      "end": [
+        110.1,
+        103.7
+      ]
+    },
+    {
+      "name": "POWER_LED",
+      "net": "Net-(D2-A)",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        110.1,
+        103.7
+      ],
+      "end": [
+        112.3,
+        103.9
+      ]
+    },
+    {
+      "name": "POWER_LED",
+      "net": "Net-(D2-A)",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        112.3,
+        103.9
+      ],
+      "end": [
+        112.7,
+        103.5
+      ]
+    },
+    {
+      "name": "POWER_LED",
+      "net": "Net-(D2-A)",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        112.7,
+        103.5
+      ],
+      "end": [
+        112.6,
+        102.2
+      ]
+    },
+    {
+      "name": "POWER_LED",
+      "net": "Net-(D2-A)",
+      "layer": "F.Cu",
+      "width": 0.2,
+      "start": [
+        112.6,
+        102.2
+      ],
+      "end": [
+        112,
+        100.9375
+      ]
+    }
+  ],
+  "vias": [
+    {
+      "name": "U_source_0",
+      "net": "PHASE_U",
+      "at": [
+        116.75,
+        103.15
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "U_source_1",
+      "net": "PHASE_U",
+      "at": [
+        117.45,
+        103.15
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "U_source_2",
+      "net": "PHASE_U",
+      "at": [
+        118.15,
+        103.15
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "U_source_3",
+      "net": "PHASE_U",
+      "at": [
+        118.85,
+        103.15
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "U_source_4",
+      "net": "PHASE_U",
+      "at": [
+        119.55,
+        103.15
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "U_source_5",
+      "net": "PHASE_U",
+      "at": [
+        120.25,
+        103.15
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "V_source_0",
+      "net": "PHASE_V",
+      "at": [
+        106.5,
+        115.1
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "V_source_1",
+      "net": "PHASE_V",
+      "at": [
+        107.2,
+        115.1
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "V_source_2",
+      "net": "PHASE_V",
+      "at": [
+        107.9,
+        115.1
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "V_source_3",
+      "net": "PHASE_V",
+      "at": [
+        108.6,
+        115.1
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "V_source_4",
+      "net": "PHASE_V",
+      "at": [
+        109.3,
+        115.1
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "V_source_5",
+      "net": "PHASE_V",
+      "at": [
+        110,
+        115.1
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "U_destination_0",
+      "net": "PHASE_U",
+      "at": [
+        122.6,
+        92.75
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "U_destination_1",
+      "net": "PHASE_U",
+      "at": [
+        122.6,
+        93.45
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "U_destination_2",
+      "net": "PHASE_U",
+      "at": [
+        122.6,
+        94.15
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "U_destination_3",
+      "net": "PHASE_U",
+      "at": [
+        122.6,
+        94.85
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "U_destination_4",
+      "net": "PHASE_U",
+      "at": [
+        122.6,
+        95.55
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "U_destination_5",
+      "net": "PHASE_U",
+      "at": [
+        122.6,
+        96.25
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "V_destination_0",
+      "net": "PHASE_V",
+      "at": [
+        122.6,
+        98.25
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "V_destination_1",
+      "net": "PHASE_V",
+      "at": [
+        122.6,
+        98.95
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "V_destination_2",
+      "net": "PHASE_V",
+      "at": [
+        122.6,
+        99.65
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "V_destination_3",
+      "net": "PHASE_V",
+      "at": [
+        122.6,
+        100.35
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "V_destination_4",
+      "net": "PHASE_V",
+      "at": [
+        122.6,
+        101.05
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "V_destination_5",
+      "net": "PHASE_V",
+      "at": [
+        122.6,
+        101.75
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "at": [
+        110,
+        105.125
+      ],
+      "size": 0.6,
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.via0",
+      "diameter": 0.6,
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "327141ad-71a1-53aa-8f64-f1ec594d3c0b",
+      "uuidStatus": "requested; merger must assign and verify on saved board"
+    },
+    {
+      "at": [
+        114.1,
+        108.225
+      ],
+      "size": 0.6,
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.via1",
+      "diameter": 0.6,
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "13bf9197-04f6-5411-8be0-0f24f8a35ae1",
+      "uuidStatus": "requested; merger must assign and verify on saved board"
+    },
+    {
+      "at": [
+        110.4375,
+        89.85
+      ],
+      "size": 0.6,
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GHA",
+      "name": "U_GH.via0",
+      "diameter": 0.6,
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "4218a634-a5d4-5daa-94a6-c1dcbaa77529",
+      "uuidStatus": "requested; merger must assign and verify on saved board"
+    },
+    {
+      "at": [
+        108.8375,
+        99.95
+      ],
+      "size": 0.6,
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GHA",
+      "name": "U_GH.via1",
+      "diameter": 0.6,
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "0e17cce6-75b7-5167-a080-de4e4624b566",
+      "uuidStatus": "requested; merger must assign and verify on saved board"
+    },
+    {
+      "at": [
+        106.55,
+        101.6375
+      ],
+      "size": 0.6,
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GHB",
+      "name": "V_GH.via0",
+      "diameter": 0.6,
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "369cf2c0-a884-5fce-8d9c-7a6bf694740d",
+      "uuidStatus": "requested; merger must assign and verify on saved board"
+    },
+    {
+      "at": [
+        112.05,
+        103.2375
+      ],
+      "size": 0.6,
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GHB",
+      "name": "V_GH.via1",
+      "diameter": 0.6,
+      "connection": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "260de7ed-db6d-5882-905e-7c0b5000984c",
+      "uuidStatus": "requested; merger must assign and verify on saved board"
+    },
+    {
+      "at": [
+        111.337499,
+        90.75
+      ],
+      "size": 0.6,
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GLA",
+      "name": "U_GL.via0",
+      "diameter": 0.6,
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "26cc5af6-2e39-5c38-96af-344885090082",
+      "uuidStatus": "requested; merger must assign and verify on saved board"
+    },
+    {
+      "at": [
+        121.037499,
+        92.35
+      ],
+      "size": 0.6,
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GLA",
+      "name": "U_GL.via1",
+      "diameter": 0.6,
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "deb1d9d8-fe19-54d3-a107-1af1b8a31e6e",
+      "uuidStatus": "requested; merger must assign and verify on saved board"
+    },
+    {
+      "at": [
+        108.85,
+        94.6375
+      ],
+      "size": 0.6,
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GND",
+      "kelvinIsolation": true,
+      "name": "V_SN.via0",
+      "diameter": 0.6,
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "uuid": "7c2c7d90-af7d-5c88-bd40-cae461846400",
+      "uuidStatus": "requested; merger must assign and verify on saved board",
+      "excludedPlaneConnections": [
+        "In1.Cu:GND",
+        "In2.Cu:GND"
+      ],
+      "isolationReason": "SN Kelvin must connect to GND only at its assigned shunt pad; no intermediate plane attachment"
+    },
+    {
+      "at": [
+        116.05,
+        105.9375
+      ],
+      "size": 0.6,
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GND",
+      "kelvinIsolation": true,
+      "name": "V_SN.via1",
+      "diameter": 0.6,
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "uuid": "8ad1538a-ffb1-5c22-9574-3f82555de119",
+      "uuidStatus": "requested; merger must assign and verify on saved board",
+      "excludedPlaneConnections": [
+        "In1.Cu:GND",
+        "In2.Cu:GND"
+      ],
+      "isolationReason": "SN Kelvin must connect to GND only at its assigned shunt pad; no intermediate plane attachment"
+    },
+    {
+      "at": [
+        117.1375,
+        86.85
+      ],
+      "size": 0.6,
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GND",
+      "name": "V_PGND.via0",
+      "diameter": 0.6,
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "e0aa7632-88d9-5966-b47c-ebe66d88e94d",
+      "uuidStatus": "requested; merger must assign and verify on saved board"
+    },
+    {
+      "at": [
+        122.8375,
+        102.55
+      ],
+      "size": 0.6,
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GND",
+      "name": "V_PGND.via1",
+      "diameter": 0.6,
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "c81129ad-68ed-5e79-8247-545df2b32440",
+      "uuidStatus": "requested; merger must assign and verify on saved board"
+    }
+  ],
+  "zonePolicy": "No zones until Kelvin isolation and power return are reviewed",
+  "rejectedRoutes": [
+    {
+      "name": "W_SH",
+      "segments": 22,
+      "reason": "Switched phase sense crossed encoder center"
+    },
+    {
+      "name": "W power output",
+      "segments": 30,
+      "vias": 12,
+      "reason": "Crossed HSE projection; long alternate detours not adopted"
+    }
+  ]
+}

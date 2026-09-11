@@ -1,0 +1,7503 @@
+{
+  "schemaVersion": 1,
+  "source": "hardware/controller/verification/s3/implementation/unrouted_base11.kicad_pcb",
+  "sourceSha256": "e629e36212d290ab07b6de4dd804b0cda3e5822d4ab136f134284fa76b3e8ace",
+  "qualified": false,
+  "connections": [
+    {
+      "id": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "net": "Net-(Q1-G)",
+      "from": {
+        "ref": "R201",
+        "pin": "2",
+        "uuid": "db92781c-5cfc-4c79-9f9c-5ed0dd9b4d3e",
+        "at": [
+          109.325,
+          98.9
+        ]
+      },
+      "to": {
+        "ref": "Q1",
+        "pin": "1",
+        "uuid": "25ee76af-502f-4554-b548-e5088a199213",
+        "at": [
+          111.095,
+          101.07
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "proposed",
+      "lengthMM": 2.9031580054003645
+    },
+    {
+      "id": "U_low_gate_local",
+      "kind": "gate_after_resistor",
+      "net": "Net-(Q2-G)",
+      "from": {
+        "ref": "R202",
+        "pin": "2",
+        "uuid": "879ad6a4-94c2-4758-bfd2-5dce8360006f",
+        "at": [
+          121.6,
+          94.925
+        ]
+      },
+      "to": {
+        "ref": "Q2",
+        "pin": "1",
+        "uuid": "6ca13584-e338-47ba-9007-d2f62138ee36",
+        "at": [
+          121.405,
+          96.73
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "proposed",
+      "lengthMM": 1.8879616926827598
+    },
+    {
+      "id": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "net": "Net-(Q3-G)",
+      "from": {
+        "ref": "R203",
+        "pin": "2",
+        "uuid": "0cdee7ce-4613-47af-9830-1da259a869db",
+        "at": [
+          111,
+          104.525
+        ]
+      },
+      "to": {
+        "ref": "Q3",
+        "pin": "1",
+        "uuid": "1349d9d9-8b41-49c6-ad2a-e36e50b174fe",
+        "at": [
+          112.23,
+          109.095
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 2,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "proposed",
+      "lengthMM": 8.881540117974856
+    },
+    {
+      "id": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "net": "Net-(Q4-G)",
+      "from": {
+        "ref": "R204",
+        "pin": "2",
+        "uuid": "86418f6e-f172-4d08-9037-9df89d32ec57",
+        "at": [
+          109.1,
+          104.325
+        ]
+      },
+      "to": {
+        "ref": "Q4",
+        "pin": "1",
+        "uuid": "766076cc-a61c-44f5-b156-9351fad41796",
+        "at": [
+          110.405,
+          108.23
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "proposed",
+      "lengthMM": 11.910564381207264
+    },
+    {
+      "id": "W_high_gate_local",
+      "kind": "gate_after_resistor",
+      "net": "Net-(Q5-G)",
+      "from": {
+        "ref": "R205",
+        "pin": "2",
+        "uuid": "f1def51f-b552-4ca2-9327-26025708e73e",
+        "at": [
+          83.1,
+          96.075
+        ]
+      },
+      "to": {
+        "ref": "Q5",
+        "pin": "1",
+        "uuid": "59e0f4fe-cfd7-45bc-a06c-6a3eea61a4e9",
+        "at": [
+          83.095,
+          94.27
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "proposed",
+      "lengthMM": 1.8051189802081498
+    },
+    {
+      "id": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "net": "Net-(Q6-G)",
+      "from": {
+        "ref": "R206",
+        "pin": "2",
+        "uuid": "333f5370-bd58-4e02-bb1d-098a3aa963e4",
+        "at": [
+          95.5,
+          90.475
+        ]
+      },
+      "to": {
+        "ref": "Q6",
+        "pin": "1",
+        "uuid": "81d4c9a9-b928-4053-b474-bca0009c178e",
+        "at": [
+          93.405,
+          88.73
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "proposed",
+      "lengthMM": 2.8092820362423914
+    },
+    {
+      "id": "U_SN",
+      "kind": "Kelvin_negative",
+      "net": "GND",
+      "from": {
+        "ref": "U2",
+        "pin": "12",
+        "uuid": "d1a94ff7-d21f-4e5e-becc-05ff7bd6bb1c",
+        "at": [
+          109.4375,
+          90.75
+        ]
+      },
+      "to": {
+        "ref": "R207",
+        "pin": "2",
+        "uuid": "7ec24551-973b-4df2-82a7-05e32379bbe7",
+        "at": [
+          116.75,
+          90.7
+        ]
+      },
+      "width": 0.2,
+      "viaCount": 0,
+      "kelvinIsolation": true,
+      "tap": "U shunt pad2 inner/driver edge; separate from GND power branch",
+      "status": "proposed",
+      "lengthMM": 7.90301,
+      "visits": 611
+    },
+    {
+      "id": "U_SP",
+      "kind": "Kelvin_positive",
+      "net": "SPA",
+      "from": {
+        "ref": "U2",
+        "pin": "11",
+        "uuid": "b29d2189-d610-4519-a709-b0b77471b6d4",
+        "at": [
+          109.4375,
+          90.25
+        ]
+      },
+      "to": {
+        "ref": "R207",
+        "pin": "1",
+        "uuid": "41a8c627-6bb9-4a73-8a1a-f97f9d2242db",
+        "at": [
+          116.75,
+          92.5
+        ]
+      },
+      "width": 0.2,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": "U shunt pad1 inner/driver edge; separate from source power entry",
+      "status": "proposed",
+      "lengthMM": 8.275802,
+      "visits": 3002
+    },
+    {
+      "id": "U_GL",
+      "kind": "low_gate_driver",
+      "net": "GLA",
+      "from": {
+        "ref": "U2",
+        "pin": "10",
+        "uuid": "6827225f-222a-4d77-a5f4-04163abfcc04",
+        "at": [
+          109.437499,
+          89.75
+        ]
+      },
+      "to": {
+        "ref": "R202",
+        "pin": "1",
+        "uuid": "d75dcb07-7f37-4e6b-9446-c25353aa2089",
+        "at": [
+          121.6,
+          93.275
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 2,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "proposed",
+      "lengthMM": 14.763094,
+      "visits": 5033
+    },
+    {
+      "id": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "net": "GHA",
+      "from": {
+        "ref": "U2",
+        "pin": "8",
+        "uuid": "669a4310-7147-43ea-92f3-a5a70e6252ad",
+        "at": [
+          109.4375,
+          88.75
+        ]
+      },
+      "to": {
+        "ref": "R201",
+        "pin": "1",
+        "uuid": "4329d07b-ed6e-43d8-965f-4e8401c9e908",
+        "at": [
+          107.675,
+          98.9
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 2,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "proposed",
+      "lengthMM": 14.546562,
+      "visits": 4789
+    },
+    {
+      "id": "V_SN",
+      "kind": "Kelvin_negative",
+      "net": "GND",
+      "from": {
+        "ref": "U2",
+        "pin": "13",
+        "uuid": "dc950fc7-5125-4654-88c9-53cca11469d9",
+        "at": [
+          108.75,
+          91.4375
+        ]
+      },
+      "to": {
+        "ref": "R208",
+        "pin": "2",
+        "uuid": "627c2bf3-1c05-4f05-ace4-73afac66b59a",
+        "at": [
+          117,
+          104
+        ]
+      },
+      "width": 0.2,
+      "viaCount": 2,
+      "kelvinIsolation": true,
+      "tap": "V shunt pad2 inner/driver edge; separate from GND power branch",
+      "status": "proposed",
+      "lengthMM": 19.539455,
+      "visits": 11024
+    },
+    {
+      "id": "V_SP",
+      "kind": "Kelvin_positive",
+      "net": "SPB",
+      "from": {
+        "ref": "U2",
+        "pin": "14",
+        "uuid": "404fb6f7-d906-4dc6-81bf-b4d82c89251f",
+        "at": [
+          108.25,
+          91.4375
+        ]
+      },
+      "to": {
+        "ref": "R208",
+        "pin": "1",
+        "uuid": "e3bfe670-9c40-4f9a-9cee-dff934a73cd4",
+        "at": [
+          113.8,
+          104
+        ]
+      },
+      "width": 0.2,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": "V shunt pad1 inner/driver edge; separate from source power entry",
+      "status": "proposed",
+      "lengthMM": 18.18504,
+      "visits": 3380
+    },
+    {
+      "id": "W_SN",
+      "kind": "Kelvin_negative",
+      "net": "GND",
+      "from": {
+        "ref": "U2",
+        "pin": "22",
+        "uuid": "5ff287dc-fb80-4395-a9ec-54a05bd3e1f6",
+        "at": [
+          104.25,
+          91.437499
+        ]
+      },
+      "to": {
+        "ref": "R209",
+        "pin": "2",
+        "uuid": "299af6ac-f832-4869-aaa0-93ad690edf27",
+        "at": [
+          92.15,
+          82.7
+        ]
+      },
+      "width": 0.2,
+      "viaCount": 0,
+      "kelvinIsolation": true,
+      "tap": "W shunt pad2 inner/driver edge; separate from GND power branch",
+      "status": "proposed",
+      "lengthMM": 17.541157,
+      "visits": 1983
+    },
+    {
+      "id": "W_SP",
+      "kind": "Kelvin_positive",
+      "net": "SPC",
+      "from": {
+        "ref": "U2",
+        "pin": "21",
+        "uuid": "2dbaffc7-40ee-4953-8843-54275916c024",
+        "at": [
+          104.75,
+          91.4375
+        ]
+      },
+      "to": {
+        "ref": "R209",
+        "pin": "1",
+        "uuid": "647e8ff7-48c1-483a-8ce0-d3ba29f870b2",
+        "at": [
+          92.15,
+          84.5
+        ]
+      },
+      "width": 0.2,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": "W shunt pad1 inner/driver edge; separate from source power entry",
+      "status": "proposed",
+      "lengthMM": 17.993777,
+      "visits": 1569
+    },
+    {
+      "id": "W_GL",
+      "kind": "low_gate_driver",
+      "net": "GLC",
+      "from": {
+        "ref": "U2",
+        "pin": "20",
+        "uuid": "8b0b0232-f6dc-4a76-9a0d-e800032a9670",
+        "at": [
+          105.25,
+          91.4375
+        ]
+      },
+      "to": {
+        "ref": "R206",
+        "pin": "1",
+        "uuid": "17d1a4bd-b5ae-469b-a2c7-3ee04ab5e784",
+        "at": [
+          95.5,
+          92.125
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "proposed",
+      "lengthMM": 12.517425,
+      "visits": 940
+    },
+    {
+      "id": "W_SH",
+      "kind": "high_gate_source_return",
+      "net": "PHASE_W",
+      "from": {
+        "ref": "U2",
+        "pin": "19",
+        "uuid": "ffdc4c34-0d00-4ff1-8688-a66236241988",
+        "at": [
+          105.75,
+          91.4375
+        ]
+      },
+      "to": {
+        "ref": "Q5",
+        "pin": "3",
+        "uuid": "49c01fc5-926f-4c59-9a89-f23b3e38c175",
+        "at": [
+          84.365,
+          94.27
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "proposed",
+      "lengthMM": 49.073216,
+      "visits": 25209
+    },
+    {
+      "id": "U_PGND",
+      "kind": "low_gate_return",
+      "net": "GND",
+      "from": {
+        "ref": "U2",
+        "pin": "2",
+        "uuid": "a233c7f0-ecb0-4fde-b471-27f89008dcc6",
+        "at": [
+          109.4375,
+          85.75
+        ]
+      },
+      "to": {
+        "ref": "R207",
+        "pin": "2",
+        "uuid": "7ec24551-973b-4df2-82a7-05e32379bbe7",
+        "at": [
+          118.5,
+          89.4
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": "Dedicated PGND_2 branch; distinct from SN Kelvin tap; may share PGND trunk only by explicit merge",
+      "status": "proposed",
+      "lengthMM": 10.612629,
+      "visits": 1269
+    },
+    {
+      "id": "V_PGND",
+      "kind": "low_gate_return",
+      "net": "GND",
+      "from": {
+        "ref": "U2",
+        "pin": "2",
+        "uuid": "a233c7f0-ecb0-4fde-b471-27f89008dcc6",
+        "at": [
+          109.4375,
+          85.75
+        ]
+      },
+      "to": {
+        "ref": "R208",
+        "pin": "2",
+        "uuid": "627c2bf3-1c05-4f05-ace4-73afac66b59a",
+        "at": [
+          118.2,
+          105.7
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 2,
+      "kelvinIsolation": false,
+      "tap": "Dedicated PGND_2 branch; distinct from SN Kelvin tap; may share PGND trunk only by explicit merge",
+      "status": "proposed",
+      "lengthMM": 39.292607,
+      "visits": 45949
+    },
+    {
+      "id": "W_PGND",
+      "kind": "low_gate_return",
+      "net": "GND",
+      "from": {
+        "ref": "U2",
+        "pin": "2",
+        "uuid": "a233c7f0-ecb0-4fde-b471-27f89008dcc6",
+        "at": [
+          109.4375,
+          85.75
+        ]
+      },
+      "to": {
+        "ref": "R209",
+        "pin": "2",
+        "uuid": "299af6ac-f832-4869-aaa0-93ad690edf27",
+        "at": [
+          91.4,
+          81.9
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": "Dedicated PGND_2 branch; distinct from SN Kelvin tap; may share PGND trunk only by explicit merge",
+      "status": "proposed",
+      "lengthMM": 22.328969,
+      "visits": 2079
+    },
+    {
+      "id": "V_SH",
+      "kind": "high_gate_source_return",
+      "net": "PHASE_V",
+      "from": {
+        "ref": "U2",
+        "pin": "16",
+        "uuid": "73021ed5-0afb-487e-8da9-8be4817776ca",
+        "at": [
+          107.25,
+          91.4375
+        ]
+      },
+      "to": {
+        "ref": "Q3",
+        "pin": "3",
+        "uuid": "f7777f49-36ab-4bb6-857f-800111055288",
+        "at": [
+          112.23,
+          110.365
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "proposed",
+      "lengthMM": 35.788224,
+      "visits": 12682
+    },
+    {
+      "id": "U_SH",
+      "kind": "high_gate_source_return",
+      "net": "PHASE_U",
+      "from": {
+        "ref": "U2",
+        "pin": "9",
+        "uuid": "ec2ee9ab-fff0-4e4e-9b29-4316249f3e5b",
+        "at": [
+          109.4375,
+          89.25
+        ]
+      },
+      "to": {
+        "ref": "Q1",
+        "pin": "3",
+        "uuid": "f2acecd1-2127-45a9-8837-552f2671cf64",
+        "at": [
+          112.365,
+          101.07
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "unrouted",
+      "reason": "No path in bounded 0.1mm grid with pad/prior-track clearance and two outer copper layers",
+      "visits": 1
+    },
+    {
+      "id": "V_GL",
+      "kind": "low_gate_driver",
+      "net": "GLB",
+      "from": {
+        "ref": "U2",
+        "pin": "15",
+        "uuid": "dd640efb-1012-44a8-b596-58f01c22ba7b",
+        "at": [
+          107.749999,
+          91.4375
+        ]
+      },
+      "to": {
+        "ref": "R204",
+        "pin": "1",
+        "uuid": "ef91bad4-23b1-4e11-9e18-28ca71a62183",
+        "at": [
+          109.1,
+          102.675
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "unrouted",
+      "reason": "No path in bounded 0.1mm grid with pad/prior-track clearance and two outer copper layers",
+      "visits": 15
+    },
+    {
+      "id": "V_GH",
+      "kind": "gate_driver_to_resistor",
+      "net": "GHB",
+      "from": {
+        "ref": "U2",
+        "pin": "17",
+        "uuid": "a213fe92-6ecf-4971-b540-ad88ae40959f",
+        "at": [
+          106.75,
+          91.4375
+        ]
+      },
+      "to": {
+        "ref": "R203",
+        "pin": "1",
+        "uuid": "19603c86-cd4a-413a-a19e-41d23b042df2",
+        "at": [
+          111,
+          102.875
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 2,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "unrouted",
+      "reason": "No path in bounded 0.1mm grid with pad/prior-track clearance and two outer copper layers",
+      "visits": 17
+    },
+    {
+      "id": "W_GH",
+      "kind": "gate_driver_to_resistor",
+      "net": "GHC",
+      "from": {
+        "ref": "U2",
+        "pin": "18",
+        "uuid": "dbb4c1ca-03c3-44eb-abb7-916afecb5807",
+        "at": [
+          106.25,
+          91.4375
+        ]
+      },
+      "to": {
+        "ref": "R205",
+        "pin": "1",
+        "uuid": "ffbffa03-1507-4f70-baf5-5aac93087952",
+        "at": [
+          83.1,
+          97.725
+        ]
+      },
+      "width": 0.25,
+      "viaCount": 0,
+      "kelvinIsolation": false,
+      "tap": null,
+      "status": "unrouted",
+      "reason": "No path in bounded 0.1mm grid with pad/prior-track clearance and two outer copper layers",
+      "visits": 31
+    }
+  ],
+  "segments": [
+    {
+      "start": [
+        109.325,
+        98.9
+      ],
+      "end": [
+        110.825,
+        100.4
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.0",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "3decbae0-7871-4fd8-a216-2f754bb517e3"
+    },
+    {
+      "start": [
+        110.825,
+        100.4
+      ],
+      "end": [
+        110.825,
+        100.5
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.1",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "8f3cdaf2-4094-4140-aaa4-30b327edebaa"
+    },
+    {
+      "start": [
+        110.825,
+        100.5
+      ],
+      "end": [
+        110.925,
+        100.6
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.2",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "945a4472-6ad1-4039-8ac4-f3b5a43744fe"
+    },
+    {
+      "start": [
+        110.925,
+        100.6
+      ],
+      "end": [
+        110.925,
+        100.8
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.3",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "d77f63bd-d731-408e-aa0f-f332327ba348"
+    },
+    {
+      "start": [
+        110.925,
+        100.8
+      ],
+      "end": [
+        111.025,
+        100.9
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.4",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "5a95167f-2566-4667-87b6-c8bd31a04a6a"
+    },
+    {
+      "start": [
+        111.025,
+        100.9
+      ],
+      "end": [
+        111.025,
+        101
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.5",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "10899368-557b-4602-aa23-e64266b508c2"
+    },
+    {
+      "start": [
+        111.025,
+        101
+      ],
+      "end": [
+        111.095,
+        101.07
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q1-G)",
+      "name": "U_high_gate_local.6",
+      "connection": "U_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "150785c3-840e-46aa-9682-8b5cde29ada1"
+    },
+    {
+      "start": [
+        121.6,
+        94.925
+      ],
+      "end": [
+        121.6,
+        95.825
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q2-G)",
+      "name": "U_low_gate_local.0",
+      "connection": "U_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "6724609f-857d-458b-8e2d-60dab9ae0e9f"
+    },
+    {
+      "start": [
+        121.6,
+        95.825
+      ],
+      "end": [
+        121.4,
+        96.025
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q2-G)",
+      "name": "U_low_gate_local.1",
+      "connection": "U_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "081ed1bd-db5e-420b-acc0-1bc815538351"
+    },
+    {
+      "start": [
+        121.4,
+        96.025
+      ],
+      "end": [
+        121.4,
+        96.625
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q2-G)",
+      "name": "U_low_gate_local.2",
+      "connection": "U_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "28c86a00-b1a6-4ca4-a32f-dfd0ccbb4c97"
+    },
+    {
+      "start": [
+        121.4,
+        96.625
+      ],
+      "end": [
+        121.405,
+        96.73
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q2-G)",
+      "name": "U_low_gate_local.3",
+      "connection": "U_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "15b1cd41-df50-4473-83f7-b9d50cc7e83a"
+    },
+    {
+      "start": [
+        111,
+        104.525
+      ],
+      "end": [
+        110.9,
+        104.625
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.0",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "acc69eee-5f4e-4b2c-9885-45bf78ba1464"
+    },
+    {
+      "start": [
+        110.9,
+        104.625
+      ],
+      "end": [
+        110.8,
+        104.625
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.1",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "b3d1a08c-58d3-44e8-a9a4-bf52ee9685bd"
+    },
+    {
+      "start": [
+        110.8,
+        104.625
+      ],
+      "end": [
+        110.7,
+        104.725
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.2",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "7802696d-3a09-4c93-96d3-71c8a4556f6c"
+    },
+    {
+      "start": [
+        110.7,
+        104.725
+      ],
+      "end": [
+        110.6,
+        104.725
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.3",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "5f05a202-1064-4a13-9420-1a0b20f704c7"
+    },
+    {
+      "start": [
+        110.6,
+        104.725
+      ],
+      "end": [
+        110.3,
+        105.025
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.4",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "b40dcce6-7f69-4c8b-8b90-8957ecb7859e"
+    },
+    {
+      "start": [
+        110.3,
+        105.025
+      ],
+      "end": [
+        110.2,
+        105.025
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.5",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "0b0059db-b6bb-4b2f-8e0a-bd2d8f464dba"
+    },
+    {
+      "start": [
+        110.2,
+        105.025
+      ],
+      "end": [
+        110.1,
+        105.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.6",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "dedfdaec-8169-4219-a985-917878c0a0bb"
+    },
+    {
+      "start": [
+        110.1,
+        105.125
+      ],
+      "end": [
+        110,
+        105.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.7",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "936b07e9-f025-4991-b674-0380f901bf8c"
+    },
+    {
+      "start": [
+        110,
+        105.125
+      ],
+      "end": [
+        112.7,
+        107.825
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.8",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "d19f0703-5338-4e25-bc13-af6e622f6a1d"
+    },
+    {
+      "start": [
+        112.7,
+        107.825
+      ],
+      "end": [
+        113.6,
+        107.825
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.9",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "5debc2e1-7480-4a49-9151-62004fb612cb"
+    },
+    {
+      "start": [
+        113.6,
+        107.825
+      ],
+      "end": [
+        114,
+        108.225
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.10",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "4b8568e1-9dff-462b-8b1d-252c8d2dea46"
+    },
+    {
+      "start": [
+        114,
+        108.225
+      ],
+      "end": [
+        114.1,
+        108.225
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.11",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "27fc0d21-69a6-4074-a967-c0bbba72d555"
+    },
+    {
+      "start": [
+        114.1,
+        108.225
+      ],
+      "end": [
+        114,
+        108.325
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.12",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "370c6c0c-9eb7-4bcf-a5a4-e4c020c49a69"
+    },
+    {
+      "start": [
+        114,
+        108.325
+      ],
+      "end": [
+        113.9,
+        108.325
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.13",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "5b1aea5a-b392-45dc-b125-a34ba151faac"
+    },
+    {
+      "start": [
+        113.9,
+        108.325
+      ],
+      "end": [
+        113.8,
+        108.425
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.14",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "b11d7866-968d-4c9a-96aa-753f2e40d12b"
+    },
+    {
+      "start": [
+        113.8,
+        108.425
+      ],
+      "end": [
+        113.7,
+        108.425
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.15",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "c808bbfa-0d4e-497a-8b98-8670864945bb"
+    },
+    {
+      "start": [
+        113.7,
+        108.425
+      ],
+      "end": [
+        113,
+        109.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.16",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "239a5e1e-82d2-4b8b-ac00-5d73f98f7cbe"
+    },
+    {
+      "start": [
+        113,
+        109.125
+      ],
+      "end": [
+        112.3,
+        109.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.17",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "651a974a-0558-45d7-b9e1-3bbee63b386a"
+    },
+    {
+      "start": [
+        112.3,
+        109.125
+      ],
+      "end": [
+        112.23,
+        109.095
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.18",
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "b464a1d1-5c20-451a-8a59-cf96afe1a6da"
+    },
+    {
+      "start": [
+        109.1,
+        104.325
+      ],
+      "end": [
+        107,
+        106.425
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.0",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "6dec8188-2adb-4585-bfd2-50dbb6c33b1a"
+    },
+    {
+      "start": [
+        107,
+        106.425
+      ],
+      "end": [
+        106.5,
+        106.425
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.1",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "3507e824-08e4-45fc-aaef-236192fdf915"
+    },
+    {
+      "start": [
+        106.5,
+        106.425
+      ],
+      "end": [
+        105.8,
+        107.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.2",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "0e95423b-a2d4-4d99-a771-c36065c416d6"
+    },
+    {
+      "start": [
+        105.8,
+        107.125
+      ],
+      "end": [
+        105.8,
+        107.225
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.3",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "063c1514-1557-43c3-bb5f-55e8f48ac450"
+    },
+    {
+      "start": [
+        105.8,
+        107.225
+      ],
+      "end": [
+        105.7,
+        107.325
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.4",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "3ed49747-df97-4e30-9a79-bc000baf11e2"
+    },
+    {
+      "start": [
+        105.7,
+        107.325
+      ],
+      "end": [
+        105.7,
+        107.825
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.5",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "761cce34-926f-4f8d-b45d-fff1114c11fa"
+    },
+    {
+      "start": [
+        105.7,
+        107.825
+      ],
+      "end": [
+        105.8,
+        107.925
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.6",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "d1bc7ef9-dd82-4279-99a6-a0bcaab8be33"
+    },
+    {
+      "start": [
+        105.8,
+        107.925
+      ],
+      "end": [
+        105.8,
+        108.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.7",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "61a474aa-c27f-4023-96e7-061dcb767387"
+    },
+    {
+      "start": [
+        105.8,
+        108.125
+      ],
+      "end": [
+        105.9,
+        108.225
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.8",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "a3e03b5b-ab30-4262-8ec2-f7b7c763dd5c"
+    },
+    {
+      "start": [
+        105.9,
+        108.225
+      ],
+      "end": [
+        105.9,
+        109.225
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.9",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "137b935e-c99e-4064-8b74-577b9f6b53e9"
+    },
+    {
+      "start": [
+        105.9,
+        109.225
+      ],
+      "end": [
+        106,
+        109.225
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.10",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "a6326827-7c04-43d5-83ca-b22afb9cd4ff"
+    },
+    {
+      "start": [
+        106,
+        109.225
+      ],
+      "end": [
+        106.1,
+        109.325
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.11",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "ffc9e91a-1d07-4ee3-b61c-0f8c8aed8944"
+    },
+    {
+      "start": [
+        106.1,
+        109.325
+      ],
+      "end": [
+        109.6,
+        109.325
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.12",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "c7f31230-5240-40b9-88c5-f6ba55587d43"
+    },
+    {
+      "start": [
+        109.6,
+        109.325
+      ],
+      "end": [
+        109.7,
+        109.225
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.13",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "91fcfdc3-acd8-436f-97d4-f3c922eb75a0"
+    },
+    {
+      "start": [
+        109.7,
+        109.225
+      ],
+      "end": [
+        109.8,
+        109.225
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.14",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "9828ec21-4fe7-4efe-b76b-f7f0d87c1980"
+    },
+    {
+      "start": [
+        109.8,
+        109.225
+      ],
+      "end": [
+        110.4,
+        108.625
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.15",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "60bdedca-a049-4ae6-8562-6853284cc2ec"
+    },
+    {
+      "start": [
+        110.4,
+        108.625
+      ],
+      "end": [
+        110.4,
+        108.325
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.16",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "3efb7150-921c-4c84-b06d-f888772fd324"
+    },
+    {
+      "start": [
+        110.4,
+        108.325
+      ],
+      "end": [
+        110.405,
+        108.23
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q4-G)",
+      "name": "V_low_gate_local.17",
+      "connection": "V_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "06e9261e-cd2e-4df9-a825-af22df9258aa"
+    },
+    {
+      "start": [
+        83.1,
+        96.075
+      ],
+      "end": [
+        83.1,
+        94.375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q5-G)",
+      "name": "W_high_gate_local.0",
+      "connection": "W_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "d7d3d574-d669-460d-b5fe-2ea807e527af"
+    },
+    {
+      "start": [
+        83.1,
+        94.375
+      ],
+      "end": [
+        83.095,
+        94.27
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q5-G)",
+      "name": "W_high_gate_local.1",
+      "connection": "W_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "0300ecf9-bea7-4660-867b-278f8e8dc062"
+    },
+    {
+      "start": [
+        95.5,
+        90.475
+      ],
+      "end": [
+        94,
+        88.975
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.0",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "e96ed4e8-c8d0-4580-9ace-76b860bc8cbc"
+    },
+    {
+      "start": [
+        94,
+        88.975
+      ],
+      "end": [
+        93.9,
+        88.975
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.1",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "0b129813-b89f-449f-a0e5-9f4fb1005f13"
+    },
+    {
+      "start": [
+        93.9,
+        88.975
+      ],
+      "end": [
+        93.8,
+        88.875
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.2",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "501d5882-3c2a-4baf-b0cd-50c24f7f1ff0"
+    },
+    {
+      "start": [
+        93.8,
+        88.875
+      ],
+      "end": [
+        93.7,
+        88.875
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.3",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "d9d90afc-28bf-407a-8c8e-73bcb2b5ebe1"
+    },
+    {
+      "start": [
+        93.7,
+        88.875
+      ],
+      "end": [
+        93.6,
+        88.775
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.4",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "7d78ec27-2189-457b-9bf0-b319c4504e2e"
+    },
+    {
+      "start": [
+        93.6,
+        88.775
+      ],
+      "end": [
+        93.5,
+        88.775
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.5",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "c5c2e34b-e907-4f9e-898c-4eb358723a80"
+    },
+    {
+      "start": [
+        93.5,
+        88.775
+      ],
+      "end": [
+        93.405,
+        88.73
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "Net-(Q6-G)",
+      "name": "W_low_gate_local.6",
+      "connection": "W_low_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "baaa7bf3-e78b-4c36-b449-134aabe1574b"
+    },
+    {
+      "start": [
+        109.4375,
+        90.75
+      ],
+      "end": [
+        111.2375,
+        90.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.0",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "0632d667-99a1-4ce3-b5b8-6546c7aaf451"
+    },
+    {
+      "start": [
+        111.2375,
+        90.75
+      ],
+      "end": [
+        111.8375,
+        91.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.1",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "e62010b9-d7f8-41ae-b3a1-c716de5061e9"
+    },
+    {
+      "start": [
+        111.8375,
+        91.35
+      ],
+      "end": [
+        112.5375,
+        91.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.2",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "8ead5f59-b302-434e-9523-770be0390420"
+    },
+    {
+      "start": [
+        112.5375,
+        91.35
+      ],
+      "end": [
+        112.6375,
+        91.45
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.3",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "c7781d47-fe14-413b-9082-21d1e00c55d7"
+    },
+    {
+      "start": [
+        112.6375,
+        91.45
+      ],
+      "end": [
+        115.7375,
+        91.45
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.4",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "7c701ff3-bb2c-4c36-af0f-284b7b56f339"
+    },
+    {
+      "start": [
+        115.7375,
+        91.45
+      ],
+      "end": [
+        116.3375,
+        90.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.5",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "053d251d-cffa-4a00-9714-1e3c70a4a21f"
+    },
+    {
+      "start": [
+        116.3375,
+        90.85
+      ],
+      "end": [
+        116.4375,
+        90.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.6",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "9121e9c3-b544-41c1-b2ee-bad4cf4216d6"
+    },
+    {
+      "start": [
+        116.4375,
+        90.85
+      ],
+      "end": [
+        116.5375,
+        90.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.7",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "a00a0667-0877-4ad3-b2eb-3f5269d11e2c"
+    },
+    {
+      "start": [
+        116.5375,
+        90.75
+      ],
+      "end": [
+        116.6375,
+        90.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.8",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "9c4838b3-544f-4fc5-902b-807f7b590f29"
+    },
+    {
+      "start": [
+        116.6375,
+        90.75
+      ],
+      "end": [
+        116.75,
+        90.7
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "U_SN.9",
+      "connection": "U_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "9a70e43a-8853-44ec-a34f-8f1c3e230f8b"
+    },
+    {
+      "start": [
+        109.4375,
+        90.25
+      ],
+      "end": [
+        111.7375,
+        90.25
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.0",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "be079c0c-216a-497f-b6cf-c4efc95c4e51"
+    },
+    {
+      "start": [
+        111.7375,
+        90.25
+      ],
+      "end": [
+        111.8375,
+        90.25
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.1",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "47f6e37a-8389-4cfa-87e3-5b60a4090e9c"
+    },
+    {
+      "start": [
+        111.8375,
+        90.25
+      ],
+      "end": [
+        111.9375,
+        90.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.2",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "a70f6825-f027-4474-b30b-56c32d9d1e5d"
+    },
+    {
+      "start": [
+        111.9375,
+        90.35
+      ],
+      "end": [
+        112.0375,
+        90.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.3",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "75b28914-0c5f-45ad-ad2d-f2941e2665fc"
+    },
+    {
+      "start": [
+        112.0375,
+        90.35
+      ],
+      "end": [
+        112.1375,
+        90.45
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.4",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "18a19af5-ca88-46f5-b7ad-6900299faed5"
+    },
+    {
+      "start": [
+        112.1375,
+        90.45
+      ],
+      "end": [
+        112.3375,
+        90.45
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.5",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "0f3cac7f-bf86-4db4-9672-7cf53d39ce19"
+    },
+    {
+      "start": [
+        112.3375,
+        90.45
+      ],
+      "end": [
+        112.4375,
+        90.55
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.6",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "56c994e1-62b0-49a8-8761-2059dedc9b77"
+    },
+    {
+      "start": [
+        112.4375,
+        90.55
+      ],
+      "end": [
+        112.5375,
+        90.55
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.7",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "864ad076-5d35-4cbb-839c-2db54f0ece87"
+    },
+    {
+      "start": [
+        112.5375,
+        90.55
+      ],
+      "end": [
+        112.6375,
+        90.65
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.8",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "0aa61b92-4d9d-407e-a6d6-354be7221639"
+    },
+    {
+      "start": [
+        112.6375,
+        90.65
+      ],
+      "end": [
+        112.7375,
+        90.65
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.9",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "e9855f33-afd8-464e-a354-55fa7898f222"
+    },
+    {
+      "start": [
+        112.7375,
+        90.65
+      ],
+      "end": [
+        112.8375,
+        90.75
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.10",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "da009411-5751-4c1e-80f5-9c79e9c29ecd"
+    },
+    {
+      "start": [
+        112.8375,
+        90.75
+      ],
+      "end": [
+        112.9375,
+        90.75
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.11",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "058977d8-9eac-4f1c-9951-7ac7413163ef"
+    },
+    {
+      "start": [
+        112.9375,
+        90.75
+      ],
+      "end": [
+        113.0375,
+        90.85
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.12",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "e6757a79-876a-4793-812f-998621ce53f2"
+    },
+    {
+      "start": [
+        113.0375,
+        90.85
+      ],
+      "end": [
+        113.1375,
+        90.85
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.13",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "b88dab62-fb93-4729-9ef1-9aad28b850a0"
+    },
+    {
+      "start": [
+        113.1375,
+        90.85
+      ],
+      "end": [
+        113.2375,
+        90.95
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.14",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "6e5ecf15-6e62-485b-a0d0-832ce9b80073"
+    },
+    {
+      "start": [
+        113.2375,
+        90.95
+      ],
+      "end": [
+        113.4375,
+        90.95
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.15",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "a497963f-4cf1-4cab-9607-7ae2300aec3b"
+    },
+    {
+      "start": [
+        113.4375,
+        90.95
+      ],
+      "end": [
+        113.5375,
+        91.05
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.16",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "bea4f274-2b1a-46a3-bd45-34600b385064"
+    },
+    {
+      "start": [
+        113.5375,
+        91.05
+      ],
+      "end": [
+        113.6375,
+        91.05
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.17",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "f80d6f2b-beaf-4eda-9dbb-d05346b80c96"
+    },
+    {
+      "start": [
+        113.6375,
+        91.05
+      ],
+      "end": [
+        113.7375,
+        91.15
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.18",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "9cdb350d-b869-4bc0-9df0-029ed28cac16"
+    },
+    {
+      "start": [
+        113.7375,
+        91.15
+      ],
+      "end": [
+        113.8375,
+        91.15
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.19",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "6494a0ed-3cb6-460d-872d-e49d48f167f4"
+    },
+    {
+      "start": [
+        113.8375,
+        91.15
+      ],
+      "end": [
+        113.9375,
+        91.25
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.20",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "353225a0-8ba2-404d-ba11-1da5ab49edbb"
+    },
+    {
+      "start": [
+        113.9375,
+        91.25
+      ],
+      "end": [
+        114.0375,
+        91.25
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.21",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "2133f8eb-33ec-4e39-8d6a-2efb7f6fa5cf"
+    },
+    {
+      "start": [
+        114.0375,
+        91.25
+      ],
+      "end": [
+        114.1375,
+        91.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.22",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "64bedae1-9295-4699-9089-078fb41c4f8b"
+    },
+    {
+      "start": [
+        114.1375,
+        91.35
+      ],
+      "end": [
+        114.2375,
+        91.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.23",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "2516e865-d959-4b7a-87a2-b3af16a641df"
+    },
+    {
+      "start": [
+        114.2375,
+        91.35
+      ],
+      "end": [
+        114.3375,
+        91.45
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.24",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "7720b96d-ca5a-4826-884b-5d148dd3f977"
+    },
+    {
+      "start": [
+        114.3375,
+        91.45
+      ],
+      "end": [
+        114.5375,
+        91.45
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.25",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "a2dce911-dd4f-4762-9100-bf57f03f7864"
+    },
+    {
+      "start": [
+        114.5375,
+        91.45
+      ],
+      "end": [
+        114.6375,
+        91.55
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.26",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "154116e4-56fe-45f2-a14b-a2e4eb55656f"
+    },
+    {
+      "start": [
+        114.6375,
+        91.55
+      ],
+      "end": [
+        114.7375,
+        91.55
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.27",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "dd4ec068-b995-43c3-9250-9d16842e1567"
+    },
+    {
+      "start": [
+        114.7375,
+        91.55
+      ],
+      "end": [
+        114.8375,
+        91.65
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.28",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "997c660c-f9c6-4138-b790-58a89edae33b"
+    },
+    {
+      "start": [
+        114.8375,
+        91.65
+      ],
+      "end": [
+        114.9375,
+        91.65
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.29",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "b8c72ef2-2082-4f26-886a-e42850ee8c58"
+    },
+    {
+      "start": [
+        114.9375,
+        91.65
+      ],
+      "end": [
+        115.0375,
+        91.75
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.30",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "9e6bf101-ba90-4d03-8f00-b33a4285e283"
+    },
+    {
+      "start": [
+        115.0375,
+        91.75
+      ],
+      "end": [
+        115.1375,
+        91.75
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.31",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "542e5572-7045-4c1a-91ce-3b1bb4673958"
+    },
+    {
+      "start": [
+        115.1375,
+        91.75
+      ],
+      "end": [
+        115.2375,
+        91.85
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.32",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "657c31c8-8887-4458-ae66-d95a1e04ec03"
+    },
+    {
+      "start": [
+        115.2375,
+        91.85
+      ],
+      "end": [
+        115.3375,
+        91.85
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.33",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "a2f26397-f4d0-4009-8a65-fd72effece41"
+    },
+    {
+      "start": [
+        115.3375,
+        91.85
+      ],
+      "end": [
+        115.4375,
+        91.95
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.34",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "2fb870ab-1620-4b29-97da-27a4a55ad314"
+    },
+    {
+      "start": [
+        115.4375,
+        91.95
+      ],
+      "end": [
+        115.6375,
+        91.95
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.35",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "1d5be4aa-a4b6-4609-82be-a5cfdbcbc005"
+    },
+    {
+      "start": [
+        115.6375,
+        91.95
+      ],
+      "end": [
+        115.7375,
+        92.05
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.36",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "31b9bf27-8e59-4fbf-96c7-07a75a748cba"
+    },
+    {
+      "start": [
+        115.7375,
+        92.05
+      ],
+      "end": [
+        115.9375,
+        92.05
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.37",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "af9901aa-1034-48e1-8958-dfedc2d91df2"
+    },
+    {
+      "start": [
+        115.9375,
+        92.05
+      ],
+      "end": [
+        116.4375,
+        92.55
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.38",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "567f6ca8-e963-4bdb-b0c6-5843604124f7"
+    },
+    {
+      "start": [
+        116.4375,
+        92.55
+      ],
+      "end": [
+        116.6375,
+        92.55
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.39",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "200f5c16-c4fd-4790-890b-9619498fb128"
+    },
+    {
+      "start": [
+        116.6375,
+        92.55
+      ],
+      "end": [
+        116.75,
+        92.5
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPA",
+      "name": "U_SP.40",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "d190771f-609c-4f7b-9f41-21865554f53b"
+    },
+    {
+      "start": [
+        109.437499,
+        89.75
+      ],
+      "end": [
+        110.437499,
+        89.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.0",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "95583dac-3662-45c4-84c6-76e5c1695684"
+    },
+    {
+      "start": [
+        110.437499,
+        89.75
+      ],
+      "end": [
+        110.537499,
+        89.65
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.1",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "a9772e7b-0f2d-417d-9618-5ac0389348f9"
+    },
+    {
+      "start": [
+        110.537499,
+        89.65
+      ],
+      "end": [
+        110.637499,
+        89.65
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.2",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "2090535d-e8a7-4ab7-891e-b6c6a664646d"
+    },
+    {
+      "start": [
+        110.637499,
+        89.65
+      ],
+      "end": [
+        110.737499,
+        89.55
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.3",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "efafc710-eac6-4d68-a319-2f418d121706"
+    },
+    {
+      "start": [
+        110.737499,
+        89.55
+      ],
+      "end": [
+        111.037499,
+        89.85
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.4",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "3b23408e-2a5e-4031-b8ef-bcb39176b4a5"
+    },
+    {
+      "start": [
+        111.037499,
+        89.85
+      ],
+      "end": [
+        111.037499,
+        90.45
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.5",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "fa869a5c-0cf1-4dff-8b9f-ba5a8fae61f8"
+    },
+    {
+      "start": [
+        111.037499,
+        90.45
+      ],
+      "end": [
+        111.137499,
+        90.55
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.6",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "6113d58e-2b96-4968-a056-590104eb2989"
+    },
+    {
+      "start": [
+        111.137499,
+        90.55
+      ],
+      "end": [
+        111.137499,
+        90.65
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.7",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "5202c497-dd09-499d-b6c3-3ceb126d7187"
+    },
+    {
+      "start": [
+        111.137499,
+        90.65
+      ],
+      "end": [
+        111.337499,
+        90.85
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.8",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "9aa023e4-4f65-40bf-92c9-224ff83e0694"
+    },
+    {
+      "start": [
+        111.337499,
+        90.85
+      ],
+      "end": [
+        111.437499,
+        90.85
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.9",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "d736b792-74e7-44c8-a0c4-775a9a177ccf"
+    },
+    {
+      "start": [
+        111.437499,
+        90.85
+      ],
+      "end": [
+        111.537499,
+        90.95
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.10",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "cd5a75a8-b3dc-4bc2-b67d-5078d55dcd02"
+    },
+    {
+      "start": [
+        111.537499,
+        90.95
+      ],
+      "end": [
+        112.037499,
+        90.95
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.11",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "f0cc6f6c-2a74-4890-96fe-7c1104c7a5fb"
+    },
+    {
+      "start": [
+        112.037499,
+        90.95
+      ],
+      "end": [
+        112.137499,
+        91.05
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.12",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "ff78b06a-7339-4d84-952e-5fd5eb9eecf4"
+    },
+    {
+      "start": [
+        112.137499,
+        91.05
+      ],
+      "end": [
+        112.337499,
+        91.05
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.13",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "b4abab5d-68dd-457a-b85e-3df070a84662"
+    },
+    {
+      "start": [
+        112.337499,
+        91.05
+      ],
+      "end": [
+        112.437499,
+        91.15
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.14",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "be6e0089-2f6e-4497-a1ed-68988f829bc4"
+    },
+    {
+      "start": [
+        112.437499,
+        91.15
+      ],
+      "end": [
+        112.537499,
+        91.15
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.15",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "3e019aa7-8c7c-4426-8ab0-92e441898c9e"
+    },
+    {
+      "start": [
+        112.537499,
+        91.15
+      ],
+      "end": [
+        112.637499,
+        91.25
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.16",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "c2afbeb2-6ff8-4d11-977e-28ace95aac3a"
+    },
+    {
+      "start": [
+        112.637499,
+        91.25
+      ],
+      "end": [
+        112.737499,
+        91.25
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.17",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "5768356c-c39d-4809-8dcf-3201c9f22856"
+    },
+    {
+      "start": [
+        112.737499,
+        91.25
+      ],
+      "end": [
+        112.837499,
+        91.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.18",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "3363766e-0b40-487e-9e94-c82e90f61c2a"
+    },
+    {
+      "start": [
+        112.837499,
+        91.35
+      ],
+      "end": [
+        112.937499,
+        91.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.19",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "81b311fa-4da4-4679-9eaf-f1b55dc39771"
+    },
+    {
+      "start": [
+        112.937499,
+        91.35
+      ],
+      "end": [
+        113.037499,
+        91.45
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.20",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "5b21cf2a-608a-4895-9c40-ece545f31c77"
+    },
+    {
+      "start": [
+        113.037499,
+        91.45
+      ],
+      "end": [
+        113.237499,
+        91.45
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.21",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "18bc6079-41b3-4a21-846b-6c6ea5398b29"
+    },
+    {
+      "start": [
+        113.237499,
+        91.45
+      ],
+      "end": [
+        113.337499,
+        91.55
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.22",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "187b28a0-d0f8-4b2f-a70e-5113df265900"
+    },
+    {
+      "start": [
+        113.337499,
+        91.55
+      ],
+      "end": [
+        113.437499,
+        91.55
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.23",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "43b200b6-55b8-48af-a287-51c847ef1cb0"
+    },
+    {
+      "start": [
+        113.437499,
+        91.55
+      ],
+      "end": [
+        113.537499,
+        91.65
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.24",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "9f981c9d-722d-4a42-9ed5-975ad1dccb1b"
+    },
+    {
+      "start": [
+        113.537499,
+        91.65
+      ],
+      "end": [
+        113.637499,
+        91.65
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.25",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "2d6f5f34-a2ac-4711-9b7e-9daef7bdc680"
+    },
+    {
+      "start": [
+        113.637499,
+        91.65
+      ],
+      "end": [
+        113.737499,
+        91.75
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.26",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "2b38f69e-daa6-44ca-98ec-76ee7dfb3414"
+    },
+    {
+      "start": [
+        113.737499,
+        91.75
+      ],
+      "end": [
+        113.837499,
+        91.75
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.27",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "d5e4a9d8-0bf1-4cb3-904a-e578ea9c7df9"
+    },
+    {
+      "start": [
+        113.837499,
+        91.75
+      ],
+      "end": [
+        113.937499,
+        91.85
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.28",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "4cb2bcd2-2c18-479e-b30f-2115d1470aaf"
+    },
+    {
+      "start": [
+        113.937499,
+        91.85
+      ],
+      "end": [
+        114.037499,
+        91.85
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.29",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "dbbd2939-2656-4a5c-87e4-d6feac093b7e"
+    },
+    {
+      "start": [
+        114.037499,
+        91.85
+      ],
+      "end": [
+        114.137499,
+        91.95
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.30",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "20ed2b15-76a0-45e5-a436-1f55f48cbe99"
+    },
+    {
+      "start": [
+        114.137499,
+        91.95
+      ],
+      "end": [
+        114.337499,
+        91.95
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.31",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "806efda3-9494-4591-b8bf-14c6c66f4650"
+    },
+    {
+      "start": [
+        114.337499,
+        91.95
+      ],
+      "end": [
+        114.437499,
+        92.05
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.32",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "cfffceef-4035-44a1-8328-bd65ad7af75e"
+    },
+    {
+      "start": [
+        114.437499,
+        92.05
+      ],
+      "end": [
+        114.537499,
+        92.05
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.33",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "17b36895-c1d4-421c-9465-c64cf8fef45b"
+    },
+    {
+      "start": [
+        114.537499,
+        92.05
+      ],
+      "end": [
+        114.637499,
+        92.15
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.34",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "731c755d-7155-40e8-ba2d-24e83d84aa68"
+    },
+    {
+      "start": [
+        114.637499,
+        92.15
+      ],
+      "end": [
+        114.737499,
+        92.15
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.35",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "4e874cd6-24a2-409c-85a6-2d258fcf2064"
+    },
+    {
+      "start": [
+        114.737499,
+        92.15
+      ],
+      "end": [
+        114.837499,
+        92.25
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.36",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "5202bae3-f473-4518-8cb3-d50569f242c0"
+    },
+    {
+      "start": [
+        114.837499,
+        92.25
+      ],
+      "end": [
+        114.937499,
+        92.25
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.37",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "0c49e5e8-ee60-4f54-b491-038867a1b7e4"
+    },
+    {
+      "start": [
+        114.937499,
+        92.25
+      ],
+      "end": [
+        115.037499,
+        92.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.38",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "f3ad623f-5395-4220-a437-ca26b672ca17"
+    },
+    {
+      "start": [
+        115.037499,
+        92.35
+      ],
+      "end": [
+        115.137499,
+        92.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.39",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "d6b17a6f-a1e8-4815-8d22-9c844570282d"
+    },
+    {
+      "start": [
+        115.137499,
+        92.35
+      ],
+      "end": [
+        115.237499,
+        92.45
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.40",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "0712ca7e-8350-4033-9e0a-2e5658679d11"
+    },
+    {
+      "start": [
+        115.237499,
+        92.45
+      ],
+      "end": [
+        115.337499,
+        92.45
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.41",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "6c4096fc-0592-49de-b49b-8343dfff5460"
+    },
+    {
+      "start": [
+        115.337499,
+        92.45
+      ],
+      "end": [
+        115.637499,
+        92.75
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.42",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "4600a6a4-5159-4f41-a197-f374d006a81e"
+    },
+    {
+      "start": [
+        115.637499,
+        92.75
+      ],
+      "end": [
+        116.137499,
+        92.75
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.43",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "8fdd7058-3ecb-49b1-ad7b-1814c7209a00"
+    },
+    {
+      "start": [
+        116.137499,
+        92.75
+      ],
+      "end": [
+        116.237499,
+        92.65
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.44",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "442360c2-df1a-4acd-a741-a18954df53b5"
+    },
+    {
+      "start": [
+        116.237499,
+        92.65
+      ],
+      "end": [
+        116.337499,
+        92.65
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.45",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "313ed800-f157-49d4-80c1-76c3bef4d05b"
+    },
+    {
+      "start": [
+        116.337499,
+        92.65
+      ],
+      "end": [
+        116.637499,
+        92.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.46",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "0344609d-38ce-46d0-8e44-87c3cc92d3dd"
+    },
+    {
+      "start": [
+        116.637499,
+        92.35
+      ],
+      "end": [
+        121.037499,
+        92.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.47",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "73b91e40-6cca-4bb1-b6aa-6aa5d43fc592"
+    },
+    {
+      "start": [
+        121.037499,
+        92.35
+      ],
+      "end": [
+        121.637499,
+        92.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.48",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "f317d108-3b56-4650-bba5-f08b0d4a2af1"
+    },
+    {
+      "start": [
+        121.637499,
+        92.95
+      ],
+      "end": [
+        121.637499,
+        93.15
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.49",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "d35f96ba-346d-4a69-8289-d92d7bafd611"
+    },
+    {
+      "start": [
+        121.637499,
+        93.15
+      ],
+      "end": [
+        121.6,
+        93.275
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLA",
+      "name": "U_GL.50",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "b1bfe2ab-101d-4a4a-8896-954ee0e7cad1"
+    },
+    {
+      "start": [
+        109.4375,
+        88.75
+      ],
+      "end": [
+        110.3375,
+        88.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.0",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "41df717d-f2ea-43ee-b453-1415a394027c"
+    },
+    {
+      "start": [
+        110.3375,
+        88.75
+      ],
+      "end": [
+        110.3375,
+        87.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.1",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "65941a09-ba08-4d47-9c07-255bde5efc9a"
+    },
+    {
+      "start": [
+        110.3375,
+        87.85
+      ],
+      "end": [
+        110.4375,
+        87.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.2",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "dba0827f-c2d4-4a83-a1b3-8b748a9ae3ad"
+    },
+    {
+      "start": [
+        110.4375,
+        87.75
+      ],
+      "end": [
+        110.4375,
+        87.65
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.3",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "38df4bf8-6647-45c4-9e77-02211a2e480e"
+    },
+    {
+      "start": [
+        110.4375,
+        87.65
+      ],
+      "end": [
+        110.4375,
+        88.85
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.4",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "0e99d60b-05ce-41f2-b113-1f8a8efa4970"
+    },
+    {
+      "start": [
+        110.4375,
+        88.85
+      ],
+      "end": [
+        110.1375,
+        89.15
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.5",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "77c9ffa1-fd7c-437e-8704-f178aac55086"
+    },
+    {
+      "start": [
+        110.1375,
+        89.15
+      ],
+      "end": [
+        110.1375,
+        89.25
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.6",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "5d925fe4-4b4c-4667-b0a2-f7304a95b234"
+    },
+    {
+      "start": [
+        110.1375,
+        89.25
+      ],
+      "end": [
+        110.0375,
+        89.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.7",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "caf9c6f9-88ae-4c74-a88c-67b26dec64b6"
+    },
+    {
+      "start": [
+        110.0375,
+        89.35
+      ],
+      "end": [
+        110.0375,
+        92.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.8",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "2232e517-dd1c-4c06-a779-742f7e6da6f9"
+    },
+    {
+      "start": [
+        110.0375,
+        92.35
+      ],
+      "end": [
+        109.9375,
+        92.45
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.9",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "d4e5e45a-c5eb-4558-a47a-7f7c9daa2150"
+    },
+    {
+      "start": [
+        109.9375,
+        92.45
+      ],
+      "end": [
+        107.5375,
+        94.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.10",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "d08c73f4-065d-4969-84e8-6d78f8648413"
+    },
+    {
+      "start": [
+        107.5375,
+        94.85
+      ],
+      "end": [
+        107.5375,
+        98.05
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.11",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "9a71af19-bf4c-4381-a831-12c2d9516c41"
+    },
+    {
+      "start": [
+        107.5375,
+        98.05
+      ],
+      "end": [
+        107.6375,
+        98.15
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.12",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "d4fca733-95ea-4cb5-bcf2-1940c90adf3b"
+    },
+    {
+      "start": [
+        107.6375,
+        98.15
+      ],
+      "end": [
+        107.6375,
+        98.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.13",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "710be163-1592-4e60-bfbb-8239597041b7"
+    },
+    {
+      "start": [
+        107.6375,
+        98.85
+      ],
+      "end": [
+        107.675,
+        98.9
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GHA",
+      "name": "U_GH.14",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "75986c5e-d93b-4e3a-9403-d473be42c0fa"
+    },
+    {
+      "start": [
+        108.75,
+        91.4375
+      ],
+      "end": [
+        108.75,
+        92.3375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.0",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "3ea3423f-debc-4f46-a128-dff0a60f3845"
+    },
+    {
+      "start": [
+        108.75,
+        92.3375
+      ],
+      "end": [
+        108.95,
+        92.3375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.1",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "e8ece190-c4b8-41fe-820c-516ca8f99c78"
+    },
+    {
+      "start": [
+        108.95,
+        92.3375
+      ],
+      "end": [
+        109.05,
+        92.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.2",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "b7346af6-2b37-4941-b270-2f7e162f335a"
+    },
+    {
+      "start": [
+        109.05,
+        92.4375
+      ],
+      "end": [
+        109.05,
+        98.2375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.3",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "7b26b45e-f5a6-4011-abb2-ceb8ebed9659"
+    },
+    {
+      "start": [
+        109.05,
+        98.2375
+      ],
+      "end": [
+        108.95,
+        98.3375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.4",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "3fcfec18-7f8d-4e87-b85d-c1941bdd8cb1"
+    },
+    {
+      "start": [
+        108.95,
+        98.3375
+      ],
+      "end": [
+        108.95,
+        101.6375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.5",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "f90a4e75-374c-4b04-996d-9bbe99a001ef"
+    },
+    {
+      "start": [
+        108.95,
+        101.6375
+      ],
+      "end": [
+        110.55,
+        103.2375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.6",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "13462e28-0eb2-4cee-b12a-ce6500314bb1"
+    },
+    {
+      "start": [
+        110.55,
+        103.2375
+      ],
+      "end": [
+        112.05,
+        103.2375
+      ],
+      "layer": "F.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.7",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "396a331b-d2d0-43c1-9169-91eae00cdb83"
+    },
+    {
+      "start": [
+        112.05,
+        103.2375
+      ],
+      "end": [
+        112.15,
+        103.3375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.8",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "1410f022-47ba-4189-9f7f-bb4d7b58f933"
+    },
+    {
+      "start": [
+        112.15,
+        103.3375
+      ],
+      "end": [
+        115.55,
+        103.3375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.9",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "44745ed6-476b-4b52-9569-3877cc29a6b1"
+    },
+    {
+      "start": [
+        115.55,
+        103.3375
+      ],
+      "end": [
+        116.25,
+        104.0375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.10",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "88732f20-f344-4f58-bc92-8a6f5be0a27b"
+    },
+    {
+      "start": [
+        116.25,
+        104.0375
+      ],
+      "end": [
+        116.95,
+        104.0375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.11",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "a014985b-26c4-4be1-b2f4-aa0e0cf60726"
+    },
+    {
+      "start": [
+        116.95,
+        104.0375
+      ],
+      "end": [
+        117,
+        104
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "V_SN.12",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "9ea50ec9-3cad-43e6-b9d1-b137ced32091"
+    },
+    {
+      "start": [
+        108.25,
+        91.4375
+      ],
+      "end": [
+        108.25,
+        92.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.0",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "cdcd976b-8520-4b9d-b190-9378b02cac7b"
+    },
+    {
+      "start": [
+        108.25,
+        92.4375
+      ],
+      "end": [
+        108.15,
+        92.5375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.1",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "92a5888b-121f-4a4e-844e-b28220cd4754"
+    },
+    {
+      "start": [
+        108.15,
+        92.5375
+      ],
+      "end": [
+        108.15,
+        92.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.2",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "01e28008-5c5b-4f83-82c7-5b8de94599e4"
+    },
+    {
+      "start": [
+        108.15,
+        92.6375
+      ],
+      "end": [
+        107.85,
+        92.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.3",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "382a33a0-c369-4267-9fba-7c93bb2ffcc5"
+    },
+    {
+      "start": [
+        107.85,
+        92.9375
+      ],
+      "end": [
+        107.85,
+        93.0375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.4",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "0a5d8b98-83ec-4d39-98f1-b9bfae373277"
+    },
+    {
+      "start": [
+        107.85,
+        93.0375
+      ],
+      "end": [
+        107.05,
+        93.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.5",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "ba5dbd11-ef6d-4740-b595-eaa90fa1aba2"
+    },
+    {
+      "start": [
+        107.05,
+        93.8375
+      ],
+      "end": [
+        107.05,
+        98.0375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.6",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "75e5f5a6-50ac-4a8d-a893-fcf2e03c0279"
+    },
+    {
+      "start": [
+        107.05,
+        98.0375
+      ],
+      "end": [
+        106.95,
+        98.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.7",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "7a65b409-405b-423c-90a4-13a7e8ffb470"
+    },
+    {
+      "start": [
+        106.95,
+        98.1375
+      ],
+      "end": [
+        106.95,
+        99.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.8",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "939bf753-6f24-48ee-a3eb-2317e1d63618"
+    },
+    {
+      "start": [
+        106.95,
+        99.6375
+      ],
+      "end": [
+        107.05,
+        99.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.9",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "a9e00d05-6055-4c60-b34b-03d0e77d3c4e"
+    },
+    {
+      "start": [
+        107.05,
+        99.7375
+      ],
+      "end": [
+        107.15,
+        99.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.10",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "8ae3e2b9-8a24-4401-a699-c321bbe889a0"
+    },
+    {
+      "start": [
+        107.15,
+        99.7375
+      ],
+      "end": [
+        109.35,
+        101.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.11",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "b7d240b0-5381-4644-a9da-65cc84d4b2e2"
+    },
+    {
+      "start": [
+        109.35,
+        101.9375
+      ],
+      "end": [
+        109.85,
+        101.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.12",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "31bde3d2-1f85-4ce2-bc72-752e1103a63d"
+    },
+    {
+      "start": [
+        109.85,
+        101.9375
+      ],
+      "end": [
+        110.15,
+        102.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.13",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "be2f893a-2b34-4097-ba35-25e65ab08504"
+    },
+    {
+      "start": [
+        110.15,
+        102.2375
+      ],
+      "end": [
+        110.15,
+        103.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.14",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "4eb3fec9-580d-4d8c-b89d-7653171f0a1f"
+    },
+    {
+      "start": [
+        110.15,
+        103.4375
+      ],
+      "end": [
+        110.45,
+        103.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.15",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "020d9325-dbbb-4878-a545-0ff68a1a2b62"
+    },
+    {
+      "start": [
+        110.45,
+        103.7375
+      ],
+      "end": [
+        111.65,
+        103.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.16",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "c307abb9-20c3-44d1-9346-00e11594ad40"
+    },
+    {
+      "start": [
+        111.65,
+        103.7375
+      ],
+      "end": [
+        111.65,
+        103.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.17",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "db05033b-c662-4589-ae2c-e5de981fef6b"
+    },
+    {
+      "start": [
+        111.65,
+        103.8375
+      ],
+      "end": [
+        111.75,
+        103.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.18",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "b4db0020-f51e-4996-a6c2-603292b1d0e8"
+    },
+    {
+      "start": [
+        111.75,
+        103.8375
+      ],
+      "end": [
+        111.95,
+        104.0375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.19",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "bcfac266-b819-4a53-83df-052cf90d8f07"
+    },
+    {
+      "start": [
+        111.95,
+        104.0375
+      ],
+      "end": [
+        113.75,
+        104.0375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.20",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "61d9d335-591a-4ae1-9fb2-6b0dc2bd1e68"
+    },
+    {
+      "start": [
+        113.75,
+        104.0375
+      ],
+      "end": [
+        113.8,
+        104
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPB",
+      "name": "V_SP.21",
+      "connection": "V_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "d3720d6a-0c51-4c76-855f-5966124187a0"
+    },
+    {
+      "start": [
+        104.25,
+        91.437499
+      ],
+      "end": [
+        104.25,
+        92.337499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.0",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "9f9242c1-dc3d-44f4-9dc2-121096f99f0a"
+    },
+    {
+      "start": [
+        104.25,
+        92.337499
+      ],
+      "end": [
+        103.45,
+        92.337499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.1",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "35b56065-464f-430c-8251-6e6e063687c5"
+    },
+    {
+      "start": [
+        103.45,
+        92.337499
+      ],
+      "end": [
+        103.35,
+        92.237499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.2",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "372a09cd-cc54-4e92-b650-cc09ead1226d"
+    },
+    {
+      "start": [
+        103.35,
+        92.237499
+      ],
+      "end": [
+        102.95,
+        92.237499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.3",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "edef9903-79c6-4e4f-bd44-0a0640273c43"
+    },
+    {
+      "start": [
+        102.95,
+        92.237499
+      ],
+      "end": [
+        100.45,
+        89.737499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.4",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "5b9e73e5-4b7c-43d4-8b00-cc4b5b5dc2ad"
+    },
+    {
+      "start": [
+        100.45,
+        89.737499
+      ],
+      "end": [
+        98.25,
+        89.737499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.5",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "5603e2ee-fbe0-4ac5-9200-c5a8d2996acb"
+    },
+    {
+      "start": [
+        98.25,
+        89.737499
+      ],
+      "end": [
+        97.75,
+        89.237499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.6",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "63cc2796-7a58-4aa3-8d70-4ab832b5c884"
+    },
+    {
+      "start": [
+        97.75,
+        89.237499
+      ],
+      "end": [
+        97.75,
+        88.937499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.7",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "ba606ea8-56a3-420e-b6fa-f81c6405683c"
+    },
+    {
+      "start": [
+        97.75,
+        88.937499
+      ],
+      "end": [
+        92.15,
+        83.337499
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.8",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "d2d01750-95fb-42d2-bc08-20f00f28417e"
+    },
+    {
+      "start": [
+        92.15,
+        83.337499
+      ],
+      "end": [
+        92.15,
+        82.7
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "GND",
+      "name": "W_SN.9",
+      "connection": "W_SN",
+      "kind": "Kelvin_negative",
+      "kelvinIsolation": true,
+      "uuid": "017b722d-4c78-4caa-b1ab-9d964d5d2c8a"
+    },
+    {
+      "start": [
+        104.75,
+        91.4375
+      ],
+      "end": [
+        104.75,
+        92.5375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.0",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "6e3baa71-5b4a-48e4-9506-265fbbc0dcd3"
+    },
+    {
+      "start": [
+        104.75,
+        92.5375
+      ],
+      "end": [
+        104.45,
+        92.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.1",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "6db27743-93fc-4ad4-9fb1-e8ac5e7a0900"
+    },
+    {
+      "start": [
+        104.45,
+        92.8375
+      ],
+      "end": [
+        103.35,
+        92.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.2",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "a58618a5-7c38-476e-a11c-d0ce30cac5f0"
+    },
+    {
+      "start": [
+        103.35,
+        92.8375
+      ],
+      "end": [
+        103.25,
+        92.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.3",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "1e2757b2-4eea-4934-98cb-d9d9ce649186"
+    },
+    {
+      "start": [
+        103.25,
+        92.7375
+      ],
+      "end": [
+        102.85,
+        92.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.4",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "1d3574b6-8ea9-4e4d-adf5-bdffe3271033"
+    },
+    {
+      "start": [
+        102.85,
+        92.7375
+      ],
+      "end": [
+        102.75,
+        92.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.5",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "3f1fc7bd-b339-46be-98a1-e22c61938129"
+    },
+    {
+      "start": [
+        102.75,
+        92.6375
+      ],
+      "end": [
+        102.65,
+        92.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.6",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "11603509-baec-4482-be40-a5f9edd49d1d"
+    },
+    {
+      "start": [
+        102.65,
+        92.6375
+      ],
+      "end": [
+        102.35,
+        92.3375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.7",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "a2c1b374-72b2-42b6-ad51-219bec35a6de"
+    },
+    {
+      "start": [
+        102.35,
+        92.3375
+      ],
+      "end": [
+        101.35,
+        92.3375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.8",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "66de1dc9-2f5a-4ffa-95dc-bccdad5d2957"
+    },
+    {
+      "start": [
+        101.35,
+        92.3375
+      ],
+      "end": [
+        101.25,
+        92.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.9",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "d5e0465e-a53d-4a31-8302-ef4dff191f78"
+    },
+    {
+      "start": [
+        101.25,
+        92.2375
+      ],
+      "end": [
+        100.05,
+        92.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.10",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "a34afbe0-7f56-4202-b66f-b47c6e36caf0"
+    },
+    {
+      "start": [
+        100.05,
+        92.2375
+      ],
+      "end": [
+        99.75,
+        91.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.11",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "f372e4f2-b494-47b9-a4dd-0759227fb63c"
+    },
+    {
+      "start": [
+        99.75,
+        91.9375
+      ],
+      "end": [
+        99.75,
+        90.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.12",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "7c52d43d-d9c1-4942-a4f8-07111692473b"
+    },
+    {
+      "start": [
+        99.75,
+        90.7375
+      ],
+      "end": [
+        99.55,
+        90.5375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.13",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "fdf9e97d-66b8-48e9-965e-b9e921c2c4b9"
+    },
+    {
+      "start": [
+        99.55,
+        90.5375
+      ],
+      "end": [
+        98.75,
+        90.5375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.14",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "871309a8-7532-4028-9e88-16922b6e9a43"
+    },
+    {
+      "start": [
+        98.75,
+        90.5375
+      ],
+      "end": [
+        98.45,
+        90.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.15",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "7aa7b5df-b537-4a5b-8587-3b703275ef20"
+    },
+    {
+      "start": [
+        98.45,
+        90.2375
+      ],
+      "end": [
+        98.15,
+        90.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.16",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "f5e8e102-1eb3-4467-ba72-4cee44eae562"
+    },
+    {
+      "start": [
+        98.15,
+        90.2375
+      ],
+      "end": [
+        98.05,
+        90.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.17",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "0907f6be-c303-4e00-a0ed-2a7027dfed6f"
+    },
+    {
+      "start": [
+        98.05,
+        90.1375
+      ],
+      "end": [
+        97.95,
+        90.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.18",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "3be437c2-a4e6-4cec-a729-4515e1b3bb29"
+    },
+    {
+      "start": [
+        97.95,
+        90.1375
+      ],
+      "end": [
+        93.05,
+        85.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.19",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "914644ce-12de-464a-9bb3-4e4f3f4d2034"
+    },
+    {
+      "start": [
+        93.05,
+        85.2375
+      ],
+      "end": [
+        92.85,
+        85.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.20",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "a02b2bff-ac9e-4bfc-8317-108538b341be"
+    },
+    {
+      "start": [
+        92.85,
+        85.2375
+      ],
+      "end": [
+        92.25,
+        84.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.21",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "0509abf0-b69b-4072-bd6b-00ed1a151b3f"
+    },
+    {
+      "start": [
+        92.25,
+        84.6375
+      ],
+      "end": [
+        92.15,
+        84.5
+      ],
+      "layer": "B.Cu",
+      "width": 0.2,
+      "net": "SPC",
+      "name": "W_SP.22",
+      "connection": "W_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "2e4243d4-1037-4a74-bc10-0ed2755603e4"
+    },
+    {
+      "start": [
+        105.25,
+        91.4375
+      ],
+      "end": [
+        105.25,
+        92.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.0",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "90bb3e48-b6ca-4f3d-8964-8c462a6fdec6"
+    },
+    {
+      "start": [
+        105.25,
+        92.8375
+      ],
+      "end": [
+        104.35,
+        93.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.1",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "9c4c2587-988d-4847-af43-c0b07df98ded"
+    },
+    {
+      "start": [
+        104.35,
+        93.7375
+      ],
+      "end": [
+        101.95,
+        93.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.2",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "4920cbc6-afdd-49f2-94f5-00c89b8789d3"
+    },
+    {
+      "start": [
+        101.95,
+        93.7375
+      ],
+      "end": [
+        101.55,
+        94.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.3",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "8af4c3d2-8622-4bc0-b682-f6a035336fcc"
+    },
+    {
+      "start": [
+        101.55,
+        94.1375
+      ],
+      "end": [
+        98.25,
+        94.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.4",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "d0696792-b376-46f5-998c-03f93448b7ad"
+    },
+    {
+      "start": [
+        98.25,
+        94.1375
+      ],
+      "end": [
+        96.25,
+        92.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.5",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "df8e1e96-76b7-46b3-bbc6-e32d3bc4a12f"
+    },
+    {
+      "start": [
+        96.25,
+        92.1375
+      ],
+      "end": [
+        95.65,
+        92.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.6",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "e23e3db3-7890-4904-aacf-7683b1df2d11"
+    },
+    {
+      "start": [
+        95.65,
+        92.1375
+      ],
+      "end": [
+        95.5,
+        92.125
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GLC",
+      "name": "W_GL.7",
+      "connection": "W_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "c427aedc-8c0b-48b7-9bc8-64af2d48b2a6"
+    },
+    {
+      "start": [
+        105.75,
+        91.4375
+      ],
+      "end": [
+        105.75,
+        93.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.0",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "f720a7a4-ea50-4588-bd9e-004cebd5c84f"
+    },
+    {
+      "start": [
+        105.75,
+        93.2375
+      ],
+      "end": [
+        106.35,
+        93.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.1",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "a08ced35-54d3-440d-8609-fc412e31ac61"
+    },
+    {
+      "start": [
+        106.35,
+        93.8375
+      ],
+      "end": [
+        106.35,
+        94.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.2",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "0bef0252-1e12-4a73-bbcb-508fb07948b9"
+    },
+    {
+      "start": [
+        106.35,
+        94.8375
+      ],
+      "end": [
+        106.45,
+        94.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.3",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "7953428f-acbf-408e-be7e-4f42c84f1574"
+    },
+    {
+      "start": [
+        106.45,
+        94.9375
+      ],
+      "end": [
+        106.45,
+        100.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.4",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "41862cb0-0e34-4075-8e3c-b0b4b3bde4e1"
+    },
+    {
+      "start": [
+        106.45,
+        100.1375
+      ],
+      "end": [
+        106.35,
+        100.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.5",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "3acfda7b-5a1e-41ae-b93d-71243bbb277a"
+    },
+    {
+      "start": [
+        106.35,
+        100.2375
+      ],
+      "end": [
+        106.35,
+        104.0375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.6",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "2551ac92-47e6-4409-8fbe-dcb2f32d8a3e"
+    },
+    {
+      "start": [
+        106.35,
+        104.0375
+      ],
+      "end": [
+        106.15,
+        104.2375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.7",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "bb4422cb-6938-44f4-9c9d-66011f53347f"
+    },
+    {
+      "start": [
+        106.15,
+        104.2375
+      ],
+      "end": [
+        106.15,
+        106.1375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.8",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "2d59ab49-bdd8-467b-83bb-74f0664dda20"
+    },
+    {
+      "start": [
+        106.15,
+        106.1375
+      ],
+      "end": [
+        93.85,
+        106.1375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.9",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "00c7c984-4063-4517-a866-e17f7437ff85"
+    },
+    {
+      "start": [
+        93.85,
+        106.1375
+      ],
+      "end": [
+        93.65,
+        105.9375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.10",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "2678a0d9-0362-406a-9321-7c3a5c2cfff3"
+    },
+    {
+      "start": [
+        93.65,
+        105.9375
+      ],
+      "end": [
+        91.35,
+        103.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.11",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "4ead24b2-c6d0-480b-89a2-12246726792c"
+    },
+    {
+      "start": [
+        91.35,
+        103.6375
+      ],
+      "end": [
+        91.25,
+        103.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.12",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "cf609ac5-512f-4252-85bd-ed2b247785a6"
+    },
+    {
+      "start": [
+        91.25,
+        103.6375
+      ],
+      "end": [
+        87.55,
+        99.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.13",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "7278272c-1b78-4cac-ad3b-a19bd0fe7001"
+    },
+    {
+      "start": [
+        87.55,
+        99.9375
+      ],
+      "end": [
+        87.45,
+        99.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.14",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "511fb6dc-b910-4d3d-b21b-64a9066f448a"
+    },
+    {
+      "start": [
+        87.45,
+        99.9375
+      ],
+      "end": [
+        87.35,
+        99.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.15",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "423a63bc-a3b3-4817-a65a-aa7323721355"
+    },
+    {
+      "start": [
+        87.35,
+        99.8375
+      ],
+      "end": [
+        86.65,
+        99.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.16",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "9811357f-ede3-4d90-8999-79ce480e7aab"
+    },
+    {
+      "start": [
+        86.65,
+        99.8375
+      ],
+      "end": [
+        83.75,
+        96.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.17",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "31d191fa-738b-4118-9bf1-fc9d0d811a19"
+    },
+    {
+      "start": [
+        83.75,
+        96.9375
+      ],
+      "end": [
+        82.45,
+        96.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.18",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "dd84200c-7aca-425d-ae02-6eafe714a5f4"
+    },
+    {
+      "start": [
+        82.45,
+        96.9375
+      ],
+      "end": [
+        82.25,
+        96.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.19",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "0dbedb8f-0e17-4c9b-b4bf-1ec9c280637e"
+    },
+    {
+      "start": [
+        82.25,
+        96.7375
+      ],
+      "end": [
+        82.25,
+        93.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.20",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "78692ae9-ac94-45c0-9c6b-16922b1b945c"
+    },
+    {
+      "start": [
+        82.25,
+        93.4375
+      ],
+      "end": [
+        82.45,
+        93.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.21",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "7a3813c4-7db4-4956-a11d-108472606d2a"
+    },
+    {
+      "start": [
+        82.45,
+        93.2375
+      ],
+      "end": [
+        83.75,
+        93.2375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.22",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "8ba50f27-1da1-45e7-91c2-9add3b589119"
+    },
+    {
+      "start": [
+        83.75,
+        93.2375
+      ],
+      "end": [
+        83.75,
+        93.3375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.23",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "2a74fb3e-f9a5-4807-b4b3-2b3b9b3cb676"
+    },
+    {
+      "start": [
+        83.75,
+        93.3375
+      ],
+      "end": [
+        83.85,
+        93.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.24",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "bda91225-11e9-4e2d-9465-9fa285c7ecca"
+    },
+    {
+      "start": [
+        83.85,
+        93.4375
+      ],
+      "end": [
+        83.85,
+        93.5375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.25",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "14dc31af-7359-4126-84db-dff23375631a"
+    },
+    {
+      "start": [
+        83.85,
+        93.5375
+      ],
+      "end": [
+        84.05,
+        93.7375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.26",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "9c261406-a17c-41b8-9f5e-a8e49db82019"
+    },
+    {
+      "start": [
+        84.05,
+        93.7375
+      ],
+      "end": [
+        84.05,
+        93.9375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.27",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "0cffb2eb-c4af-4376-aa33-4abbe32459a5"
+    },
+    {
+      "start": [
+        84.05,
+        93.9375
+      ],
+      "end": [
+        84.25,
+        94.1375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.28",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "6a4ad231-f761-4514-ac05-4b1f6a2ab4ff"
+    },
+    {
+      "start": [
+        84.25,
+        94.1375
+      ],
+      "end": [
+        84.365,
+        94.27
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_W",
+      "name": "W_SH.29",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "12394603-a075-4c35-8936-4f2f345b5645"
+    },
+    {
+      "start": [
+        109.4375,
+        85.75
+      ],
+      "end": [
+        111.1375,
+        85.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.0",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "d95fd863-2246-485b-a4af-92e7bad1fe46"
+    },
+    {
+      "start": [
+        111.1375,
+        85.75
+      ],
+      "end": [
+        111.2375,
+        85.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.1",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "4c5c3fec-937f-4b3a-acee-069de94da639"
+    },
+    {
+      "start": [
+        111.2375,
+        85.85
+      ],
+      "end": [
+        111.9375,
+        85.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.2",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "2ff4a939-1f22-4000-91fd-3e319d70211f"
+    },
+    {
+      "start": [
+        111.9375,
+        85.85
+      ],
+      "end": [
+        112.0375,
+        85.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.3",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "b4a3987e-06c0-45f0-867e-049a53f727f4"
+    },
+    {
+      "start": [
+        112.0375,
+        85.95
+      ],
+      "end": [
+        112.1375,
+        85.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.4",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "3a94a3f2-c21e-4588-afb0-1beeefad2470"
+    },
+    {
+      "start": [
+        112.1375,
+        85.95
+      ],
+      "end": [
+        112.5375,
+        86.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.5",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "061bd123-84a9-49fa-9a6a-c3c5ca3fb2f2"
+    },
+    {
+      "start": [
+        112.5375,
+        86.35
+      ],
+      "end": [
+        113.6375,
+        86.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.6",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "458ffa7b-fe98-489c-8bf5-d5f3b8b76b10"
+    },
+    {
+      "start": [
+        113.6375,
+        86.35
+      ],
+      "end": [
+        113.7375,
+        86.45
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.7",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "b2f9c286-e3db-48e7-895c-8d4f9042dbc5"
+    },
+    {
+      "start": [
+        113.7375,
+        86.45
+      ],
+      "end": [
+        113.8375,
+        86.45
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.8",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "1fdf8b1c-cce2-40fd-b623-9e316034debd"
+    },
+    {
+      "start": [
+        113.8375,
+        86.45
+      ],
+      "end": [
+        115.4375,
+        88.05
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.9",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "3495e838-c424-4f73-9a2e-112583146e30"
+    },
+    {
+      "start": [
+        115.4375,
+        88.05
+      ],
+      "end": [
+        115.6375,
+        88.05
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.10",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "53517311-4ebb-41a7-90aa-27e0f1c73a2b"
+    },
+    {
+      "start": [
+        115.6375,
+        88.05
+      ],
+      "end": [
+        115.7375,
+        88.15
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.11",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "867f14fe-9f94-4941-a46b-493409ab67a0"
+    },
+    {
+      "start": [
+        115.7375,
+        88.15
+      ],
+      "end": [
+        115.8375,
+        88.15
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.12",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "fe48c563-d85d-404c-9c93-e0197ef6c3a7"
+    },
+    {
+      "start": [
+        115.8375,
+        88.15
+      ],
+      "end": [
+        115.9375,
+        88.25
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.13",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "cbbd0574-8120-449c-b384-5582e170a044"
+    },
+    {
+      "start": [
+        115.9375,
+        88.25
+      ],
+      "end": [
+        116.0375,
+        88.25
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.14",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "07448518-d92b-4559-8f1a-1b9663d87de6"
+    },
+    {
+      "start": [
+        116.0375,
+        88.25
+      ],
+      "end": [
+        116.1375,
+        88.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.15",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "235d9d20-905f-4089-9b0c-21fddd211919"
+    },
+    {
+      "start": [
+        116.1375,
+        88.35
+      ],
+      "end": [
+        117.3375,
+        88.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.16",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "2de9dd91-ffb0-40af-85b6-437c29ccb3b5"
+    },
+    {
+      "start": [
+        117.3375,
+        88.35
+      ],
+      "end": [
+        118.4375,
+        89.45
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.17",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "901b8eca-95d8-44eb-8b68-5290f011ba67"
+    },
+    {
+      "start": [
+        118.4375,
+        89.45
+      ],
+      "end": [
+        118.5,
+        89.4
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "U_PGND.18",
+      "connection": "U_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "c05e6cb7-5361-4d76-aa50-8f8dc613e6f5"
+    },
+    {
+      "start": [
+        109.4375,
+        85.75
+      ],
+      "end": [
+        117.9375,
+        85.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.0",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "6058f0b2-e7dc-488b-bbfb-08a046385176"
+    },
+    {
+      "start": [
+        117.9375,
+        85.75
+      ],
+      "end": [
+        121.7375,
+        89.55
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.1",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "db286eb9-11ad-47f3-945a-f6b2316e6b36"
+    },
+    {
+      "start": [
+        121.7375,
+        89.55
+      ],
+      "end": [
+        121.7375,
+        90.25
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.2",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "2c0594cf-11a4-4fe1-b68e-f925ae588e45"
+    },
+    {
+      "start": [
+        121.7375,
+        90.25
+      ],
+      "end": [
+        121.8375,
+        90.35
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.3",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "af27e7bd-f5e5-491e-a686-628bf968e371"
+    },
+    {
+      "start": [
+        121.8375,
+        90.35
+      ],
+      "end": [
+        121.8375,
+        90.45
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.4",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "18295744-6be3-4036-aa14-102a33227d15"
+    },
+    {
+      "start": [
+        121.8375,
+        90.45
+      ],
+      "end": [
+        126.9375,
+        95.55
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.5",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "0aaea09c-68ab-4a54-99c6-99b7430da864"
+    },
+    {
+      "start": [
+        126.9375,
+        95.55
+      ],
+      "end": [
+        126.9375,
+        102.95
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.6",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "b0d81d24-07e2-4de2-8bd0-ce4cef141747"
+    },
+    {
+      "start": [
+        126.9375,
+        102.95
+      ],
+      "end": [
+        125.5375,
+        102.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.7",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "5920812b-cd6f-44eb-8f53-2641f4446648"
+    },
+    {
+      "start": [
+        125.5375,
+        102.95
+      ],
+      "end": [
+        125.4375,
+        103.05
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.8",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "7f7c47e0-fbc9-4573-82f2-3aa1328d1a8b"
+    },
+    {
+      "start": [
+        125.4375,
+        103.05
+      ],
+      "end": [
+        122.2375,
+        103.05
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.9",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "b85f546f-75e6-42b1-972c-3f4c0d83578f"
+    },
+    {
+      "start": [
+        122.2375,
+        103.05
+      ],
+      "end": [
+        121.9375,
+        103.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.10",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "ca155413-0278-492a-8206-a65fd0344345"
+    },
+    {
+      "start": [
+        121.9375,
+        103.35
+      ],
+      "end": [
+        121.1375,
+        103.35
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.11",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "f2531bef-2f2f-467d-bac4-adda7fc0a42a"
+    },
+    {
+      "start": [
+        121.1375,
+        103.35
+      ],
+      "end": [
+        120.7375,
+        103.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.12",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "5415cfb9-9c6b-4470-9e88-c5b0a7e9b3ae"
+    },
+    {
+      "start": [
+        120.7375,
+        103.75
+      ],
+      "end": [
+        120.6375,
+        103.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.13",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "ce26b679-56b6-44e4-bf99-8634650597ab"
+    },
+    {
+      "start": [
+        120.6375,
+        103.75
+      ],
+      "end": [
+        120.5375,
+        103.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.14",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "fb3b9124-6e4e-4f0d-abf4-8fe6fc1d902a"
+    },
+    {
+      "start": [
+        120.5375,
+        103.85
+      ],
+      "end": [
+        120.1375,
+        103.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.15",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "95c6c8a1-f746-44c8-bc48-f1e21312f5d1"
+    },
+    {
+      "start": [
+        120.1375,
+        103.85
+      ],
+      "end": [
+        118.3375,
+        105.65
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.16",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "db17865c-f194-4f31-884e-1bf977e92d16"
+    },
+    {
+      "start": [
+        118.3375,
+        105.65
+      ],
+      "end": [
+        118.2,
+        105.7
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "V_PGND.17",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "f93a3f01-3576-416e-96ce-d595aa7abef1"
+    },
+    {
+      "start": [
+        109.4375,
+        85.75
+      ],
+      "end": [
+        110.3375,
+        85.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.0",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "027fa34c-ce11-45ce-8aa5-7f003aba370a"
+    },
+    {
+      "start": [
+        110.3375,
+        85.75
+      ],
+      "end": [
+        110.3375,
+        84.95
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.1",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "2528de47-811e-46ce-96b8-54708ce2b928"
+    },
+    {
+      "start": [
+        110.3375,
+        84.95
+      ],
+      "end": [
+        109.1375,
+        83.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.2",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "54259917-9e6b-4653-a7a8-cd3dc617b0da"
+    },
+    {
+      "start": [
+        109.1375,
+        83.75
+      ],
+      "end": [
+        102.9375,
+        83.75
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.3",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "23b4fe1e-6eb7-4889-8bd5-6d9f3ba163ad"
+    },
+    {
+      "start": [
+        102.9375,
+        83.75
+      ],
+      "end": [
+        102.6375,
+        84.05
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.4",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "1e95b139-3e2b-402f-ac4a-25757e674e13"
+    },
+    {
+      "start": [
+        102.6375,
+        84.05
+      ],
+      "end": [
+        99.1375,
+        84.05
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.5",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "58b928ad-8d1c-4f47-ab8a-f985997f03de"
+    },
+    {
+      "start": [
+        99.1375,
+        84.05
+      ],
+      "end": [
+        98.2375,
+        83.15
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.6",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "7b926c9c-fb04-44b1-b1a1-88e9aefc134b"
+    },
+    {
+      "start": [
+        98.2375,
+        83.15
+      ],
+      "end": [
+        98.2375,
+        82.85
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.7",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "ea6fa8fa-6d5a-4fc8-9485-e6e844f19df1"
+    },
+    {
+      "start": [
+        98.2375,
+        82.85
+      ],
+      "end": [
+        97.4375,
+        82.05
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.8",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "be405fa9-9a37-47b2-8e91-e823d7eb9676"
+    },
+    {
+      "start": [
+        97.4375,
+        82.05
+      ],
+      "end": [
+        91.5375,
+        82.05
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.9",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "5dd8dc53-d961-43d8-a00a-64ad182a66e8"
+    },
+    {
+      "start": [
+        91.5375,
+        82.05
+      ],
+      "end": [
+        91.4,
+        81.9
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "GND",
+      "name": "W_PGND.10",
+      "connection": "W_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "d547dbfc-416e-4ab2-aa44-3405d07472ed"
+    },
+    {
+      "start": [
+        107.25,
+        91.4375
+      ],
+      "end": [
+        107.25,
+        92.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.0",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "00f5a619-f3ad-45a0-ac49-9f7220e4257c"
+    },
+    {
+      "start": [
+        107.25,
+        92.4375
+      ],
+      "end": [
+        107.15,
+        92.5375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.1",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "c57b2973-5d05-4cb3-9a57-ca08ca262924"
+    },
+    {
+      "start": [
+        107.15,
+        92.5375
+      ],
+      "end": [
+        107.15,
+        92.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.2",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "2353eee7-0a64-4b57-9e37-2590a50a09ff"
+    },
+    {
+      "start": [
+        107.15,
+        92.6375
+      ],
+      "end": [
+        106.95,
+        92.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.3",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "ceccd812-3c0c-47ee-8403-f8f4a1a1145c"
+    },
+    {
+      "start": [
+        106.95,
+        92.8375
+      ],
+      "end": [
+        106.95,
+        93.0375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.4",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "5c00001d-af69-4423-928d-68ade5caeaa6"
+    },
+    {
+      "start": [
+        106.95,
+        93.0375
+      ],
+      "end": [
+        106.85,
+        93.1375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.5",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "def600d3-54aa-4b09-993e-98dc2acfc31a"
+    },
+    {
+      "start": [
+        106.85,
+        93.1375
+      ],
+      "end": [
+        106.85,
+        98.0375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.6",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "aed94332-bc4c-4fd3-8080-560469c42ca2"
+    },
+    {
+      "start": [
+        106.85,
+        98.0375
+      ],
+      "end": [
+        106.75,
+        98.1375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.7",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "0a9a3d95-19fc-4b11-b659-8ba560bfa3ee"
+    },
+    {
+      "start": [
+        106.75,
+        98.1375
+      ],
+      "end": [
+        106.75,
+        98.2375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.8",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "9475d898-b702-4874-9c83-1e296282d7e7"
+    },
+    {
+      "start": [
+        106.75,
+        98.2375
+      ],
+      "end": [
+        106.65,
+        98.2375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.9",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "746fe6e5-b5cb-4a24-8d0d-297cd6c48c27"
+    },
+    {
+      "start": [
+        106.65,
+        98.2375
+      ],
+      "end": [
+        106.65,
+        101.7375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.10",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "5c4bdadf-c071-406f-b63b-405c74d3c2c4"
+    },
+    {
+      "start": [
+        106.65,
+        101.7375
+      ],
+      "end": [
+        106.75,
+        101.8375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.11",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "9858e4c6-6f9f-4b39-b937-3aa4ac34676a"
+    },
+    {
+      "start": [
+        106.75,
+        101.8375
+      ],
+      "end": [
+        106.75,
+        101.9375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.12",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "312616fd-8fb5-4423-ac1b-afaeacc35246"
+    },
+    {
+      "start": [
+        106.75,
+        101.9375
+      ],
+      "end": [
+        106.95,
+        102.1375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.13",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "4f7e8779-7491-4af2-b896-2af2fbaa441d"
+    },
+    {
+      "start": [
+        106.95,
+        102.1375
+      ],
+      "end": [
+        106.95,
+        103.8375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.14",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "c85f7385-a945-4bd1-8749-ee5c77123b65"
+    },
+    {
+      "start": [
+        106.95,
+        103.8375
+      ],
+      "end": [
+        107.05,
+        103.8375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.15",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "82efec33-82f9-4366-ae6a-548676ef6d56"
+    },
+    {
+      "start": [
+        107.05,
+        103.8375
+      ],
+      "end": [
+        107.05,
+        103.9375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.16",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "78efe146-c312-42f4-842c-f0d01219cca7"
+    },
+    {
+      "start": [
+        107.05,
+        103.9375
+      ],
+      "end": [
+        107.15,
+        104.0375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.17",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "679f20ca-e702-4cc0-a4db-677b4d16ba77"
+    },
+    {
+      "start": [
+        107.15,
+        104.0375
+      ],
+      "end": [
+        108.95,
+        104.0375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.18",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "a49e8659-768c-407f-8b99-f94ae0036983"
+    },
+    {
+      "start": [
+        108.95,
+        104.0375
+      ],
+      "end": [
+        109.25,
+        104.3375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.19",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "0d222de2-a5d1-42a0-b385-779afd30625e"
+    },
+    {
+      "start": [
+        109.25,
+        104.3375
+      ],
+      "end": [
+        111.25,
+        104.3375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.20",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "1d6f431e-0114-41e9-b144-d9437f161ec1"
+    },
+    {
+      "start": [
+        111.25,
+        104.3375
+      ],
+      "end": [
+        116.35,
+        109.4375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.21",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "9cab842c-5acc-4a51-8e1c-18d36f175d00"
+    },
+    {
+      "start": [
+        116.35,
+        109.4375
+      ],
+      "end": [
+        116.35,
+        113.8375
+      ],
+      "layer": "F.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.22",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "f5d368b0-e8f2-4d1a-ad10-62b02dca48f2"
+    },
+    {
+      "start": [
+        116.35,
+        113.8375
+      ],
+      "end": [
+        114.75,
+        113.8375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.23",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "92b1ce35-ad3f-456e-914b-87ad4130d758"
+    },
+    {
+      "start": [
+        114.75,
+        113.8375
+      ],
+      "end": [
+        114.55,
+        113.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.24",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "3bb91b35-37bb-43c5-bbf3-b47d7e6fbadd"
+    },
+    {
+      "start": [
+        114.55,
+        113.6375
+      ],
+      "end": [
+        113.75,
+        113.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.25",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "77257f41-f1b6-4a43-8169-a0f50511f93c"
+    },
+    {
+      "start": [
+        113.75,
+        113.6375
+      ],
+      "end": [
+        113.65,
+        113.5375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.26",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "43467cf1-a116-46ef-ab50-b372eb38bfac"
+    },
+    {
+      "start": [
+        113.65,
+        113.5375
+      ],
+      "end": [
+        113.65,
+        111.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.27",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "6f6e6214-f8b1-470d-96fe-8f25f81ba20a"
+    },
+    {
+      "start": [
+        113.65,
+        111.4375
+      ],
+      "end": [
+        112.85,
+        110.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.28",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "05cefecf-0455-4e3b-99dc-c5997c6b2745"
+    },
+    {
+      "start": [
+        112.85,
+        110.6375
+      ],
+      "end": [
+        112.55,
+        110.6375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.29",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "7b207a8b-94a6-4660-99f0-c689f2ee1b01"
+    },
+    {
+      "start": [
+        112.55,
+        110.6375
+      ],
+      "end": [
+        112.35,
+        110.4375
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.30",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "6f24e6cd-292c-4903-8090-a18436f8a0be"
+    },
+    {
+      "start": [
+        112.35,
+        110.4375
+      ],
+      "end": [
+        112.23,
+        110.365
+      ],
+      "layer": "B.Cu",
+      "width": 0.25,
+      "net": "PHASE_V",
+      "name": "V_SH.31",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "99168d13-9830-4edd-b151-68fa463feffd"
+    }
+  ],
+  "vias": [
+    {
+      "at": [
+        110,
+        105.125
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.via0",
+      "diameter": 0.6,
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "fb915865-8a00-4032-ab51-0941585dcdb0",
+      "uuidStatus": "requested; merger must assign and verify on saved board"
+    },
+    {
+      "at": [
+        114.1,
+        108.225
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "Net-(Q3-G)",
+      "name": "V_high_gate_local.via1",
+      "diameter": 0.6,
+      "connection": "V_high_gate_local",
+      "kind": "gate_after_resistor",
+      "kelvinIsolation": false,
+      "uuid": "799dc239-ef37-4360-880f-2a5a48064d72",
+      "uuidStatus": "requested; merger must assign and verify on saved board"
+    },
+    {
+      "at": [
+        111.7375,
+        90.25
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "SPA",
+      "name": "U_SP.via0",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "457d7b11-1f1b-4569-bb9e-873cdaf7c3e1",
+      "diameter": 0.6
+    },
+    {
+      "at": [
+        115.9375,
+        92.05
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "SPA",
+      "name": "U_SP.via1",
+      "connection": "U_SP",
+      "kind": "Kelvin_positive",
+      "kelvinIsolation": false,
+      "uuid": "5fe0d19b-3845-4d43-b215-06f062260f06",
+      "diameter": 0.6
+    },
+    {
+      "at": [
+        110.737499,
+        89.55
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GLA",
+      "name": "U_GL.via0",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "15833d43-a649-436c-8c14-5462a36074b5",
+      "diameter": 0.6
+    },
+    {
+      "at": [
+        121.037499,
+        92.35
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GLA",
+      "name": "U_GL.via1",
+      "connection": "U_GL",
+      "kind": "low_gate_driver",
+      "kelvinIsolation": false,
+      "uuid": "f57f3ce5-a4e7-4208-8866-3398622532ce",
+      "diameter": 0.6
+    },
+    {
+      "at": [
+        110.4375,
+        87.65
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GHA",
+      "name": "U_GH.via0",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "ce850ea2-ec94-49b1-ade3-f146cb6bd817",
+      "diameter": 0.6
+    },
+    {
+      "at": [
+        109.9375,
+        92.45
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GHA",
+      "name": "U_GH.via1",
+      "connection": "U_GH",
+      "kind": "gate_driver_to_resistor",
+      "kelvinIsolation": false,
+      "uuid": "1dc820a4-b351-490f-85a5-558a356754e9",
+      "diameter": 0.6
+    },
+    {
+      "at": [
+        109.05,
+        92.4375
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GND",
+      "kelvinIsolation": true,
+      "name": "V_SN.via0",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "uuid": "4c49dc7d-7958-41eb-9693-25744047eec1",
+      "diameter": 0.6
+    },
+    {
+      "at": [
+        112.05,
+        103.2375
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GND",
+      "kelvinIsolation": true,
+      "name": "V_SN.via1",
+      "connection": "V_SN",
+      "kind": "Kelvin_negative",
+      "uuid": "23ce42c2-3a52-4f8e-91e7-bf090bf84b44",
+      "diameter": 0.6
+    },
+    {
+      "at": [
+        106.35,
+        104.0375
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "PHASE_W",
+      "name": "W_SH.via0",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "46b6b217-4fdf-4708-be40-7aac97dd8016",
+      "diameter": 0.6
+    },
+    {
+      "at": [
+        93.65,
+        105.9375
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "PHASE_W",
+      "name": "W_SH.via1",
+      "connection": "W_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "62084230-b3d5-4606-af23-31ae6e31d493",
+      "diameter": 0.6
+    },
+    {
+      "at": [
+        117.9375,
+        85.75
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GND",
+      "name": "V_PGND.via0",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "2a7d20f2-f907-4451-b35f-984313d33df4",
+      "diameter": 0.6
+    },
+    {
+      "at": [
+        126.9375,
+        102.95
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "GND",
+      "name": "V_PGND.via1",
+      "connection": "V_PGND",
+      "kind": "low_gate_return",
+      "kelvinIsolation": false,
+      "uuid": "8dbba4b0-3392-44b6-8bf8-35a2dafdbafc",
+      "diameter": 0.6
+    },
+    {
+      "at": [
+        106.95,
+        93.0375
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "PHASE_V",
+      "name": "V_SH.via0",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "97c58568-3109-4498-8c34-c0e5a5c0542b",
+      "diameter": 0.6
+    },
+    {
+      "at": [
+        116.35,
+        113.8375
+      ],
+      "drill": 0.3,
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "net": "PHASE_V",
+      "name": "V_SH.via1",
+      "connection": "V_SH",
+      "kind": "high_gate_source_return",
+      "kelvinIsolation": false,
+      "uuid": "5793d9a2-1894-4df8-b44e-d02702fd2004",
+      "diameter": 0.6
+    }
+  ],
+  "unrouted": [
+    "U_SH",
+    "V_GL",
+    "V_GH",
+    "W_GH"
+  ],
+  "revision": "S3-DRAFT-11"
+}

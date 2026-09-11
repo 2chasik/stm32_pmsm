@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "action": "Version",
+  "success": false,
+  "wrapperExitCode": 1,
+  "actualExitCode": 0,
+  "timedOut": false,
+  "stdout": "10.0.5\r\n",
+  "stderr": "09:08:02: Error: Can't create registry key 'HKCU\\Software\\kicad-cli' (error 5: ???? ???????.)\r\n09:08:02: Error: Can't open registry key 'HKCU\\Software\\kicad-cli' (error 2: ??? ??? ?? ? ????.)\r\n",
+  "source": null,
+  "sourceSha256Before": null,
+  "sourceSha256After": null,
+  "sourceUnchanged": null,
+  "output": null,
+  "outputPresent": false,
+  "exe": "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+  "fileVersion": "10.0.5.50609",
+  "productVersion": "10.0.5",
+  "arguments": [
+    "--version"
+  ],
+  "isolatedConfig": "C:\\manipulator\\_review\\s2\\runtime\\config",
+  "isolatedDocuments": "C:\\manipulator\\_review\\s2\\runtime\\documents",
+  "recordPath": "C:\\manipulator\\_review\\s2\\runtime\\runs\\7833d897df5b4af99dca27879dcc3daa\\result.json",
+  "elapsedMilliseconds": 2981,
+  "failureReasons": [
+    "Native/worker stderr is nonempty; failing closed."
+  ],
+  "hardwareQualified": false
+}

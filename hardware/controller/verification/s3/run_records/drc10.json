@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "action": "DRC",
+  "success": false,
+  "wrapperExitCode": 5,
+  "actualExitCode": 5,
+  "timedOut": false,
+  "stdout": "205 개의 위반 발견\r\n231개의 미연결 항목 발견\r\n0 회로도 패리티 문제 발견\r\nDRC 보고서를 C:/manipulator/hardware/controller/verification/s3/native_drc10.json에 저장함\r\n",
+  "stderr": "",
+  "source": "C:\\manipulator\\hardware\\controller\\verification\\s3\\candidate10\\stm32G474.kicad_pcb",
+  "sourceSha256Before": "9DE40EC7965A04888823062F617961AE99C7CAE537C21550C170C2421724C5F8",
+  "sourceSha256After": "9DE40EC7965A04888823062F617961AE99C7CAE537C21550C170C2421724C5F8",
+  "sourceUnchanged": true,
+  "output": "C:\\manipulator\\hardware\\controller\\verification\\s3\\native_drc10.json",
+  "outputPresent": true,
+  "exe": "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+  "fileVersion": "10.0.5.50609",
+  "productVersion": "10.0.5",
+  "arguments": [
+    "pcb",
+    "drc",
+    "--format",
+    "json",
+    "--severity-all",
+    "--schematic-parity",
+    "--exit-code-violations",
+    "--output",
+    "C:\\manipulator\\hardware\\controller\\verification\\s3\\native_drc10.json",
+    "C:\\manipulator\\hardware\\controller\\verification\\s3\\candidate10\\stm32G474.kicad_pcb"
+  ],
+  "isolatedConfig": "C:\\manipulator\\_review\\s3\\native10\\config",
+  "isolatedDocuments": "C:\\manipulator\\_review\\s3\\native10\\documents",
+  "recordPath": "C:\\manipulator\\_review\\s3\\native10\\runs\\b2f4b2fec267410f9051e44e4c8a30fa\\result.json",
+  "elapsedMilliseconds": 6322,
+  "failureReasons": [
+    "Native CLI exited with code 5"
+  ],
+  "hardwareQualified": false
+}

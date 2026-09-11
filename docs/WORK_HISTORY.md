@@ -1,5 +1,71 @@
 # 전체 작업 이력
 
+<a id="github-s3-checkpoint"></a>
+## 2026-09-11 S2·S3 문서 정리와 GitHub 반영
+
+- 사용자 요청: “지금까지 한거 문서 작업 진행해주고 깃허브에 올려줘”. 현재 작업 폴더는 `C:/manipulator`, 게시 대상은 기존 [저장소](https://github.com/2chasik/stm32_pmsm)의 `main`이다. P7 이후의 S2 배치/J2 3시/SWD 납땜 홀/FET 랜드 수정부터 S3-DRAFT-11 부분 배선까지 묶어 보관한다.
+- 문서는 [현재 상태](PROJECT_STATUS.md) → [인수인계](HANDOFF.md) → [PCB 제약](../hardware/controller/docs/PCB_CONSTRAINTS.md)·[배선 원장과 제작 체크리스트](../hardware/controller/docs/ROUTING_PLAN.md#jlcpcb-preflight) → 실제 CAD·검사 증거 순서로 정리했다. PCB 제약 입구에 남아 있던10A/W 출력 미연결 설명을11의 실제 상태로 수정했다. 완료표는 원장의 FAB-01~12만 사용한다.
+- 게시 범위: 변경 문서·검증/작성 도구, `hardware/controller/verification/s2/`와 `s3/`의 CAD·라이브러리·계획·native 기록·미리보기, P7/S2/S3의 변경 입력 보관본이다. 이번 마감 작업에서는 CAD·회로·IOC·기존 native 결과를 수정하지 않았다. 부품 수량/설계 비용 변화0, 제조 견적은 미확정이다.
+- 기록 보존: 현재 [S3 증거](../hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json)의 문서 해시만 새 문서와 결속하고 이전 결과를 재작성하지 않는다. 일반 UI/잠금/백업·`_review`는 제외한다. 다만 역사 입력/대응표에 결속된 UI 파일8개와 잠금 파일1개는 보관 증거로 함께 포함한다. S2-05/06/07의 각 원본·candidate UI6개, S3 체크리스트 전 UI1개와 그10A 중첩 보관본1개,10A 보관 잠금1개다. 현재 작업 폴더의 UI 상태나 활성 잠금이 아니다.
+- 재현 범위: 기본 검사는 보관된 저장소 파일로 실행되며 `_review` 파일을 읽지 않는다. 당시 보고서의 `C:/manipulator` 절대경로는 보존했고, 현재 검증기는 그 경로와 checkout 위치가 같아야 한다. 다른 위치/운영체제로 옮길 때는 근거 경로의 명시적 매핑을 추가 검증해야 한다. [도구 안내](../hardware/controller/tools/README.md)에 입력 감사의 모든 인자와 새 출력 경로를 명시했다.
+- 마감 정적 검사 통과: S3 증거/변조2731항목, 원본·candidate11 회로 각각382항목, IOC231항목과 변조7개, 문서/증거793항목·38문서·604링크. Git 등록본840개가 작업 파일과 바이트 단위로 같고 현재/보존 입력144개의 SHA가 일치함을 확인했다. 유지보수 문서·도구의 Git 공백 검사도 통과했다. 전체 보관본 검사에는 native 회로/SVG의 기존 줄 끝 공백과 보관 Python3개의 끝 빈 줄이 남으며, 해시가 고정된 원본을 포맷 변경하지 않고 보존했다. 원격 반영은 푸시 후 별도로 대조한다. 이번 문서 정리를 native DRC 재실행으로 기록하지 않는다. 모터 운전·제조 발주는 하지 않았고 [다음 배선 작업](HANDOFF.md)과 미완료 제작 조건을 유지한다.
+- 이 기록을 포함해 커밋·푸시하고 `HEAD`와 원격 `refs/heads/main`의 일치 및 작업 트리 상태로 반영을 확인한다. 자신의 커밋 해시는 같은 커밋의 문서에 미리 쓰지 않으며, 해당 기록의 식별자/게시 결과는 Git 이력과 원격 브랜치가 소유한다. 아래 각 작업의 “commit/push 없음”은 그 작업 당시의 이력이다.
+
+## 2026-09-11 S3-DRAFT-11 전력·게이트 배선 진행
+
+- [candidate11](../hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)에 W 출력·퓨즈/벌크/TVS·입력 귀환 일부와 드라이버/필터 조정을 반영했다.607선분/70비아/zone0, S2-08 대비22개 배치 변경이며 이번10A 대비16개다. 부품·패드·넷·기구/J2/SWD 계약을 보존하고 부품 수량 변화는0이다.
+- 새 native DRC는201위반/218미연결/parity0, 단락·구리 간격·courtyard·동박 외곽·dangling0. 실제 exit5·stderr없음과 PCB/프로젝트/규칙의 실행 전후 해시를 기록했다. 게이트20/24·필터2/2 연결, 전력125선분/36비아 전수, W 출력 전용30선분/12비아의 연속성을 확인했다. [최종 증거](../hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json).
+- 기존 Q6 패드의 엔코더 영역 침범2개를 검출해 W 묶음 이동으로 수정했다. 통합 초안의 V 게이트 비아2개 누락도 말단 검사로 찾아 복원했다. 최종 HSE/엔코더 전력 패드·경로 겹침0과 션트 탭 밖의 같은 넷 중간 합류0을 기록했다.
+- 남은 gate4개와 긴 SH/PGND, ADC 필터의 반대층 투영23쌍·기준면, 전체 공급/고전류 귀환·통신·제조 문제를 [배선 원장](../hardware/controller/docs/ROUTING_PLAN.md)에 남겼다. 정적 계약265개·변조13개 통과는 전류/열/노이즈 합격이 아니다.
+- [S3-10A 보존본](../hardware/controller/archive/s3_draft10a/ARCHIVE.md)을 만들고 원장→결정/이력→상태/인수인계→입구/색인을 갱신했다. FAB-01~12는 모두 미완료다. 회로/IOC 보존, 제조·통전·commit/push 없음.
+
+## 2026-09-11 JLCPCB 제작 전 진행표 문서화
+
+- 사용자 요청과 [문서 운영 규칙](DOCUMENTATION_POLICY.md)에 따라 [배선 원장 제7절](../hardware/controller/docs/ROUTING_PLAN.md#jlcpcb-preflight)에 기존 작업 8개 확인과 미완료 FAB-01~12를 기록했다. 각 제작 단계의 완료 조건·리비전·근거·확인일 및 변경 시 재검사 규칙을 추가했다.
+- README·현재 상태·인수인계·로드맵·하드웨어 입구·문서 색인·S3 안내에서 원장으로 연결했다. 색인의 과거 P7 현재 표기와 S3 프로젝트 링크 이름을 바로잡았다. 결정·인수인계가 체크박스를 중복 소유하지 않도록 했다.
+- [정리 전 문서/증거](../hardware/controller/archive/s3_10a_before_checklist/ARCHIVE.md)를 보존했다. 부품·회로·배선·IOC 변경과 구매/통전/게시 없음. 전류/열/노이즈 및 제작 전 단계는 여전히 미완료다. 이번 검사는 문서·정적 회귀이며 기존 native DRC를 새로 실행한 것으로 기록하지 않는다.
+- 관찰한 `.pro` 저장 차이에 대해 감사 당시 프로젝트를 보존하고 정확한 해시 쌍·설정 동등성·11개 변경 거절 검사를 추가했다. `.prl` UI 상태의 이전 바이트는 복원하지 못했음을 보존본에 명시했다. [비교 기록](../hardware/controller/verification/s3/implementation/project_serialization10a.json)과 [이번 문서/회귀 검사 기록](../hardware/controller/verification/s3/implementation/checklist_validation10a.json)을 따른다.
+
+## 2026-09-11 S3-DRAFT-10A 1차 실제 배선
+
+- 사용자 배선·국부 재배치 지시에 따라 [새 배선 사본](../hardware/controller/verification/s3/candidate10a/stm32G474.kicad_pcb)을 작성했다. C15/R201/R203/R204/TH501/R13의6개와 W상 Q5/Q6/R205/R206/R209/C_BUS9/C_BUS10의7개, 합계13개를 이동했다. W 묶음은 상대 배치·각도·면을 유지하고(-1.0,-0.5)mm 이동했으며 C11/R302는 유지했다. 패드/넷·기구/J2/SWD 구현은 유지했다. 부품 추가/삭제·종류 변화0, 실제 제조 공정 비용은 미견적이다.
+- 110넷/17클래스와 공칭4층1.6mm 검토 적층을 적용했다. 선분381개/비아36개/zone0, U/V 출력·세 상 로컬 하프브리지·게이트/Kelvin17개 분기·HSE/ADC 및 일부 로컬 신호를 반영했다. [최종 계획](../hardware/controller/verification/s3/implementation/routing_plan10a.json), [저장 기록](../hardware/controller/verification/s3/implementation/write_report10a.json), [실제 말단 연결 검사](../hardware/controller/verification/s3/implementation/gate_endpoints10a.json).
+- 09B의 W 출력50.45mm 경로와 관련30선분/12비아는 HSE 아래 투영 문제로 삭제했다. 현재는 U/V 출력과 세 상 로컬 하프브리지만 반영했으며 W→J2는 미연결이다. 엔코더 중앙을 통과한 W_SH22선분도 제외했다. 전력 경로·패드 투영과 클록4개 courtyard·10개 배선·2개 U1 클록 패드 사이 겹침0을 확인했다. 이 특정 도형 검사는 전체 노이즈 합격을 뜻하지 않는다.
+- native DRC205/미연결231/parity0; 단락·구리 간격·courtyard·동박 외곽0. W 출력→J2, 게이트/SH/SP7개 분기, VMOT_RAW/VMOT 공급·고전류GND/PGND 귀환, 접지층·통신과 나머지 로컬 연결은 미완료다. 기존 제조/실크205건과 전류/열·전체 노이즈 검증도 남는다. [증거](../hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json), [배선 원장](../hardware/controller/docs/ROUTING_PLAN.md).
+- 원본P7·S2-08·IOC 보존. 모터 정격은 미상이며5A RMS는 잠정 PCB 검토점이다. 제조·통전·commit/push는 수행하지 않았다.
+
+## 2026-09-11 S2-DRAFT-08 SWD 납땜 홀·FET 패턴 수정
+
+- 사용자 SWD 서비스 홀·PCB 계속 진행 지시와 MEC-01/PCB-01/DRV-01/02에 따라 candidate08을 작성했다. J1은 도금 홀5개로 바꾸고 J2 3시 위치는 고정했다.
+- TI 도면1.100mm 치수를 중심 좌표로 잘못 옮긴 CSD18540Q5B 랜드/스텐실 오류를 수정했다. 기존0.116mm 간격을 예외 처리하지 않았다. 수정된 넓은 패턴에 맞춘 주변 재배치와 실제 핀/넷·기구 계약 검사를 수행했다.
+- native DRC 206건·미연결 296건, 단락/courtyard/동박 외곽/parity 0건. 방열 드릴·USB 홀과 라이브러리/실크 위반은 남는다. 배선0, 실제 열/노이즈 검증 없음. [검증 입력·결과](../hardware/controller/verification/s2/S2_AUDIT_EVIDENCE.json).
+- 상전류 사양을 확인하지 못한 사용자 답변에 따라 PCB5A RMS·순간10A 검토점, 향후0.5A 피크→1A 피크 시험 단계를 제안했다. 모터 정격·10A 지속시간·구동 승인이 아니다. [계산·조건](../hardware/controller/docs/POWER_DESIGN_24V.md).
+- J1 커넥터1개/장,6개/6장 감소. 가격·드릴/수작업 조립비 미견적. 원본 P7/이전07·IOC 보존, 제조·통전·commit/push 없음.
+
+## 2026-09-11 S2-DRAFT-07 3시 모터선 출구
+
+**S2-DRAFT-07:** 사용자가 모터선 출구를 3시 방향으로 확인하여 J2를 **절단면 반대쪽 B.Cu `(125.4,100),−90°`**에 배치했다. DRAFT-06 대비 J2와 주변9개, 합10개 위치·각도를 조정했다. 부품 모델/값/넷·면·외곽·홀·U4축·프로젝트 규칙은 유지했다. C_BUS7/R208은 참조 글자만 추가로 옮겼다. 새 native 위반0, J2 관련0이며 전체 배선·제조 검증은 미완료다.
+
+- MEC-01/PCB-01 및 사용자 출구 확정. 기존 위치 단순 이동은 Q2와 충돌했고 첫 션트 이동안은 전류 경로가 길어져, 두 로컬 커패시터·션트·게이트를 다시 묶었다. U상 Q1/Q2/R201/R202/R207/C_BUS2/C_BUS3를 다시 묶었고 C15(10uF)는 U2 아래, C_BUS8은 B.Cu에서 소폭 이동·180°로 두었다. 패드 중심의 외부 연결 합은 U상100nF 23.525→16.831mm,4.7uF 17.375→13.492mm, V상100nF 16.862→16.472mm다. 이것은 실제 배선 길이·루프 합격이 아니다. 100nF GND·gate/source의 우회, 독립 SPA/SNA Kelvin, Q2와 J2 사이의 상전류 경로 및 C15 VM 거리 증가(4.58→6.285mm)는 다음 배선 검토 대상이다.
+- 부품 추가/교체0, BOM비 증분0/장·0/6장. 검토 사본·배치 계획·표기·검사도구·원장을 갱신했다. 원본 P7/회로/IOC 보존. native DRC243/미연결296, 기존250 대비 새 위반0. 단락/courtyard/외곽/parity/J2 관련0. [현재 후보·증거](../hardware/controller/verification/s2/README.md). 제조·통전·commit/push 없음.
+
+## 2026-09-11 S2-DRAFT-06 J2 모터면 이동
+
+**S2-DRAFT-06:** 사용자 요청으로 J2를 엔코더와 같은 B.Cu 모터면 하단 원호 `(100,125.4),180°`로 옮겼다. 동쪽 원위치에서 단순 flip하면 Q2와 겹쳐 하단을 선택했다. DRAFT-05 대비 다른117개 footprint는 불변이며 U/V/W 실크만 함께 정리했다. 전선 굽힘·납땜 높이·하우징 고정과 하단까지의 상전류 경로는 검토가 남는다.
+
+- MEC-01/PCB-01 및 사용자 최신 요청. 부품비 증분0/장·0/6장, 실제 전선 조립비 미견적. PCB 사본과 배치 계획·검사 도구·면 계약·문서를 갱신했다.
+- native DRC250/미연결296, J2 관련0, 단락/courtyard/외곽/parity0. 원본 P7·회로·프로젝트·IOC 보존. [후보·새 증거](../hardware/controller/verification/s2/README.md), [이전05 보관](../hardware/controller/archive/s2_draft05/ARCHIVE.md). 배선·제조·통전·commit/push는 수행하지 않았다.
+
+## 최신 추가 — 2026-09-11 S2 PCB 배치 중간안
+
+- 사용자 재개 지시와 MEC-01/PCB-01/DRV-01/02/USB-01/UI-01에 따라 **S2-DRAFT-05 후보 사본**을 작성했다. 원본 P7 PCB/.pro/회로/IOC는 그대로다. [후보·증거](../hardware/controller/verification/s2/README.md), [블록별 근거](../hardware/controller/docs/PCB_CONSTRAINTS.md).
+- U1/U2 양면 충돌과 신규19개 parking을 해소했다. USB 북쪽 원호, CAN/DC 절단면, SWD 북동, 직납 J2 동쪽. 벌크4개를 먼저 예약하고 세 상 FET/션트/MLCC와 드라이버·buck·MCU·센서를 재배치했다. C_BUS7–10과 DNP R301은 B.Cu로 이동했다.
+- 독립 배치 검토에서 ADC/HSE의 큰 거리를 발견해 F면16개를 추가 조정했다. ADC 캡–MCU 핀 직선거리 U/V/W는 중간04의7.84/10.65/11.72mm에서05의1.95/2.37/5.88mm로 줄었다. HSE 양단 load C 방향을 정리했고 C13 거리 증가·W 필터·분압기 분산은 남은 조건으로 기록했다. 이 수치는 실제 배선 길이나 신호 성능이 아니다.
+- KiCad10.0.5 native DRC exit5, stderr/timeout 없음, 회로 parity0. 부품 간 단락0/courtyard0/copper-edge0, 전체252/미연결296. FET 내부24·방열 드릴25·USB 내부 홀4·라이브러리72·실크/문자127건은 미해결이다. 원본 ignore/규칙을 완화하지 않았다.
+- 정적 회로/IOC와 제약 검사, 원본·사본·기록 hash를 검증했다. 첫 버전 검사 sandbox HKCU 거부는 별도 설정을 쓰는 일반 사용자 범위 실행으로 해결했다. 회로 정적 검사 첫 실행의 예전 D: 라이브러리 경로는 프로세스의 실제 C: 경로 지정으로 수정해 재검사했다. 시스템 설정이나 설치는 바꾸지 않았다.
+- 문서·검증 도구의 P7 변경 전 입력은 archive/p7_baseline overlay에 보존했다. 과거 증거 JSON은 수정하지 않고 현재 후보 검사와 역사 검사를 구분했다.
+- 추가 부품비0(1장/6장), 조립 견적 미정. 기존 전기 연결·값·DNP·외곽·홀·U4축·방열 구조 유지. 사용자 중간 CAD 확인, 전력/신호 경로·netclass·남은 제조 규칙을 검토한 뒤 배선한다. 원본 승격·commit/push·발주·통전 없음.
+
 ## 최신 추가 — 2026-09-10 P7 모터 직납
 
 - 2026-09-11 첫 마감 배포는 자동 권한 검토에서 첫 복사 전에 거부됐다. 이후 사용자가 **“전부 승인함”**으로 기존22개 갱신·신규102개 추가 및 GitHub 업로드를 명시 승인했다. 실제 원본 반영과 Git 결과는 [마감 기록](SESSION_CLOSE_P7.md)으로 구분한다.

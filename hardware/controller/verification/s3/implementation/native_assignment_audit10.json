@@ -1,0 +1,1015 @@
+{
+  "kicadVersion": "10.0.5",
+  "projectLoaded": true,
+  "inputHashes": {
+    "stm32G474.kicad_pcb": "9de40ec7965a04888823062f617961ae99c7cae537c21550c170c2421724c5f8",
+    "stm32G474.kicad_pro": "c5a1f717136f976c443aaaaecc12a52358f0d181b8f144d67915b1d741f38a67"
+  },
+  "sourceUnchanged": true,
+  "nativeNetCount": 110,
+  "expectedNetCount": 110,
+  "nativeClassCount": 17,
+  "missingNets": [],
+  "mismatches": [],
+  "negativeProbeCount": 220,
+  "negativeProbeFailures": [],
+  "boardConstraints": {
+    "minClearanceMM": 0.2,
+    "minTrackWidthMM": 0.2,
+    "minHoleMM": 0.3,
+    "holeClearanceMM": 0.25
+  },
+  "rows": [
+    {
+      "net": "+3.3V",
+      "effectiveClass": "LOGIC_POWER",
+      "directSettingsClass": "LOGIC_POWER",
+      "widthMM": 0.5,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.8,
+      "viaDrillMM": 0.4
+    },
+    {
+      "net": "+3.3VA",
+      "effectiveClass": "ANALOG_POWER",
+      "directSettingsClass": "ANALOG_POWER",
+      "widthMM": 0.5,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.8,
+      "viaDrillMM": 0.4
+    },
+    {
+      "net": "/BOOT0",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/CB",
+      "effectiveClass": "BUCK_BOOT",
+      "directSettingsClass": "BUCK_BOOT",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "/CPH",
+      "effectiveClass": "GATE_AUX",
+      "directSettingsClass": "GATE_AUX",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "/CPL",
+      "effectiveClass": "GATE_AUX",
+      "directSettingsClass": "GATE_AUX",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "/CUR_U",
+      "effectiveClass": "ANALOG",
+      "directSettingsClass": "ANALOG",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/CUR_V",
+      "effectiveClass": "ANALOG",
+      "directSettingsClass": "ANALOG",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/CUR_W",
+      "effectiveClass": "ANALOG",
+      "directSettingsClass": "ANALOG",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/DRV_CS",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/DRV_EN",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/DRV_nFAULT",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/DVDD",
+      "effectiveClass": "LOGIC_POWER",
+      "directSettingsClass": "LOGIC_POWER",
+      "widthMM": 0.5,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.8,
+      "viaDrillMM": 0.4
+    },
+    {
+      "net": "/FB",
+      "effectiveClass": "ANALOG",
+      "directSettingsClass": "ANALOG",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/NRST",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/OSC_IN",
+      "effectiveClass": "CLOCK",
+      "directSettingsClass": "CLOCK",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/OSC_OUT",
+      "effectiveClass": "CLOCK",
+      "directSettingsClass": "CLOCK",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/SOA",
+      "effectiveClass": "ANALOG",
+      "directSettingsClass": "ANALOG",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/SOB",
+      "effectiveClass": "ANALOG",
+      "directSettingsClass": "ANALOG",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/SOC",
+      "effectiveClass": "ANALOG",
+      "directSettingsClass": "ANALOG",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/STATUS_LED",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/SW",
+      "effectiveClass": "BUCK_SWITCH",
+      "directSettingsClass": "BUCK_SWITCH",
+      "widthMM": 0.5,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.8,
+      "viaDrillMM": 0.4
+    },
+    {
+      "net": "/SWCLK",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/SWDIO",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/TIM1_CH1",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/TIM1_CH1N",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/TIM1_CH2",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/TIM1_CH2N",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/TIM1_CH3",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/TIM1_CH3N",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "/VCP",
+      "effectiveClass": "GATE_AUX",
+      "directSettingsClass": "GATE_AUX",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "/nSHDN",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "CANH",
+      "effectiveClass": "CAN_BUS",
+      "directSettingsClass": "CAN_BUS",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "CANL",
+      "effectiveClass": "CAN_BUS",
+      "directSettingsClass": "CAN_BUS",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "CAN_RX",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "CAN_STB",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "CAN_TX",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "ENC_A",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "ENC_B",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "ENC_CS",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "ENC_Z",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "GHA",
+      "effectiveClass": "GATE_DRIVE",
+      "directSettingsClass": "GATE_DRIVE",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "GHB",
+      "effectiveClass": "GATE_DRIVE",
+      "directSettingsClass": "GATE_DRIVE",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "GHC",
+      "effectiveClass": "GATE_DRIVE",
+      "directSettingsClass": "GATE_DRIVE",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "GLA",
+      "effectiveClass": "GATE_DRIVE",
+      "directSettingsClass": "GATE_DRIVE",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "GLB",
+      "effectiveClass": "GATE_DRIVE",
+      "directSettingsClass": "GATE_DRIVE",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "GLC",
+      "effectiveClass": "GATE_DRIVE",
+      "directSettingsClass": "GATE_DRIVE",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "GND",
+      "effectiveClass": "GND_SHARED",
+      "directSettingsClass": "GND_SHARED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "NTC_DIV",
+      "effectiveClass": "ANALOG",
+      "directSettingsClass": "ANALOG",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "Net-(D2-A)",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "Net-(D3-A)",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "Net-(Q1-G)",
+      "effectiveClass": "GATE_DRIVE",
+      "directSettingsClass": "GATE_DRIVE",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "Net-(Q2-G)",
+      "effectiveClass": "GATE_DRIVE",
+      "directSettingsClass": "GATE_DRIVE",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "Net-(Q3-G)",
+      "effectiveClass": "GATE_DRIVE",
+      "directSettingsClass": "GATE_DRIVE",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "Net-(Q4-G)",
+      "effectiveClass": "GATE_DRIVE",
+      "directSettingsClass": "GATE_DRIVE",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "Net-(Q5-G)",
+      "effectiveClass": "GATE_DRIVE",
+      "directSettingsClass": "GATE_DRIVE",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "Net-(Q6-G)",
+      "effectiveClass": "GATE_DRIVE",
+      "directSettingsClass": "GATE_DRIVE",
+      "widthMM": 0.25,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.7,
+      "viaDrillMM": 0.35
+    },
+    {
+      "net": "Net-(U1-PF1)",
+      "effectiveClass": "CLOCK",
+      "directSettingsClass": "CLOCK",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "Net-(U4-A)",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "Net-(U4-B)",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "Net-(U4-I{slash}PWM)",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "Net-(U4-MISO)",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "PHASE_U",
+      "effectiveClass": "PHASE_POWER",
+      "directSettingsClass": "PHASE_POWER",
+      "widthMM": 3.0,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.8,
+      "viaDrillMM": 0.4
+    },
+    {
+      "net": "PHASE_V",
+      "effectiveClass": "PHASE_POWER",
+      "directSettingsClass": "PHASE_POWER",
+      "widthMM": 3.0,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.8,
+      "viaDrillMM": 0.4
+    },
+    {
+      "net": "PHASE_W",
+      "effectiveClass": "PHASE_POWER",
+      "directSettingsClass": "PHASE_POWER",
+      "widthMM": 3.0,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.8,
+      "viaDrillMM": 0.4
+    },
+    {
+      "net": "SPA",
+      "effectiveClass": "SOURCE_KELVIN_SHARED",
+      "directSettingsClass": "SOURCE_KELVIN_SHARED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "SPB",
+      "effectiveClass": "SOURCE_KELVIN_SHARED",
+      "directSettingsClass": "SOURCE_KELVIN_SHARED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "SPC",
+      "effectiveClass": "SOURCE_KELVIN_SHARED",
+      "directSettingsClass": "SOURCE_KELVIN_SHARED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "SPI1_MISO",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "SPI1_MOSI",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "SPI1_SCK",
+      "effectiveClass": "LOGIC",
+      "directSettingsClass": "LOGIC",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "TEMP_BOARD",
+      "effectiveClass": "ANALOG",
+      "directSettingsClass": "ANALOG",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "USB_CC1",
+      "effectiveClass": "USB_AUX",
+      "directSettingsClass": "USB_AUX",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "USB_CC2",
+      "effectiveClass": "USB_AUX",
+      "directSettingsClass": "USB_AUX",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "USB_DM",
+      "effectiveClass": "USB_DATA",
+      "directSettingsClass": "USB_DATA",
+      "widthMM": 0.3,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "USB_DM_PORT",
+      "effectiveClass": "USB_DATA",
+      "directSettingsClass": "USB_DATA",
+      "widthMM": 0.3,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "USB_DP",
+      "effectiveClass": "USB_DATA",
+      "directSettingsClass": "USB_DATA",
+      "widthMM": 0.3,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "USB_DP_PORT",
+      "effectiveClass": "USB_DATA",
+      "directSettingsClass": "USB_DATA",
+      "widthMM": 0.3,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "USB_NO_VBUS",
+      "effectiveClass": "USB_AUX",
+      "directSettingsClass": "USB_AUX",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "USB_VBUS",
+      "effectiveClass": "USB_AUX",
+      "directSettingsClass": "USB_AUX",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "USB_VBUS_GATE",
+      "effectiveClass": "USB_AUX",
+      "directSettingsClass": "USB_AUX",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "VBUS_SENSE",
+      "effectiveClass": "ANALOG",
+      "directSettingsClass": "ANALOG",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "VMOT",
+      "effectiveClass": "VMOT_DC",
+      "directSettingsClass": "VMOT_DC",
+      "widthMM": 3.0,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.8,
+      "viaDrillMM": 0.4
+    },
+    {
+      "net": "VMOT_RAW",
+      "effectiveClass": "VMOT_DC",
+      "directSettingsClass": "VMOT_DC",
+      "widthMM": 3.0,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.8,
+      "viaDrillMM": 0.4
+    },
+    {
+      "net": "unconnected-(J6-SBU1-PadA8)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(J6-SBU2-PadB8)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PA3-Pad17)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PB10-Pad30)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PB11-Pad33)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PB14-Pad36)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PB15-Pad37)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PB3-Pad56)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PB4-Pad57)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PB9-Pad62)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PC10-Pad52)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PC11-Pad53)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PC12-Pad54)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PC14-Pad3)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PC15-Pad4)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PC4-Pad22)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PC7-Pad39)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PC8-Pad40)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PC9-Pad41)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U1-PD2-Pad55)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U2-NC-Pad46)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U4-U-Pad10)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U4-V-Pad9)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U4-W{slash}PWM-Pad8)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U502-2D+-Pad3)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    },
+    {
+      "net": "unconnected-(U502-2D--Pad4)",
+      "effectiveClass": "NC_UNROUTED",
+      "directSettingsClass": "NC_UNROUTED",
+      "widthMM": 0.2,
+      "clearanceMM": 0.2,
+      "viaDiameterMM": 0.6,
+      "viaDrillMM": 0.3
+    }
+  ],
+  "pass": true
+}

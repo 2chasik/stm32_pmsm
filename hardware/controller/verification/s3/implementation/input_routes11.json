@@ -1,0 +1,1738 @@
+{
+  "revision": "S3-DRAFT-11-input-proposal",
+  "source": "C:\\manipulator\\hardware\\controller\\verification\\s3\\candidate10a\\stm32G474.kicad_pcb",
+  "sourceSha256": "87757a82ca570801ee78f285fb145bbdc28a5552334e944d8d62df5f5aea5b91",
+  "placements": {
+    "F1": {
+      "at": [
+        91.0,
+        108.5
+      ],
+      "beforeAngle": 90.0,
+      "afterAngle": -90.0,
+      "layer": "F.Cu"
+    },
+    "D_TVS1": {
+      "at": [
+        100.5,
+        119.0
+      ],
+      "beforeAngle": 180.0,
+      "afterAngle": 0.0,
+      "layer": "B.Cu"
+    }
+  },
+  "segments": [
+    {
+      "name": "RAW_J5_F1.0",
+      "net": "VMOT_RAW",
+      "layer": "F.Cu",
+      "width": 3,
+      "start": [
+        85.2,
+        102.3
+      ],
+      "end": [
+        91.0,
+        103.825
+      ]
+    },
+    {
+      "name": "VMOT_F1_CBUS5.0",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "width": 3,
+      "start": [
+        91.0,
+        113.175
+      ],
+      "end": [
+        96.8,
+        109.0
+      ]
+    },
+    {
+      "name": "VMOT_F1_CBUS6.0",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "width": 3,
+      "start": [
+        91.0,
+        113.175
+      ],
+      "end": [
+        93.5,
+        114.25
+      ]
+    },
+    {
+      "name": "VMOT_F1_CBUS6.1",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "width": 3,
+      "start": [
+        93.5,
+        114.25
+      ],
+      "end": [
+        94.0,
+        116.5
+      ]
+    },
+    {
+      "name": "VMOT_F1_CBUS6.2",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "width": 3,
+      "start": [
+        94.0,
+        116.5
+      ],
+      "end": [
+        93.8,
+        122.5
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_0_F.0",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        93.8,
+        122.5
+      ],
+      "end": [
+        93.4,
+        120.3
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_0_B.0",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        93.4,
+        120.3
+      ],
+      "end": [
+        97.1,
+        119.0
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_1_F.0",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        93.8,
+        122.5
+      ],
+      "end": [
+        94.10000000000001,
+        120.3
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_1_B.0",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        94.10000000000001,
+        120.3
+      ],
+      "end": [
+        97.1,
+        119.0
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_2_F.0",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        93.8,
+        122.5
+      ],
+      "end": [
+        94.80000000000001,
+        120.3
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_2_B.0",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        94.80000000000001,
+        120.3
+      ],
+      "end": [
+        97.1,
+        119.0
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_3_F.0",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        93.8,
+        122.5
+      ],
+      "end": [
+        93.4,
+        119.6
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_3_B.0",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        93.4,
+        119.6
+      ],
+      "end": [
+        97.1,
+        119.0
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_4_F.0",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        93.8,
+        122.5
+      ],
+      "end": [
+        94.10000000000001,
+        119.6
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_4_B.0",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        94.10000000000001,
+        119.6
+      ],
+      "end": [
+        97.1,
+        119.0
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_5_F.0",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        93.8,
+        122.5
+      ],
+      "end": [
+        94.80000000000001,
+        119.6
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_5_B.0",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        94.80000000000001,
+        119.6
+      ],
+      "end": [
+        97.1,
+        119.0
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_0_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        102.2,
+        122.5
+      ],
+      "end": [
+        100.0,
+        119.8
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_0_B.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        100.0,
+        119.8
+      ],
+      "end": [
+        103.9,
+        119.0
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_1_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        102.2,
+        122.5
+      ],
+      "end": [
+        100.7,
+        119.8
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_1_B.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        100.7,
+        119.8
+      ],
+      "end": [
+        103.9,
+        119.0
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_2_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        102.2,
+        122.5
+      ],
+      "end": [
+        101.4,
+        119.8
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_2_B.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        101.4,
+        119.8
+      ],
+      "end": [
+        103.9,
+        119.0
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_3_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        102.2,
+        122.5
+      ],
+      "end": [
+        100.0,
+        120.5
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_3_B.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        100.0,
+        120.5
+      ],
+      "end": [
+        103.9,
+        119.0
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_4_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        102.2,
+        122.5
+      ],
+      "end": [
+        100.7,
+        120.5
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_4_B.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        100.7,
+        120.5
+      ],
+      "end": [
+        103.9,
+        119.0
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_5_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        102.2,
+        122.5
+      ],
+      "end": [
+        101.4,
+        120.5
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_5_B.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        101.4,
+        120.5
+      ],
+      "end": [
+        103.9,
+        119.0
+      ]
+    },
+    {
+      "name": "TVS_VMOT_WIDE_F.0",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "width": 3,
+      "start": [
+        93.8,
+        122.5
+      ],
+      "end": [
+        94.1,
+        119.95
+      ]
+    },
+    {
+      "name": "TVS_VMOT_WIDE_B.0",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "width": 3,
+      "start": [
+        94.1,
+        119.95
+      ],
+      "end": [
+        97.1,
+        119.0
+      ]
+    },
+    {
+      "name": "TVS_GND_WIDE_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 3,
+      "start": [
+        102.2,
+        122.5
+      ],
+      "end": [
+        100.7,
+        120.15
+      ]
+    },
+    {
+      "name": "TVS_GND_WIDE_B.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 3,
+      "start": [
+        100.7,
+        120.15
+      ],
+      "end": [
+        103.9,
+        119.0
+      ]
+    },
+    {
+      "name": "GND_J5_TVS.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 3,
+      "start": [
+        85.2,
+        109.5
+      ],
+      "end": [
+        100.0,
+        116.25
+      ]
+    },
+    {
+      "name": "GND_J5_TVS.1",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 3,
+      "start": [
+        100.0,
+        116.25
+      ],
+      "end": [
+        103.9,
+        119.0
+      ]
+    },
+    {
+      "name": "VMOT_F1_CBUS4.0",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "width": 3,
+      "start": [
+        91.0,
+        113.175
+      ],
+      "end": [
+        114.5,
+        111.7
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_0_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        105.2,
+        109.0
+      ],
+      "end": [
+        101.7,
+        107.1
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_0_B.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        101.7,
+        107.1
+      ],
+      "end": [
+        100.5,
+        109
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_1_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        105.2,
+        109.0
+      ],
+      "end": [
+        101.7,
+        107.8
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_1_B.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        101.7,
+        107.8
+      ],
+      "end": [
+        100.5,
+        109
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_2_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        105.2,
+        109.0
+      ],
+      "end": [
+        101.7,
+        108.5
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_2_B.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        101.7,
+        108.5
+      ],
+      "end": [
+        100.5,
+        109
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_3_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        105.2,
+        109.0
+      ],
+      "end": [
+        102.4,
+        107.1
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_3_B.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        102.4,
+        107.1
+      ],
+      "end": [
+        100.5,
+        109
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_4_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        105.2,
+        109.0
+      ],
+      "end": [
+        102.4,
+        107.8
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_4_B.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        102.4,
+        107.8
+      ],
+      "end": [
+        100.5,
+        109
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_5_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "start": [
+        105.2,
+        109.0
+      ],
+      "end": [
+        102.4,
+        108.5
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_5_B.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "start": [
+        102.4,
+        108.5
+      ],
+      "end": [
+        100.5,
+        109
+      ]
+    },
+    {
+      "name": "CBUS5_GND_WIDE_F.0",
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 3,
+      "start": [
+        105.2,
+        109.0
+      ],
+      "end": [
+        102.05,
+        108.5
+      ]
+    },
+    {
+      "name": "CBUS5_GND_J5.0",
+      "net": "GND",
+      "layer": "B.Cu",
+      "width": 3,
+      "start": [
+        85.2,
+        109.5
+      ],
+      "end": [
+        100.5,
+        109
+      ]
+    }
+  ],
+  "vias": [
+    {
+      "name": "TVS_VMOT_VIAS_0",
+      "net": "VMOT",
+      "at": [
+        93.4,
+        120.3
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "TVS_VMOT_VIAS_1",
+      "net": "VMOT",
+      "at": [
+        94.10000000000001,
+        120.3
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "TVS_VMOT_VIAS_2",
+      "net": "VMOT",
+      "at": [
+        94.80000000000001,
+        120.3
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "TVS_VMOT_VIAS_3",
+      "net": "VMOT",
+      "at": [
+        93.4,
+        119.6
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "TVS_VMOT_VIAS_4",
+      "net": "VMOT",
+      "at": [
+        94.10000000000001,
+        119.6
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "TVS_VMOT_VIAS_5",
+      "net": "VMOT",
+      "at": [
+        94.80000000000001,
+        119.6
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "TVS_GND_VIAS_0",
+      "net": "GND",
+      "at": [
+        100.0,
+        119.8
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "TVS_GND_VIAS_1",
+      "net": "GND",
+      "at": [
+        100.7,
+        119.8
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "TVS_GND_VIAS_2",
+      "net": "GND",
+      "at": [
+        101.4,
+        119.8
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "TVS_GND_VIAS_3",
+      "net": "GND",
+      "at": [
+        100.0,
+        120.5
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "TVS_GND_VIAS_4",
+      "net": "GND",
+      "at": [
+        100.7,
+        120.5
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "TVS_GND_VIAS_5",
+      "net": "GND",
+      "at": [
+        101.4,
+        120.5
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "CBUS5_GND_VIA_0",
+      "net": "GND",
+      "at": [
+        101.7,
+        107.1
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "CBUS5_GND_VIA_1",
+      "net": "GND",
+      "at": [
+        101.7,
+        107.8
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "CBUS5_GND_VIA_2",
+      "net": "GND",
+      "at": [
+        101.7,
+        108.5
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "CBUS5_GND_VIA_3",
+      "net": "GND",
+      "at": [
+        102.4,
+        107.1
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "CBUS5_GND_VIA_4",
+      "net": "GND",
+      "at": [
+        102.4,
+        107.8
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    },
+    {
+      "name": "CBUS5_GND_VIA_5",
+      "net": "GND",
+      "at": [
+        102.4,
+        108.5
+      ],
+      "diameter": 0.6,
+      "drill": 0.3
+    }
+  ],
+  "routes": [
+    {
+      "name": "RAW_J5_F1",
+      "net": "VMOT_RAW",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 5.997134732520188,
+      "points": [
+        [
+          85.2,
+          102.3
+        ],
+        [
+          91.0,
+          103.825
+        ]
+      ]
+    },
+    {
+      "name": "VMOT_F1_CBUS5",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 7.146371456900344,
+      "points": [
+        [
+          91.0,
+          113.175
+        ],
+        [
+          96.8,
+          109.0
+        ]
+      ]
+    },
+    {
+      "name": "VMOT_F1_CBUS6",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 11.029546323153639,
+      "points": [
+        [
+          91.0,
+          113.175
+        ],
+        [
+          93.5,
+          114.25
+        ],
+        [
+          94.0,
+          116.5
+        ],
+        [
+          93.8,
+          122.5
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_0_F",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.236067977499791,
+      "points": [
+        [
+          93.8,
+          122.5
+        ],
+        [
+          93.4,
+          120.3
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_0_B",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.921734310225504,
+      "points": [
+        [
+          93.4,
+          120.3
+        ],
+        [
+          97.1,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_1_F",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.220360331117456,
+      "points": [
+        [
+          93.8,
+          122.5
+        ],
+        [
+          94.10000000000001,
+          120.3
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_1_B",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.269556544854349,
+      "points": [
+        [
+          94.10000000000001,
+          120.3
+        ],
+        [
+          97.1,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_2_F",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.416609194718923,
+      "points": [
+        [
+          93.8,
+          122.5
+        ],
+        [
+          94.80000000000001,
+          120.3
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_2_B",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.641968962724565,
+      "points": [
+        [
+          94.80000000000001,
+          120.3
+        ],
+        [
+          97.1,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_3_F",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.927456233660894,
+      "points": [
+        [
+          93.8,
+          122.5
+        ],
+        [
+          93.4,
+          119.6
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_3_B",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.7483329627982505,
+      "points": [
+        [
+          93.4,
+          119.6
+        ],
+        [
+          97.1,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_4_F",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.915475947422657,
+      "points": [
+        [
+          93.8,
+          122.5
+        ],
+        [
+          94.10000000000001,
+          119.6
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_4_B",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.0594117081556558,
+      "points": [
+        [
+          94.10000000000001,
+          119.6
+        ],
+        [
+          97.1,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_5_F",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.0675723300356035,
+      "points": [
+        [
+          93.8,
+          122.5
+        ],
+        [
+          94.80000000000001,
+          119.6
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_VIAS_5_B",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.3769728648009245,
+      "points": [
+        [
+          94.80000000000001,
+          119.6
+        ],
+        [
+          97.1,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_0_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.482814953453604,
+      "points": [
+        [
+          102.2,
+          122.5
+        ],
+        [
+          100.0,
+          119.8
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_0_B",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.9812058474788814,
+      "points": [
+        [
+          100.0,
+          119.8
+        ],
+        [
+          103.9,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_1_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.0886890422961026,
+      "points": [
+        [
+          102.2,
+          122.5
+        ],
+        [
+          100.7,
+          119.8
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_1_B",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.2984845004941303,
+      "points": [
+        [
+          100.7,
+          119.8
+        ],
+        [
+          103.9,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_2_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.8160255680657467,
+      "points": [
+        [
+          102.2,
+          122.5
+        ],
+        [
+          101.4,
+          119.8
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_2_B",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.624880949681337,
+      "points": [
+        [
+          101.4,
+          119.8
+        ],
+        [
+          103.9,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_3_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.9732137494637034,
+      "points": [
+        [
+          102.2,
+          122.5
+        ],
+        [
+          100.0,
+          120.5
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_3_B",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 4.178516483155241,
+      "points": [
+        [
+          100.0,
+          120.5
+        ],
+        [
+          103.9,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_4_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.5,
+      "points": [
+        [
+          102.2,
+          122.5
+        ],
+        [
+          100.7,
+          120.5
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_4_B",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.534119409414461,
+      "points": [
+        [
+          100.7,
+          120.5
+        ],
+        [
+          103.9,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_5_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.1540659228538006,
+      "points": [
+        [
+          102.2,
+          122.5
+        ],
+        [
+          101.4,
+          120.5
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_VIAS_5_B",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.9154759474226504,
+      "points": [
+        [
+          101.4,
+          120.5
+        ],
+        [
+          103.9,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_WIDE_F",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 2.56758641529355,
+      "points": [
+        [
+          93.8,
+          122.5
+        ],
+        [
+          94.1,
+          119.95
+        ]
+      ]
+    },
+    {
+      "name": "TVS_VMOT_WIDE_B",
+      "net": "VMOT",
+      "layer": "B.Cu",
+      "widthMM": 3,
+      "lengthMM": 3.1468237955119136,
+      "points": [
+        [
+          94.1,
+          119.95
+        ],
+        [
+          97.1,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_WIDE_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 2.787920371890125,
+      "points": [
+        [
+          102.2,
+          122.5
+        ],
+        [
+          100.7,
+          120.15
+        ]
+      ]
+    },
+    {
+      "name": "TVS_GND_WIDE_B",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 3,
+      "lengthMM": 3.4003676271838654,
+      "points": [
+        [
+          100.7,
+          120.15
+        ],
+        [
+          103.9,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "GND_J5_TVS",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 3,
+      "lengthMM": 21.038660963872427,
+      "points": [
+        [
+          85.2,
+          109.5
+        ],
+        [
+          100.0,
+          116.25
+        ],
+        [
+          103.9,
+          119.0
+        ]
+      ]
+    },
+    {
+      "name": "VMOT_F1_CBUS4",
+      "net": "VMOT",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 23.546244392683942,
+      "points": [
+        [
+          91.0,
+          113.175
+        ],
+        [
+          114.5,
+          111.7
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_0_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.982461550347978,
+      "points": [
+        [
+          105.2,
+          109.0
+        ],
+        [
+          101.7,
+          107.1
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_0_B",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.2472205054244294,
+      "points": [
+        [
+          101.7,
+          107.1
+        ],
+        [
+          100.5,
+          109
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_1_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.700000000000001,
+      "points": [
+        [
+          105.2,
+          109.0
+        ],
+        [
+          101.7,
+          107.8
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_1_B",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 1.697056274847718,
+      "points": [
+        [
+          101.7,
+          107.8
+        ],
+        [
+          100.5,
+          109
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_2_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.5355339059327378,
+      "points": [
+        [
+          105.2,
+          109.0
+        ],
+        [
+          101.7,
+          108.5
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_2_B",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 1.3000000000000027,
+      "points": [
+        [
+          101.7,
+          108.5
+        ],
+        [
+          100.5,
+          109
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_3_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.383784863137727,
+      "points": [
+        [
+          105.2,
+          109.0
+        ],
+        [
+          102.4,
+          107.1
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_3_B",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.6870057685088886,
+      "points": [
+        [
+          102.4,
+          107.1
+        ],
+        [
+          100.5,
+          109
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_4_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 3.0463092423455618,
+      "points": [
+        [
+          105.2,
+          109.0
+        ],
+        [
+          102.4,
+          107.8
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_4_B",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.2472205054244294,
+      "points": [
+        [
+          102.4,
+          107.8
+        ],
+        [
+          100.5,
+          109
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_5_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 2.8442925306655757,
+      "points": [
+        [
+          105.2,
+          109.0
+        ],
+        [
+          102.4,
+          108.5
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_VIA_5_B",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 0.6,
+      "lengthMM": 1.9646882704388555,
+      "points": [
+        [
+          102.4,
+          108.5
+        ],
+        [
+          100.5,
+          109
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_WIDE_F",
+      "net": "GND",
+      "layer": "F.Cu",
+      "widthMM": 3,
+      "lengthMM": 3.189435686763418,
+      "points": [
+        [
+          105.2,
+          109.0
+        ],
+        [
+          102.05,
+          108.5
+        ]
+      ]
+    },
+    {
+      "name": "CBUS5_GND_J5",
+      "net": "GND",
+      "layer": "B.Cu",
+      "widthMM": 3,
+      "lengthMM": 15.30816775450282,
+      "points": [
+        [
+          85.2,
+          109.5
+        ],
+        [
+          100.5,
+          109
+        ]
+      ]
+    }
+  ],
+  "failed": [],
+  "qualified": false,
+  "currentCapacityQualified": false,
+  "zones": 0,
+  "rejectedDistributionTrials": [
+    {
+      "name": "GND_CBUS5_CBUS4",
+      "reason": "no path",
+      "visited": 784
+    },
+    {
+      "name": "VMOT_CBUS4_CBUS1",
+      "reason": "no path",
+      "visited": 7814
+    }
+  ]
+}
