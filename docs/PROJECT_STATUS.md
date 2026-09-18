@@ -2,7 +2,7 @@
 
 문서 갱신2026-09-18 / CAD·native 기록2026-09-11. [S3-DRAFT-11 PCB](../hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)를 같은 폴더의 프로젝트·회로·라이브러리와 함께 연다. 수치·파일 해시는 [현재 증거](../hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json), 판단과 대안은 [배선 원장](../hardware/controller/docs/ROUTING_PLAN.md)이 소유한다.
 
-**다음 작업 방식 확정(2026-09-18):** [핵심 직접 설계 + 일반 신호 자동배선](../hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)을 기본으로 진행한다. 먼저 중요한 배선·귀환을 정리하고 보호한 뒤 작은 신호 묶음에서 도구/규칙 보존을 검사한다. 이번에는 문서만 반영했으며 자동배선 실행·사용량 절감 측정은 아직 없다.
+**다음 작업 방식 확정(2026-09-18):** [핵심 직접 설계 + 일반 신호 자동배선](../hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)을 기본으로 진행한다. 먼저 중요한 배선·귀환을 정리하고 보호한 뒤 작은 신호 묶음에서 도구/규칙 보존을 검사한다. [검사·결과 비교 자동화/변경점 중심 검토/반복 회로 재사용/제작 조건 조기 확인](../hardware/controller/docs/ROUTING_PLAN.md#workflow-efficiency)도 다음 작업에 함께 적용한다. 이번에는 문서만 반영했으며 실행 절차 구현·자동배선 실행·재사용 적용·사용량 절감 측정은 아직 없다.
 
 **현재 CAD 반영:** W상→J2 출력과 퓨즈–벌크/TVS·입력 접지 일부를 연결하고 드라이버 출구·온도 측정선을 조정했다. 게이트·측정 20/24개 분기 연결 확인; 미연결 U_SH, V_GL, V_GH, W_GH. 선분 607개·비아 70개·zone 0개, native DRC 위반 201건·미연결 218건·회로 parity 0건이다. 전체 배선·제조·구동 검증은 미완료다.
 

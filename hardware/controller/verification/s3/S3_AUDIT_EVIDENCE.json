@@ -151,23 +151,23 @@
   "inputs": [
     {
       "path": "AGENTS.md",
-      "sha256": "614752dd868deb53b53b6bfe6589f6b2141744dc4b63807ca665c720bc745b61"
+      "sha256": "4b0b4e815a1f8b01afcd10849f20bcbaa7d89887db855735589df15dc0112000"
     },
     {
       "path": "README.md",
-      "sha256": "cd35c6068cc5227996b0ef0d4237658db0c31b030bf6d380a85e72387386cbff"
+      "sha256": "9a1d4bd0945c16073b19454a4c8db25a6d9e7f917efe6e21070e85cf5dfa183d"
     },
     {
       "path": "docs/DECISIONS.md",
-      "sha256": "b183021bf01a81f2e28ed1de8f466863a5f8d057e8304b94eee9f74266565b24"
+      "sha256": "43ef8a003b627d3eab7f3309ec8ff7148f216938f3e8b3f01bf0f6adf71123cd"
     },
     {
       "path": "docs/HANDOFF.md",
-      "sha256": "6980550852ab35aa74198a25f5c9d14fa2715a60e7b3ae880229e54bced0d76e"
+      "sha256": "ad578a33b1a8a0bf3e3a3c64231577c32bef9cd39da39b5d1c8aa02f0dcac673"
     },
     {
       "path": "docs/PROJECT_STATUS.md",
-      "sha256": "07f3504af3be51aaca76c83828b86d2a9e901bc8c1a03f67e41f86bac2c583b5"
+      "sha256": "55303c2cd81494e9b04f9005b26b1b1f7fefbc7bcc37806a018daa96f053d9ce"
     },
     {
       "path": "docs/README.md",
@@ -179,7 +179,7 @@
     },
     {
       "path": "docs/WORK_HISTORY.md",
-      "sha256": "0ac48f24ad12f81628261cbd2fb2e596bdc6db4b4da18869a380f91d7ebf81db"
+      "sha256": "d50c0e6d7dfd55bd63576811eda39e218f2667937e05f8c3216c8182860767cb"
     },
     {
       "path": "hardware/controller/README.md",
@@ -207,7 +207,7 @@
     },
     {
       "path": "hardware/controller/docs/ROUTING_PLAN.md",
-      "sha256": "e971dfc2da2fb816dc9f44039845444a205d77bccd9adb8234de2eecacc882cd"
+      "sha256": "58696e8fc5b7973c3e46ee7a3bfdb035e78636548bc732f9f4bd2d2b845443fc"
     },
     {
       "path": "hardware/controller/tools/README.md",
@@ -739,9 +739,9 @@
   },
   "documentationUpdate": {
     "date": "2026-09-18",
-    "scope": "Record the user-agreed critical/manual and selective local autorouting workflow for the next session; publish documentation to the existing origin/main.",
-    "owner": "hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing",
-    "priorPublishedCommit": "3b079408a3d22aa7cefc406343ba90d35eea19e7",
+    "scope": "Extend the next-session workflow with composed routing/check/report execution, complete checks with change-focused review, conditional repeated-layout reuse and early fabrication constraints; publish documentation to existing origin/main.",
+    "owner": "hardware/controller/docs/ROUTING_PLAN.md#workflow-efficiency",
+    "priorPublishedCommit": "62448eb15474b4f94319645bfe20696c01cff59c",
     "changedDocuments": [
       "hardware/controller/docs/ROUTING_PLAN.md",
       "docs/DECISIONS.md",
@@ -754,6 +754,8 @@
     "cadChanged": false,
     "autorouterExecuted": false,
     "nativeChecksRerun": false,
+    "workflowAutomationImplemented": false,
+    "repeatedLayoutApplied": false,
     "usageSavingsMeasured": false
   }
 }
