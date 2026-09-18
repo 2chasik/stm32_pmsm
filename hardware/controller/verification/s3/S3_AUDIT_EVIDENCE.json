@@ -151,23 +151,23 @@
   "inputs": [
     {
       "path": "AGENTS.md",
-      "sha256": "6986babf20b5fb0f617678bb5ba4597adba31566ff7c11adcef238982b282a34"
+      "sha256": "614752dd868deb53b53b6bfe6589f6b2141744dc4b63807ca665c720bc745b61"
     },
     {
       "path": "README.md",
-      "sha256": "07b0455996c4ee1249fc3e16d995b0af249010de28a5449c66090e9913ca1a32"
+      "sha256": "cd35c6068cc5227996b0ef0d4237658db0c31b030bf6d380a85e72387386cbff"
     },
     {
       "path": "docs/DECISIONS.md",
-      "sha256": "82ca33da3a97ed42fdb9cd466a06f72d50517e94b07a0049163a5cf356d6179d"
+      "sha256": "b183021bf01a81f2e28ed1de8f466863a5f8d057e8304b94eee9f74266565b24"
     },
     {
       "path": "docs/HANDOFF.md",
-      "sha256": "de363f47b5bd0e1c4936ffb31e54913e381d8461a789458e4783165704d2c3df"
+      "sha256": "6980550852ab35aa74198a25f5c9d14fa2715a60e7b3ae880229e54bced0d76e"
     },
     {
       "path": "docs/PROJECT_STATUS.md",
-      "sha256": "3a44d61ef44d5c02daf98f02091123907efe197f381c9995e726b6f7a8fa93ba"
+      "sha256": "07f3504af3be51aaca76c83828b86d2a9e901bc8c1a03f67e41f86bac2c583b5"
     },
     {
       "path": "docs/README.md",
@@ -179,7 +179,7 @@
     },
     {
       "path": "docs/WORK_HISTORY.md",
-      "sha256": "79cb24f0ffb54af61ea227d53605d6e7289d647e6dbb3616536f1d44778feae5"
+      "sha256": "0ac48f24ad12f81628261cbd2fb2e596bdc6db4b4da18869a380f91d7ebf81db"
     },
     {
       "path": "hardware/controller/README.md",
@@ -207,7 +207,7 @@
     },
     {
       "path": "hardware/controller/docs/ROUTING_PLAN.md",
-      "sha256": "f5cf69b29322679528a1c6fc3276e800c244a1254d7d287ce2e3f362c0be029c"
+      "sha256": "e971dfc2da2fb816dc9f44039845444a205d77bccd9adb8234de2eecacc882cd"
     },
     {
       "path": "hardware/controller/tools/README.md",
@@ -736,5 +736,24 @@
     "branch": "main",
     "record": "docs/WORK_HISTORY.md#github-s3-checkpoint",
     "resultSource": "Git commit history and remote refs/heads/main comparison; no self-referential commit hash."
+  },
+  "documentationUpdate": {
+    "date": "2026-09-18",
+    "scope": "Record the user-agreed critical/manual and selective local autorouting workflow for the next session; publish documentation to the existing origin/main.",
+    "owner": "hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing",
+    "priorPublishedCommit": "3b079408a3d22aa7cefc406343ba90d35eea19e7",
+    "changedDocuments": [
+      "hardware/controller/docs/ROUTING_PLAN.md",
+      "docs/DECISIONS.md",
+      "docs/WORK_HISTORY.md",
+      "docs/PROJECT_STATUS.md",
+      "docs/HANDOFF.md",
+      "README.md",
+      "AGENTS.md"
+    ],
+    "cadChanged": false,
+    "autorouterExecuted": false,
+    "nativeChecksRerun": false,
+    "usageSavingsMeasured": false
   }
 }

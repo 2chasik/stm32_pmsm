@@ -1,8 +1,10 @@
 # 현재 상태 — S3 배선 진행
 
-2026-09-11. [S3-DRAFT-11 PCB](../hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)를 같은 폴더의 프로젝트·회로·라이브러리와 함께 연다. 수치·파일 해시는 [현재 증거](../hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json), 판단과 대안은 [배선 원장](../hardware/controller/docs/ROUTING_PLAN.md)이 소유한다.
+문서 갱신2026-09-18 / CAD·native 기록2026-09-11. [S3-DRAFT-11 PCB](../hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)를 같은 폴더의 프로젝트·회로·라이브러리와 함께 연다. 수치·파일 해시는 [현재 증거](../hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json), 판단과 대안은 [배선 원장](../hardware/controller/docs/ROUTING_PLAN.md)이 소유한다.
 
-**이번 반영:** W상→J2 출력과 퓨즈–벌크/TVS·입력 접지 일부를 연결하고 드라이버 출구·온도 측정선을 조정했다. 게이트·측정 20/24개 분기 연결 확인; 미연결 U_SH, V_GL, V_GH, W_GH. 선분 607개·비아 70개·zone 0개, native DRC 위반 201건·미연결 218건·회로 parity 0건이다. 전체 배선·제조·구동 검증은 미완료다.
+**다음 작업 방식 확정(2026-09-18):** [핵심 직접 설계 + 일반 신호 자동배선](../hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)을 기본으로 진행한다. 먼저 중요한 배선·귀환을 정리하고 보호한 뒤 작은 신호 묶음에서 도구/규칙 보존을 검사한다. 이번에는 문서만 반영했으며 자동배선 실행·사용량 절감 측정은 아직 없다.
+
+**현재 CAD 반영:** W상→J2 출력과 퓨즈–벌크/TVS·입력 접지 일부를 연결하고 드라이버 출구·온도 측정선을 조정했다. 게이트·측정 20/24개 분기 연결 확인; 미연결 U_SH, V_GL, V_GH, W_GH. 선분 607개·비아 70개·zone 0개, native DRC 위반 201건·미연결 218건·회로 parity 0건이다. 전체 배선·제조·구동 검증은 미완료다.
 
 - 부품 종류·구매 수량 변화 0개. S2-08 대비 허용한 배치 변경은 22개이며, 외곽·장착홀·U4 축/면·J2 3시·J1 서비스 홀·패드/넷 계약을 유지했다.
 - 기존 Q6 전력 패드 2개의 엔코더 중앙 영역 침범을 새로 발견했다. W 묶음을 추가로 왼쪽 0.5mm 옮겼고, 패드와 배선까지 범위를 넓힌 native 검사를 기록했다. 이전 HSE 검사로 엔코더 패드까지 확인했다고 하지 않는다.

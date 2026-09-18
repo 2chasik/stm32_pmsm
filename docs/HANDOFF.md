@@ -1,15 +1,17 @@
 # 다음 작업 인수인계 — S3 배선 진행
 
-## 지금 이어갈 지점 / 2026-09-11
+## 지금 이어갈 지점 / 지침 갱신2026-09-18 · CAD 기준2026-09-11
 
 현재 [S3-DRAFT-11 candidate11](../hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)와 [증거](../hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json)를 사용한다. 실제 진행 수치는 [STATUS](PROJECT_STATUS.md), 제작 체크는 [배선 원장 FAB-01~12](../hardware/controller/docs/ROUTING_PLAN.md#jlcpcb-preflight)가 소유한다. 사용자 배선·필요한 국부 재배치 승인은 유효하다.
+
+**다음 작업의 기본 방식:** [배선 원장 제6절](../hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)에 따라 배치·핵심 배선을 직접 설계하고, 일반 신호는 로컬 자동배선한 뒤 검증·수정한다. 먼저 아래2~5의 민감 경로·귀환/기준면·보호 대상을 정리한다. Freerouting 설치/버전·실제 넷 허용 목록·규칙/잠금 보존을 작은 묶음에서 확인한 다음 범위를 늘린다. 배선 전체를 자동으로 맡기거나 모든 일반 신호를 다시 하나씩 직접 작성하는 방식을 기본으로 삼지 않는다. 현재11에서는 이 자동배선 시험을 아직 실행하지 않았다.
 
 1. 새 사본에서 시작하고 GUI에 열린 CAD는 덮어쓰지 않는다. [최종 병합 계획](../hardware/controller/verification/s3/implementation/routing_plan11.json)·배치·입력 해시를 확인한다. 이전10A 프로젝트의 저장 표현 예외를 새 파일의 변경 근거로 사용하지 않는다.
 2. 게이트·측정 20/24개 분기 연결 확인; 미연결 U_SH, V_GL, V_GH, W_GH. 남은 가지와 긴 GH–SH/GL–PGND/SP–SN 왕복을 함께 다듬는다. 단순 연속성과 전기적 루프 품질을 구분한다. 새 W 출력이 비운 U2 아래 비아 통로를 유지한다.
 3. 전체 FET/로컬캡 VMOT 공급과 션트 고전류 귀환을 완성한다. 현재 입력50선분/18비아와 W 출력30선분/12비아는 부분 범위다. 얇은 PGND/SN 선을 상전류 귀환으로 사용하지 않는다.
 4. 전력 패드·배선의 엔코더 예약 영역과 PHASE/SH의 HSE 투영을 다시 검사한다. 기존 Q6 패드 침범은 이번에 수정했다. 0.2mm SP Kelvin은 실제 branch/동박에 결속한 별도 분류이며 넷 전체의 금지 면제가 아니다.
 5. [쓰기 기록](../hardware/controller/verification/s3/implementation/write_report11.json)의 실제 Kelvin 비아 UUID로 면 격리와 합류 위치를 구현한 뒤 GND zone을 만든다. 현재 zone0은 분리 구현 완료가 아니다. 온도 필터의 이동·우회와 ADC 기준면도 검토한다.
-6. DRV VM/charge-pump/buck·MCU 공급/바이패스·reset/BOOT·PWM/SPI/엔코더/SWD·USB/CAN을 잇는다. USB의 실제 제조 적층/차동/ESD/리턴 및 외부 DC self-powered 조건을 확인한다.
+6. DRV VM/charge-pump/buck·MCU 공급/바이패스와 민감 로컬 배선은 직접 설계한다. 일반 신호부터 자동배선을 시험하고 reset/BOOT·PWM/SPI/엔코더/SWD는 조건을 확인한 넷만 추가한다. USB/CAN은 각 통신 조건·기준면/ESD를 별도 검토하며 USB의 실제 제조 적층/차동/리턴 및 외부 DC self-powered 조건을 확인한다. 결과의 보호 배선 보존·native DRC·실제 연결·귀환을 검사한 뒤 새 리비전에 채택한다.
 7. 방열 드릴·USB 홀·라이브러리·실크의 남은 제조 문제를 해결하고 FAB 조건에 따라 검사/견적/제조 파일을 닫는다. 전류·열·파형 실측은 시제품 수령 후의 검증된 로컬 제어 범위에서 진행한다.
 8. 기본 verify_pre_pcb.js는 현재11의 부분 배선 증거만 검사한다. 10A 검사는 archive/s3_draft10a 안의 도구로 재현하고 --historical-s2-08/P7을 구분한다. 원본·IOC와 과거 native 기록을 보존한다. 문서·CAD·검증 이력의 GitHub 반영 범위는 [마감 기록](WORK_HISTORY.md#github-s3-checkpoint)을 따른다. 현재 검사 경로는 C:/manipulator에 결속돼 있으므로 다른 checkout에서는 [재현 한계](../hardware/controller/verification/s3/README.md#검사-환경과-보관-파일)를 먼저 읽는다. 제조·통전은 수행하지 않았다.
 
