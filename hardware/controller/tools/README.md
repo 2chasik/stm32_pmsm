@@ -1,5 +1,22 @@
 # 회로/PCB 검증 도구
 
+## 작업 화면 자동 갱신
+
+사용자가 요청한 작업 과정 보기는 [live_view/start.ps1](live_view/start.ps1)로 실행한다. 비용이 드는 서비스 없이 로컬 KiCad IPC와 브라우저 SVG 미리보기를 사용한다. PCB는 열린 편집기의 미저장 상태를 1초마다 확인하고, 회로도는 작업 사본의 저장된 파일을 확인한다. 변경이 있을 때만 기존 격리 CLI로 새 사본을 출력한다. 화면은 출력 완료 후 바뀌므로 영상 스트리밍이나 마우스 이동 중 매 프레임 표시가 아니다. PCB 편집은 IPC의 create/update/remove 및 commit으로 수행하면 KiCad 창에도 반영된다. 외부 파일 덮어쓰기로 열린 편집기를 갱신하지 않는다.
+
+```powershell
+# 최초 1회: 본인 설치 위치를 지정한다. 이후에는 경로 인자 없이 같은 명령으로 재실행한다.
+pwsh -NoProfile -File hardware/controller/tools/live_view/start.ps1 -KiCadRoot 'C:/Program Files/KiCad/10.0' -Python 'C:/tools/kicad-ipc/Scripts/python.exe'
+# 미리보기 서버 종료 (KiCad 편집기는 그대로 열린다)
+pwsh -NoProfile -File hardware/controller/tools/live_view/start.ps1 -Stop
+```
+
+- 의존성: KiCad 10.0.5, PowerShell 7.2 이상, 별도 Python venv의 [kicad-python 0.8.0](live_view/requirements.txt). 기존 pcbnew 검사 도구의 Python과 구분한다. `python -m pip install -r hardware/controller/tools/live_view/requirements.txt`로 해당 venv에 설치한다.
+- 최초 실행은 candidate11 전체를 `_review/live/work`에 복사한다. 재실행은 기존 작업 사본을 보존한다. 브라우저 주소는 `http://127.0.0.1:8765`; PCB 앞/뒷면·제작 레이어, 회로도 5시트, 확대/이동과 마지막 갱신 시각을 제공한다. 3D/내층/전체 GUI 화면 전송은 포함하지 않는다.
+- 전용 프로필·IPC 소켓·기기별 실행 경로는 `_review/live/config.json` 및 `profile`, `temp`에 둔다. 첫 KiCad 실행 안내창은 완료해야 연결된다. `live_control.py --config <config.json> status`로 대상 문서와 연결을 확인한다. 자동 편집 코드도 `connect_board()`로 정확한 작업 사본을 확인한 뒤 실행한다. 원본 candidate11에 연결하면 거부한다.
+- 로컬 서버는 읽기 전용이며 127.0.0.1에만 바인딩한다. 연결/출력 실패 시 마지막 성공 화면과 실패 상태를 함께 표시한다. 출력별 실제 종료코드·stderr·원본 해시가 `_review/live/runtime/exports`에 남으며 자동 삭제하지 않는다. 장기 작업 후 보관 용량은 확인한다.
+- 연결 시험은 `live_control.py --config <config.json> demo --seconds 15`로 F.Fab에 임시 글자를 표시하고 제거한다. 시험 중 다른 PCB 편집은 하지 않는다. 저장 파일을 바꾸지 않지만 KiCad의 수정 표시/Undo 기록은 남을 수 있다. 실제 자동배선과 DSN/SES 왕복 검증은 별도다.
+
 ## 다른 컴퓨터의 실행 환경
 
 설치 목록·공식 링크·버전·기본 확인 명령의 소유자는 **[메인 README 개발 환경](../../../README.md#development-environment)**이다. 아래 역사 기록의 “이 PC” 경로는 새 컴퓨터의 기본값이 아니다.
@@ -84,3 +101,35 @@ ERC JSON은 실행할 때만 갱신한다. 경고를 일괄 숨기지 않는다.
 - sync_native_netlist_to_pcb.py는 immutable A6.1→새파일의 **일회성** native 동기화/기록 도구다. 기존좌표/면/UUID 보존,19개 parking,확인된J2패드 수정만 수행한다. 현재 배치를 덮는 일반 업데이터가 아니며 45초 watchdog을 둔다.
 - replace_j2_with_solder_pads.py는 A8 사본의 J2만 교체해 새 파일을 생성한다. 핀/넷/UUID와 다른117개 풋프린트 배치를 보존하며 기존 보드를 직접 덮지 않는다.
 - verify_pre_pcb.js는 현재 [P7 증거](../verification/p7/P7_AUDIT_EVIDENCE.json)와 정적검사를 대조한다. `--historical-p6`는 변경 입력의 보관 사본으로 P6 기록 해시만 검증한다. 새 native 실행은 하지 않으며 exit0도 배치/배선/제조 준비를 뜻하지 않는다. `--strict`는 미완료 상태로 exit1이다.
+
+## E10 회로 재구성과 대조
+
+build_e10_schematic.js <source-dir> <new-dir>는 S3-11 부품 식별자를 유지하면서 E10 전원 변경과9시트 배치를 새 폴더에 생성한다. 기존 출력 폴더를 덮어쓰지 않는다. KICAD10_SYMBOL_DIR가 필요하다. 후보를 직접 편집했다면 재생성본으로 덮어쓰지 않는다.
+
+validate_e10_schematic.js <candidate-dir> [native-netlist.xml]은 기존 회로의 비변경 연결·값·식별자, 새 전원/인터록 핀, 전체 footprint 패드 집합과 선택적으로 native 넷리스트를 대조한다. KICAD10_FOOTPRINT_DIR를 지정한다. E9 검사는 기존 도구를 그대로 사용한다. ERC/실물 시험의 대체가 아니다.
+
+
+## E11 회로·재승인 검사
+
+ build_e11_schematic.js <s3-source-dir> <new-dir> 는 E10 기능 배치를 계승하고 이중 전압 감시·재승인 및 LDO 변경을 새 폴더에 생성한다. 출력 폴더가 있으면 거부한다.  KICAD10_SYMBOL_DIR 가 필요하다. 보존 E10 생성기/후보는 변경하지 않는다.
+
+ validate_e11_schematic.js <e11-dir> [native-netlist.xml] 은 보존 E10의 모든 부품 식별자·footprint, 의도한 변경을 제외한 연결, 새 계약, 제조사 핀 표와 native 전체 핀 집합을 비교한다.  KICAD10_FOOTPRINT_DIR 가 필요하다.  check_e11_rearm.js 는24개 이상적 상태 전이와3개 공차 계산 조건을 검사한다. 아날로그 지연·비동기 타이밍·실측의 대체가 아니다. Native 실행은 기존 격리 runner를 사용한다.
+
+
+## E12 전원·신호 경계 검사
+
+`build_e12_schematic.js <s3-source-dir> <new-dir>`는 보존 S3-11을 읽고 E11 기능 및 E12 주변부 분리를 새 폴더에 생성한다. `KICAD10_SYMBOL_DIR`가 필요하며 기존 출력은 거부한다. E11 생성기는 보존한다.
+
+`validate_e12_schematic.js <e12-dir> [native.xml]`은 E11 대비 의도한17핀/R13 변경 이외의 전체 연결·값·UUID·footprint를 보존 확인하고 신규부품/제조사 핀/전체 native 넷/기존 검사 설정을 대조한다. `KICAD10_FOOTPRINT_DIR`가 필요하다. `check_e12_boundaries.js`는16개 이상 전원 조합과 누설·ADC 분압·LED/VREF의 산술 조건을 검사하며 `check_e11_rearm.js`의 재승인 모델은 변경 없이 유지한다. 아날로그/실측 검증을 대신하지 않는다.
+
+## E13 USB 입력·부품 검토
+
+`build_e13_schematic.js <s3-source-dir> <new-dir>`는 E12 기능을 계승하고 USB 입력 guard·TPS709·선정 부품/풋프린트를 새 폴더에 생성한다. 기존 출력은 거부하며 `KICAD10_SYMBOL_DIR`가 필요하다.
+
+`validate_e13_schematic.js <e13-dir> [native.xml]`은 E12 대비 의도한3핀·값/풋프린트 변경을 구분하고 비변경 연결·식별자·전체 native 핀·local fuse pad 치수·검사 설정을 대조한다. `KICAD10_FOOTPRINT_DIR`가 필요하다. `check_e13_power.js`는 USB 전류/전압/대기·케이블/퓨즈·인덕터/커패시터 산술과 가정을 출력한다. 실제 ROM 소비전류·DC bias·열·고장 보호 합격을 대신하지 않는다. Native 실행은 기존 격리 runner를 사용한다.
+
+## E14 제조사 모델·전원 경계 보완
+
+`build_e14_schematic.js <s3-source-dir> <new-dir>`는 E13 구성에 C802와 R802~804 및 C22/C602 MPN 변경을 반영한다. `validate_e14_schematic.js <e14-dir> <native.xml>`은 E13 연결·식별자를 보존하면서 추가부품의 정확한 연결, DVDD의 외부 전원 부재, F1/L1 land를 검사한다. 기존 stock 환경변수가 필요하다.
+
+`check_e14_power.js`는 verification/e14/sources의 제조사 CSV 조건·온도 범위와 실효용량 여유, 실제 벅 주파수·부하 과도 근사·퓨즈/전류입력·USB 절전 예산 한계를 계산한다. E13의 과거 가정을 덮어쓰지 않는다. [E14 원장](../docs/POWER_DESIGN_24V.md#e14-review)을 함께 읽는다.

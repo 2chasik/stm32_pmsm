@@ -1,5 +1,13 @@
 # E8 Pinout / Connectivity Audit (2026-09-10)
 
+**E16 현재 연결:** MCU/IOC핀 변경 없음. R7.2/R9.2는BUCK_3V3, R506.1은DRV_VREF로 이동했다. 공유MISO R6는SYS 유지. USB/reset/DCinvalid 중 온도·전류·버스 측정 invalid 및 GPIO 순서는 [전원 계약](POWER_DESIGN_24V.md#e16-layout-baseline)을 따른다. [Native핀대조3301개](../verification/e16/validation.json). 아래 표의 이전 전원명은 해당 리비전 기록이다.
+
+
+**현재 E14 보완:** C602=GRM21BR71C475KE51L(4.7µF16V/0805), C22+C802=GRM32ER71C226KEA8L 각22µF16V/1210, R802~804=100k/0603를 CUR_U/V/W→GND에 추가했다. 기존 MCU 물리 핀/IOC/인터록·격리는 유지한다. 전류 전달비약0.999001 보정·서비스 중 invalid 계약, 실효용량 모델과 실제 주파수 계산, F1/L1 치수·전원 경계 검토는 [E14 원장](POWER_DESIGN_24V.md#e14-review)과 [검사 증거](../verification/e14/E14_AUDIT_EVIDENCE.json)를 우선한다. C602최대높이1.4mm, C22/C802최대높이2.7mm. PCB 미동기화·분기 보호·USB/열 실측·BOM 조달은 미완료다. 아래 E13 및 이전 표는 보존 이력이다.
+
+
+**E13 적용 주의:** 아래는 보존 E8 핀 표다. MCU 물리 핀/IOC 배정은 유지하지만 PB6/59는 재승인 latch 입력 MCU_DRV_EN이고 최종 DRV_EN은 U606 출력이다. NRST/USB_NO_VBUS도 인터록 입력이다. E12의 엔코더 SPI/ABI·PC3 격리와 ADC 환산비 약17.5, USB/reset/DC불량 중 측정 무효 조건을 유지한다. E13은 U801 LM66100/U802 TPS2553를 추가하고 U601 TPS709의 IN1/EN3와 C601.1을 USB_LDO_IN으로 변경했다. U601.4는 NC다. [현재 핀/전원 계약](POWER_DESIGN_24V.md#e13-review)과 E13 native 넷리스트를 우선한다.
+
 Design target: STM32G474RETx LQFP64 + DRV8323RS, 5010 360KV, initial 12V SMPS. Future 24V remains provisional. [E8 requirements/review](SCHEMATIC_REVIEW_2026-09-10.md) supersedes older pin maps; PCB synchronization is pending.
 
 ## STM32G474RETx LQFP64

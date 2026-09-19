@@ -1,5 +1,8 @@
 # P6 입력 보호 검토 - 후보 선정과 제작 전 경계
 
+**2026-09-19 P7 반영:** 현재 입력부 선정·총공차·퓨즈/전선 협조는 [P7 입력 설계](INPUT_STAGE_DESIGN.md#p7-current), 실제 CAD/검사는 [P7 기록](verification/p7/README.md)을 따른다. 아래100nF TIMER/125°C 및6분기 active 후보는 이전 분석이다. 최종은10nF/85°C base 할당, 공통 limiter1개, 6분기 fuse+reverse diode다. 과도·실물 SOA 합격 주장은 하지 않는다.
+
+
 2026-09-10 · L3 별도 감사 근거 · 상위 요구 PWR-03/04/05, SYS-02, COST-01.
 현재 구현은 [P5 입력부](INPUT_STAGE_DESIGN.md), 상태 원본은 [PROJECT_STATUS](../../docs/PROJECT_STATUS.md)다.
 

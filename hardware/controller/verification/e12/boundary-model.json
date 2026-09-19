@@ -1,0 +1,209 @@
+{
+  "revision": "E12-DRAFT",
+  "pass": true,
+  "checks": 38,
+  "failures": [],
+  "states": [
+    {
+      "dc": false,
+      "usb": false,
+      "reset": false,
+      "vmotGood": false,
+      "encoderPowered": false,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": false,
+      "usb": false,
+      "reset": false,
+      "vmotGood": true,
+      "encoderPowered": false,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": false,
+      "usb": false,
+      "reset": true,
+      "vmotGood": false,
+      "encoderPowered": false,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": false,
+      "usb": false,
+      "reset": true,
+      "vmotGood": true,
+      "encoderPowered": false,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": false,
+      "usb": true,
+      "reset": false,
+      "vmotGood": false,
+      "encoderPowered": false,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": false,
+      "usb": true,
+      "reset": false,
+      "vmotGood": true,
+      "encoderPowered": false,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": false,
+      "usb": true,
+      "reset": true,
+      "vmotGood": false,
+      "encoderPowered": false,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": false,
+      "usb": true,
+      "reset": true,
+      "vmotGood": true,
+      "encoderPowered": false,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": true,
+      "usb": false,
+      "reset": false,
+      "vmotGood": false,
+      "encoderPowered": true,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": true,
+      "usb": false,
+      "reset": false,
+      "vmotGood": true,
+      "encoderPowered": true,
+      "signalConnected": true,
+      "drvReferenceOn": true,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": true,
+      "usb": false,
+      "reset": true,
+      "vmotGood": false,
+      "encoderPowered": true,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": true,
+      "usb": false,
+      "reset": true,
+      "vmotGood": true,
+      "encoderPowered": true,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": true,
+      "usb": true,
+      "reset": false,
+      "vmotGood": false,
+      "encoderPowered": true,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": true,
+      "usb": true,
+      "reset": false,
+      "vmotGood": true,
+      "encoderPowered": true,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": true,
+      "usb": true,
+      "reset": true,
+      "vmotGood": false,
+      "encoderPowered": true,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    },
+    {
+      "dc": true,
+      "usb": true,
+      "reset": true,
+      "vmotGood": true,
+      "encoderPowered": true,
+      "signalConnected": false,
+      "drvReferenceOn": false,
+      "armStillRequiresNewEdge": true
+    }
+  ],
+  "calculations": {
+    "encoderPortOffVoltageV": 0.10099999999999999,
+    "adcOffVoltageV": 0.10099999999999999,
+    "busDivider": {
+      "nominalScale": 17.5,
+      "scaleMin": 17.173267326732674,
+      "scaleMax": 17.83481542699725,
+      "at30V": {
+        "min": 1.6821031943278673,
+        "max": 1.7469011242432977
+      },
+      "sourceResistanceMaxOhm": 8664.665509570932,
+      "filterCapNominalF": 1e-8
+    },
+    "adcInputLeakageErrorAt1uA": {
+      "adcV": 0.00866466550957093,
+      "busV": 0.1545327100998666,
+      "assumedCombinedLeakageA": 0.000001
+    },
+    "filterNominalTimeConstantS": 0.00008571428571428571,
+    "powerLedCurrentCeilingA": 0.00034656565656565657,
+    "vref": {
+      "loadAssumptionA": 0.0033465656565656566,
+      "onResistanceStressAssumptionOhm": 0.5,
+      "dropStressV": 0.0016732828282828283,
+      "qodTypicalOhm": 24,
+      "externalQodOhm": 100,
+      "outputCapNominalF": 1e-7,
+      "nominal90To10DischargeS": 0.000026945871197155273
+    }
+  },
+  "hardwareQualified": false,
+  "limitations": [
+    "Ideal states omit delays, brownout intervals, metastability and power ramp behavior.",
+    "U701 rated -40..85C; board temperature envelope cannot exceed it without part replacement.",
+    "1uA calculations cover specified switch leakage only, not board contamination or all IC input leakage.",
+    "TPS22919 Ron stress estimate uses the 1.8V/125C table value; actual 3.3V rail/drop must be measured.",
+    "TPS22919 rise/discharge timing values are typical; 100ms firmware wait is a design contract, not a datasheet max proof.",
+    "ADC scale and added source impedance require firmware calibration and adequate STM32 sampling time.",
+    "No USB suspend/current/inrush/host-backfeed, L1/F1/TVS or physical qualification is implied."
+  ]
+}

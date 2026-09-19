@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "action": "SVG",
+  "success": true,
+  "wrapperExitCode": 0,
+  "actualExitCode": 0,
+  "timedOut": false,
+  "stdout": "'A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\native\\svg-final\\power_guard.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\native\\svg-final\\power_guard-02 _ Source isolation, common bus and brake switch.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\native\\svg-final\\power_guard-03 _ Brake supply, reference and delayed power-good.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\native\\svg-final\\power_guard-04 _ Brake hysteresis and independent reference window.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\native\\svg-final\\power_guard-05 _ Common input slew and latch-off protection.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\native\\svg-final\\power_guard-06 _ Joint 1 source-side protection.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\native\\svg-final\\power_guard-07 _ Joint 2 source-side protection.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\native\\svg-final\\power_guard-08 _ Joint 3 source-side protection.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\native\\svg-final\\power_guard-09 _ Joint 4 source-side protection.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\native\\svg-final\\power_guard-10 _ Joint 5 source-side protection.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\native\\svg-final\\power_guard-11 _ Joint 6 source-side protection.svg'에 플롯됨.\r\n완료.\r\n",
+  "stderr": "",
+  "source": "A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\candidate-final\\power_guard.kicad_sch",
+  "sourceSha256Before": "1EFDFCDEC352603E425F81B32F5B805A475A04CD9651E3FF41637C5435A7C850",
+  "sourceSha256After": "1EFDFCDEC352603E425F81B32F5B805A475A04CD9651E3FF41637C5435A7C850",
+  "sourceUnchanged": true,
+  "output": "A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\native\\svg-final",
+  "outputPresent": true,
+  "exe": "A:\\_manipulator\\tools\\KiCad\\10.0\\bin\\kicad-cli.exe",
+  "fileVersion": "10.0.5.50609",
+  "productVersion": "10.0.5",
+  "arguments": [
+    "sch",
+    "export",
+    "svg",
+    "--output",
+    "A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\native\\svg-final",
+    "A:\\_manipulator\\stm32_pmsm\\hardware\\power_guard\\verification\\p6\\candidate-final\\power_guard.kicad_sch"
+  ],
+  "isolatedConfig": "A:\\_manipulator\\stm32_pmsm\\_review\\p6-final-SVG\\config",
+  "isolatedDocuments": "A:\\_manipulator\\stm32_pmsm\\_review\\p6-final-SVG\\documents",
+  "recordPath": "A:\\_manipulator\\stm32_pmsm\\_review\\p6-final-SVG\\runs\\7c7aa1a4db43403eb0a5ad5f95b2c5b5\\result.json",
+  "elapsedMilliseconds": 2143,
+  "failureReasons": [],
+  "hardwareQualified": false
+}

@@ -1,12 +1,50 @@
-# 24V 전원 설계 — 예정 SMPS와 다음 회로의 계약
+# 24V 전원 설계 — E16 / 외부 P7
 
-2026-09-19 요구 갱신 / P1 계약 + P5 외부 초안 + S2 전류 검토점 + USB 단독 업데이트 요구. 상위: [하드웨어 요구](REQUIREMENTS.md)의 PWR-01~05, SYS-02, COST-01. 현재 실제 관절 전기 토폴로지는 **E9 그대로**이며 S3-DRAFT-11은 S2의 FET land/J1 서비스 수정과 부분 배선을 포함한다. 새 USB 단독 업데이트 요구는 아래 제11절의 설계 변경 대상으로, E9 유지 원칙의 예외다. 별도 외부 P5 회로는 작성됐지만 보호 기능 검증/구동 승인이 아니다. 현재 상태: [STATUS](../../../docs/PROJECT_STATUS.md), 전류 제안은 [§10](#10-s2-전류-검토점과-향후-초기-시험-제안).
+<a id="e16-layout-baseline"></a>
+## E16 / 외부 P7 — 시제품 PCB에 전달할 회로 기준
 
-**최신 상세 구현은 [공통 전원 보호부 P5](../../power_guard/README.md)**: 4시트58개 초안에 역류 차단·제어 전원·비교기/게이트와 LM5069 입력 차단/충전 기울기 제어를 연결했다. Native ERC0 및 넷리스트 대조는 통과했지만 입력 클램프·hot-SOA·제동 기동·제동저항·퓨즈 및 동적 검증은 미완료다. 아래 P1의±1%/77µs는 초기 비교용 이력이며, 실제 제동 후보 공차에서는 ON최대27.41659V,384µF/100W 예시62µs로 갱신됐다. 제동 임계값은 유지된 P2 계산, 입력부는 P5 계산을 우선한다.
+2026-09-19. 상위 PWR-01~05, USB-02~04, SYS-02, COST-01. **관절 E16과 외부 P7을 PCB 설계 입력으로 채택한다.** E15의 DRV 신호 스위치 2개와 P6의 분기 전자식 차단기 6세트는 채택하지 않는다. 회로도 작성·연결 검사는 이번 기준으로 종료하고 다음은 PCB 동기화·배치다. 전체 로봇팔 정격, USB 적합성, 보호 실측 및 제조 승인은 완료로 취급하지 않는다.
 
-**이전 검토 [P3 기동·입력 프리차지](../../power_guard/STARTUP_INPUT_REVIEW.md)**는 기동/전압강하의 미보증 구간과6축 로직 부하를 정리하고 수동안과 자동 차단 후보를 비교했다. 그 뒤 아래 P4에서 실제 부하 합산과 후보 수치 계산을 진행했다.
+| 항목 | 결정과 완료 근거 | 적용 경계 |
+|---|---|---|
+| 관절 회로 | [E16](../verification/e16/candidate/stm32G474.kicad_sch), 12시트168개 전기 심볼. ERC0·native 핀 대조3301개 | E14 대비 추가 부품0개. MCU/DRV/모터/센서/감속기 유지 |
+| USB 최소 변경 | R7/R9 풀업은 BUCK_3V3, R506 온도센서 급전은 스위치 뒤 DRV_VREF. R6 공유 MISO 풀업은 SYS 유지 | 실제 DRV_VREF는 스위칭된3.3VA다. 서비스 중 온도·전류·버스전압은 invalid |
+| 외부 보호 | [P7](../../power_guard/verification/p7/candidate-final/power_guard.kicad_sch), 공통 차단1개+6분기 퓨즈·회생 다이오드. 6시트88개, ERC0·native 대조893개 | 분기 고장 시 전 관절 정지 허용. 선택 차단/독립 계속 운전은 약속하지 않음 |
+| 퓨즈/케이블 | 관절·분기10A T, 공통16A T. igus CF9.15.02 2×1.5mm², 편도≤1.5m, 주위≤40°C, 개별 배선 | 선재 종류·묶음·온도 변경 시 재계산. 반복 비틀림용으로 인증하지 않음 |
+| 부품/패키지 | 외부 Q1~3=100V PSMN4R8-100YSE, SOT1023 전용 land. R30=WSLP25124L000FEA 전용 land. LT3013 FE16 EP=2.94×3.58mm 대조 | PCB 방열·Kelvin·stencil은 PCB/실장 설계에서 완성 |
+| 입력 충전/고장 | Rs4mΩ 총±17% 검토, Cdv=3×100nF C0G100V, TIMER10nF, PLIM82k. 계산216조건 통과 | 게이트 누설/과도응답을 포함한 실제 기동·고장 파형 시험은 별도 |
+| 제동 | LT3013 역전압 허용 bias, TPS3700 독립 기준 감시, 1G37 Schmitt PG buffer. 외부10Ω100W 저항+명시 방열판 | 정상 연결 경로의 첫 시제품 설계 예산. 실제 팔의 에너지가 확정된 것은 아님 |
 
-**현재 P5 [입력부 수치 설계](../../power_guard/INPUT_STAGE_DESIGN.md)**는 P4의 용량·부하 예산을 이어받아 충전 기울기 제어와 고장 타이머를 분리하고, RAW PSU 감지·유지형 RUN 접점을 회로에 추가했다. P4 합산은 관절511.5µF×6 + 공통부10.1µF = 총3.0791mF이며5mF는 계산 예산이지 실측 최대값이 아니다. 충전9W/wake12W도 실측 정격이 아니다. 외부 CAD만 P5로 변경했고 E9/IOC/PCB는 유지했다. 다음은 입력 클램프·유효 MLCC 용량·hot-SOA/열, 제동 기동 및 충전 중 DRV sleep 계약 검증이다.
+### USB 회로와 firmware에 넘기는 조건
+
+USB 입력의 전류 제한·역류 차단·전원 선택·전원 LED는 유지한다. USB 연결, 리셋, DC 저하 때 기존 하드웨어 인터록이 DRV ENABLE을 LOW로 유지한다. 정상 DC 복귀만으로 재시작하지 않는다.
+
+USB 서비스에서 PWM/SCK/MOSI/CS는 LOW 또는 high-Z, 내부 pull-up 금지. PC0/1/2는 analog/no-pull. R6는 encoder와 공유하는 open-drain MISO용이므로 삭제하지 않는다. DC 복귀 후 VREF/ADC 안정·offset 보정·fault 확인 뒤 새 ARM edge를 발생시킨다. NTC 급전은 정상 운전에서는 여전히3.3VA이며, USB/reset에서는 끊긴다. 이 요구는 아직 구현되지 않은 firmware와 ROM 실측에 전달한다.
+
+[USB 계산](../verification/e16/usb-calculations.json)은 회로 기본 할당1.725mA+MCU0.5mA+DRV off 경로0.2mA=2.425mA다. **이는 목표 예산이지 제조사 최대값을 모두 합친 보증이 아니다.** R6의 SDO가 LOW이면 약1.575mA가 추가되어 실패하는 반례도 검사했다. VM=0 누설과 ROM GPIO/절전 동작은 datasheet만으로 확정하지 않았다. 따라서 USB suspend2.5mA 적합성은 실물에서 판정한다. 이를 이유로 신호 격리 IC2개를 필수라며 계속 추가하지 않는다. 근거: [DRV8323R 입력 구조·정격](https://www.ti.com/lit/ds/symlink/drv8323r.pdf).
+
+### PCB 이후의 시험과 미정 성능을 구분한다
+
+| 시점 | 확인할 것 / 수락 기준 |
+|---|---|
+| PCB 설계 | E16 넷리스트로 S3 사본 동기화, 부품 배치·전력/게이트/Kelvin 귀환·접지·USB/CAN·새 footprint 반영. 외부 P7은 별도 PCB |
+| 제조 전 | [FAB 체크](ROUTING_PLAN.md#jlcpcb-preflight), 부품 실제 주문코드/재고·견적·실장 stencil·기구 검사. generic 수동소자 BOM은 조달 확정표가 아님 |
+| 시제품, 모터 분리 | USB-only LED/ROM DFU, USB 전류·suspend≤2.5mA·역류/동시입력·재승인, 모든 꺼진 영역/ADC 핀 측정 |
+| 외부 보호 시험 | 전자부하와 전류 제한 전원으로 charge≤9W/총C≤5mF, fault tail≤1ms, FET base≤85°C, 실제 clamp 과도 정격, 제동 지연≤50µs/버스≤28V 확인 |
+| 모터/팔 확대 | 모터 R/L·관성·속도·하중 측정으로 전류/열 및 회생 에너지 확인. 팔 크기만으로 정격을 만들지 않음 |
+
+**단선된 관절의 회생은 미보증이다.** 공통 제동부는 관절 F1 뒤 또는 케이블/GND가 끊긴 에너지를 회수할 수 없다. 384µF의28→30V 용량 여유22.272mJ는 계산된 전기적 여유일 뿐, 팔이 내보내는 에너지나 단선 안전의 보증이 아니다. 임의로20mJ를 실제 팔 정격으로 선언하지 않는다. 현재 시제품 PCB 설계는 가능하지만, 이 상태를 사람 팔 크기 장치의 무조건적 고장 보호 완료로 부르지 않는다.
+
+**원가 결정:** E14 대비 관절 추가0개, 미채택 E15 대비17개 감소. 외부 P6 대비100개 감소(188→88). 실제 금액·PCBA6개20만원 달성은 견적 전 미확정. [부품 목록/검사 증거](../verification/e16/README.md), [외부 설계 수치](../../power_guard/INPUT_STAGE_DESIGN.md#p7-current).
+
+아래 E9~E15는 변경 경위를 보존한 절이다. 현재 동작·부품·다음 작업은 위 E16/P7을 우선한다.
+
+<a id="e15-review-decision"></a>
+E15/P6 확대안은 비교용 보존본이며 미채택이다. [E15 기록](../verification/e15/README.md).
+
+## 보존한 이전 설계 원장
+
+보존한 S3-11 PCB의 관절 전기 토폴로지는 **E9 그대로**이며, 위 E16 회로도와 아직 동기화하지 않았다. 다음 PCB 사본에서 연결 변경을 반영한다.
 
 ## 1. 이번에 정한 것
 
@@ -166,11 +204,11 @@ P2 당시 PWR-03/04를 별도 회로3장으로 작성하고 정적289개·오류
 <a id="usb-service-power"></a>
 ## 11. USB 단독 업데이트 — 확정 요구에서 세부 전원 설계로
 
-**상위: Q-03 → PWR-05 / USB-02~04 / MFG-02. 2026-09-19 사용자 확정, 회로·PCB·펌웨어 변경 미반영.** 외부 DC 없이 USB 데이터 케이블만 연결해 ROM DFU로 펌웨어를 기록·검증하고 실패 후 복구할 수 있어야 한다. USB를 모터 전원으로 사용하지 않는다. 현 E9의 외부 DC 필수 조건은 구현 현황이며 앞으로의 요구가 아니다.
+**상위: Q-03 → PWR-05 / USB-02~04 / MFG-02. 2026-09-19 사용자 확정, E11 회로 초안 반영 / PCB·펌웨어·실측 미반영.** 외부 DC 없이 USB 데이터 케이블만 연결해 ROM DFU로 펌웨어를 기록·검증하고 실패 후 복구할 수 있어야 한다. USB를 모터 전원으로 사용하지 않는다. 보존 E9의 외부 DC 필수 조건은 과거 구현 현황이며 앞으로의 요구가 아니다. 다음 표들은 요구 검토 기준이고 현재 후보 선정 결과는 아래 E12 절을 우선한다.
 
 ### 기능과 필요한 입력
 
-요구 경로는 USB VBUS → 보호/전압 변환 → DC 로직 공급원과의 전원 선택 → MCU·클록·BOOT/reset·USB 인터페이스다. 부품과 회로 방식은 아직 고르지 않았다. 기존 DC 운전의 3.3V 공급도 유지해야 하며 단순히 USB 5V를 VMOT나 기존 3.3V에 연결하는 것으로 충족되지 않는다.
+요구 경로는 USB VBUS → 보호/전압 변환 → DC 로직 공급원과의 전원 선택 → MCU·클록·BOOT/reset·USB 인터페이스다. E10에서 후보 부품과 연결을 정했고, 보증 가능한 운용 조건과 부품 실효값·실측은 아직 닫지 않았다. 기존 DC 운전의 3.3V 공급도 유지해야 하며 단순히 USB 5V를 VMOT나 기존 3.3V에 연결하는 것으로 충족되지 않는다.
 
 | 내려가며 정할 항목 | 확인·산출물 / 현재 상태 |
 |---|---|
@@ -190,7 +228,7 @@ P2 당시 PWR-03/04를 별도 회로3장으로 작성하고 정적289개·오류
 | USB용 변환 + MOSFET/전원 선택 IC | 전압강하와 우선순위 제어를 검토하기 좋음. 부품 수/면적·가격·꺼진 상태 역류 차단 조건이 다름 | 데이터시트의 powered/unpowered·enable 조건까지 만족하고 비용 근거가 있을 때 |
 | 공유 로직 레일 또는 서비스 전용 분리 레일 | 기존 센서/CAN을 함께 공급하면 단순해질 수 있으나 USB 부하 증가. 분리하면 부하를 줄일 수 있으나 신호 주입/차단·재시작 복잡도 증가 | 모드별 실제 부하와 I/O 대조 후 필요한 최소 범위 선택 |
 
-이 표의 안들은 조합해 비교할 수 있다. 아직 MPN·값·추가 수량·단가는 미선정이다. 실제 견적에서 보드당/6개 합계 부품·실장·면적/공정 영향을 비교하고 20만 원 목표에 반영한다. 변경 요구를 기록한 것으로 비용이나 구현안이 승인된 것은 아니다.
+이 표의 안들은 조합해 비교할 수 있다. E10의 후보 MPN·값·수량은 아래에 기록했다. 실제 견적에서 보드당/6개 합계 부품·실장·면적/공정 영향을 비교하고 20만 원 목표에 반영한다. 회로 수정 권한은 구매 권한이 아니다.
 
 역류 차단 소자는 꺼진 상태에서만 차단하는 등 조건이 다를 수 있으므로 이름만 보고 양방향 전원 분리를 보장하지 않는다. [TI 역류 보호 설명 SLVA730](https://www.ti.com/lit/an/slva730/slva730.pdf)을 설계 참고로 확인했다(2026-09-19). STM32 ROM DFU/USB 상세 검토 자료는 기존 [IOC 감사](../../../firmware/stm32g474_foc/docs/IOC_AUDIT_2026-09-10.md)와 그 공식 자료를 사용하고 적용 MCU/문서 판본을 재확인한다.
 
@@ -206,3 +244,260 @@ P2 당시 PWR-03/04를 별도 회로3장으로 작성하고 정적289개·오류
 | DFU 중 케이블 분리·쓰기 중단·재연결 | 잘못된 펌웨어를 자동 실행해 구동하지 않고 ROM DFU/SWD 등 정의한 복구 경로로 다시 기록 가능. 로직 전원과 옵션 바이트 조건 포함 |
 
 O-08을 닫으려면 지원 USB 조건, 부하/손실 계산, 전원 선택과 핀별 전원 경계, 부품/비용 비교, 상태표의 측정점·허용값을 먼저 채운다. 설계 검토 완료와 실제 USB 시험 합격은 별도다. 현재 상태는 **요구 확정 / 설계·실측 미완료**다.
+
+<a id="e10-review"></a>
+### E10 회로 검토 결과 — 2026-09-19 보존 이력
+
+이 절은 E10 당시 판단이다. U601 및 재arm 방식은 [E11](#e11-review)에서 변경했다. [변경 전 문서 사본](../verification/e11/E10_POWER_DESIGN_SNAPSHOT.md)은 E10 증거의 원장 해시와 일치한다.
+
+사용자는 원본·기존 배치 변경을 포함한 회로 검토와 재구성을 허용했다. E9에서 요구와 직접 어긋난 것은 **USB에서 로직 전원을 만들 경로가 없다는 점**이었다. 이를 [E10 회로 후보](../verification/e10/candidate/stm32G474.kicad_sch)에 추가하고, 5시트에 혼재했던 기능을 개요·DC 입력·로직 전원·MCU·드라이버·3상 전력단·엔코더·CAN·USB의 9시트로 정리했다. 도면의 회로 배치 변경이며 PCB 배치를 수행한 것은 아니다.
+
+| 변경 | 연결과 이유 |
+|---|---|
+| USB 변환 U601 | TPS7A2033PDBVR, IN1/EN3=USB_VBUS, GND2, OUT5=USB_3V3, NC4. 입력 C601=1µF, 출력 C602=4.7µF. 5V를 기존 벅 출력에 직접 주입하지 않는다 |
+| 전원 선택 U602 | TPS2116DRLR, VIN1(3)=BUCK_3V3, VIN2(6)=USB_3V3, VOUT(2/7)=시스템 +3.3V, MODE5=VIN1, GND1, ST8=NC. R601182k/R602100k로 DC 우선 선택 |
+| 기존 벅 분리 | L1.2/C22.1/R3.1만 BUCK_3V3로 옮겨 피드백을 벅 자체 출력에서 받는다. C5 및 MCU/CAN/센서/USB 스위치는 시스템 +3.3V 유지 |
+| USB 서비스 인터록 U603 | SN74LVC1G97DCKR: IN0(3)=MCU PB6, IN1(1)=GND, IN2(6)=USB_NO_VBUS, Y4=DRV ENABLE, VCC5=DC 벅. Schmitt 입력과 Ioff 사양을 사용하는 AND 구성. 앞 R603/뒤 기존 R8 모두10k 풀다운 |
+| 나머지 추가 부품 | C603/C604=100nF 로컬 바이패스, R604=100k USB_3V3 방전. 커패시터의 표시 용량은 실제 DC bias 용량 보증이 아니다 |
+
+근거: [TPS7A20](https://www.ti.com/lit/ds/symlink/tps7a20.pdf), [TPS2116](https://www.ti.com/lit/ds/symlink/tps2116.pdf), [SN74LVC1G97](https://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf). U603의 DCK 6핀 실제 주문품과 패키지는 [TI 부품 페이지](https://www.ti.com/product/SN74LVC1G97/part-details/SN74LVC1G97DCKR)로 확인했다. 제조사 핀 번호와 KiCad footprint의 패드 번호를 별도로 대조했다.
+
+**비교 판단:** 다이오드 OR은 낮은 부하에서 간단하지만 3.3V 전압 여유와 역누설의 온도 의존성이 불리하다. 별도 서비스 레일은 AS5047P/CAN 등 꺼진 주변부의 SPI/ABI/CAN I/O 차단을 추가해야 한다. E10은 공유 로직 레일과 전원 mux를 선택했다. 추가는 IC3개·C4개·R4개, 보드당11개/6보드66개 실장 증가다. 전기 기능 심볼은114→125개이고 전원 표식5개는 구매 부품이 아니다. 실장비/부품 단가·재고 견적은 미실행이므로 20만 원 예산 달성을 주장하지 않는다.
+
+**설계 계산과 적용 한계:**
+
+- DC 선택 임계의 명목값은 `1.0×(1+182/100)=2.82V`. 저항 각각1%, 비교기0.92~1.08V만 합산한 범위는 약2.56~3.09V이며, PR1 누설·리플·히스테리시스/전환 과도를 추가해야 한다. 이 회로가 모든 전원 전환에서 USB 동작을 끊김 없이 유지한다고 보증하지 않는다. brownout/재열거와 복구를 시험한다.
+- **USB 총100mA는 설계용 제한 예산이며 측정 결과나 자동 전류 제한이 아니다.** MCU50mA, AS5047P20mA, 나머지 로직·reference·표시10mA, 여유20mA를 우선 할당한다. 이는 부품별 전 온도 최대값의 합산이 아니다. ROM DFU의 실제 설정/클록·동적 피크와 모든 공유 부하를 측정해 이 예산 이내인지 확인해야 한다. 기존 DC250mA 예산을 USB에 적용하지 않는다.
+- 예시 입력5.25V/출력3.3V/100mA이면 LDO 손실0.195W. DBV 기준 RθJA187.1°C/W를 적용한 상승은36.5°C이며, 주위85°C에서121.5°C로 여유가 작다. 실제 PCB 열저항·LDO 공차·지원 입력 상한·주위온도를 포함해 다시 제한해야 한다. 300mA 부품 정격이 이 PCB의 허용 USB 부하라는 뜻이 아니다. 출력 MLCC 유효 용량0.47µF 이상 조건도 실제 MPN 선정으로 닫는다.
+- R604는 꺼진 LDO 출력의 잔류 전압을 줄인다. TPS2116의 역누설 표는 지정된 시험 조건의 전형값이므로 R604만으로 TPS7A20의 OUT≤IN+0.3V 조건을 모든 전환에서 증명하지 못한다. DC-only/양쪽/분리 과도에서 U601 IN/OUT, USB_VBUS와 VMOT를 측정하고 필요하면 추가 역류/방전 대책을 적용한다.
+
+**꺼진 부품과 ROM 동작:** CAN/엔코더/USB 스위치는 MCU와 같은 시스템 레일로 공급해 별도 전원OFF I/O 문제를 줄였다. U2의 VM/VIN/VDRAIN은 계속 VMOT이며 DVDD는 내부 출력의 캡만 연결한다. VREF/디지털 입력은 USB-only에서 전압을 받을 수 있다. [DRV8323R 핀·입력 회로](https://www.ti.com/lit/ds/symlink/drv8323r.pdf)와 [TI 엔지니어 답변](https://e2e.ti.com/support/motor-drivers-group/motor-drivers/f/motor-drivers-forum/889155/drv8323-disconnect-vm-while-vdrain-is-still-connected-to-power)은 이 방향을 뒷받침하지만 VM=0V에서 보드 전체 역급전 전류의 보증 수치를 제공하지 않는다. 이 조건은 실측 미완료다.
+
+[ST AN2606의 G47xxx/G48xxx 절](https://www.st.com/resource/en/application_note/an2606-introduction-to-system-memory-boot-mode-on-stm32-mcus-stmicroelectronics.pdf)에서 ROM DFU는 HSI48/CRS를 사용하며 외부 HSE가 필수 조건은 아니다. BOOT 옵션바이트·실제 기동/양방향 케이블 열거·쓰기 중단 복구는 실물 확인이 필요하다. 기존 HSE는 일반 펌웨어용으로 유지했고 MCU 핀 할당/IOC는 바꾸지 않았다.
+
+**미해결 수락 조건:** USB 연결 중에는 DC가 있어도 드라이버를 강제로 끈다. USB 제거 시 PB6가 HIGH로 남아 있으면 다시 ENABLE될 수 있으므로 펌웨어가 재승인 전 EN을 LOW로 유지하는 래치가 필요하다. 이 게이트는 비상정지 래치가 아니다. 또한 공유 센서 전원을 계속 켜는 현재 구성은 USB suspend 저전류 조건을 충족했다고 할 수 없다. 지원 USB 운용 조건 또는 주변부 전원 차단 설계를 정하고 검증하기 전에는 USB 적합성/USB-02~04 전체 합격으로 표시하지 않는다.
+
+**검증 범위:** [증거 묶음](../verification/e10/E10_AUDIT_EVIDENCE.json)에 최종 파일 해시, native KiCad10.0.5 ERC/넷리스트/SVG 결과와 정적 대조를 기록했다. 기존114개 참조·값·footprint·심볼 UUID를 유지하며 의도한4개 기존 핀의 공급/ENABLE 분리를 제외한 연결을 비교했다. 기존 프로젝트의 ERC 제외 항목4개는 그대로이고 새 제외는 없다. ERC0은 열·전류·신호 품질 합격이 아니다.
+
+**후속 경계:** E10 PCB는 아직 없다. 복사된 프로젝트의 S3 넷 클래스 설정은 새 넷/새 시트 경로에 맞춰 재정의해야 한다. PCB 반영 시 기존 심볼 UUID뿐 아니라 바뀐 시트 경로와 footprint 재연결을 확인하고 기구 고정점·보존 배선을 검증한다. F1/TVS의 차단 협조, L1 포화/기동/고온, Kelvin 귀환, 회생·단선 보호와 제조 조건도 미완료 상태를 유지한다.
+
+
+<a id="e11-review"></a>
+## 12. E11 — USB 출력 내량과 하드웨어 재승인 보완
+
+이 절은 보존 E11의 판단이다. 후속 주변부 분리는 [E12](#e12-review)를 따른다. E11 당시 전원 문서와 요구 기준은 `verification/e12/E11_*_SNAPSHOT.md`에 원래 바이트로 보존했다.
+
+**부모 요구: PWR-05, USB-02~04, ARM-05 / 2026-09-19.** [현재 회로](../verification/e11/candidate/stm32G474.kicad_sch)는 10시트143개 전기 기능 심볼(그중 비실장 시험 패드3개), 전원 표식5개다. E10의 USB 전원 선택을 유지하면서, Enable이 HIGH로 남은 채 USB를 빼거나 전원이 복구될 때 자동으로 재허용되는 경로를 보완했다. E10/S3/원본 및 IOC는 보존했다. PCB 동기화와 실제 운용 합격은 아니다.
+
+### 변경과 핀 계약
+
+| 변경 | 연결·선정 이유 | 요구 / 검사 경계 |
+|---|---|---|
+| U601 → TPS73133DBVR | IN1/EN3=USB_VBUS, GND2, OUT5=USB_3V3, NR4=NC. 기존 SOT-23-5 유지. OUT 절대최대가 VIN+0.3V에 묶이지 않는 부품으로 교체 | USB-02, PWR-05. 출력 내량 보완이며 호스트 역류 0 보증 아님 |
+| U603 재배선 | SN74LVC1G97: IN1=0, IN0=NRST, IN2=USB_NO_VBUS, Y=ARM_MR_N, VCC=SYS. C604도 SYS로 이동 | USB 삽입 또는 NRST LOW가 두 감시기의 MR을 LOW로 만듦 |
+| U604 / U607 | TPS3808G01DBVR 두 개: VDD6=SYS, GND2, MR3=ARM_MR_N, CT4=NC. SENSE5는 각각 BUCK 분압/VMOT 분압. RESET1 두 개는 ARM_CLEAR_N에 병렬 연결, R607=10k로 SYS에 pull-up | BUCK만 감시하면 VMOT가 DRV UVLO 아래로 내려가도 벅이 살아 있을 수 있어 모터 버스를 별도 감시 |
+| U605 | SN74HCS74PWR, 채널1 CLR1=CLEAR_N, D2/PRE4/VCC14=SYS, CLK3=MCU_DRV_EN, Q5=ARM_LATCH_Q, GND7. 반전 Q6=NC | Schmitt 입력으로 느린 open-drain 복귀 수용. 비동기 clear 해제만으로 Q가 올라가지 않음 |
+| U605 미사용 채널 | CLR13/D12/CLK11=GND, PRE10=SYS, Q8/9=NC | 입력 부유 및 SET/CLEAR 동시 활성 방지 |
+| U606 | SN74LVC1G08DBVR: IN1=MCU_DRV_EN, IN2=ARM_LATCH_Q, OUT4=DRV_EN, VCC5=SYS, GND3 | PB6 LOW면 즉시 논리적으로 ENABLE을 내림. R8=10k pull-down 유지 |
+| C605/606/607/609 | 각 새 IC의 100nF 16V X7R 로컬 bypass | 실제 MPN/DC bias·배치 선정은 PCB 전 확정 |
+| TP601/602/603 | CLEAR_N / LATCH_Q / DRV_EN, 1mm 노출 시험 패드 | 구매/자동실장 부품에서 제외, 측정 접근·GND 기준점과 probe 부하 검토 |
+
+[TPS731 Rev.P §5.1/6.3.3–4](https://www.ti.com/lit/gpn/tps731)의 OUT 최대5.5V, 최대150mA 조건으로 선정했다. 안정성에 출력 C 최소값을 요구하지 않아 C602 유효용량 문제를 줄이지만, 과도응답·돌입 검토는 남는다. **EN을 VIN에 묶은 현재 회로는 입력 제거 전에 EN LOW를 보장하지 않는다. 따라서 TPS731의 reverse-current 수치를 전체 경로 보증값으로 적용하지 않는다.** 주된 역류 차단은 U602이고, host/꺼진 BUCK 쪽 누설·전환 과도는 전원 조합 시험으로 확인해야 한다. 예시5.25V/100mA에서 0.195W, legacy RθJA207.2°C/W로 약40.4°C 상승이다. IQ·출력 공차·실제 PCB 열저항 제외 예시이며 85°C 주위에서 여유가 없으므로 운용 온도/부하 정격으로 사용할 수 없다.
+
+[TPS3808 Rev.N 표5-1/§6.5–6.6](https://www.ti.com/lit/ds/symlink/tps3808.pdf)에 따라 RESET을 open-drain으로 연결했다. KiCad stock TPS3808DBV는 일반 output으로 선언되어 병렬 연결 ERC가 발생했으므로 **데이터시트에 맞는 프로젝트 심볼 TPS3808G01DBV**를 만들었다. 검사 제외로 숨기지 않았고, pin1 타입과 나머지 핀 번호/이름을 별도 대조한다. CT는 두 개 모두 NC이며 release delay는12~28ms. SENSE 하강의20µs는 표의 특정 overdrive 조건에서의 typ 값이며 모든 짧은 펄스 차단 보증이 아니다.
+
+[SN74HCS74](https://www.ti.com/lit/ds/symlink/sn74hcs74.pdf) 전 핀 Schmitt 동작과 PW 패키지를 사용한다. 14핀 전체를 드러낸 프로젝트 심볼을 제조사 핀 표와 대조했다. 더 작은 SN74LVC1G74는 느린 clear 상승의 입력 전이 조건을 따로 해결해야 하므로 이번에는 HCS 계열을 선택했다. 일반 AND인 [SN74LVC1G08](https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf)에는 MCU와 latch의 능동 출력만 연결한다. [G97의 Schmitt AND 구성](https://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf)은 느린 NRST/VBUS 감지에 사용한다.
+
+### 감시값·전원 순서와 수락 조건
+
+| 감시 | 부품 / 계산 | 결과·한계 |
+|---|---|---|
+| BUCK | R605=61.9k, R606=10k 각각0.1%, C608=1nF C0G. 0.405×(1+6.19) | falling 명목2.912V, ±2% 기준·저항 공차·±25nA 포함2.847~2.977V. 3% 최대 히스테리시스 적용 rising 상한3.067V |
+| VMOT | R608=221k, R609=10k 각각0.1%, C610=1nF C0G. 0.405×(1+22.1) | falling 명목9.356V, 공차 포함9.145~9.567V, rising 상한9.854V. 12V 초기시험과24V 운용을 위한 설계값이며 모터의 정격/최저운전전압을 정한 것은 아님 |
+| 기존 벅 | R3=33.2k/R4=10k 각1%, FB0.747~0.782V | 계산3.178~3.431V. BUCK 감시 최대 복귀값과 약112mV 정적 여유. 리플·부하 과도와 mux 강하는 별도 |
+
+벅 FB 범위는 [DRV8323R §7.5](https://www.ti.com/lit/ds/symlink/drv8323r.pdf)를 사용했다. 분압 RC는 BUCK 약8.61µs, VMOT 약9.57µs다. RC·감시기·게이트·DRV 지연이 존재하며 즉시 차단이나 기능 안전 등급을 뜻하지 않는다. BUCK 감시는 모터 DC와 분리된 공급 불량, VMOT 감시는 벅이 유지되는 모터 버스 저하를 다룬다. 전원 상승/완전 OFF에서 IC 최소동작전압 아래의 거동은 R603/R8과 MCU reset 기본값을 포함해 실측한다.
+
+| 상황 | 의도한 회로 동작 | 확인 방법 |
+|---|---|---|
+| USB present / NRST LOW / 어느 감시 전압이 임계 아래 | CLEAR_N LOW → Q LOW → DRV_EN LOW | TP601~603과 PB6/VMOT/BUCK 동시 관측, EN을 HIGH로 고정해 반복 |
+| USB 제거·reset 해제·두 전원 복귀 | 두 supervisor가 모두 지연 후 해제되어도 Q는 LOW 유지 | PB6 HIGH 유지 상태에서 자동 재허용이 없는지 확인 |
+| 정상 조건에서 명시적 재승인 | PWM 비활성/PB6 LOW, 안정된 전원·USB 상태 확인 후100ms 이상 대기, 새 PB6 상승 → Q HIGH | 정적 조건·fault 처리·사용자 arm을 확인한 firmware에서만 실행 |
+| PB6 LOW | Q가 저장되어 있어도 최종 AND 출력 LOW | 주기/전압/온도 경계에서 driver turn-off 확인 |
+
+**펌웨어 계약은 아직 미구현이다.** 같은 PB6/physical59를 유지하지만 E9의 DRV_EN 직결 대신 MCU_DRV_EN 명령이 되었다. 새 GPIO 상승은 회로적으로 arm 요청이므로 초기화 과정에서 무심코 올리면 안 된다. reset/USB/저전압 복구 뒤 사용자 승인 없는 재시도를 하지 않는다. nFAULT는 DRV disable/UVLO 시 low가 될 수 있으므로 clear에 직접 묶어 기동 불능을 만들지 않았다. 내부 OCP/fault 설정과 로컬 fault 처리·timeout은 기존 FW 미완료 조건을 유지한다. 회로가 임의 firmware의 잘못된 새 arm 명령을 막는 것은 아니다.
+
+### 비용·검증·아직 해결되지 않은 요구
+
+E10 대비 IC4개·R5개·C6개 **실장15개 추가**, 시험 패드3개 추가, U601 1종 교체다. 6보드90개 실장 증가이며 HCS74 TSSOP body는4.4×5mm다. PCB 면적/높이·courtyard·제조사 재고와 실장 비용을 검토해야 한다. 더 작은 latch와 추가 edge buffer, firmware-only 재승인을 대안으로 검토했고 slow-input 수용과 하드웨어 기억 기능 때문에 현재 안을 선택했다. 실제 견적은 없으므로6개20만 원 목표 합격을 주장하지 않는다.
+
+Native ERC·넷리스트·SVG, E10 보존 연결/부품/패드 대조, 이상적인24개 상태 전이 및3개 계산 판정을 [E11 증거](../verification/e11/E11_AUDIT_EVIDENCE.json)에 저장한다. 상태 모델은 SPICE나 실측이 아니며 비동기 recovery/removal 위반·metastability·아주 짧은 전압 저하를 검증하지 않는다. 기존 ERC 기본 비활성4개는 유지하고 새 제외는 추가하지 않았다.
+
+- **USB-04 전체는 미완료:** 공유 SYS에서 AS5047P/CAN/LED/DRV reference가 함께 켜진다. ROM DFU·열거 전후·suspend 각각의 최대 부하 및 호스트 계약을 닫지 못했다. 하드웨어 부하 분리/신호 격리 또는 ROM 지원 확인이 더 필요하며 단순히 센서 전원만 끊고 I/O 역급전을 무시하지 않는다. [ST AN3156](https://www.st.com/resource/en/application_note/an3156-how-to-use-usb-dfu-protocol-in-bootloader-on-stm32-mcus-stmicroelectronics.pdf)만으로 이 보드의 USB suspend 전류 합격을 보증할 수 없다. USB-only 요구를 삭제하거나 PD 전원을 필수로 바꾸지 않았다.
+- **USB-02 잔여:** 입력4.35~5.25V 같은 검토 범위를 실제 지원 포트 조건으로 확정하기 전, 저전압/급락·삽입 전압 상승·역류·꺼진 DRV I/O 주입·ROM 재열거를 확인해야 한다. TPS2116 reverse leakage typ를 최대값으로 오용하지 않는다.
+- **PWR/제조 잔여:** F1/TVS/외부 P5 회생 협조, L1 기동/단락/고온, 실제 MLCC MPN/실효C, 기구·적층·전류/열/노이즈 조건은 미완료다. 현재 모터/케이블/허용 차단 시간 자료 없이 퓨즈 정격만 임의로 낮추거나 보호 완료로 표시하지 않았다.
+- **다음 실행:** USB 모드별 부하/꺼진 핀 계약과 주변부 격리 설계를 먼저 닫는다. 이어 firmware 명시적 재승인, 새 넷 클래스·시트 경로·부품 UUID를 대조한 PCB 사본 동기화를 진행한다. S3 PCB는 E11의 제작 파일로 사용할 수 없다.
+
+<a id="e12-review"></a>
+## 13. E12 — USB 서비스 부하와 DC 주변부의 전원·신호 분리
+
+**상위: Q-03 → USB-02/04, PWR-05, ENC-01, MCU-02, ARM-05 / 2026-09-19.** [회로 후보](../verification/e12/candidate/stm32G474.kicad_sch)에 엔코더의 DC 전원 분리, SPI/ABI 및 버스전압 신호 차단, DRV 기준전압 스위치를 반영했다. 총11시트160개 전기 기능 심볼(기존 시험패드3개 포함), 별도 전원표식5개다. E11의143개 참조·UUID·footprint와 재승인 회로는 보존하며17개 실장 부품(IC3/R11/C3)을 추가했다. 기존 R13만1k→10k 1%로 교체한다. E11/S3 CAD·IOC는 수정하지 않았다.
+
+### 전원·핀 계약과 이유
+
+| 변경 | 실제 연결 | 선택 이유·한계 |
+|---|---|---|
+| 엔코더 DC 전원 | U4.11/12, C303.1/C304.1, R306.1을 SYS에서 BUCK_3V3로 이동 | USB-only에서 엔코더 연속 부하를 제거. DC+USB에서는 DC가 엔코더를 공급하지만 통신은 차단 |
+| U701 SN74CB3Q3245PWR | VCC20=BUCK, GND10, NC1, OE19=PERIPH_ISOLATE. A1~A7핀2~8=MCU SPI/CS/MISO/ABI, B1~B7핀18~12=엔코더 쪽. A8핀9=VBUS_SENSE, B8핀11=VBUS_DIV_RAW | 전원을 끈 센서에 GPIO로 다시 공급하는 경로를 끊는다. Ioff/IOZ 최대1µA 조건을 사용. 소비전류 최대2mA는 DC에서 부담. 이 MPN의 동작온도는 −40~85°C이므로 그 이상 보드 운용은 부품 재선정 전 허용하지 않음 |
+| U702 SN74LVC1G14DBVR | IN2=ARM_CLEAR_N, OUT4=PERIPH_ISOLATE, VCC5=BUCK, GND3, NC1. R70110k=OE→BUCK, C702100nF | 느린 supervisor 해제를 받는 Schmitt 반전기. CLEAR가 LOW면 차단. R701은 전원 투입 기본 OFF, U702의 전원OFF 입력 허용은 Ioff 규격으로 검토 |
+| 꺼진 엔코더 쪽 기본값 | R703~708각100k: SCK/MOSI/MISO/A/B/Z→GND. CS는 기존R30610k→BUCK. R70210k=BUCK→GND, C701100nF=U701 bypass | 스위치 누설만1µA라고 놓으면 100k±1% 노드 최대0.101V. 이 계산은 다른 IC·기판 누설을 모두 포함한 보드 보증값이 아님 |
+| U703 TPS22919DCKR | IN1=+3.3VA, ON3=CLEAR, GND2, OUT6=DRV_VREF, NC4. QOD5→R711100Ω→DRV_VREF. C7031µF입력, R71010k출력 방전. U2.26/C19.1=DRV_VREF | SYS의 조용한 아날로그 전원을 작은 저항으로 통과시켜 기준전압 오차를 줄임. USB/reset/DC불량에서 차단·방전. USB 입력 역류 차단용으로 사용한 부품이 아님 |
+| R13 10k 1% | 기존 전원LED 직렬저항만 교체 | 3.431V 및 LED 순방향강하0V 가정에도 최대0.347mA. 실제 저전류 밝기는 시제품 확인 |
+| 버스전압 채널 | R401150k/R40210k의 분압점=VBUS_DIV_RAW→U701채널8→VBUS_SENSE. C40110nF는 ADC쪽, R709100k도 ADC쪽→GND | 잔류 VMOT가 꺼진 MCU ADC에 직접 연결되는 경로를 차단. 정상 환산비가16→약17.5로 바뀌므로 펌웨어에 반영 필요 |
+
+근거: [TI SN74CB3Q3245 Rev.C](https://www.ti.com/lit/ds/symlink/sn74cb3q3245.pdf), PW핀 배열은 [TI Signal Switch Data Book 2-29](https://www.ti.com/lit/pdf/scdd003)도 대조했다. [SN74LVC1G14 표4-1·§6.3.4](https://www.ti.com/lit/gpn/sn74lvc1g14), [TPS22919 §5~6·8.3.3](https://www.ti.com/lit/ds/symlink/tps22919.pdf). 새 사용자 심볼은 U701의20핀 전체를 선언한다. G14 stock심볼의 빈 A/Y 이름, TPS22919 stock의 IN/OUT 이름을 제조사 A/Y·VIN/VOUT 핀 번호에 대응해 검사한다.
+
+### 전원 상태와 펌웨어 의존성
+
+| 상태 | 엔코더·신호·기준전압 | 소프트웨어 처리 |
+|---|---|---|
+| USB만 연결 | 엔코더와 U701/U702의 DC 전원 없음. U701은 Ioff 차단, CLEAR LOW로 U703 OFF, 모터 enable OFF | 업데이트·복구. 엔코더/VMOT ADC 값을 유효값으로 사용하지 않음 |
+| DC+USB | 엔코더는 DC로 켜짐. CLEAR LOW라 SPI/ABI·VMOT ADC 및 DRV VREF 차단 | 서비스 상태. DC 버스전압이 있어도 ADC는 방전된 낮은 값을 보므로 보호 판단에 사용하지 않음 |
+| DC 정상, USB 없음, reset 해제 | 두 supervisor 해제 지연 후 신호와 VREF 연결. latch Q는 기존처럼 새 PB6 상승 전까지LOW | 100ms 대기 계약 후 각도·전류 offset·전압의 유효성 확인, PWM 비활성 확인 후 명시적 arm. 초기화에서 PB6 자동상승 금지 |
+| reset/전원 저하 | CLEAR LOW로 신호·VREF 차단과 arm latch clear | fault 유지. 아날로그 과도·지연·짧은 전압저하의 검증은 실물 시험에서 수행 |
+
+U701 연결 허용은 **ARM_LATCH_Q가 아니라 ARM_CLEAR_N**을 사용한다. 따라서 아직 arm하지 않은 상태에서도 정상 DC라면 엔코더 확인·전류 보정을 준비할 수 있다. CLEAR 해제만으로 모터가 켜지지는 않는다. DRV 기준전압 재공급 후 CSA 설정·보정과 충분한 안정시간은 firmware 책임이다. TPS22919의 rise/fall은 표의 전형값이며100ms가 모든 고장·과도에서의 최대시간을 보증하지 않는다.
+
+### 계산·대안·검증 경계
+
+버스전압은 `VMOT/VADC = 1 + R401/R402 + R401/R709 + Ron×(1+R401/R402)/R709`이다. 세 저항1%, Ron0~9Ω을 계산에 넣고, VBUS30V 검토점의 ADC범위·소스저항·RC를 [계산 검사](../tools/check_e12_boundaries.js)에 저장한다. 온도별 저항 drift·ADC와 스위치의 합산 누설·ADC sample time·보드 실측 calibration을 별도로 적용한다. 종전 환산비16을 유지하면 실제 전압을 약8.6% 낮게 계산하므로 허용하지 않는다. USB서비스/reset중 값0을 실제 DC가 없다는 증거로 해석하지 않는다.
+
+VREF는 [DRV8323R의3mA 최대 입력전류 조건(VREF=5V)](https://www.ti.com/lit/ds/symlink/drv8323r.pdf)을 설계 부하 가정으로 가져오고 R710부하를 더했다. TPS22919 표의1.8V/125°C Ron0.5Ω을 보수적인 비교값으로 놓으면 강하는 약1.7mV다. 이는 실제3.3V 운용의 측정 보증이 아니다. C19는 그대로100nF, 방전저항은 내부typ24Ω+외부100Ω이다. 버스 스위치에 VREF를 통과시키는 안은 더 큰 저항 오차와 커패시터 충전 피크 문제가 있어 채택하지 않았다. U703과 신호 스위치를 나눈 이유다.
+
+다른 대안은 SYS 공유 유지(엔코더가 USB절전 부하로 남음), 엔코더 전원만 차단(GPIO 역공급), 저전류 CBTLV 스위치(검토한 부품의 더 큰 누설 한계)였다. 선택한 U701은 TSSOP20 body4.4×6.5mm이고 신호 배선·courtyard 면적 검토가 필요하다. 6보드에서102개 실장 증가다. 부품 단가·JLC재고·조달/실장 비용은 아직 견적하지 않았으므로20만원 목표 합격이라고 하지 않는다.
+
+**최종 검사 결과:** KiCad10.0.5 ERC0, 전체 native핀/정적 보존·footprint 대조2868개 통과. 전원 경계 모델16상태/산술 포함38개, 기존 재승인 모델27개, E9 회귀382개와 IOC231개/오류주입7개 통과. 첫 native ERC의 U703 QOD/OUT 직결 오류는 제조사가 허용한100Ω 경유 방전 방식으로 수정했다. 검사 설정·제외를 바꿔 숨기지 않았다. 엔코더 시트의 겹친 라벨도 정리하고 최종11시트 SVG를 생성했다. 최종 결과·파일 해시·중간 실패는 [E12 증거](../verification/e12/E12_AUDIT_EVIDENCE.json)에 결속했다. 전원 상태 계산은 이상 논리/산술 검토이며 SPICE·시제품 측정이 아니다.
+
+**남은 설계와 수락:** USB-only 엔코더/DRV reference 부하는 분리했으나 ROM DFU suspend 동작·전체 최대전류/돌입·TPS731 입력제거 역류·TPS2116 전환/누설은 아직 닫히지 않았다. TPS22916/LM66100도 활성 역류 임계·과도를 확인하지 않고 추가하지 않았다. CAN은 SYS의 기본 standby를 유지한다. [TCAN3413 규격](https://www.ti.com/lit/ds/symlink/tcan3413.pdf)의85°C standby 합산상한15µA는 TXD=STB=VIO 등 지정조건일 때 값이며, ROM 실제핀 상태·CAN외부 구동까지 합격한 결과가 아니다. DRV의 남은 SPI/PWM/fault/전류출력과 모든 전원 경계도 별도 검토한다. F1/TVS/L1·회생/열·실제 MLCC MPN/유효C, firmware, PCB 동기화와 실측 수락은 미완료다.
+
+<a id="e13-review"></a>
+## 14. E13 — USB 입력 검토, 실제 부품과 관절 전원선 기준
+
+**부모: PWR-01~05, USB-02~04, UI-01, MFG-01, COST-01 / 2026-09-19.** 사용자가 USB 전원 검토와 부품 검토를 지시했고, 미정인 DC 전원선 굵기·길이는 설계자가 판단하도록 맡겼다. 이 절의 전선·전류·길이는 그에 따라 정한 **설계 기준안**이며 모터 실측 정격이나 통전 승인이 아니다. [E13 회로](../verification/e13/candidate/stm32G474.kicad_sch)는 12시트164개 기능 심볼, E12 대비 실장4개 추가다. 전기 연결 변경은 U601.1/3와 C601.1을 USB_LDO_IN으로 옮긴 3핀이다. [검사 증거](../verification/e13/E13_AUDIT_EVIDENCE.json), [계산 입력·결과](../verification/e13/power-review.json). E12 CAD/검사와 당시 전원·요구·핀맵 원장은 별도 보존했다.
+
+### USB 전원 경로와 선택
+
+`J6 VBUS → U801 LM66100 → USB_REV_SAFE → U802 TPS2553 → USB_LDO_IN → U601 TPS70933 → USB_3V3 → U602 → SYS`이다. USB 감지 Q501과 ESD U501은 커넥터의 원래 VBUS를 본다. USB 연결 중 모터 금지·새 PB6 상승 재승인·주변부 격리는 E12 그대로다.
+
+| 대상 | E13 선택/실제 연결 | 판단 |
+|---|---|---|
+| U801 | LM66100DCKR, SC70-6; IN1=VBUS, CE3/OUT6=USB_REV_SAFE, GND2, NC4/ST5 미사용 | 호스트 방향 역류 차단 추가. R801=22k로 커넥터 VBUS 방전. C501은 입력 바이패스 |
+| U802 | TPS2553DBVR, SOT23-6; IN1/EN3/ILIM5=USB_REV_SAFE, OUT6=USB_LDO_IN, GND2, FAULT4 미사용 | ILIM을 IN에 연결한 50/75/100mA 최소/전형/최대 전류 제한. C801=100nF 입력 바이패스 |
+| U601 | TPS73133 → **TPS70933DBVR**; IN1/EN3=USB_LDO_IN, GND2, NC4, OUT5=USB_3V3 | 핀4는 NR가 아니라 NC. 저전류 LDO로 변경하고 TPS731의 EN=VIN 잔류 게이트 전하 조건을 제거. 제조사 핀표에 맞는 프로젝트 심볼 사용 |
+| R505/R607 | 10k → **47k 1%**, 풋프린트 유지 | USB 감지와 CLEAR의 LOW 유지 전류 합을 3.3V에서 약0.520mA 절감. HIGH 노드별 누설 예산은 약16.2µA(3.17V 공급,2.4V 이상 기준). 실제 누설·상승시간 시험 필요 |
+| C601/C602 | C601=GRM188R71C105KA12D,1µF16V0603. C602=GRM21BR71A475KA73L,4.7µF10V X7R **0805** | C602는0603에서 변경. TPS709의 유효 출력용량1.5µF 이상/47µF 이하와 ESR0~0.2Ω 조건을 모델·조달로 확인 |
+
+근거: [LM66100 표6.5·RCB](https://www.ti.com/lit/ds/symlink/lm66100.pdf), [TPS2553 표7.5·핀표](https://www.ti.com/lit/ds/symlink/tps2553.pdf), [TPS709 표6.5·7.3.4·8.1.1](https://www.ti.com/lit/ds/symlink/tps709.pdf). TPS709도 reverse 수치10nA는 전형값이고 OUT<1.8V에서는 역류 가능성이 있어 U801을 함께 쓴다. 대안인 TPS731 유지보다 대기부하와 enable 의존성을 줄이지만, TPS709의 전압여유와 출력 커패시터 조건을 추가로 만족해야 한다.
+
+**정상 사용 전류는 커넥터 기준45mA 이하를 설계 목표로 설정한다.** MCU/DFU에40mA, 나머지 표시·아날로그·로직·손실에5mA를 할당한다. 이는 ROM의 전 온도 최대전류를 증명한 값이 아니다. U802 최소 제한50mA까지 여유를 둔 운용 조건이며 실측 초과 시 합격 불가다. 하드웨어가 커넥터 총전류를 정확히100mA 이하로 막는다는 표현도 틀리다. 스위치 최대100mA에 입력 IQ·R801·감지분압을 더하면 약100.387mA 비교값이다. CAN은 standby, D3는 필요한 때만 구동하고 USB-only에서 FOC/CAN 정상 운전을 실행하지 않는다.
+
+- 커넥터4.35~5.25V 검토,50mA에서 두 스위치 최대저항 비교 전압강하12.75mV. LDO 입력4.337V와 TPS70933의50mA dropout 최대650mV를 비교하면3.333V 출력에 약0.354V 여유다. 저항 사양 시험전압과 실제4.35V의 차이, 배선 및 동적 강하는 실측 대상이다. 45mA/5.25V의 LDO 손실 예시는87.75mW, 데이터시트 RθJA212.1을 쓴 상승 예시는18.61°C다. 실제 PCB 열 검증을 대신하지 않는다.
+- 입력 직접 바이패스는 C501+C801 명목0.2µF, +10%와5.25V에서 약1.155µC다. C601 이후 벌크는 U802 뒤에 있다. 하류30µF 예시와45mA 부하를 최소50mA 제한으로 충전하면 약20.85ms가 필요할 수 있다. 무부하 rise time만으로 돌입 합격 처리하지 않는다. USB 전류 파형·열거·brownout을 함께 시험한다.
+- U801 역누설8µA 조건과 R801+1%만 계산하면 VBUS 잔류는0.178V 이하. 이는 해당 소자 지정조건 비교이며 전체 ESD/PCB/데이터선 누설이나 제거 과도의 보증이 아니다. 역류 차단 활성 전류0.5A 전형/1A 최대를 **허용 연속 역류 또는 역류0A**로 해석하지 않는다.
+- USB suspend 허용2.5mA는 [USB-IF ECN](https://compliance.usb.org/index.asp?UpdateFile=Electrical)을 따른다. 보수적 저항/LED 계산과 부품별 할당의 합은 MCU 제외 약2.072mA, MCU 잔여약428µA다. 이 합은 제조사 최대값만의 합산이 아니므로 적합성 증명이 아니다. [AN3156](https://www.st.com/resource/en/application_note/an3156-how-to-use-usb-dfu-protocol-in-bootloader-on-stm32-mcus-stmicroelectronics.pdf)에 ROM suspend 소비전류 합격 근거가 없어 **ROM DFU의 suspend/resume는 여전히 미검증**이다. ROM 복구 요구는 유지하고, 실패하면 suspend를 처리하는 USB 업데이트 firmware 또는 전원 설계를 다시 검토한다.
+
+### 관절 DC 전원선과 분기 보호
+
+**분배기에서 각 관절까지 독립적인 +/GND 한 쌍, 각 도체 구리1.5mm², 편도1.5m 이하**로 설계한다. AWG16은 약1.31mm²이므로1.5mm²와 동일 규격으로 주문하지 않는다. AWG만 제공되는 공급처는 단면적/저항 조건을 별도로 대조한다. 도체저항20°C에서14.3mΩ/m 이하, 절연105°C 이상·60VDC 이상을 조달 조건으로 둔다. 가동부는 제조사가 반복 굽힘 또는 필요한 비틀림을 규정한 케이블을 사용하고 해당 최소 굽힘반경·수명 조건을 따른다. 단순히 '실리콘 연선'이라고 적힌 전선을 로봇용 수명 보증품으로 간주하지 않는다. 특정 케이블 MPN·경로·기구 간섭은 PCB/기구 배치 때 확정한다.
+
+전류 기준은 **관절 DC 입력6A RMS 이하**, 피크10A/100ms 이하이며 피크 반복도6A RMS 예산 안이어야 한다. 예를 들어10A를10% 반복하면 나머지90%는약5.375A 이하로 제한한다. 외부 케이블 주변50°C 이하, 도체80°C 계산, 절연105°C 조건을 먼저 검토한다. 실제 묶음·커버 안 온도상승으로 재검증한다. 전선 규격만으로 허용전류 합격을 선언하지 않는다. 모터 상전류5A RMS와 DC6A는 다른 값이다. 최대 변조·역률1 이상식에서는5A 상전류가 DC약6.124A에 해당하므로 해당 운전점은 전압/전력에 맞춰 약4.90A RMS 이하로 낮춰야 하며 손실까지 더하면 여유가 더 필요하다. 6축 모두6A를 동시에 쓰는 조건은 LRS-350-24 한 대의14.6A 예산을 넘는다.
+
+왕복3m,20°C 최대저항과 구리 온도계수0.00393/°C를 사용하면80°C 왕복저항 약53.02mΩ. 전선만6A에서0.318V/1.909W,10A에서0.530V다. 커넥터·퓨즈·접속부 왕복20mΩ 추가 예산을 포함하면 각각0.438V/0.730V, 연속6A에서12V의3.65%·24V의1.83%다. 이20mΩ는 확보해야 할 접속저항 예산이다. 길이 초과·추가 커넥터·밀집 배선 때 재계산한다.
+
+F1은 **SCHURTER3403.0284.23, UMT-H10A T,125VDC/1500A 차단 후보**로 변경했다. 30A 보존값을 새 보호 선정으로 쓰지 않는다. [제조사 도면·곡선](https://www.schurter.com/en/datasheet/typ_UMT-H.pdf)에 따라 패드3.75×5.6mm, 내측 간격10mm의 새 local footprint를 만들었다. 본체15.4×5.35×5.35mm로 기존보다 커지므로 PCB 배치에서 면적·높이를 반영한다. 제조사의0.60×정격/70°C endurance 조건은6A 기준 선택의 비교 근거다. 20A에서 최대120초 pre-arcing,100A에서10~100ms이므로 반도체의 빠른 단락 보호를 대신하지 못한다. 제조사10A 시험 동박은 폭7.5mm/두께140µm로 현재 미정 적층과 다르다. 실제6A 패드 온도·열영향·돌입 I²t·아크 차단·PSU hiccup 및 다른 축 벌크 방전 검증 전 보호 합격은 아니다.
+
+**보드 위 F1은 그 앞의 전원선 단락을 보호할 수 없다.** 분배기 각 출구에도58VDC10A 분기 퓨즈가 필요하다. 후보는 [Littelfuse891,10A LOW PROFILE MINI](https://www.littelfuse.com/assetdocs/littelfuse-datasheet-891-lp-mini?assetguid=748f2a1b-6fd1-43cb-b900-7178f45585a0)와58VDC 이상 대응 홀더다. 32V 일반 자동차 퓨즈/홀더를 그대로 대체하지 않는다. 분배기 출구 회로·홀더는 **외부 P5 후속 반영 대상**이며 현재 P5에 존재한다고 주장하지 않는다. PSU가 제한/히컵하면 두 퓨즈 중 하나가 신속히 끊어진다고 보장할 수 없고, 선택 차단 및 반복 고장 에너지는 별도 시험한다. 최초 저전류 시험은 검증된 전자식 전류 제한을 사용한다.
+
+### 인덕터·커패시터·표시·TVS 검토
+
+| 대상 | 선정 결과 | 계산/조달 수락 조건 |
+|---|---|---|
+| L1 | **Coilcraft XAL5050-223MEC22µH**, 새 KiCad XAL5050 footprint | 기존LPS4018 대신 채택. Isat3.6A는25°C에서30% L저하 전형값이며 DRV 제한1.7A와 비교비약2.12. 구품의10% 포화 수치와 같은 정의가 아님. 최대DCR99.7mΩ,5.48×5.68×5.1mm. 고온·과도와기구 검토 필요 |
+| C22 | **GRM32ER71C226KE18L22µF16V X7R1210** | 10µF0805에서 변경. 유효10µF 이상을 설계 목표로 두고 공차−10%·온도−15%·aging할당−10% 후 DC bias 잔존율≥66.1% 필요. 제조사 곡선으로 확인 전 정격 검토 완료가 아님 |
+| C_IN1,C_BUS3/7/9 | **GRM32ER71H475KA88L4.7µF50V X7R1210** | 실제 MPN을 필드에 기록. VMOT24/30V DC bias·리플·높이 최대2.7mm 대조 필요 |
+| C_BUS1/4/5/6 | **Panasonic EEHZV1H121P120µF50V**,4개 유지 | 기존 선정 유지, MPN 필드 명시. 명목480µF는 지속 회생 에너지 흡수 대책이 아님. ripple/수명과 케이스 온도 검증 필요 |
+| D2/D3 | **Kingbright APT2012LZGCK**,0805 | 저전류 green 후보 명시.2mA에서광도최소50mcd, VF2.2~3.0V. R13=10k/R14=1k 유지. 그보다 낮은 실제 전류에서 뚜껑 통과 밝기는 미검증. D3 시험 점멸 firmware도 미구현 |
+| D_TVS1 | **Littelfuse SMCJ28A** 제조사 고정 | 유지 후보.28V는standoff,규정 pulse clamp는45.4V. 지속 제동 소자 아님.50V커패시터 여유와 배선 기생성분·실제 에너지 시험 필요 |
+| D1, Q1~Q6 | SS2FH6 / CSD18540Q5B 유지 | 60V 내량을 명목24V와만 비교해 승인하지 않음. 링잉·열·SOA와 외부 클램프 조건 검증 유지 |
+
+L1 정상 비교 계산은L−20%,400kHz 가정,출력3.43069V,부하250mA에서12/24/30V 입력 피크약0.424/0.459/0.466A, 최대DCR 구리손실7.2~7.8mW다. 코어손실·주파수공차·고온 단락 파형까지 포함한 보증 계산이 아니다. 근거는 [Coilcraft 선정표](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal50xx/xal5050-223/), [DRV8323R](https://www.ti.com/lit/ds/symlink/drv8323r.pdf), [C22를 명시한 TI BOM](https://www.ti.com/lit/pdf/tidm646), [Murata1µF·4.7µF 제품 규격 목록](https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2506.ashx?cvid=20250805040438000000&la=ko-kr), [LED 제조사 규격](https://www.kingbrightusa.com/images/catalog/SPEC/APT2012LZGCK.pdf)이다. TI BOM은 MPN/명목규격 근거이며 현행 공급성이나 DC bias 보증 자료의 대체가 아니다.
+
+**비용·대안:** 추가 U801/U802/C801/R801은 보드당4개,6장24개다. U601/F1/L1/C22/C602/D2/D3는 교체다. 외부 분기퓨즈/홀더6세트와 케이블은 별도 비용이다. 큰 퓨즈는 차단 용량, 큰 인덕터는 제한전류와 포화 여유 때문에 선택했다. 작은 125V/50A 차단 fuse나 더 낮은 Isat 인덕터로 가격만 보고 대체하지 않는다. 실제 JLC 재고·실장 옵션·견적은 조회/확정하지 않았으므로6장20만원 목표 달성도 미확정이다.
+
+### 제작 전 남은 판정
+
+회로 파일·정적/핀·native ERC 검증과 실물 합격을 구분한다. 다음 항목은 검토 결과 남은 조건이며 '다음에는 부품만 보면 끝'인 상태가 아니다.
+
+1. **USB:**4.35/5.25V, 양방향 케이블, USB-only/DC-only/동시/탈착/천천히 상승·하강에서SYS3.0~3.6V, 정상전류≤45mA, MCU reset/열거/쓰기검증/복구, 커넥터 역류와 U601 IN/OUT 과도 파형 확인. 전체 inrush는 USB-IF 시험 방식으로 판정. suspend는 커넥터≤2.5mA와 resume/DFU 복구를 확인한다.
+2. **부품/전원선:** C602 유효≥1.5µF·C22 목표≥10µF 모델과 공급성, 퓨즈/케이블/커넥터 온도·장단락/돌입·회생 경로, DC 인덕터 기동·단락·고온, D2 가시성 검증. 실제 BOM·PCB 배치·동박/높이·비용 확정 필요.
+3. **외부/firmware:** 분배기 출구 보호 구현, 공통 P5의 기존 보호 미완료, 꺼진 DRV I/O 전체 주입 검증, USB suspend/전류 제한 운용, ADC17.5 환산과 invalid 처리, 재승인·모터/입력전력 제한 코드. S3 PCB/IOC는 변경하지 않았다.
+
+<a id="e14-review"></a>
+## 18. E14 제조사 자료·실효 용량·전원 경계 검토 — 2026-09-19
+
+상위 PWR-01~05, USB-02~04, MCU-01, PCB-01, MFG-01, COST-01. [E14 회로](../verification/e14/candidate/stm32G474.kicad_sch), [검증 원장](../verification/e14/E14_AUDIT_EVIDENCE.json), [재실행 가능한 계산](../tools/check_e14_power.js), [계산 결과](../verification/e14/power-review.json)를 따른다. E13의 당시 문서·CAD·증거는 E14의 preserved-e13.json과 사본으로 보존한다. 아래는 E13의 400kHz 가정·미확인 MLCC 선택·USB 절전 예산 해석을 보완하며, 과거 결과를 소급해 합격으로 바꾸지 않는다.
+
+### 실효 커패시턴스와 실제 회로 변경
+
+Murata SimSurfing의 **Precise / 3.6V DC / 10mVrms / −40~85°C** 온도 곡선을 CSV로 저장했다. 각251개 표본 중 최솟값에 공차0.9 × aging 할당0.9 × 모델 여유0.9를 곱했다. 전압과 온도가 이미 결합된 곡선이므로 별도의 X7R 0.85 온도 계수는 중복 적용하지 않는다. 이 값은 설계 비교값이며 제조사의 보증 최솟값이나 수명 검증값이 아니다. 현재 U701의 동작 범위를 고려한 전자부품 검토 범위이고, 보드가 −40~85°C에서 구동/방열 승인됐다는 뜻은 아니다.
+
+| 회로 | E14 선정 / 제조사 모델 최솟값 | 여유 적용 / 판단 |
+|---|---|---|
+| C602 | **GRM21BR71C475KE51L**,4.7µF16V X7R0805. 최저2.289µF@−40°C | **1.669µF**, TPS709의1.5µF 조건 대비 약11.3% 여유. 기존 GRM21BR71A475KA73 모델은 생산 종료 예정 표시여서 교체 |
+| C22+C802 | **GRM32ER71C226KEA8L**,각22µF16V X7R1210. 각 최저12.384µF@−40°C | 한 개9.028µF로 설계 목표10µF에 부족. **두 개 병렬18.056µF**로 변경. 명목합44µF |
+| C602 ESR | 3.6V/−40°C 모델,98.76kHz에서약0.0368Ω | TPS7090.2Ω 비교 조건 아래. 이 한 주파수 표본을 전 주파수/전 온도 보증으로 해석하지 않음 |
+
+데이터: [C602 온도곡선](../verification/e14/sources/C602-temperature-3p6V-10mVrms.csv), [C22 온도곡선](../verification/e14/sources/C22-temperature-3p6V-10mVrms.csv), [C602 ESR](../verification/e14/sources/C602-esr-3p6V-minus40C.csv), [구품 lifecycle](../verification/e14/sources/C602-old-lifecycle.csv). 제조사 [SimSurfing](https://ds.murata.com/simsurfing/mlcc.html), [C602 정식 제품](https://pim.murata.com/ja-jp/pim/details/?productCategoryId=ceramicCapacitorSMD&partNum=GRM21BR71C475KE51%23), [C22 정식 제품](https://pim.murata.com/ja-jp/pim/details/?productCategoryId=ceramicCapacitorSMD&partNum=GRM32ER71C226KEA8%23). 모델 선택 제품은 생산 중으로 표시됐지만 JLC 재고/견적까지 확인한 것은 아니다. E13 C22 KE18은 현행 모델 검색에서 찾지 못했으며 이를 단종 확정으로 해석하지 않는다.
+
+[TPS709 §8.1.1](https://www.ti.com/lit/ds/symlink/tps709.pdf)의 실효1.5~47µF/ESR0~0.2Ω 요구를 적용한다. C602 nominal +10%/온도+15% 비교는5.95µF로 상한 이내다. USB 입력4.35~5.25V와45mA 예산은 유지한다. C802는 DC BUCK 출력에만 추가되므로 USB 직접 돌입 용량으로 더하지 않는다. DC 기동 충전·루프 응답은 다시 실측해야 한다. 전력단의50V MLCC·전해 ripple/수명과 입력 클램프는 이 두 출력 커패시터 모델로 검증한 것이 아니다.
+
+### 벅·인덕터 및 퓨즈 검토
+
+[DRV8323R §7.5](https://www.ti.com/lit/ds/symlink/drv8323r.pdf)의 벅 주파수는 **595/700/805kHz(min/typ/max)**다. E13의400kHz 가정을 정정했다. 출력FB0.747~0.782V,33.2k/10k각±1%로 정상 출력 범위3.178~3.431V. L−20%,250mA 부하,595kHz,다이오드0.9V/스위치 강하0V 비교에서 입력12/24/30/45.4V를 계산한다. 마지막45.4V는 TVS 규정 펄스 클램프 비교이며 연속 운전 허용값이 아니다. 상세 피크·손실은 계산 JSON을 따른다. 동박손실은25°C DCR 기준이고 코어손실·레이아웃 링잉은 미포함이다.
+
+DRV가 외부 소자 선정에 참조하는 [LMR16006 §9.2.2.3](https://www.ti.com/lit/ds/symlink/lmr16006.pdf)의 식을 적용했다. Ceff18.056µF에서250mA 부하 변화 첫2주기 전압강하 약46.5mV, 인덕터 저장에너지에 의한 부하 제거 상승 약13.3mV다. 이는 루프 전체 과도 응답을 시뮬레이션한 값이 아니다. 44µF 명목은 제조사의4.7~100µF 시작 범위에 들어가며 ECO/최저·최대 부하/기동에서 실측한다.
+
+L1 **XAL5050-223MEC**의 [제조사 도면](https://www.coilcraft.com/getmedia/49bc46c8-4b2c-45b9-9b6c-2eaa235ea698/xal50xx.pdf)과 KiCad land를 대조했다. 패드1.18×4.70mm,중심간격3.31mm 일치. body 최대5.48×5.68×5.1mm를 기구/높이에 적용한다. 권선 시작 표시를 SW 쪽으로 배치한다. DCR최대99.65mΩ,3.6A 포화는25°C/30% L감소 **전형값**이다. DRV1.7A 제한도12V/25°C 조건이므로 둘의 비2.12를 고온 단락 보증으로 쓰지 않는다.
+
+F1 **3403.0284.23/10A**의 [UMT-H 데이터](https://www.schurter.com/en/datasheet/typ_UMT-H.pdf)에서10A 전압강하73mV전형을 사용하면 등가7.3mΩ,6A 손실 비교0.263W다. 서로 다른 온도/전류의 환산 예시다. **180A²s는100A에서의 전형 melting I²t**이며 모든 고장에 대한 최대 차단 에너지가 아니다. 20A pre-arcing 최대120초의 직사각형 예시는48,000A²s다. 12.5A에서1시간 이상 견디는 조건도 있으므로10A 퓨즈가6A 설계 전원선을 항상 신속하게 보호한다는 주장은 성립하지 않는다.
+
+따라서 보드 F1은 백업 후보를 유지한다. 실제 도체/절연/커넥터·동박 허용 I²t, 소스 단락전류/히컵, 퓨즈 **전체 clearing** 자료와 선택 차단을 맞추기 전 보호 선정은 미완료다. 분배기 출구 퓨즈는 필요하지만 그것만으로 충분하지 않다. 외부 P5에서 각 분기 전자식 제한/유지 차단 또는 동등한 검증 가능한 보호를 선정해야 한다. MCU의6A 운용 예산을 케이블 고장 보호로 대체하지 않는다. 10A 제조사 시험 동박7.5mm폭/140µm 조건과 현재 PCB의 차이를 열 설계에서 해결한다. F1/케이블/커넥터 실측 온도와 DC 차단 조건 확인 전 고전류 운전·주문 승인 없음.
+
+### USB-only에서 꺼진 DRV 핀 검토와 보완
+
+| 경로 | 문서·연결 확인 / E14 판단 |
+|---|---|
+| PWM6개,SDI,SCLK,nSCS,ENABLE,CAL | DRV Fig8-22의 GND 기준 clamp/입력저항과 디지털 권장0~5.5V를 확인. 일반적인 상부 DVDD diode라고 가정해2개 버스 스위치를 추가하지 않음. **VM=0의 최대 Ioff는 데이터시트에서 보증되지 않음** |
+| SDO,nFAULT | Fig8-25의 open-drain/GND clamp, SYS pull-up 유지. [TI 공식 답변](https://e2e.ti.com/support/motor-drivers-group/motor-drivers/f/motor-drivers-forum/889155/drv8323-disconnect-vm-while-vdrain-is-still-connected-to-power)은 VM off에서3.3V SDO/VREF가 손상을 주지 않는다는 보조 근거. 모든 핀의 누설0 또는 임의 전원 순서 보증으로 확대하지 않음 |
+| DVDD | native 연결은 **U2.36↔C18.1만**. 외부SYS 공급 없음. [TI의 DVDD 외부급전 금지 설명](https://e2e.ti.com/support/motor-drivers-group/motor-drivers/f/motor-drivers-forum/977866/drv8323-power-the-drv8323srtat-through-the-dvdd-pin-3-3v-from-an-external-source)에 부합 |
+| VREF | E12의U703 차단/QOD와R710 방전 유지. USB/reset/DC불량에서OFF. 전원과 CSA 출력의 과도 순서는 오실로스코프 검증 대상 |
+| SOA/B/C→PC0/1/2 | **R802/R803/R804 각100k±1%를 CUR_U/V/W→GND에 추가**. MCU측100Ω/1nF 필터 유지. [STM32 DS12288 표13·54](https://www.st.com/resource/en/datasheet/stm32g474re.pdf)의PC0/2 FT_a,PC1 TT_a와최대150nA 비교값에 추가 누설1µA를 할당하면약0.116V. DRV SOx의VREF+0.3V 조건 대비 여유. 실제DRV off누설 보증이 아닌 조건부 계산 |
+
+100k 부하는 nominal 전달비100000/100100≈0.999001,약−0.1%다. 전류 gain/offset 보정에 반영하고 세 핀은 analog/high-impedance·pull-off로 유지한다. 저항은 잘못된 GPIO 출력 설정을 차단하지 않는다. USB 서비스·reset·DC불량에서는 전류값도 **invalid**로 처리한다. PC3의17.5 환산·invalid 계약은 유지한다. 물리 핀과 IOC 배정은 변경하지 않았고 firmware 구현도 이번 범위가 아니다.
+
+**USB suspend 예산은 미완료다.** E13의 MCU 잔여428µA를 확정 여유로 인용하지 않는다. DRV bias 경로/ROM GPIO 상태가 완전히 합산되지 않았다. 예를 들어 powered-DRV의5V HIGH 입력최대70µA를9개에 적용한 민감도 예시만 더해도 MCU 제외2702µA로2.5mA를 넘는다. 실제3.3V/VM=0/ROM 상태 전류라는 뜻은 아니다. ROM entry/DFU/suspend GPIO와 소모전류를 측정하고 필요하면 서비스 전원/firmware를 재설계한다. ST AN2606 원문 다운로드는 timeout으로 전체 핀 표의 신규 로컬 검증을 마치지 못했다. 기존 DFU 요구를 구현·실측 완료로 바꾸지 않는다.
+
+### PCB로 넘기는 조건과 수락 시험
+
+**관절 보드의 E14 사본 동기화·부품 공간 배치 검토는 진행 가능하다. 전체 회로/보호/USB 적합성 및 제작 승인은 아직 아니다.** F1동박/높이, L1방향, C22+C802로컬 귀환, 새저항3개를 PCB에 반영해야 한다. 고전류 배선 확정 전 실제 적층·전선 접속·소스 보호 계약을 닫고, 주문 전 BOM/실장/DRC/기구/비용을 검증한다. S3의 기존 부분 배선은 이번에 수정하지 않았다.
+
+| 남은 시험/설계 | 조건과 판정 |
+|---|---|
+| USB 전류·전원 전환 | E13의4.35~5.25V/45mA정상·2.5mA suspend/SYS3.0~3.6V 요구 유지. ROM 부팅·쓰기검증·resume·양방향 케이블·DC동시/탈착/느린 ramp 확인. 전형 모델/한 온도만으로 닫지 않음 |
+| off-domain pin/rail | 모터분리·전류제한 상태에서USB-only,DC+USB,reset,DC제거 및 재인가. VM/DVDD/BUCK/DRV_VREF와SOx/PWM/SPI를 측정. SOx≤VREF+0.3V, ENABLE LOW, 의도하지 않은 rail 기동 없음. off누설이 할당을 넘거나 rail이 살아나면 추가격리 검토 |
+| 벅/MLCC/L1 | 저온·상온·고온,12/24/30V,무부하~250mA예산에서 startup/ripple/load step, saturation/온도 확인. 3.6V는 모델 검토 상한이며 transient허용을 자동 보증하지 않음 |
+| 분기/퓨즈/케이블 | 외부P5 설계에서 최약부의 허용에너지·최고온도를 정하고 PSU 제한/히컵·부분단락·완전단락·벌크 방전의 전체 clearing과 대조. 보드F1앞 케이블은 소스측 보호로 다룸 |
+
+**비용·대안:** E14는 C8021개+저항3개,보드당4개/6장24개 추가이며 C22/C602는 교체다. 22µF 한 개를 유지하는 안은 선택한 여유 기준에 부족하고, 다른 MLCC한 개로 줄이는 안은 해당 제조사 모델을 다시 검토해야 한다. 큰22µF 두 개는 현재1210 크기와 여유 근거를 명확히 한다. 실제 견적 미조회로6장20만원 충족은 미확정이다. 시험 이후 필요한 추가격리·분기보호 비용도 포함해야 한다.
+
+**검사 결과:** native ERC0,12시트SVG, native 넷리스트와 정적 핀 연결3263개 검사, 계산/모델조건31개 통과. 제조사 F1/L1도면과 바뀐 MCU/DRV/USB전원 도면을 육안 확인했다. 회귀 결과·원본 보존 hash·live 반영은 E14 원장이 소유한다. ERC 규칙을 추가 제외하지 않는다.

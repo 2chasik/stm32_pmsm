@@ -1,0 +1,14 @@
+{
+  "status": "FAIL_FINAL11_EVIDENCE_REQUIRED",
+  "pass": false,
+  "checks": 18,
+  "counts": null,
+  "remaining": null,
+  "gateBranches": null,
+  "errors": [
+    "pinnedHash:README.md"
+  ],
+  "qualified": false,
+  "routingComplete": false,
+  "fabricationReady": false
+}

@@ -151,11 +151,11 @@
   "inputs": [
     {
       "path": "AGENTS.md",
-      "sha256": "5a486a8ea1c945b52ccf67c08bfab40c18b21ba6d149f4a7d036b3ae0443ec02"
+      "sha256": "922f5b4142655e08574b424a38aa93fcb1642d18170eaa3cfddca995fd96f886"
     },
     {
       "path": "README.md",
-      "sha256": "dcdd2b171777ae55d7619a52f2a95566f89e090885e97cf39516e14c24acaa2a"
+      "sha256": "3ae7e2ddabe0657154d508f085251975bfb617acd8c4658d28498fa8ff3babbe"
     },
     {
       "path": "docs/DECISIONS.md",
@@ -163,11 +163,11 @@
     },
     {
       "path": "docs/HANDOFF.md",
-      "sha256": "3129ff4663cacf3ef43b9f845071977d2247bd8dcf7a9edc984a868c1b970c91"
+      "sha256": "a85ce55885dc9d43a2f469be12dc2c561498b3c78ea1b0996e5da6e4a415f10e"
     },
     {
       "path": "docs/PROJECT_STATUS.md",
-      "sha256": "0968cf1d24fa3229c481df4f5f63f9f569d3f4375ae464d301dd384a7d7a1906"
+      "sha256": "0a085d094f74850468b4a17b84e8fe18ad67fe2de23d3f559567e3b91746532f"
     },
     {
       "path": "docs/README.md",
@@ -179,11 +179,11 @@
     },
     {
       "path": "docs/WORK_HISTORY.md",
-      "sha256": "d961bbfde9ecf2bad174286b5781e76a155be868f84a32b6675feea0f5594e0d"
+      "sha256": "0d2a1286f9ec2681dc72ed40307178f5ce7bc486a3c364aa599e5c52f3c1939b"
     },
     {
       "path": "hardware/controller/README.md",
-      "sha256": "c726f22a7085234c851e85ffdaeb0f7b16f45c4299ded5852318f030ae50cde6"
+      "sha256": "cb8bb4b9c2085b7a78cc78e52bfb10b390545ea1a2f1e0f7798ada49ebbad6d7"
     },
     {
       "path": "hardware/controller/archive/s3_draft10a/ARCHIVE.md",
@@ -211,7 +211,7 @@
     },
     {
       "path": "hardware/controller/tools/README.md",
-      "sha256": "19e772351ef26dbcdb2cfee4dc9b5ff03fa8caeee7a482982740b152ee35c443"
+      "sha256": "36a1ee3729f30d58ca55ecef545a994fe2c98cfa7439c5c99db4ffaaa9400189"
     },
     {
       "path": "hardware/controller/tools/apply_routing_plan.py",
@@ -575,11 +575,11 @@
     },
     {
       "path": "docs/VISUAL_OVERVIEW.md",
-      "sha256": "65a1cd9e8bd0a358763558bc37921494f049b9b9bdb083fe012f9fad0ea2e028"
+      "sha256": "87a0eeb753a37203ae8f5a33aeffe49d18492460f723c0eaf813cb903ac3a0cc"
     },
     {
       "path": "docs/PROJECT_CHARTER.md",
-      "sha256": "786b5d38d3ab6820100a35538dbe7243787e145a83f140bf0047524ccc944deb"
+      "sha256": "35065667e20f65d307bea3c6852bffff52a2dc2fc8d7f7bf199bba6510b6b685"
     },
     {
       "path": "docs/SYSTEM_ARCHITECTURE.md",
@@ -587,11 +587,11 @@
     },
     {
       "path": "hardware/controller/docs/REQUIREMENTS.md",
-      "sha256": "7c005d79d71bd41a8d28a0583e3ac89ce2043fb843b8a6ed984d46370d76215e"
+      "sha256": "303eac04c0b73640c6ab4b0e51a552cac49a2cb18383a44c6f010b3afecd99c6"
     },
     {
       "path": "hardware/controller/docs/POWER_DESIGN_24V.md",
-      "sha256": "601a677812fd8734e2c1d42613d7e1950659aceb32aada7f47aa19c3ac3c58a3"
+      "sha256": "a7f81e2e553000afa48c36b236a9e5a30d518477dd3c52ea288833407acce128"
     }
   ],
   "preservedInputs": [
@@ -793,5 +793,90 @@
     "publicationRequested": true,
     "publicationTarget": "origin/main",
     "publicationRecord": "docs/WORK_HISTORY.md#requirements-env-publication"
+  },
+  "liveViewSetup": {
+    "date": "2026-09-19",
+    "scope": "Local tooling and environment documentation only; candidate11, IOC and native qualification reports unchanged.",
+    "owner": "hardware/controller/tools/README.md",
+    "commit": "6e17e274a56696a4b812a3b531eabce5b144c6e4",
+    "cadChanged": false,
+    "published": false,
+    "checks": [
+      "PCB IPC marker create/remove and memory restoration",
+      "Schematic file change, SVG refresh and byte restoration",
+      "Loopback preview and launcher reuse",
+      "904 documentation checks"
+    ]
+  },
+  "e10Review": {
+    "date": "2026-09-19",
+    "separateEvidence": "hardware/controller/verification/e10/E10_AUDIT_EVIDENCE.json",
+    "s3CadUnchanged": true,
+    "refreshedCurrentDocuments": [
+      "AGENTS.md",
+      "README.md",
+      "docs/HANDOFF.md",
+      "docs/PROJECT_STATUS.md",
+      "docs/WORK_HISTORY.md",
+      "hardware/controller/README.md",
+      "hardware/controller/tools/README.md",
+      "docs/VISUAL_OVERVIEW.md",
+      "hardware/controller/docs/POWER_DESIGN_24V.md"
+    ]
+  },
+  "e11Review": {
+    "date": "2026-09-19",
+    "separateEvidence": "hardware/controller/verification/e11/E11_AUDIT_EVIDENCE.json",
+    "s3CadUnchanged": true,
+    "refreshedCurrentDocuments": [
+      "README.md",
+      "docs/WORK_HISTORY.md"
+    ]
+  },
+  "e12Review": {
+    "date": "2026-09-19",
+    "separateEvidence": "hardware/controller/verification/e12/E12_AUDIT_EVIDENCE.json",
+    "s3CadUnchanged": true,
+    "refreshedCurrentDocuments": [
+      "docs/PROJECT_CHARTER.md",
+      "hardware/controller/docs/POWER_DESIGN_24V.md"
+    ]
+  },
+  "e13Review": {
+    "date": "2026-09-19",
+    "separateEvidence": "hardware/controller/verification/e13/E13_AUDIT_EVIDENCE.json",
+    "s3CadUnchanged": true,
+    "refreshedCurrentDocuments": [
+      "AGENTS.md",
+      "README.md",
+      "docs/HANDOFF.md",
+      "docs/PROJECT_STATUS.md",
+      "docs/WORK_HISTORY.md",
+      "hardware/controller/README.md",
+      "hardware/controller/tools/README.md",
+      "docs/VISUAL_OVERVIEW.md",
+      "docs/PROJECT_CHARTER.md",
+      "hardware/controller/docs/REQUIREMENTS.md",
+      "hardware/controller/docs/POWER_DESIGN_24V.md"
+    ],
+    "scope": "Only current Markdown hashes refreshed; historical native/CAD preserved. No new S3 native run."
+  },
+  "e14Review": {
+    "date": "2026-09-19",
+    "separateEvidence": "hardware/controller/verification/e14/E14_AUDIT_EVIDENCE.json",
+    "s3CadUnchanged": true,
+    "refreshedCurrentDocuments": [
+      "AGENTS.md",
+      "README.md",
+      "docs/HANDOFF.md",
+      "docs/PROJECT_STATUS.md",
+      "docs/WORK_HISTORY.md",
+      "hardware/controller/README.md",
+      "hardware/controller/tools/README.md",
+      "docs/VISUAL_OVERVIEW.md",
+      "hardware/controller/docs/REQUIREMENTS.md",
+      "hardware/controller/docs/POWER_DESIGN_24V.md"
+    ],
+    "scope": "Only current Markdown hashes refreshed; S3 CAD/native artifacts preserved, not rerun."
   }
 }

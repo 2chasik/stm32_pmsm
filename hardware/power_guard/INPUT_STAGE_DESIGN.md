@@ -1,5 +1,66 @@
 # P5 — 공통 입력 충전·차단 회로 초안
 
+<a id="p7-current"></a>
+## 현재 입력/분기 설계 — 외부 P7
+
+현재 CAD는 [candidate-final](verification/p7/candidate-final/power_guard.kicad_sch), 계산은 [check_p7_design 결과](verification/p7/calculations.json)다. 아래 P5/P6 값은 역사 자료이며 새 PCB에는 적용하지 않는다. 관절 PCB의 역사적 P7과 다른 모듈이다.
+
+공통 LM5069-1 한 개를 사용한다. 분기마다 Schurter3403.0284.23(10A T)와 STPS30M60SG-TR 귀환 다이오드를 둔다. 다이오드는 분기 퓨즈를 역방향으로 우회하므로 source 퓨즈가 열려도 회생 경로를 유지한다. 관절 F1/케이블/GND가 끊긴 경우에는 적용되지 않는다. 한 분기 단락이 전체 공통 차단을 일으키는 것을 허용하며, 퓨즈가 전원전자소자를 모든 고장에서 보호한다고 가정하지 않는다.
+
+| 설계량 | 선정 / 계산 결과 |
+|---|---|
+| 정상 전원 | 24V 설정, 정상 상한 예산25.2V. 12V는 별도 저에너지 시제품 시험 조건 |
+| 공통 전류 제한 | R30 4mΩ WSLP25124L000FEA. 초기1%+TCR150ppm/°C×75°C+load-life(1%+0.5mΩ)를 포함해 총±17% screen. 제한10.363~18.524A, 명목13.75A |
+| 배선 | igusCF9.15.02,2×1.5mm²/편도≤1.5m. 2심 부하21A@30°C×40°C계수0.91=19.11A>18.524A. 개별 배선/비번들/drag-chain 굽힘 조건 |
+| 전류 예산 | 첫 관절 DC6A RMS,10A/100ms(듀티 포함RMS6A 이내). 6축 총부하가 위 공통 한계를 만족해야 하며 6×6A를 공급하는 설계가 아님 |
+| 전압강하 | class6 1.5mm² 13.7Ω/km@20°C 검토점,100°C 환산 왕복0.0540Ω.6A에서 케이블만0.324V/1.945W. 접점/퓨즈 저항은 별도 열시험 |
+| Cdv | C31/C34/C35=GRM31C5C2A104JA01L, 각100nF5%C0G100V/1206. 총300nF, 실효±20%검토. X7R 바이어스 미정값을 재사용하지 않음 |
+| TIMER/PLIM | C30=10nF C0G, R31=82k. fault 충전0.282~0.897ms +turnoff≤1ms 설계 할당 |
+| 기동 | 총C≤5mF, charge중로직≤9W. 12/24/25.2/28V 등216조건에서 이상 ramp 제한 통과. PNP누설/루프 과도는 측정 대상 |
+| 열 | Q1~3=PSMN4R8-100YSE. base≤85°C, Zth그래프×1.2 screen에서 fault141.97°C/기동137.91°C. 실제 SOA·온도 합격을 대신하지 않음 |
+| clamp | D4=SMCJ26A-E3/57T, D5=STPS30M60SG-TR. reverse25.2V+TVS42.1V+배선2V=69.3V는 LM74700 differential70V와 비교한 예산. pulse 파형/온도/배선 초과 시 성립 안 함 |
+
+**분기 퓨즈만으로19A 이하 고장을 즉시 끊는다고 주장하지 않는다.** 전선의 지속 허용전류를 공통 최대 제한보다 높게 정한 것이 간소화 근거다. 공통 제한기 자체 고장, 단락 초기 bulk 방전, PCB/단자 발열, 서로 다른 분기 간 선택 차단은 별도 고장/열 조건이다. 실제 pulse peak에서 D5 전압은30A의VF규격을40A에 확대 적용하지 않고 측정한다.
+
+부품 근거: [igus 허용전류/온도 계수](https://www.igus.co.uk/flexible-cable/wiki/load-carrying-capacity), [Vishay WSLP 규격/land](https://www.vishay.com/docs/30122/wslp.pdf), [Murata Cdv](https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31C5C2A104JA01-01A.pdf), [Nexperia FET](https://assets.nexperia.com/documents/data-sheet/PSMN4R8-100YSE.pdf), [LM5069](https://www.ti.com/lit/gpn/lm5069).
+
+
+<a id="p7-layout-work-instructions"></a>
+## P7 파트별 배치·배선 작업 명세 / 2026-09-20
+
+**현재 산출물은 문서이며 P7 PCB를 배치·배선하지 않았다.** `verification/p7/native-final/netlist.xml`의88부품을P1~P5에누락/중복없이배정했다. [전체 소속·핀/넷 명세](../controller/verification/pcb_rules_2026-09-19/execution_2026-09-20/execution-manifest.json), [부품표](../controller/verification/pcb_rules_2026-09-19/execution_2026-09-20/part-index.md)를따른다. P7의Q1/J1/U2 등은관절E16의동명부품과별개다.
+
+아래 지침은 기존 P7 회로를 구현하기 위한 것이다. 외곽/체결·단자 접근·제동저항 방열판의 실제 치수도는 미확정이므로 임의의 관절 DXF에 배치하지 않는다. 공통 최대전류18.524A와제동전류/분기전류를각경로별로계산하며, 관절보드의3mm/15mΩ 예산을공통전원에복사하지않는다. 높이/neck/via·온도 계산은실제P7기구입력과함께수행한다.
+
+| 블록 / 부품 소속 | 상대 배치와 직접 배선 | 배치·배선 판정 |
+|---|---|---|
+| **P1 입력 격리·brake 전력** / source isolation 시트의 13부품: J1/2/3, F0, Q1/2, U1, C1/2/3, D1, R1/2 | 입력은J1→F0→Q1→P4로, brake는J3↔외부저항→Q2→PGND로통로분리. C1은U1 VCAP–PSU_POS_FUSED, C2는격리입력, C3는MOTOR_BUS. Q2 gate저항R1은gate옆, R2pulldown과source귀환은짧게 | J1/2/3 핀극성, Q1/SOT1023모든source pad, Q2 drain/source, D1방향, 입력/제동 귀환과감지GND분리. 외부저항·방열판·배선 체결 도면이 있어야 기구배치확정 |
+| **P2 bias·reference·PG** / brake supply시트의16부품 | U2 LT3013의입력C10/출력C11을해당핀·귀환에, R10/R11 FB는조용한출력에서감지. U3 reference/R14/C13와C41·U8은스위칭노드에서분리. PG_DELAY(C12)/BIAS_PG/R43은LDO와Schmitt경계에 | BIAS10과VREF2V5혼합0, U8전원은VREF2V5, FE16 EP/NC/GND물리pad검사, 출력cap조건유지, PG신호가단순일반로직으로자동배선되지않음 |
+| **P3 제동 비교기·window·gate driver** / brake hysteresis시트의18부품 | U4의BRAKE_SUM/READY_REF/QUAL_LOW입력과U7의REF_WIN_UV/OV분압을각핀옆에둠. R22feedback은BRAKE_DRIVE출처유지. U5와C21/C22는Q2 gate통로쪽, analog분압은BRK_SW/gate의양면투영밖 | VREF/분압의조용한PGND, BRAKE_REQ/INHIBIT 관계, U5출력→R1→Q2.4, C20누락0. [제동 수락 조건](BRAKE_STARTUP_CLOSURE.md#p7-current)에사용할측정점/지연경로기록 |
+| **P4 공통 current limiter** / input control시트의23부품 | R30은Q1이후와Q3전단사이, U6감지선은R30의각전극에서독립인출. C30(TIMER)/R31(PWR)/UVLO·OVLO분압은U6옆. C31/34/35·Q4slew회로는HS_GATE/기준귀환과함께둠. D4는INPUT_X, D5는MOTOR_BUS의보호귀환확보 | R30 WSLP전용land와Q3 SOT1023실제pad, 입력/감지극성, Kelvin중간합류0, HS_TIMER에gate/SW결합경로없음. D4/D5pulse전류귀환이U6감지GND를먼저통과하지않음 |
+| **P5 6분기 fuse·역회생 diode** / distribution시트의18부품 | 각F1~6–J100~600은분기별공급·귀환출구와함께배치. 각D103/203/303/403/503/603은해당출력에서MOTOR_BUS로역회생. 퓨즈교체/단자공구·케이블클램프공간예약 | 6개분기핀/넷을각각검사. D*.1/.3=분기출력, D*.2=MOTOR_BUS. PGND공통귀환의합산전류/병목을검사. 한분기검사로6개완료처리금지 |
+
+부품 수는 소속표의 실제 추출값을 따른다. 회로 시트 묶음은 기능 경계이며, P1/P3의 brake와P1/P4의입력은함께배치관계를검토한다.
+
+```mermaid
+flowchart LR
+  IN["J1.1 PSU_RAW"] --> FU["F0"] --> ISO["Q1 source1/2/3 → drain5"]
+  ISO --> RP["R30.1 / INPUT_X"] --> RN["R30.2 / HS_SENSE"] --> Q["Q3 drain5 → source1/2/3"] --> BUS["MOTOR_BUS"]
+  RP -. "독립감지" .-> VIN["U6.2 VIN"]
+  RN -. "독립감지" .-> SEN["U6.1 SENSE"]
+  BUS --> F["각 Fn"] --> OUT["각 Jn00.1 / Bn_OUT"]
+  OUT --> RD["각 Dn03 anode1/3 → cathode2"] --> BUS
+  BUS --> BR["J3.1 → 외부10Ω저항 → J3.2"] --> SW["Q2 drain5 → source1/2/3"] --> G["PGND / J1.2"]
+```
+
+이 그림은 회로 연결이며 Q1/Q3의 내부 MOSFET 동작·보호시간 검증을 대신하지 않는다. D1은BRK_SW쪽anode1/3, MOTOR_BUS쪽cathode2를유지한다. 퓨즈/분기선/관절F1/GND단선의회생경계는기존P7원장그대로다.
+
+**자동배선 범위:** 현재 P7에는 허용 batch가 없다. 전력·Kelvin·분압·gate·PG/enable 전부직접설계한다. 관절용A0~A4목록을P7의동명넷/부품에적용하지않는다.
+
+**판정 기록:** 각P블록에 입력준비/P(배치)/R(핵심연결)/I(전체통합)를남긴다. [관절문서의공통판정](../controller/docs/PCB_CONSTRAINTS.md#pcb-part-work-instructions)과같이 모든pad접속, 실제전류/귀환, 모든층기준면/간섭, native DRC·parity와최종제조출력을대조한다. 지금은모두미실시다. 부품목록/핀계약의문서검사통과를전력보드제작가능판정으로확대하지않는다.
+
+---
+
 2026-09-10 · L3 설계/학습 · LRS-350-24, **24.0 V 기준**.
 상위: [공통 전원부](README.md) → [전원 요구](../controller/docs/POWER_DESIGN_24V.md). 요구: PWR-03/04/05, SYS-02, COST-01.
 

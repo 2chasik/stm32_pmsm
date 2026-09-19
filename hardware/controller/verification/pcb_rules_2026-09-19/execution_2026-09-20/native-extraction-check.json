@@ -1,0 +1,18 @@
+[
+  {
+    "board": "E16",
+    "partDifferences": 0,
+    "parts": 168,
+    "nets": 145,
+    "sourceSha256": "7eca6991effa14e14ebbd616ff6bc92ef8d9ea104245d4d24efee4597e85221f",
+    "netMembershipDifferences": 0
+  },
+  {
+    "board": "P7",
+    "partDifferences": 0,
+    "parts": 88,
+    "nets": 46,
+    "sourceSha256": "172ed3683842b59bba4fc30c8704aeb5e15d90a811de03cb8d6ceeb6d68aac3d",
+    "netMembershipDifferences": 0
+  }
+]

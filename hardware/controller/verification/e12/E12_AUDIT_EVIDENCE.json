@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "revision": "E12-DRAFT",
+  "date": "2026-09-19",
+  "purpose": "DC encoder supply and signal isolation, switched DRV reference, lower USB standing load",
+  "hardwareQualified": false,
+  "allRequirementsSatisfied": false,
+  "fabricationReady": false,
+  "pcbSynchronized": false,
+  "sourceBaseline": "hardware/controller/verification/e11/candidate",
+  "builderSource": "hardware/controller/verification/s3/candidate11",
+  "counts": {
+    "sheets": 11,
+    "realSymbols": 160,
+    "powerFlags": 5,
+    "preservedE11Symbols": 143,
+    "addedPopulatedParts": 17,
+    "addedICs": 3,
+    "addedResistors": 11,
+    "addedCapacitors": 3,
+    "changedValues": [
+      "R13: 1k -> 10k 1%"
+    ]
+  },
+  "intentionalChangedPins": [
+    "U4.11",
+    "U4.12",
+    "C303.1",
+    "C304.1",
+    "R306.1",
+    "U4.2",
+    "U4.4",
+    "U4.1",
+    "R306.2",
+    "R307.1",
+    "R303.2",
+    "R304.2",
+    "R305.2",
+    "U2.26",
+    "C19.1",
+    "R401.2",
+    "R402.1"
+  ],
+  "native": [
+    {
+      "action": "ERC",
+      "report": "native-verified/run-ERC.json",
+      "actualExitCode": 0,
+      "stderr": "",
+      "timedOut": false
+    },
+    {
+      "action": "Netlist",
+      "report": "native-verified/run-Netlist.json",
+      "actualExitCode": 0,
+      "stderr": "",
+      "timedOut": false
+    },
+    {
+      "action": "SVG",
+      "report": "native-verified/run-SVG.json",
+      "actualExitCode": 0,
+      "stderr": "",
+      "timedOut": false
+    }
+  ],
+  "staticValidation": {
+    "revision": "E12-DRAFT",
+    "pass": true,
+    "checks": 2868,
+    "sheets": 11,
+    "components": 160,
+    "nativeCompared": true,
+    "errors": [],
+    "hardwareQualified": false
+  },
+  "idealModels": {
+    "boundary": {
+      "checks": 38,
+      "states": 16
+    },
+    "rearm": {
+      "checks": 27,
+      "cases": 24
+    }
+  },
+  "baselineRegression": {
+    "e9Assertions": 382,
+    "iocAssertions": 231,
+    "iocMutationCases": 7,
+    "docsReport": "docs-regression.txt"
+  },
+  "firstNativeFailure": {
+    "actualExitCode": 5,
+    "ercViolations": 1,
+    "reason": "QOD open collector directly tied to power output",
+    "resolution": "Added datasheet-supported external 100-ohm QOD discharge resistor; no ERC exclusions"
+  },
+  "ercIgnoredChecks": [
+    {
+      "description": "Global label only appears once in the schematic",
+      "key": "single_global_label"
+    },
+    {
+      "description": "Four connection points are joined together",
+      "key": "four_way_junction"
+    },
+    {
+      "description": "SPICE model issue",
+      "key": "simulation_model_issue"
+    },
+    {
+      "description": "Assigned footprint doesn't match footprint filters",
+      "key": "footprint_filter"
+    }
+  ],
+  "newErcExclusions": 0,
+  "preservedE11FileCount": 42,
+  "preservedE11OwnerSnapshots": [
+    {
+      "originalPath": "hardware/controller/docs/POWER_DESIGN_24V.md",
+      "snapshotPath": "hardware/controller/verification/e12/E11_POWER_DESIGN_SNAPSHOT.md",
+      "sha256": "7b449ece36cfd5834c62842689556b8a1887e4ddba36ab72550e17a5fd75091f"
+    },
+    {
+      "originalPath": "hardware/controller/docs/REQUIREMENTS.md",
+      "snapshotPath": "hardware/controller/verification/e12/E11_REQUIREMENTS_SNAPSHOT.md",
+      "sha256": "7eebbf6f3782243baccae6c2b5cca2b6327f1ce1a7aea94d0f0d421b429166f9"
+    }
+  ],
+  "s3InputHashesVerified": 111,
+  "historicalPreservedHashesVerified": 39,
+  "s3NativeReRun": false,
+  "s3HistoricalPathLimitation": "Full S3 verifier not rerun; previous E11 run stopped at historical C:/manipulator path binding",
+  "livePreview": {
+    "url": "http://127.0.0.1:8765/",
+    "sheets": 11,
+    "sourceHashesVerified": 12,
+    "pcbSha256": "a3b589b0ff623116508aad31e232457516567ab7bae7cbf3e3510c2c7ff685f5",
+    "pcbWritten": false
+  },
+  "inputs": [
+    {
+      "path": "hardware/controller/verification/e12/candidate/driver.kicad_sch",
+      "sha256": "86198684fbedbaa9a279e72e8ed215ce24e9700152a1299b07ac11d74bb7f97f"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/e12-build-manifest.json",
+      "sha256": "923e0c3b33bd65c4aa9e7707418e56a9a4a3082bb81672d711f63a50adf181f5"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/encoder.kicad_sch",
+      "sha256": "a3f2d3034d6acfb45b5bd21f66d8e0a73b1f3a24174a1f7f2187d881d28bcb74"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/fp-lib-table",
+      "sha256": "65cebd8257129eaf70830a5d8a7cc40b281fc1a06c66a96adc968c3d4f98bf9a"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/interfaces.kicad_sch",
+      "sha256": "5f97d853f39c9d70c9207abb4b6402775ef7208166364c71e8184fd03ea6a99b"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/logic_power.kicad_sch",
+      "sha256": "c71f11773f6e0a267a5b166b02fe4133b905eb048031afeca9fe972f81834ea5"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/mcu.kicad_sch",
+      "sha256": "4f53ab66f1083a1b5c430a4adb7da6b678964fa66251765f0d8e11da3193d36f"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/MotorDriver_Custom.kicad_sym",
+      "sha256": "e8091fb85f063eab7b92a844222f7cf196a06b7272586b260d54943c47474e1b"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/MotorDriver_Footprints.pretty/AMASS_MR60PW-M_1x03_Horizontal.kicad_mod",
+      "sha256": "8de43ca58a0cc6bedafd77cf49e059013144b9bceb9cf9320c201adfb500cf32"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/MotorDriver_Footprints.pretty/CRE2512_R002_3W.kicad_mod",
+      "sha256": "dddcb330f726907d220e857e8651339b559eaec4064f912fc9a6637451a6e8e2"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/MotorDriver_Footprints.pretty/Crystal_ECS_ECX-33AQ_2Pad_3.2x2.5mm.kicad_mod",
+      "sha256": "07f1a04974128beddcb765984cdd9f27f60cb56363bd211eb7a85ee112febd67"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/MotorDriver_Footprints.pretty/CSD18540Q5B_DNK.kicad_mod",
+      "sha256": "2e8e0980fa8ebf4d9392e5b81c7a5fbc31c4998a1883b80235dc24b9acb180e2"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/MotorDriver_Footprints.pretty/Fuse_Littelfuse_0463_30A.kicad_mod",
+      "sha256": "c4180dfb2108c7da69736b5fb5b4f214f805280867a6b16af60d66e7e3ff5963"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/MotorDriver_Footprints.pretty/Motor_UVW_SolderPads_3x_4x5mm_P5.5mm.kicad_mod",
+      "sha256": "1fcdc0b80da541b9c30192f72e8bab4d70a57a8134b12d30c195bd2796a2ec6f"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/MotorDriver_Footprints.pretty/SWD_SolderHoles_1x05_P2.54mm_D1.0mm_Pad2.0mm.kicad_mod",
+      "sha256": "5359d903d036d3ef8b25555b78fee75d23aade9db49867b5dc95d68155b40d1a"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/peripheral_isolation.kicad_sch",
+      "sha256": "94b13557f5509bedb4e773a8c45db3244705e2d8b77a114b7a0db0f0d72f2a55"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/power_input.kicad_sch",
+      "sha256": "c0d8d8319920b5d5a58273a84efb492f9325066c4dd3cab1ff738fda102f7fb7"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/power_stage.kicad_sch",
+      "sha256": "72d7e78361cbee49f20b8147b7e4bd4dd797bfc313b3a7687f90233fcee8b58b"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/rearm_interlock.kicad_sch",
+      "sha256": "6f0b42630bcc244b5039db5241242af2972c20a9bd92f9e28879bbdfd2aeef8c"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/stm32G474.kicad_dru",
+      "sha256": "9c0db6208cef4845692b3f4de518766335ebcad9bdbe876a0717db878544af39"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/stm32G474.kicad_pro",
+      "sha256": "bd4c515461fa221ae68330a4e790023c70d1555899fb80ff7d330a09d40a1cd7"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/stm32G474.kicad_sch",
+      "sha256": "5c98ae702c61369627982b1760a565f27e0f6832c037425b83cc1402a7d559b7"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/sym-lib-table",
+      "sha256": "3dca871b022d4e963763ee9529be96cfaa26dfde3dcbc5446597d09a6d5b2bb7"
+    },
+    {
+      "path": "hardware/controller/verification/e12/candidate/usb_service.kicad_sch",
+      "sha256": "54d388689be676fc452359da8e366f0cbf9f9d1cf2eed6f6193ea47ad212fd90"
+    }
+  ],
+  "reportFiles": [
+    {
+      "path": "hardware/controller/verification/e12/native/erc.json",
+      "sha256": "70e0856da1158a68d1e0af45aa3150ff5e874a08fe0415e3f26237cbf3ac54bf"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/native.xml",
+      "sha256": "5fbf7c5d0de10ccfe2b7a7b2813ed7022c35502e6938a4fc8f961598f3c130d1"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/run-ERC.json",
+      "sha256": "2b230bfed0dfbd576b0f666a6073db42209dcda90fc1bc8c0bd89cc6e53f469c"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/run-Netlist.json",
+      "sha256": "e722a52261d9d30997627187dbf3b7a5dfbdb975b38085cba6dd7fbaf52e2d7f"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/run-SVG.json",
+      "sha256": "e361e74cb36caf1d679f190bc627e543b301423ac905a641ba8ad26a2b0f5a79"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/svg/stm32G474-02 _ DC input, protection and bus measurement.svg",
+      "sha256": "8a6c598fa8b31ef5e2f5f02930476849f2da9d0fce66f9875d769738b381c1e8"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/svg/stm32G474-03 _ DC + USB logic power.svg",
+      "sha256": "5ef77a6e5b6648cd9a60f2b8089dca318476844d142df6dfc4b89a9b5b0e4860"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/svg/stm32G474-04 _ MCU, clocks, debug and analog acquisition.svg",
+      "sha256": "8cfb2d5b1e4369577c2546da25d9dc7e0990a21b439d506f5d74ea9d342e3dbb"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/svg/stm32G474-05 _ DRV8323RS, local supplies and DC buck.svg",
+      "sha256": "e0f019f3419858d449f7229c4d938c6296232c89d754deffbd3bc29a3ee71e08"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/svg/stm32G474-06 _ Three-phase bridge and Kelvin current sensing.svg",
+      "sha256": "7485229b05987bb502f2b02f626e036ac49c30e27999c09bf87215b3cf55ea79"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/svg/stm32G474-07 _ AS5047P motor-shaft encoder.svg",
+      "sha256": "ae88e59748bd27083ec1f6054f2ee02cb56cd0f935b916579924e586d79dfe5b"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/svg/stm32G474-08 _ CAN physical interface.svg",
+      "sha256": "6e8d0d8c7733db0e9657c471a833d797b86cd2fb5ac5de5e3b29ce58b61112c7"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/svg/stm32G474-09 _ USB-C data, ESD and VBUS detection.svg",
+      "sha256": "1b560f3e086d6bbdb65323f28c52b8febeeba00e72e8719187bee0850e126399"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/svg/stm32G474-10 _ USB, reset and DC-loss rearm interlock.svg",
+      "sha256": "2b7ad40ec7a002c1b10a3e003776cb89bc1dca34d04604bd40469687359384f1"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/svg/stm32G474-11 _ DC peripherals, signal isolation and switched reference.svg",
+      "sha256": "8cde316b9fbd6ef309e4878c676fc1a16e79e5aa233e659f912da48d538bc82d"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native/svg/stm32G474.svg",
+      "sha256": "57de4235e53889d8d8656a55dd55d38fea10a1f278781c923286fadc75c35797"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/erc.json",
+      "sha256": "a2191d48baf4877d669422aef4f04715c28ef2459cc73d991d8eecba5d5cf385"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/native.xml",
+      "sha256": "de4e39d894ec5311e36412ac54d4d6b31e338c7cc4f67a4de8b043a72492380a"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/run-ERC.json",
+      "sha256": "484b4d6952af98aec760b0c1eadf1a902aca600a013f9e0ca7cc2f5cce1d5e51"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/run-Netlist.json",
+      "sha256": "aebf125f0e273af767bf2a2619ff4f311030ec842d01144506c9ef4c783ae5e0"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/run-SVG.json",
+      "sha256": "39fcec312ec77ec483e54af36676e088c8b54ec1cfd153332afb5159a94392ea"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/svg/stm32G474-02 _ DC input, protection and bus measurement.svg",
+      "sha256": "7fb270d9a7f5da4b344d82932c0c769370f0cb65503ab7d02a00fc4bf062bd8f"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/svg/stm32G474-03 _ DC + USB logic power.svg",
+      "sha256": "948902ae619ee0f39b9da68bd0476b1b77bdfd0ada9c03c97dc62664d6176352"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/svg/stm32G474-04 _ MCU, clocks, debug and analog acquisition.svg",
+      "sha256": "a087e5696d1ee1f82ce61fca0e1a909a8897ff88d70fcf0e0b312362aab83d21"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/svg/stm32G474-05 _ DRV8323RS, local supplies and DC buck.svg",
+      "sha256": "1f9f3de03802e50b6686c3d32f33b398141897151b352a686fca4b9d645f480c"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/svg/stm32G474-06 _ Three-phase bridge and Kelvin current sensing.svg",
+      "sha256": "b1c9203ad8b197dd63af22de9ad8ee009dc50a0047468e649a5fab96a6f74aba"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/svg/stm32G474-07 _ AS5047P motor-shaft encoder.svg",
+      "sha256": "744936f5f5e0dcf6bc2729dc7e62f9007283caed9e465e04236e61daa8d0113b"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/svg/stm32G474-08 _ CAN physical interface.svg",
+      "sha256": "d664040bdc3acf1a2c21e7bd13c50744b303765b3c1dc235ebe59fb2f5ed92e6"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/svg/stm32G474-09 _ USB-C data, ESD and VBUS detection.svg",
+      "sha256": "331d9d36c0e0a8818d9a6be1d079ac77d18b2267dca668fdf338a2af480a4f03"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/svg/stm32G474-10 _ USB, reset and DC-loss rearm interlock.svg",
+      "sha256": "0e9ef45f3def27315601bbad82520c18f1a06badd6de29dbad430c59de05fcc6"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/svg/stm32G474-11 _ DC peripherals, signal isolation and switched reference.svg",
+      "sha256": "be1bcec8d24912f4e2d6150326a3490036c780cd89b39214e0214cd72a172519"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-final/svg/stm32G474.svg",
+      "sha256": "08dcf6c200c46a81919855de52b498a85d1628f5fac995854999726feb31ce6a"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/erc.json",
+      "sha256": "09f801f02d2259c075da116cd02dae015f7191ce97000a1e929ab3663e30c013"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/native.xml",
+      "sha256": "d8ea7f4b7dab5c280c6011abad8cb6f6206332f85d4311f167daa0449be9965d"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/run-ERC.json",
+      "sha256": "feb9a78252bf1739e0bf794bca4dfb316dfba2be67e53dd614e7203ee51b33be"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/run-Netlist.json",
+      "sha256": "afcea85716fa1b3b503bfac04b2d6dfd1cebb534493bb31f641e54d71b34b4e7"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/run-SVG.json",
+      "sha256": "9f9ee1485fb46d2c658a4701b37d7eb4314490663f2c8223c66778d9a5de951a"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/svg/stm32G474-02 _ DC input, protection and bus measurement.svg",
+      "sha256": "06b14b1efbb881ba08c3f968b571caefa28d8d3c0b3e87d5c7d9525a0fef69d6"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/svg/stm32G474-03 _ DC + USB logic power.svg",
+      "sha256": "6b98c467f36eba4047a3e25fb6a3c4814216724c820c950efc3ba9874fe7bad7"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/svg/stm32G474-04 _ MCU, clocks, debug and analog acquisition.svg",
+      "sha256": "5f4222a0f3fca40647978ee75be9344ffe1647e067d063817812c02b679fb0d5"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/svg/stm32G474-05 _ DRV8323RS, local supplies and DC buck.svg",
+      "sha256": "015539d7281f97d60e4a19688fd8d8b5c3a68563b446033ebca59240f645c1fa"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/svg/stm32G474-06 _ Three-phase bridge and Kelvin current sensing.svg",
+      "sha256": "288585ff34cd036b4738bf773c2d926597437fd6b9ae6843a0c26375f9743508"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/svg/stm32G474-07 _ AS5047P motor-shaft encoder.svg",
+      "sha256": "5092f3bd2d4f28db337bfacd58133be14c777c88b6f756871f76e39c2f6f9bed"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/svg/stm32G474-08 _ CAN physical interface.svg",
+      "sha256": "cafe6ccba021f3cf9e8c918d6e7bbd8f5935ccf39c841bdc4e7c23536df60309"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/svg/stm32G474-09 _ USB-C data, ESD and VBUS detection.svg",
+      "sha256": "ecc4469157ea0d455c2a0242e185071dfeffd2cc158c76daf56633a627dbc6af"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/svg/stm32G474-10 _ USB, reset and DC-loss rearm interlock.svg",
+      "sha256": "13f1633ddbd705685c08753a83913cff4cb8032ea1482889e26d1a4324be5aaf"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/svg/stm32G474-11 _ DC peripherals, signal isolation and switched reference.svg",
+      "sha256": "16efc9f0d38adc0b9be1189a610f8c9dd3808908b96c8126309e30e35ad4002b"
+    },
+    {
+      "path": "hardware/controller/verification/e12/native-verified/svg/stm32G474.svg",
+      "sha256": "0810959fadf02386b1aeb709ea473ce7fb9d5e5edbb682d939faa11e9e173b11"
+    },
+    {
+      "path": "hardware/controller/verification/e12/static-validation.json",
+      "sha256": "abf0100e6a4c3169d29395aa758c2da56c568e1a100e99c795025298a8faf205"
+    },
+    {
+      "path": "hardware/controller/verification/e12/boundary-model.json",
+      "sha256": "b0113973ba8299e1a99224c48034e173723e6f8efc75a87209c542ee2b620ef8"
+    },
+    {
+      "path": "hardware/controller/verification/e12/rearm-model.json",
+      "sha256": "327f7a7e87dd50485bc7225c26e835251c569161ec6d01969633003c6b0826b5"
+    },
+    {
+      "path": "hardware/controller/verification/e12/e9-regression.txt",
+      "sha256": "c3b892ec0e499537a47cfd162f9a917419ad3cc90dff3cfa08b2099bf14852e8"
+    },
+    {
+      "path": "hardware/controller/verification/e12/ioc-regression.txt",
+      "sha256": "a7f702126369001ce79927ce3e323a37e24bd3e86e8378c70cb19c0726594faa"
+    },
+    {
+      "path": "hardware/controller/verification/e12/docs-regression.txt",
+      "sha256": "a338e5b440ba361be7b19cf05a0036cf4ea19ee9c054e63ee92548c0912bbb3d"
+    }
+  ],
+  "engineeringSources": [
+    {
+      "path": "hardware/controller/docs/POWER_DESIGN_24V.md",
+      "sha256": "516609b35dcb3bc3b7530a3a2492b35402ae40aaec8bda6fb89d29bb978ad101"
+    },
+    {
+      "path": "hardware/controller/docs/REQUIREMENTS.md",
+      "sha256": "fae45dc392a75ed4fdf8c8e1cee607e28422e13599ddca8db7b67102780a3d3c"
+    },
+    {
+      "path": "hardware/controller/docs/PINOUT_AUDIT.md",
+      "sha256": "eb48210c63f5dbde5ba300802e9ec9d4c6c2a8d112777c20243ca6ceed71cadc"
+    },
+    {
+      "path": "hardware/controller/tools/build_e12_schematic.js",
+      "sha256": "b6378dcbac3438768187d9db9628eb973cd91de66b9a8490f75c4b602f5365e9"
+    },
+    {
+      "path": "hardware/controller/tools/validate_e12_schematic.js",
+      "sha256": "33adcd66511534f91ca315a6ca2dda783dbfa8cba3d0067734a779e4775c96a2"
+    },
+    {
+      "path": "hardware/controller/tools/check_e12_boundaries.js",
+      "sha256": "fda360b25220e6650ac3032afee90c6dc697e40dd68790bc15396921323e4422"
+    }
+  ],
+  "limitations": [
+    "USB ROM suspend/total current/inrush/input backfeed remain unresolved",
+    "Remaining DRV I/O power boundaries require review",
+    "ADC scale 17.5 and invalid service readings require firmware implementation; IOC unchanged",
+    "Models are ideal logic/arithmetic, not SPICE or physical tests",
+    "U701 operating ambient limited to -40..85C",
+    "F1/TVS/L1/regeneration/thermal/part sourcing/manufacturing gaps remain",
+    "PCB not synchronized; no energizing/procurement/commit/push"
+  ]
+}

@@ -1,6 +1,6 @@
 # AI 로봇팔 / STM32G4 PMSM 관절 제어기
 
-> **현재 우선 작업: 요구사항부터 top-down 보완(2026-09-19 사용자 지시).** 매번 [문서 운영 규칙](docs/DOCUMENTATION_POLICY.md)을 먼저 확인한다. 설계 기준본은 [S3-DRAFT-11 배선 사본](hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)으로 보존하며, 실제 CAD 상태는 [상태표](docs/PROJECT_STATUS.md)와 [증거](hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json)를 따른다.
+> **현재 회로: [E16 회로](hardware/controller/verification/e16/candidate/stm32G474.kicad_sch), PCB: S3-DRAFT-11 보존(아직 서로 미동기화).** 매번 [문서 운영 규칙](docs/DOCUMENTATION_POLICY.md)을 먼저 확인한다. 설계 기준본은 [S3-DRAFT-11 배선 사본](hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)으로 보존하며, 실제 CAD 상태는 [상태표](docs/PROJECT_STATUS.md)와 [증거](hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json)를 따른다.
 
 **사용자용:** [파트와 흐름으로 보는 프로젝트](docs/VISUAL_OVERVIEW.md). **작업자용:** [문서 규칙](docs/DOCUMENTATION_POLICY.md) → [헌장](docs/PROJECT_CHARTER.md) → [인수인계](docs/HANDOFF.md) → 관련 분야 요구·설계 원장. 설명 문서에는 일상적인 진행 로그를 넣지 않는다.
 
@@ -8,14 +8,17 @@
 
 제작 전 진행표: **[JLCPCB 체크리스트](hardware/controller/docs/ROUTING_PLAN.md#jlcpcb-preflight)**. 완료 조건·검사 근거·확인일을 기록하며 하나씩 체크한다. [S2·S3 문서/GitHub 반영 기록](docs/WORK_HISTORY.md#github-s3-checkpoint).
 
-- **이번 반영:** W상 출력, 퓨즈–벌크/TVS 및 입력 접지 일부, 드라이버 출구와 측정선 조정. 게이트·측정 20/24개 분기 연결 확인; 미연결 U_SH, V_GL, V_GH, W_GH. 기구·J2·SWD·패드/넷 계약을 보존했다.
+- **이번 회로 반영:** 관절 E16/외부 P7을 시제품 PCB 입력으로 채택했다. USB 전원 연결3곳과 공통/분기 보호를 정리했다. 두 ERC0·native대조3301/893개. [판정표](hardware/controller/docs/POWER_DESIGN_24V.md#e16-layout-baseline), [E16 증거](hardware/controller/verification/e16/README.md), [외부 P7](hardware/power_guard/verification/p7/README.md).
+- **보존한 PCB 반영:** W상 출력, 퓨즈–벌크/TVS 및 입력 접지 일부, 드라이버 출구와 측정선 조정. 게이트·측정 20/24개 분기 연결 확인; 미연결 U_SH, V_GL, V_GH, W_GH. 기구·J2·SWD·패드/넷 계약을 보존했다.
 - **미완료:** 전체 전원 분배·고전류 귀환·게이트 왕복/측정 검토·접지층·통신과 제조 문제. 위반 201건·미연결 218건·회로 parity 0건. 제작 체크리스트는 진행 중이다.
-- **다음:** [USB 단독 업데이트 전원 설계](hardware/controller/docs/POWER_DESIGN_24V.md#usb-service-power)를 먼저 구체화한다. 첫 검증은 한 관절 제어·센서·통신 후 6축 확대이며, [파트별 요구·수락 기준](hardware/controller/docs/REQUIREMENTS.md#acceptance)과 [미정 목록](hardware/controller/docs/REQUIREMENTS.md#open-items)을 보완했다. 정량 성능과 실제 USB 회로 변경은 미완료다. [재개 순서](docs/HANDOFF.md#requirements-first)에 따라 영향 검토 후 배선한다.
+- **다음 시작:** 파트별 작업 지침은 정리했다. [남은 실물·부품·제조 입력](hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-concrete-inputs)의 제13.8절을 확인한 뒤 E16 기준 새 PCB 사본에서 전체 공간 확보 → 파트별 배치/핵심 배선 → 허용 신호 자동배선/통합 검사를 진행한다. [정확한 재개 순서와 기준 파일](docs/HANDOFF.md#pcb-resume-2026-09-20)을 따른다. 현재 PCB 동기화·배치·자동배선은 미실시이며 제조·실측 합격과 구분한다.
 
 사람 팔 정도 크기에서 ChatGPT가 영상과 언어 지시를 이해하고 관절 목표각을 조정하며 결과를 다시 관찰하는 매니퓰레이터를 만든다. 구체적인 하중·도달거리·속도·정밀도는 아직 미정이다.
 기반은 **STM32G4 + DRV8323R + 5010 360KV + AS5047P + 기존 1:20 사이클로이드 감속기**다. AI는 기존 PC에서 목표를 제안하고, 로컬 제어기와 관절 MCU가 제한된 동작을 실행하도록 설계한다.
 
 ## 여기서 시작
+
+PCB 작업 지침은 [파트별 배치·직접 배선·합격 기준](hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-part-work-instructions)과 [자동배선 허용 넷·실행 순서](hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)에 구체화했다. 문서의 부품·핀 대응을 검사한 상태이며 실제 배치나 자동배선을 실행한 결과는 아니다.
 
 | 목적 | 읽을 문서 |
 |---|---|
@@ -43,7 +46,9 @@
 | [VS Code](https://code.visualstudio.com/download) 또는 동등한 편집기 | UTF-8 Markdown·스크립트·설정 편집과 변경 비교 | Markdown 표·링크 확인. 도식은 Mermaid를 표시하는 미리보기/뷰어 사용 | README와 [파트 설명](docs/VISUAL_OVERVIEW.md)의 한글·표·도식 확인 |
 | 웹 브라우저·PDF/SVG 뷰어 | 제조사 자료·부품 규격·내보낸 회로도 열기 | 기존 Edge/Chrome 등 활용 가능. 별도 유료 PDF 편집기는 필수 아님 | 저장소의 PDF/SVG 및 공식 자료 링크 열기 |
 
-**라이브러리와 경로도 설치의 일부다.** 현재 PC의 KiCad는 `D:/Program Files/KiCad/10.0`, 다른 PC의 일반 설치 예시는 `C:/Program Files/KiCad/10.0`이다. 본인 경로를 사용한다. `KICAD10_SYMBOL_DIR`, `KICAD10_FOOTPRINT_DIR`, `KICAD10_3DMODEL_DIR`을 실제 기본 라이브러리와 대조하고, Node 회로 검사의 `KICAD10_FOOTPRINT_DIR`도 해당 폴더로 지정한다. 프로젝트의 `fp-lib-table`, `sym-lib-table`, `MotorDriver_Custom.kicad_sym`, `MotorDriver_Footprints.pretty`는 함께 받아야 한다. `${KIPRJMOD}` 경로는 프로젝트 기준으로 유지한다. PCB 파일 하나만 옮기면 동일 환경이 아니다.
+**라이브러리와 경로도 설치의 일부다.** 2026-09-19 준비한 현재 PC의 KiCad는 `A:/_manipulator/tools/KiCad/10.0`, 이전 PC는 `D:/Program Files/KiCad/10.0`, 일반 설치 예시는 `C:/Program Files/KiCad/10.0`이다. 본인 경로를 사용한다. `KICAD10_SYMBOL_DIR`, `KICAD10_FOOTPRINT_DIR`, `KICAD10_3DMODEL_DIR`을 실제 기본 라이브러리와 대조하고, Node 회로 검사의 `KICAD10_FOOTPRINT_DIR`도 해당 폴더로 지정한다. 프로젝트의 `fp-lib-table`, `sym-lib-table`, `MotorDriver_Custom.kicad_sym`, `MotorDriver_Footprints.pretty`는 함께 받아야 한다. `${KIPRJMOD}` 경로는 프로젝트 기준으로 유지한다. PCB 파일 하나만 옮기면 동일 환경이 아니다.
+
+**현재 PC 확인 범위:** Windows 10 빌드 19045에서 KiCad 10.0.5/기본 라이브러리, Python 3.11.5/pcbnew, Node 22.17.1/npm 10.9.2, PowerShell 7.6.5, Git 2.39.3을 확인했다. 설치·보조 도구는 `A:/_manipulator/tools`, 프로세스별 환경 설정은 저장소 밖의 `A:/_manipulator/pcb-environment.ps1`에 있다. 격리 SVG 출력과 문서·회로·IOC 정적 검사를 통과했다. 사용자가 선택한 범위는 PCB·자동배선·미리보기이며 아래 펌웨어 도구 설치는 이번에 수행하지 않았다. 이전 PC의 펌웨어 설치 이력을 현재 PC 설치 확인으로 해석하지 않는다.
 
 ### 2. 펌웨어 작업 전에 추가 설치
 
@@ -62,13 +67,16 @@
 | 작업 | 프로그램·패키지 | 준비 조건 |
 |---|---|---|
 | 선택적 자동배선 | [Freerouting](https://github.com/freerouting/freerouting/releases/tag/v2.3.0) + 필요한 Java 런타임 | 과거 시험판은 **2.3.0**, 현재 S3에서 채택할 조합은 미검증. 공식 [해당 버전 빌드 설정](https://raw.githubusercontent.com/freerouting/freerouting/v2.3.0/build.gradle)은 **Java 25** 대상이다. JAR 방식은 대응 Java 25 런타임 필요; 런타임 포함 배포판은 포함 여부 확인. 현재 PATH의 Java 21을 충분하다고 간주하지 않음. 설치 후 작은 DSN→SES 왕복으로 규칙/보호 배선 보존 검사 |
-| SVG를 PNG 미리보기로 변환 | Node 패키지 [sharp](https://sharp.pixelplumbing.com/install/) | `render_svg.js`의 외부 의존성. 과거에는 작업 환경 번들을 사용했으며 저장소 공통 고정 버전/lockfile은 아직 없음. 실제 사용할 버전과 설치 위치를 기록하고 아래 분리 설치 방법 사용 |
+| SVG를 PNG 미리보기로 변환 | Node 패키지 [sharp](https://sharp.pixelplumbing.com/install/) | 현재 PC **0.35.4**, `A:/_manipulator/tools/image-tools`의 package.json/lockfile로 고정하고 변환 확인. `render_svg.js`의 외부 의존성이며 저장소 공통 lockfile은 아직 없음. 아래 분리 설치 방법 사용 |
+| PCB·회로도 작업 과정 보기 | [로컬 live_view 도구](hardware/controller/tools/README.md#작업-화면-자동-갱신) + [kicad-python](https://pypi.org/project/kicad-python/) | **0.8.0**, 현재 PC venv는 `A:/_manipulator/tools/kicad-ipc`. PCB IPC 연결·미저장 변경→SVG 자동 갱신과 회로도 저장 변경 감지를 작업 사본에서 검증한다. 브라우저 미리보기는 수초 단위이며 CLI 출력은 기존 격리 runner 사용 |
 | 감속기 원본 편집·조립 간섭 확인 | [Autodesk Fusion](https://www.autodesk.com/products/fusion-360/overview) | `final_cycloid.f3d` 원본용. 계정·사용 라이선스와 원본 열기 확인, 기준 앱 버전은 미기록. [감속기 private 저장소·기준 commit](docs/MECHANICAL_BASELINE.md)을 별도로 받음. STL 보기만으로 원본 편집을 대신하지 않음 |
 | 빠른 파일/본문 검색 | [ripgrep](https://github.com/BurntSushi/ripgrep#installation) | `rg --version`. 작업 도구로 권장하며 PCB/펌웨어 실행 의존성은 아님 |
 | AI와 함께 설계·문서 작업 | 평소 사용하는 AI 작업 앱·계정 | 저장소 폴더 접근과 해당 계정 로그인을 별도 준비. 앱 대화/로컬 설정은 Git으로 자동 이동하지 않으므로 AGENTS/인수인계를 기준으로 재개. 현재 설계 검사에 AI API 키는 필요 없음 |
 | 실물 CAN·카메라·계측 시험 | 선택한 PC–CAN 장치/카메라/계측기의 제조사 드라이버·SDK·프로그램 | 장비가 아직 미선정이므로 제품명/버전을 확정할 수 없음. 선정 시 이 표에 추가. ROS·CUDA·PyTorch·VLA SDK·Motor Control Workbench·Docker 등을 현 단계 필수 설치로 임의 추가하지 않음 |
 
-일반 CPython은 별도 분석 프로그램이 생길 때 설치한다. 현재 PCB Python 도구는 KiCad Python과 표준 모듈/pcbnew를 사용하며, 공통 `requirements.txt`는 없다. 기본 Node 정적 검사에는 추가 npm 패키지가 필요 없다. sharp는 이미지 변환에만 필요하다.
+현재 PC에는 Freerouting 2.3.0과 Temurin JRE 25.0.4.1+1을 `A:/_manipulator/tools/freerouting`, `java25`에 준비했고 도움말 실행을 확인했다. 실제 S3 자동배선·DSN/SES 왕복·보호 배선 보존 검증은 아직 수행하지 않았다.
+
+현재 PCB 검사 도구는 KiCad Python과 표준 모듈/pcbnew를 사용하며, 공통 `requirements.txt`는 없다. 실시간 연결에만 별도 venv와 [전용 의존성 파일](hardware/controller/tools/live_view/requirements.txt)을 사용한다. 기본 Node 정적 검사에는 추가 npm 패키지가 필요 없다. sharp는 이미지 변환에만 필요하며 브라우저 SVG 표시에 필수는 아니다.
 
 ### 4. 새 PC에서 프로젝트를 여는 순서
 

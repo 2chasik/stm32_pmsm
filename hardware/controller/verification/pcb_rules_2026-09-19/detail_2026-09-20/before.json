@@ -1,0 +1,261 @@
+{
+  "date": "2026-09-20",
+  "scope": "Detail existing 74 rules; retain previous report",
+  "owners": [
+    {
+      "path": "hardware/controller/docs/PCB_CONSTRAINTS.md",
+      "snapshot": "hardware/controller/verification/pcb_rules_2026-09-19/detail_2026-09-20/baseline/hardware__controller__docs__PCB_CONSTRAINTS.md",
+      "sha256": "ad2c5beda2d9b1851b3a2d24ed5beddfedc04208cf23f008b5318e681cecb80c"
+    },
+    {
+      "path": "hardware/controller/docs/ROUTING_PLAN.md",
+      "snapshot": "hardware/controller/verification/pcb_rules_2026-09-19/detail_2026-09-20/baseline/hardware__controller__docs__ROUTING_PLAN.md",
+      "sha256": "c60374b7306866a570a10e1c0b6fa08558e4252e80a8511219dca13d7add827f"
+    },
+    {
+      "path": "docs/HANDOFF.md",
+      "snapshot": "hardware/controller/verification/pcb_rules_2026-09-19/detail_2026-09-20/baseline/docs__HANDOFF.md",
+      "sha256": "54877076079d0ce09dc70dd49af484a473aca2e7beae3e718f5d78c7874817c5"
+    },
+    {
+      "path": "docs/WORK_HISTORY.md",
+      "snapshot": "hardware/controller/verification/pcb_rules_2026-09-19/detail_2026-09-20/baseline/docs__WORK_HISTORY.md",
+      "sha256": "80be8820b46d0a24046fc6ffe3a3fed5b1e99d15265868eee8b472df0d961211"
+    },
+    {
+      "path": "docs/VISUAL_OVERVIEW.md",
+      "snapshot": "hardware/controller/verification/pcb_rules_2026-09-19/detail_2026-09-20/baseline/docs__VISUAL_OVERVIEW.md",
+      "sha256": "d9cd14947f555cfe0e8f68c67e1f3fc39c22079144a788b41cc7cb42ae6ff797"
+    }
+  ],
+  "protectedInputs": [
+    {
+      "path": "hardware/controller/verification/e16/candidate/driver.kicad_sch",
+      "sha256": "03dd018d8dc92d61339f055edd5ab33f0e0147d0a9a825a6cebc0a69014d9bac"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/encoder.kicad_sch",
+      "sha256": "4f756de8aa83bd987fe6ba02cec18d2c0d3a8b6265de06999c4917885c9c33a2"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/fp-lib-table",
+      "sha256": "65cebd8257129eaf70830a5d8a7cc40b281fc1a06c66a96adc968c3d4f98bf9a"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/interfaces.kicad_sch",
+      "sha256": "cabf5c664b9774d5c03fd7e8711a8c4192b49006463bddd30aaa241705897030"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/logic_power.kicad_sch",
+      "sha256": "bff13e9bcc4e23f7d840f3a2661aa10661a5b268bcc130f71ea17261c1213637"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/mcu.kicad_sch",
+      "sha256": "63918c490b351ed3d95f0c9d84da5ec256736db19397b1844bccc20e63b8f54c"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/peripheral_isolation.kicad_sch",
+      "sha256": "5ddd847c8477b58f73e0ba7d2951a47ad3440c06463c698b18140a7da985d741"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/power_input.kicad_sch",
+      "sha256": "b564d8a7b11c38cc08421fd64b1c129c4146635b3e3b0be8efb16e0a2bba39ef"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/power_stage.kicad_sch",
+      "sha256": "2824929c3cbeb66e172f709234e7258c25004c84cef19eb1a8a16f2676b99e3a"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/rearm_interlock.kicad_sch",
+      "sha256": "1a62fea79de7ab177f3b04531db6da0b4a55b060f3527cacd69a12e1aaed6352"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/stm32G474.kicad_dru",
+      "sha256": "9c0db6208cef4845692b3f4de518766335ebcad9bdbe876a0717db878544af39"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/stm32G474.kicad_pro",
+      "sha256": "bd4c515461fa221ae68330a4e790023c70d1555899fb80ff7d330a09d40a1cd7"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/stm32G474.kicad_sch",
+      "sha256": "b888b18af4a842cc1cb10646a229323e313b2610142412525be44c8d2d3ba8f9"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/sym-lib-table",
+      "sha256": "3dca871b022d4e963763ee9529be96cfaa26dfde3dcbc5446597d09a6d5b2bb7"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/usb_input_guard.kicad_sch",
+      "sha256": "3125803f1354169124238e5a086dc9b456682dfb2e0c3f1321d82475aa45d72d"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/usb_service.kicad_sch",
+      "sha256": "c9d10b6b90e5cbccef1aaf3096d0c9d4bdc23c9b74eed3766090825d2e13fced"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/MotorDriver_Footprints.pretty/AMASS_MR60PW-M_1x03_Horizontal.kicad_mod",
+      "sha256": "8de43ca58a0cc6bedafd77cf49e059013144b9bceb9cf9320c201adfb500cf32"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/MotorDriver_Footprints.pretty/CRE2512_R002_3W.kicad_mod",
+      "sha256": "dddcb330f726907d220e857e8651339b559eaec4064f912fc9a6637451a6e8e2"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/MotorDriver_Footprints.pretty/Crystal_ECS_ECX-33AQ_2Pad_3.2x2.5mm.kicad_mod",
+      "sha256": "07f1a04974128beddcb765984cdd9f27f60cb56363bd211eb7a85ee112febd67"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/MotorDriver_Footprints.pretty/CSD18540Q5B_DNK.kicad_mod",
+      "sha256": "2e8e0980fa8ebf4d9392e5b81c7a5fbc31c4998a1883b80235dc24b9acb180e2"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/MotorDriver_Footprints.pretty/Fuse_Littelfuse_0463_30A.kicad_mod",
+      "sha256": "c4180dfb2108c7da69736b5fb5b4f214f805280867a6b16af60d66e7e3ff5963"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/MotorDriver_Footprints.pretty/Fuse_Schurter_UMT-H.kicad_mod",
+      "sha256": "4e688e4cfe5d12438af3321e99a483fee9819f9fd13038c65cc2a1b5e0673dd3"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/MotorDriver_Footprints.pretty/Motor_UVW_SolderPads_3x_4x5mm_P5.5mm.kicad_mod",
+      "sha256": "1fcdc0b80da541b9c30192f72e8bab4d70a57a8134b12d30c195bd2796a2ec6f"
+    },
+    {
+      "path": "hardware/controller/verification/e16/candidate/MotorDriver_Footprints.pretty/SWD_SolderHoles_1x05_P2.54mm_D1.0mm_Pad2.0mm.kicad_mod",
+      "sha256": "5359d903d036d3ef8b25555b78fee75d23aade9db49867b5dc95d68155b40d1a"
+    },
+    {
+      "path": "hardware/power_guard/verification/p7/candidate-final/brake_bias.kicad_sch",
+      "sha256": "c07074541c740db213044540c821dbbc50c1fd85667f98241f737ca6cbc6dcea"
+    },
+    {
+      "path": "hardware/power_guard/verification/p7/candidate-final/brake_control.kicad_sch",
+      "sha256": "cc991a24dc152bc342ba95cf179b5c8f19b6aa9cada0e22ddfa5f7dd40b94e03"
+    },
+    {
+      "path": "hardware/power_guard/verification/p7/candidate-final/distribution.kicad_sch",
+      "sha256": "fcdff5cd9a35233c45177162cf96e8969f58a51ed76474073e0367c3fecbb1f1"
+    },
+    {
+      "path": "hardware/power_guard/verification/p7/candidate-final/fp-lib-table",
+      "sha256": "7a7a5618e21714b7793e2e18d78c500a1fb6c3954892547ade26834517dc5f41"
+    },
+    {
+      "path": "hardware/power_guard/verification/p7/candidate-final/input_control.kicad_sch",
+      "sha256": "707e7379113ad52dd3ac4eab441db63ed6e9325661cf5c5e8f90f5560823c57c"
+    },
+    {
+      "path": "hardware/power_guard/verification/p7/candidate-final/power_guard.kicad_pro",
+      "sha256": "1a48dbeb623a491c525bb4ea8ef5a7b8e59adddab67a322a47258ebcd518aefd"
+    },
+    {
+      "path": "hardware/power_guard/verification/p7/candidate-final/power_guard.kicad_sch",
+      "sha256": "75f82e21d746bebd480d830b37cdf062d237967615bd50779703541641a61f7d"
+    },
+    {
+      "path": "hardware/power_guard/verification/p7/candidate-final/source_power.kicad_sch",
+      "sha256": "29d3a1cb42dd80aa3a7869f0d92c334f4b15115810f3462f329ccdb529997567"
+    },
+    {
+      "path": "hardware/power_guard/verification/p7/candidate-final/sym-lib-table",
+      "sha256": "541a1b1cbcb0fab53088db91733a91169eebc8a1d893abbd04b17980aef69697"
+    },
+    {
+      "path": "hardware/power_guard/verification/p7/candidate-final/P7_Footprints.pretty/Fuse_Schurter_UMT-H.kicad_mod",
+      "sha256": "4e688e4cfe5d12438af3321e99a483fee9819f9fd13038c65cc2a1b5e0673dd3"
+    },
+    {
+      "path": "hardware/power_guard/verification/p7/candidate-final/P7_Footprints.pretty/LFPAK56E_SOT1023.kicad_mod",
+      "sha256": "59413f840514def25c3ab9f1fa3859a20a16d371f32d302710808955f5b66f05"
+    },
+    {
+      "path": "hardware/power_guard/verification/p7/candidate-final/P7_Footprints.pretty/WSLP2512_4mR.kicad_mod",
+      "sha256": "f3cd8a9ee304c50a14b1d73b06eecdaa93a149b78a3a7afe71d0f1123d7b586c"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/fp-lib-table",
+      "sha256": "65cebd8257129eaf70830a5d8a7cc40b281fc1a06c66a96adc968c3d4f98bf9a"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/interfaces.kicad_sch",
+      "sha256": "4f9e995c057e7e762741349a143b3fc830084056630ce21169ba62067d0ec31d"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/power_input.kicad_sch",
+      "sha256": "2ed9cb4156a08da3bb2abe2a2388592f1fe5424aa25b597d6f91e70a271e5160"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/power_stage.kicad_sch",
+      "sha256": "ddfb0f7851df9ae17c7dffe0e9240809cdf33b11cddf7734f1dbfa46dce2bad3"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/stm32G474.kicad_dru",
+      "sha256": "9c0db6208cef4845692b3f4de518766335ebcad9bdbe876a0717db878544af39"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb",
+      "sha256": "a3b589b0ff623116508aad31e232457516567ab7bae7cbf3e3510c2c7ff685f5"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/stm32G474.kicad_pro",
+      "sha256": "bd4c515461fa221ae68330a4e790023c70d1555899fb80ff7d330a09d40a1cd7"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/stm32G474.kicad_sch",
+      "sha256": "45f08cc68c19ef5d0f2eadfe85acd1233da19961a232aacd05b5eaed4110aba3"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/sym-lib-table",
+      "sha256": "3dca871b022d4e963763ee9529be96cfaa26dfde3dcbc5446597d09a6d5b2bb7"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/usb_service.kicad_sch",
+      "sha256": "6b13848f33fe53e9caedf7664b2c26d3e71e94e2bb1607446d5dada0fc047548"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/MotorDriver_Footprints.pretty/AMASS_MR60PW-M_1x03_Horizontal.kicad_mod",
+      "sha256": "8de43ca58a0cc6bedafd77cf49e059013144b9bceb9cf9320c201adfb500cf32"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/MotorDriver_Footprints.pretty/CRE2512_R002_3W.kicad_mod",
+      "sha256": "dddcb330f726907d220e857e8651339b559eaec4064f912fc9a6637451a6e8e2"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/MotorDriver_Footprints.pretty/Crystal_ECS_ECX-33AQ_2Pad_3.2x2.5mm.kicad_mod",
+      "sha256": "07f1a04974128beddcb765984cdd9f27f60cb56363bd211eb7a85ee112febd67"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/MotorDriver_Footprints.pretty/CSD18540Q5B_DNK.kicad_mod",
+      "sha256": "2e8e0980fa8ebf4d9392e5b81c7a5fbc31c4998a1883b80235dc24b9acb180e2"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/MotorDriver_Footprints.pretty/Fuse_Littelfuse_0463_30A.kicad_mod",
+      "sha256": "c4180dfb2108c7da69736b5fb5b4f214f805280867a6b16af60d66e7e3ff5963"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/MotorDriver_Footprints.pretty/Motor_UVW_SolderPads_3x_4x5mm_P5.5mm.kicad_mod",
+      "sha256": "1fcdc0b80da541b9c30192f72e8bab4d70a57a8134b12d30c195bd2796a2ec6f"
+    },
+    {
+      "path": "hardware/controller/verification/s3/candidate11/MotorDriver_Footprints.pretty/SWD_SolderHoles_1x05_P2.54mm_D1.0mm_Pad2.0mm.kicad_mod",
+      "sha256": "5359d903d036d3ef8b25555b78fee75d23aade9db49867b5dc95d68155b40d1a"
+    },
+    {
+      "path": "hardware/controller/mechanical/pcb_outline_rev_b_rotated.dxf",
+      "sha256": "9e3ae47e527fb19dc49bbef7f08ec7de171ea89480e0a9fb4b5fef049c6da6f4"
+    },
+    {
+      "path": "firmware/stm32g474_foc/stm32g474.ioc",
+      "sha256": "66c957202bbd856c6121740927d2909e75eeb2ebf7b04c3662eb023e40c1f20d"
+    },
+    {
+      "path": "hardware/controller/verification/e16/E16_AUDIT_EVIDENCE.json",
+      "sha256": "d85e57f299b21c87ac27407ccb8d9a8dcd9fd1b95dc92c75ff779b190034c699"
+    },
+    {
+      "path": "hardware/power_guard/verification/p7/P7_AUDIT_EVIDENCE.json",
+      "sha256": "08d6174d2f20ffdd09a3b680fd258e719476f244782200bfc5f57e6f9b00927e"
+    }
+  ]
+}

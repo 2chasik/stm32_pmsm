@@ -1,5 +1,19 @@
 # P6 — 제동부 기동 문제의 설계상 보완과 남은 검증
 
+<a id="p7-current"></a>
+## P7에서 채택한 제동 회로
+
+아래 P6 후보보다 [P7 최종 회로](verification/p7/candidate-final/brake_control.kicad_sch)를 우선한다. U2=LT3013EFE#PBF는 OUT→IN 역전압을 허용한다. C11=EEUFR1E47047µF25V, C12=100nFC0G, R10/11=70.6k/10k. PG의 약한 출력은68k pull-up과 SN74LVC1G37DBVR Schmitt/open-drain buffer로 분리했다. 계산 PG sink42.43µA<규격50µA. PG지연53.3ms는 nominal이며 최소보증으로 쓰지 않는다.
+
+TPS3700DDCR와54.9k/825Ω/10k가 독립400mV 기준으로 shunt reference를 감시한다. reference 하락2.3363V까지 고려한 제동 ON 최소25.2907V는 정상버스25.2V보다 높다. 정상 ON26.8496~27.6781V, OFF25.8131~26.7155V. bias9.6164~10.3760V, BRAKE_REQ3.3712~4.7502V. 값은 [계산](verification/p7/calculations.json)의 공차/입력전류/출력전압 할당에 종속된다.
+
+외부 저항은 **Ohmite HS100 10R F**, 방열판은 **AH50600V05000FE**(수직 자연대류1.3°C/W, 열전도 컴파운드)로 선정한다. 저항 hot 실측 허용9.7~10.3Ω, 주위≤40°C. 첫 시제품의 연결된 회생 경로 설계 예산은50W peak/5J event/10W average다. 이는 사용자의 실제 팔 관성·속도를 계산한 정격이 아니다. 28V에서 최대80.825W로 mounted derating91.43W보다 작아 pulse overload 정격에 의존하지 않는다. 회로 delay50µs를 할당하면384µF·50W·ON최대27.678V의28V headroom68.83µs 안에 든다. 실물에서 이 조건을 확인한다.
+
+cold start 직후 제동, brownout/ramp, reference 고장과 clamp 부품 단락/개방을 실제 검증하기 전 보호 동작 완료라고 하지 않는다. 정상 PCB 설계의 다음 단계는 부품 배치와 짧은 비교기/제동 루프다. 단선된 관절의 회생은 [E16 경계](../controller/docs/POWER_DESIGN_24V.md#e16-layout-baseline)를 따른다.
+
+근거: [LT3013](https://www.analog.com/media/en/technical-documentation/data-sheets/3013fe.pdf), [1G37 핀/Schmitt/open-drain](https://www.ti.com/lit/gpn/SN74LVC1G37), [TPS3700](https://www.ti.com/lit/ds/symlink/tps3700.pdf), [Ohmite HS 저항](https://www.ohmite.com/hs-aluminium-housed-resistors/), [전용 방열판](https://www.ohmite.com/assets/files/sink-hs.pdf?r=false).
+
+
 2026-09-10 · PWR-03/04/05, SYS-02, COST-01 · 상위: [공통 전원부](README.md), [P5 입력부](INPUT_STAGE_DESIGN.md), [P3 검토](STARTUP_INPUT_REVIEW.md).
 
 **결론: 비교기 교체보다 기존 PG가 게이트 요청을 직접 억제하는 소폭 수정을 우선 후보로 권고한다.** 저전압 비교기 정확도에 의존하는 경로는 줄일 수 있다. 그러나 기준전압 정착·빠른 전압강하·회생 cold-start까지 해석적으로 닫힌 것은 아니다. 이 문서는 수정 제안과 계산이며 CAD 반영/실측/제작 승인은 별도 증거로 확인한다.

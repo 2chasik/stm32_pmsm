@@ -1,0 +1,27 @@
+[
+  {
+    "id": "docs",
+    "exitCode": 0,
+    "wallTimeSeconds": 1.2259827
+  },
+  {
+    "id": "schematic-baseline",
+    "exitCode": 0,
+    "wallTimeSeconds": 1.3285907
+  },
+  {
+    "id": "ioc",
+    "exitCode": 0,
+    "wallTimeSeconds": 1.4227496
+  },
+  {
+    "id": "e16",
+    "exitCode": 0,
+    "wallTimeSeconds": 1.7980847
+  },
+  {
+    "id": "p7",
+    "exitCode": 0,
+    "wallTimeSeconds": 1.5893073
+  }
+]

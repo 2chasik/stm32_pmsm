@@ -1,0 +1,30 @@
+{
+  "revision": "E10-DRAFT",
+  "source": "A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\s3\\candidate11",
+  "sheets": [
+    "stm32G474.kicad_sch",
+    "power_input.kicad_sch",
+    "logic_power.kicad_sch",
+    "mcu.kicad_sch",
+    "driver.kicad_sch",
+    "power_stage.kicad_sch",
+    "encoder.kicad_sch",
+    "interfaces.kicad_sch",
+    "usb_service.kicad_sch"
+  ],
+  "componentCount": 125,
+  "added": [
+    "U601",
+    "U602",
+    "U603",
+    "C601",
+    "C602",
+    "C603",
+    "C604",
+    "R601",
+    "R602",
+    "R603",
+    "R604"
+  ],
+  "pcbSynchronized": false
+}

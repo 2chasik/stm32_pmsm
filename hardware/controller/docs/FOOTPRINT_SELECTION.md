@@ -1,4 +1,16 @@
-# S2-DRAFT-08 풋프린트 결정 — 현재 기준
+# 풋프린트 결정 — E16 회로 / S3 PCB 보존
+
+**2026-09-20 배치 입력 보완:** 현행 L1은 XAL5050-223MEC, 최대높이5.1mm다. 아래 이력 표의 LPS4018/1.8mm를 현재 높이로 사용하지 않는다. 기존 모터측 약4mm 공간에는 부적합하므로 [PCBR-M08/M09](PCB_CONSTRAINTS.md#pcb-mechanical-rules)에 따라 뚜껑측 buck 배치를 우선 검토한다. 모든 MPN의 body/납땜/공차·양면 간섭과 U2 EP/USB 홀의 실제 제조 공정을 [제조 규칙](PCB_CONSTRAINTS.md#pcb-fab-profile)에 맞춰 확인한다. 이번 변경은 문서 정정이며 부품 교체나 PCB 수정이 아니다.
+
+**E16 / 외부 P7:** 관절의 E14 footprint를 유지한다. 외부 P7 Q1~3는 stock SOT669 대신 [SOT1023 local land](../../power_guard/verification/p7/candidate-final/P7_Footprints.pretty/LFPAK56E_SOT1023.kicad_mod), R30은 [WSLP2512 4mΩ 전용 land](../../power_guard/verification/p7/candidate-final/P7_Footprints.pretty/WSLP2512_4mR.kicad_mod)다. SOT1023의 Cu/paste창·핀1~4/드레인5, WSLP의3.05×3.68mm 패드/1.27mm 안쪽 간격을 제조사 도면과 대조했다. U2 FE16의EP2.94×3.58mm와 stock footprint가 일치한다. [P7 물리 핀 검사](../../power_guard/verification/p7/validation-final.json), [land미리보기](../../power_guard/verification/p7/land-patterns.png). Stencil/실장 조달 승인은 PCB·제조 단계다.
+
+
+**현재 E14 보완:** C602=GRM21BR71C475KE51L(4.7µF16V/0805), C22+C802=GRM32ER71C226KEA8L 각22µF16V/1210, R802~804=100k/0603를 CUR_U/V/W→GND에 추가했다. 기존 MCU 물리 핀/IOC/인터록·격리는 유지한다. 전류 전달비약0.999001 보정·서비스 중 invalid 계약, 실효용량 모델과 실제 주파수 계산, F1/L1 치수·전원 경계 검토는 [E14 원장](POWER_DESIGN_24V.md#e14-review)과 [검사 증거](../verification/e14/E14_AUDIT_EVIDENCE.json)를 우선한다. C602최대높이1.4mm, C22/C802최대높이2.7mm. PCB 미동기화·분기 보호·USB/열 실측·BOM 조달은 미완료다. 아래 E13 및 이전 표는 보존 이력이다.
+
+
+**E13 변경:** F1=SCHURTER3403.0284.23/10A UMT-H의 새 local footprint(패드3.75×5.6mm, 내측 간격10mm), L1=XAL5050-223MEC/XAL5050, C22=22µF16V/1210, C602=4.7µF10V/0805를 회로에 반영했다. USB 추가 U801=SC70-6/U802=SOT23-6, U601 TPS709도 SOT23-5다. [전원 원장](POWER_DESIGN_24V.md#e13-review)과 [E13 증거](../verification/e13/E13_AUDIT_EVIDENCE.json)를 따른다. 현재 S3 PCB는 아직 이 변경을 반영하지 않았다. 새 퓨즈/인덕터 높이·열/동박·실제 MPN/제조사 land 조건과 부품 공급/가격 검토는 미완료다. 아래 S2/E9 및 30A 퓨즈 표는 보존 이력이다.
+
+## S2-DRAFT-08 보존 풋프린트 결정
 
 2026-09-11 / 상위: [요구사항](REQUIREMENTS.md)의 MCU-01, DRV-01, PCB-01, MFG-01, COST-01. 사용자 승인 J2 직납은 유지하고 J1을 SWD 서비스 홀로 바꾸며 TI 도면 전사 오류가 있었던 Q1–Q6 land를 수정한다. 작업 대상은 [S2 검토사본](../verification/s2/candidate08/stm32G474.kicad_pcb)과 그 로컬 library다. **원본 P7 CAD/library는 당시 증거 보존본**이며 새 제작용 형상으로 사용하지 않는다. 전체 배치·제조 합격은 [S2 증거](../verification/s2/S2_AUDIT_EVIDENCE.json)의 최종 대상과 미완료 항목을 확인한다.
 

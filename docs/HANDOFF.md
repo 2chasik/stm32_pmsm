@@ -1,30 +1,43 @@
-# 다음 작업 인수인계 — 요구사항부터 보완
+# 다음 작업 인수인계 — PCB 설계 재개 준비
+
+<a id="pcb-resume-2026-09-20"></a>
+## 2026-09-20 GitHub 재개 체크포인트
+
+사용자는 현재 문서와 관련 자료를 GitHub에 보관하고 다음 작업을 이어가기로 했다. **파트별 작업 지침은 정리됐으며, 아래 남은 입력 확인부터 재개한다.** 원칙 목록을 처음부터 다시 작성하거나 E15/P6 후보 선정을 반복하지 않는다.
+
+1. **기준 파일 확인:** 관절은 [E16 candidate](../hardware/controller/verification/e16/candidate/stm32G474.kicad_sch), 외부 전원은 [P7 candidate-final](../hardware/power_guard/verification/p7/candidate-final/power_guard.kicad_sch). PCB는 [S3-11](../hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb) 보존본이며 E16과 아직 미동기화다. P7의 중간 candidate나 관절의 역사적 P7 PCB와 혼동하지 않는다.
+2. **남은 입력부터 확정:** [제13.8절](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-concrete-inputs)의 자석 자화/고정·하우징 단면/모터 리드, mating plug, 전부품 구매명세/최대 외형, 제조 적층/동박/특수 공정, 외부 P7 기구 치수를 진행한다. Ø4×2mm 자석·M3·하우징 조정 가능은 사용자 확인 사항이다. 확보한 자료와 미정을 갱신하고 해당 배치에 영향을 주는 조건을 먼저 닫는다.
+3. **그다음 CAD 단계:** E16으로 새 사본을 동기화하고 실제 pin/net/footprint·실장 제외를 대조한다. 전체 공간·전력/귀환 통로를 먼저 확보한 뒤 [제14절](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-part-work-instructions)의 파트별 P/R/A/I 판정을 적용한다. 원본과 GUI에 열린 파일은 덮어쓰지 않는다.
+4. **자동배선은 검증 후 확대:** [제6절](../hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)의 정확한 넷 목록만 사용한다. 핵심 경로를 직접 설계·보호한 뒤 A0로 규칙 전달과 기존 구리 보존을 확인한다. 통과하면 A1~A4를 한 묶음씩 진행하며 전체 통합 검사를 반복한다. 외부 P7은 별도 기판/직접 배선 대상이다.
+
+문서·넷리스트 대조는 완료됐지만 새로운 PCB의 기구/도형 검사, DSN/SES 왕복과 실물 시험은 미실시다. [게시 범위·검사 기록](../hardware/controller/verification/pcb_rules_2026-09-19/publication_2026-09-20/README.md), [직전 문서 검증](../hardware/controller/verification/pcb_rules_2026-09-19/execution_2026-09-20/README.md)을 참고한다. 이 GitHub 보관 작업에서는 새로운 CAD 설계나 통전·구매를 수행하지 않는다.
+
+**파트별 실행 기준:** [제14절](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-part-work-instructions)의 부품 소속·상대 배치·pin/net 경로와 P/R/A/I 판정을 사용한다. [자동배선 계약](../hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)의 정확한 허용 넷만 작은 묶음으로 다루고, 부품 이동·zone 변경 때 이웃과 전체 귀환을 재검사한다. 외부 전원은 [P7 전용 지침](../hardware/power_guard/INPUT_STAGE_DESIGN.md#p7-layout-work-instructions)을 따른다. 이번에는 문서와 대조 명세만 작성했다. 현재 PCB나 도구가 이 계약을 이미 만족한다고 해석하지 않는다.
+
+**2026-09-20 사용자 우선순위: 문서 정교화가 먼저.** [구체 설계 입력](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-concrete-inputs)에 실제 적층/USB 치수, 양면 높이·M3·Ø4×2 기존 자석, 하네스, 동박/비아 손실·측정/시간·시험 목표를 작성했다. 사용자에게 하우징 공간 조정이 가능함을 확인했다. 목표 선택과 실측/제조 합격을 구분하며 제13.8절의 남은 실물/조달/제조 입력을 먼저 닫는다. 현재 CAD 동기화·배치·배선은 진행하지 않는다.
 
 <a id="requirements-first"></a>
-## 현재 우선 작업 — 2026-09-19 사용자 지시
+**2026-09-19 현재 채택본:** 관절 [E16](../hardware/controller/verification/e16/README.md)과 외부 [P7](../hardware/power_guard/verification/p7/README.md). 회로 작성·정적 연결/ERC 검사를 마쳐 시제품 PCB 입력으로 선택했다. E15/P6 확대안은 미채택 보존본이다. 관절12시트168개·추가0개, 외부6시트88개(P6대비100개 감소). 두 ERC0, native대조3301/893개, 외부 기동216조건 및 설계검사15개 통과.
 
-매번 [문서 운영 규칙](DOCUMENTATION_POLICY.md) → [헌장](PROJECT_CHARTER.md) → [현재 상태](PROJECT_STATUS.md) → 이 절 → 해당 분야 요구 순서로 읽는다. 작업용 top-down 설계 문서와 [사용자용 파트 설명](VISUAL_OVERVIEW.md)을 함께 관리하고, 작업 경과는 작업용 문서에만 짧게 남긴다.
+**다음은 설계 입력 문서의 남은 자료 확보다. PCB 동기화·배치는 이 단계 뒤다.** S3-11 PCB는 그대로 보존되어 E16과 아직 미동기화다. 기존 기구 datum/축/J2/SWD 조건을 보존하고 새 사본으로 시작한다. [입력·범위·후속 시험](../hardware/controller/docs/POWER_DESIGN_24V.md#e16-layout-baseline)을 따른다. USB suspend/ROM, 실제 clamp·발열·제동, 단선된 관절 에너지와 최종 팔 성능은 검증 완료가 아니다. 문서나 ERC 합격으로 제조·구동을 승인하지 않는다.
 
-**새 PC에서 시작한다면:** 먼저 [메인 문서의 설치 목록·확인 절차](../README.md#development-environment)를 따른다. 미커밋/미푸시 변경, KiCad/라이브러리 경로, CubeMX/G4 패키지·툴체인 불일치와 S3의 과거 절대경로 결속을 확인한다. 설치 완료 후 아래 설계 순서로 돌아온다.
+<a id="e15-review-decision"></a>
+E15 DRV bus-switch2개/17부품 및 P6 분기 active6세트 확대는 채택하지 않기로 결정했다. 같은 후보 선택 검토를 다음 작업의 기본 시작점으로 반복하지 않는다.
 
-**확정 입력:** 한 관절 모터 제어·센서·통신 → 6축 확대. 최종 방향은 사람 팔 정도 크기에서 ChatGPT 영상 인식과 관절 목표각 조정. 외부 DC 없이 USB만으로 업데이트. [헌장 Q-01~03](PROJECT_CHARTER.md#prototype-scope)을 다시 선택 질문으로 돌리지 않는다.
+1. [문서 정책](DOCUMENTATION_POLICY.md), [요구 기준](../hardware/controller/docs/REQUIREMENTS.md), [E16 전원 계약](../hardware/controller/docs/POWER_DESIGN_24V.md#e16-layout-baseline), [PCB 상세 수락 조건8개](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-detailed-acceptance)를 읽는다. 74개 규칙은 유지하며 [구체 입력 제13절](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-concrete-inputs)의 미확인 자료를 먼저 닫는다. 현재 배치·배선은 하지 않는다. 한 관절부터/USB-only 업데이트/하중·속도 미정은 다시 질문하지 않는다.
+2. **문서 입력 확정 이후의 후속 단계:** E16을 S3의 새 작업 사본에 동기화하고, 168전기심볼과 PCB pad/testpoint/실장 제외 항목을 구분해 수량·핀/넷을 대조한다. 원본 S3와 GUI에 열린 파일은 덮어쓰지 않는다.
+3. **후속 CAD 단계에서** 기존 배선 보존·새 부품 배치·커넥터 접근성/전력귀환/Kelvin을 검토한다. 외부 P7은 별도PCB이며6개관절보드에 복제하지 않는다.
+4. PCB/제조 전 검사와 시제품 시험의 미실시 상태를 유지한다. IOC8개 firmware 게이트는 여전히 미구현이다.
 
-**작성한 기준:** [파트별 수락 표](../hardware/controller/docs/REQUIREMENTS.md#acceptance), [미정 O-01~12](../hardware/controller/docs/REQUIREMENTS.md#open-items), [기존 CAD 대조](../hardware/controller/docs/REQUIREMENTS.md#design-crosscheck). 기능·순서는 확정했으나 하중/길이/속도/정밀도·전류 지속시간·열·시간 한계는 미정이다. 새 USB 요구는 아직 실제 회로에 반영되지 않았다.
+## 보존한 S3 배선 메모 / 지침2026-09-18 · CAD 기준2026-09-11
 
-1. **먼저 USB 전원 상세안을 만든다:** [전원 제11절](../hardware/controller/docs/POWER_DESIGN_24V.md#usb-service-power)의 실제 3.3V 부하·ROM DFU/BOOT·U501/U502·꺼진 IC I/O·벅 역급전 경로를 핀별 대조한다. 단순 OR/전원 선택과 공유/분리 레일 대안을 비용·전압/열·기동 조건으로 비교한다.
-2. 모터 자료/기구/사용 가능한 측정 수단을 바탕으로 첫 관절 시험의 조건·측정축·오차/시간 기준을 제안한다. 사용자가 아직 모르는 최종 성능을 재촉하거나 임의 숫자로 확정하지 않는다. 조사/계산으로 찾을 수 없는 사용자 선호·장비 정보만 질문한다.
-3. 전류/열·회생/보호·실제 제조 적층과 시험 접근(O-02~05/07/09/11)을 확인한다. 코드 생성 환경과 FW-01~08·CAN/목표각 계약은 독립적으로 검토할 수 있다.
-4. 해당 블록의 입력·부품/회로 변경이 정해진 뒤 S3 사본에서 영향을 받는 부분부터 수정한다. USB-only를 미반영한 채 전원/USB 배선을 확정하지 않는다. 기존 S3/P7/S2와 과거 native 증거를 보존한다.
-
-진행 결과는 [작업 이력](WORK_HISTORY.md)에 짧게 기록한다. 사용자용 설명은 제품·파트가 바뀔 때 갱신하며 로그를 넣지 않는다. 이번 요구 개정은 CAD·IOC·펌웨어 실행 변경이나 전체 성능 검증이 아니다. 아래 배선 목록은 이 순서 이후의 작업이다.
-
-## 요구 검토 후 이어갈 S3 배선 / 지침2026-09-18 · CAD 기준2026-09-11
+아래는 이전 S3 진행 상황과 미완료 경로를 찾기 위한 기록이다. 현재 실행 순서·넷 허용 범위·새 기준본 선정은 위 재개 체크포인트와 E16 작업 지침이 우선한다.
 
 현재 [S3-DRAFT-11 candidate11](../hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)와 [증거](../hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json)를 사용한다. 실제 진행 수치는 [STATUS](PROJECT_STATUS.md), 제작 체크는 [배선 원장 FAB-01~12](../hardware/controller/docs/ROUTING_PLAN.md#jlcpcb-preflight)가 소유한다. 사용자 배선·필요한 국부 재배치 승인은 유효하다.
 
 **다음 작업의 기본 방식:** [배선 원장 제6절](../hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)에 따라 배치·핵심 배선을 직접 설계하고, 일반 신호는 로컬 자동배선한 뒤 검증·수정한다. 먼저 아래2~5의 민감 경로·귀환/기준면·보호 대상을 정리한다. Freerouting 설치/버전·실제 넷 허용 목록·규칙/잠금 보존을 작은 묶음에서 확인한 다음 범위를 늘린다. 배선 전체를 자동으로 맡기거나 모든 일반 신호를 다시 하나씩 직접 작성하는 방식을 기본으로 삼지 않는다. 현재11에서는 이 자동배선 시험을 아직 실행하지 않았다.
 
-**효율 개선도 함께 적용:** [제6.4절](../hardware/controller/docs/ROUTING_PLAN.md#workflow-efficiency)에 따라 먼저 기존 검사 도구를 묶어 기준본의 전체 결과와 변경 요약을 만드는 실행 절차를 준비한다. 핵심 경로를 보호한 뒤 작은 자동배선 시험과 연결하고, 전체 검사 원본은 유지하면서 새 문제·변경 도형을 먼저 검토한다. U/V/W의 조건이 맞는 로컬 회로만 재사용하고 제조 적층·비아 공정·부품 크기/조달 미정은 배선과 병행해 확인한다. 초기 설정·검사·수정까지 포함해 효율을 비교한다. 이번에는 이 지침만 기록했으며 실행 도구 구현이나 CAD 복제는 하지 않았다.
+**효율 개선도 함께 적용:** [제6.4절](../hardware/controller/docs/ROUTING_PLAN.md#workflow-efficiency)에 따라 먼저 기존 검사 도구를 묶어 기준본의 전체 결과와 변경 요약을 만드는 실행 절차를 준비한다. 핵심 경로를 보호한 뒤 작은 자동배선 시험과 연결하고, 전체 검사 원본은 유지하면서 새 문제·변경 도형을 먼저 검토한다. U/V/W의 조건이 맞는 로컬 회로만 재사용하고 배치·배선에 영향을 주는 제조 적층·비아 공정·부품 크기/조달 미정은 해당 작업 전에 문서로 확정한다. 초기 설정·검사·수정까지 포함해 효율을 비교한다. 이번에는 이 지침만 기록했으며 실행 도구 구현이나 CAD 복제는 하지 않았다.
 
 1. 새 사본에서 시작하고 GUI에 열린 CAD는 덮어쓰지 않는다. [최종 병합 계획](../hardware/controller/verification/s3/implementation/routing_plan11.json)·배치·입력 해시를 확인한다. 이전10A 프로젝트의 저장 표현 예외를 새 파일의 변경 근거로 사용하지 않는다.
 2. 게이트·측정 20/24개 분기 연결 확인; 미연결 U_SH, V_GL, V_GH, W_GH. 남은 가지와 긴 GH–SH/GL–PGND/SP–SN 왕복을 함께 다듬는다. 단순 연속성과 전기적 루프 품질을 구분한다. 새 W 출력이 비운 U2 아래 비아 통로를 유지한다.

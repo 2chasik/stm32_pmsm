@@ -1,6 +1,8 @@
-# 관절 제어 하드웨어 — E9
+# 관절 제어 하드웨어 — E16 회로 / S3 PCB
 
-> **현재 작업은 S3-DRAFT-11 부분 배선 사본.** [PCB](verification/s3/candidate11/stm32G474.kicad_pcb)와 [증거](verification/s3/S3_AUDIT_EVIDENCE.json)를 확인한다. W 출력·퓨즈/벌크/TVS·부분 입력 귀환 및 드라이버 배선을 추가했다. 전체 배선·전류/열·노이즈·제조 검증은 미완료다. P7/S2-08/S3-10A를 보존했으며 [현재 상태](../../docs/PROJECT_STATUS.md)와 [배선 원장](docs/ROUTING_PLAN.md)이 기준이다.
+현재 PCB 설계 입력은 [E16](verification/e16/candidate/stm32G474.kicad_sch)이다. [회로도 단계 판정](docs/POWER_DESIGN_24V.md#e16-layout-baseline), [검사·부품 목록](verification/e16/README.md). PCB는 S3-11 보존본으로 아직 미동기화다. 아래 P7/E9는 과거 기록이다.
+
+> **보존 PCB는 S3-DRAFT-11 부분 배선 사본.** [PCB](verification/s3/candidate11/stm32G474.kicad_pcb)와 [증거](verification/s3/S3_AUDIT_EVIDENCE.json)를 확인한다. W 출력·퓨즈/벌크/TVS·부분 입력 귀환 및 드라이버 배선을 추가했다. 전체 배선·전류/열·노이즈·제조 검증은 미완료다. P7/S2-08/S3-10A를 보존했으며 [현재 상태](../../docs/PROJECT_STATUS.md)와 [배선 원장](docs/ROUTING_PLAN.md)이 기준이다.
 
 상위: [프로젝트 헌장](../../docs/PROJECT_CHARTER.md), [시스템 구성](../../docs/SYSTEM_ARCHITECTURE.md).
 현재 상태 원본: [PROJECT_STATUS](../../docs/PROJECT_STATUS.md).

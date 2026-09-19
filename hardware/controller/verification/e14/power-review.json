@@ -1,0 +1,183 @@
+{
+  "revision": "E14-DRAFT",
+  "pass": true,
+  "checks": 31,
+  "errors": [],
+  "hardwareQualified": false,
+  "calculations": {
+    "capacitors": {
+      "C602": {
+        "modelMpn": "GRM21BR71C475KE51",
+        "qty": 1,
+        "dcV": 3.6,
+        "acRmsV": 0.01,
+        "rangeC": [
+          -40,
+          85
+        ],
+        "samples": 251,
+        "minAtC": -40,
+        "typicalMinPerPartUF": 2.2891625504978714,
+        "typicalMaxPerPartUF": 3.3935480102906848,
+        "toleranceFactor": 0.9,
+        "agingAllocation": 0.9,
+        "modelReserveFactor": 0.9,
+        "designFloorUF": 1.6687994993129485,
+        "targetUF": 1.5
+      },
+      "C22_C802": {
+        "modelMpn": "GRM32ER71C226KEA8",
+        "qty": 2,
+        "dcV": 3.6,
+        "acRmsV": 0.01,
+        "rangeC": [
+          -40,
+          85
+        ],
+        "samples": 251,
+        "minAtC": -40,
+        "typicalMinPerPartUF": 12.384042330019557,
+        "typicalMaxPerPartUF": 19.671902114019165,
+        "toleranceFactor": 0.9,
+        "agingAllocation": 0.9,
+        "modelReserveFactor": 0.9,
+        "designFloorUF": 18.055933717168518,
+        "targetUF": 10
+      },
+      "note": "Combined bias/temperature model already includes temperature: do not multiply another 0.85 X7R factor. Tolerance, aging allocation and model reserve are design factors, not a manufacturer guarantee. 10mVrms is a model condition, not measured ripple.",
+      "C22singleWithReserveUF": 9.027966858584259,
+      "C602nominalMaxWithToleranceAndTempUF": 5.945500000000001,
+      "C602esr": {
+        "frequencyHz": 98761.62597834493,
+        "typicalOhm": 0.036804255838611376,
+        "comparisonLimitOhm": 0.2,
+        "conditions": "3.6V/-40C; a representative ~100kHz model sample, not an all-frequency or production bound"
+      }
+    },
+    "buck": {
+      "frequencyHz": {
+        "min": 595000,
+        "typical": 700000,
+        "max": 805000
+      },
+      "vfbRangeV": [
+        0.747,
+        0.765,
+        0.782
+      ],
+      "upperResistorOhm": 33200,
+      "lowerResistorOhm": 10000,
+      "resistorTolerance": 0.01,
+      "outputLoadBudgetA": 0.25,
+      "rows": [
+        {
+          "vin": 12,
+          "diodeDropAssumptionV": 0.9,
+          "switchDropAssumptionV": 0,
+          "LminH": 0.0000176,
+          "duty": 0.3357123482890925,
+          "rippleA": 0.2747157582782248,
+          "peakA": 0.3873578791391124,
+          "copperLossAt25CW": 0.006854830060240981
+        },
+        {
+          "vin": 24,
+          "diodeDropAssumptionV": 0.9,
+          "switchDropAssumptionV": 0,
+          "LminH": 0.0000176,
+          "duty": 0.17392326477627687,
+          "rippleA": 0.34162353632270476,
+          "peakA": 0.42081176816135235,
+          "copperLossAt25CW": 0.0071972763943969715
+        },
+        {
+          "vin": 30,
+          "diodeDropAssumptionV": 0.9,
+          "switchDropAssumptionV": 0,
+          "LminH": 0.0000176,
+          "duty": 0.14015175705272795,
+          "rippleA": 0.35558972300189234,
+          "peakA": 0.42779486150094614,
+          "copperLossAt25CW": 0.007278137474380804
+        },
+        {
+          "vin": 45.4,
+          "diodeDropAssumptionV": 0.9,
+          "switchDropAssumptionV": 0,
+          "LminH": 0.0000176,
+          "duty": 0.09353540589480117,
+          "rippleA": 0.37486788694718126,
+          "peakA": 0.43743394347359066,
+          "copperLossAt25CW": 0.007395075765832666
+        }
+      ],
+      "outputMaxV": 3.4306892929292934,
+      "outputMinV": 3.177930297029703,
+      "transientInputNote": "45.4V is TVS data-sheet pulse clamp comparison, not permission to run continuously there; wiring overshoot is not modeled.",
+      "twoCycleDroopAt250mAStepV": 0.04654071883608802,
+      "energyOvershootAt250mAToZeroV": 0.013292664929132059,
+      "idealCapacitiveRippleMaxV": 0.004361655231771799,
+      "limitations": "LMR16006 equations 5..8 are first-order sizing, not loop stability simulation; measure light-load ECO ripple, full response, startup and hot current limit. 44uF nominal is within 4.7..100uF starting range."
+    },
+    "inductor": {
+      "mpn": "XAL5050-223MEC",
+      "dcrMaxAt25COhm": 0.09965,
+      "isat30PercentTypicalAt25CA": 3.6,
+      "drvLimitMaxAt12V25CA": 1.7,
+      "ratio": 2.1176470588235294,
+      "bodyMaxMm": [
+        5.48,
+        5.68,
+        5.1
+      ],
+      "recommendedPadMm": [
+        1.18,
+        4.7
+      ],
+      "padCenterPitchMm": 3.31,
+      "orientation": "Winding-start/dash towards SW",
+      "hotFaultQualified": false
+    },
+    "currentInputs": {
+      "pulldownOhm": 100000,
+      "pulldownTolerance": 0.01,
+      "mcuLeakMaxA": 1.5e-7,
+      "additionalLeakAllocationA": 0.000001,
+      "estimatedIdleV": 0.11615,
+      "nominalGain": 0.999000999000999,
+      "maxLoadPerChannelA": 0.000036363636363636364,
+      "note": "PC0/2 FT_a and PC1 TT_a leakage comparison within MCU rails; all must remain analog/high impedance with pulls off. Does not protect an actively driven GPIO or guarantee DRV-off leakage. Firmware, ROM entry and reset/ramp behavior require verification."
+    },
+    "fuse": {
+      "mpn": "3403.0284.23",
+      "nominalA": 10,
+      "ratedDCV": 125,
+      "breakingDCA": 1500,
+      "voltageDropTypicalAt10AV": 0.073,
+      "meltingI2tTypicalAt100AA2s": 180,
+      "maxPrearcAt20AS": 120,
+      "maxPrearcAt100AS": 0.1,
+      "minHoldAt12p5AS": 3600,
+      "manufacturerTestCopper": {
+        "widthMm": 7.5,
+        "thicknessUm": 140
+      },
+      "qualified": false,
+      "impliedTypicalResistanceOhm": 0.007299999999999999,
+      "powerAt6AUsingThatResistanceW": 0.2628,
+      "rectangular20A120sExposureA2s": 48000,
+      "note": "0.263W is only an R comparison from a different current/temperature. 48000 A2s is a rectangular pre-arcing exposure scenario, not total clearing I2t or a cable rating. Source protection/current limiting, actual fuse temperature and total clearing energy remain open."
+    },
+    "usbSuspend": {
+      "previousAllocatedBeforeMcuMicroA": 2072,
+      "additionalDrivenInputCountScenario": 9,
+      "poweredInputMaxAt5VMicroA": 70,
+      "additionalInputScenarioMicroA": 630,
+      "totalScenarioBeforeMcuMicroA": 2702,
+      "connectorLimitMicroA": 2500,
+      "qualified": false,
+      "note": "DRV logic input current max is specified with powered VM, not VM=0. This 5V/9-high scenario is a sensitivity check, not the actual 3.3V ROM state. E13 428uA MCU remainder must not be treated as closed because DRV bias paths/off currents were not bounded."
+    }
+  },
+  "inheritedEvidence": "E13 USB/cable arithmetic is preserved; this report supersedes its buck-frequency/capacitance assumptions and qualifies its suspend budget. It is not a rerun of all E13 calculations."
+}

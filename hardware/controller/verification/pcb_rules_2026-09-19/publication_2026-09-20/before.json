@@ -1,0 +1,27 @@
+{
+  "date": "2026-09-20",
+  "scope": "User-requested GitHub documentation and referenced design/evidence checkpoint; no CAD edits",
+  "owners": [
+    {
+      "path": "README.md",
+      "snapshot": "hardware/controller/verification/pcb_rules_2026-09-19/publication_2026-09-20/baseline/README.md",
+      "sha256": "d9f29cae001eacc88707c26195d28b57d5e974447f00c002b6738a6a26e38bd5"
+    },
+    {
+      "path": "docs/HANDOFF.md",
+      "snapshot": "hardware/controller/verification/pcb_rules_2026-09-19/publication_2026-09-20/baseline/docs__HANDOFF.md",
+      "sha256": "e9b01de2a242c935c4b78326013263241803519725cdd9f25483ce5cf1608c2c"
+    },
+    {
+      "path": "docs/PROJECT_STATUS.md",
+      "snapshot": "hardware/controller/verification/pcb_rules_2026-09-19/publication_2026-09-20/baseline/docs__PROJECT_STATUS.md",
+      "sha256": "5ad9afa0d0e6acc1b7065deafbf7342db8ffbae911b9e97ef783a921e3b3b52c"
+    },
+    {
+      "path": "docs/WORK_HISTORY.md",
+      "snapshot": "hardware/controller/verification/pcb_rules_2026-09-19/publication_2026-09-20/baseline/docs__WORK_HISTORY.md",
+      "sha256": "b2c00a70a63b82429c5659dfb3f598f214b7db845e251f02d801571005e368ba"
+    }
+  ],
+  "parent": "6e17e274a56696a4b812a3b531eabce5b144c6e4"
+}

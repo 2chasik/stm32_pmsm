@@ -1,0 +1,21 @@
+{
+  "snapshots": [
+    {
+      "originalPath": "hardware/controller/docs/POWER_DESIGN_24V.md",
+      "snapshotPath": "hardware/controller/verification/e13/E12_POWER_DESIGN_24V.md",
+      "sha256": "516609b35dcb3bc3b7530a3a2492b35402ae40aaec8bda6fb89d29bb978ad101"
+    },
+    {
+      "originalPath": "hardware/controller/docs/REQUIREMENTS.md",
+      "snapshotPath": "hardware/controller/verification/e13/E12_REQUIREMENTS.md",
+      "sha256": "fae45dc392a75ed4fdf8c8e1cee607e28422e13599ddca8db7b67102780a3d3c"
+    },
+    {
+      "originalPath": "hardware/controller/docs/PINOUT_AUDIT.md",
+      "snapshotPath": "hardware/controller/verification/e13/E12_PINOUT_AUDIT.md",
+      "sha256": "eb48210c63f5dbde5ba300802e9ec9d4c6c2a8d112777c20243ca6ceed71cadc"
+    }
+  ],
+  "inputsVerified": 24,
+  "reportsVerified": 54
+}

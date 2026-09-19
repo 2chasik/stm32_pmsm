@@ -1,0 +1,95 @@
+{
+  "service": "kicad-live-view",
+  "work": "A:\\_manipulator\\stm32_pmsm\\_review\\live\\work",
+  "started": "2026-09-19T19:51:33.493535+09:00",
+  "ipc": "disconnected",
+  "ipcError": "Failed to connect to KiCad: Connection refused",
+  "pcb": {
+    "status": "ready",
+    "views": [
+      {
+        "name": "stm32G474-B_Cu",
+        "url": "/image/96e6118fb8274c9d85b7fd9e8d3d0e8e.svg"
+      },
+      {
+        "name": "stm32G474-B_Fab",
+        "url": "/image/7606892cd1484ffbb81111ef9ad97c23.svg"
+      },
+      {
+        "name": "stm32G474-F_Cu",
+        "url": "/image/0d417b9914224c29a21689d9d4857694.svg"
+      },
+      {
+        "name": "stm32G474-F_Fab",
+        "url": "/image/ebbcb75a657a4088b87f3f8fb1b4b300.svg"
+      }
+    ],
+    "desired": "554d02d272eb483b5e8f464c237c3915bc6d73cab265b28b5080ae206903020f",
+    "error": "",
+    "revision": "554d02d272eb483b5e8f464c237c3915bc6d73cab265b28b5080ae206903020f",
+    "rendered": "2026-09-19T23:14:50.972694+09:00",
+    "seconds": 6.06,
+    "evidence": "A:\\_manipulator\\stm32_pmsm\\_review\\live\\runtime\\exports\\20260919-231444-1eae3247"
+  },
+  "schematic": {
+    "status": "ready",
+    "views": [
+      {
+        "name": "stm32G474-02 _ DC input, protection and bus measurement",
+        "url": "/image/80940cd36ab44211938516ea71b7cd8b.svg"
+      },
+      {
+        "name": "stm32G474-03 _ DC + USB logic power",
+        "url": "/image/6d1165e95fcf4411bc4cae27b9925d45.svg"
+      },
+      {
+        "name": "stm32G474-04 _ MCU, clocks, debug and analog acquisition",
+        "url": "/image/00221ffe17744fdfb73ccca9f02d745a.svg"
+      },
+      {
+        "name": "stm32G474-05 _ DRV8323RS, local supplies and DC buck",
+        "url": "/image/b48ae1af66d04bc2a5d8fd35e2184159.svg"
+      },
+      {
+        "name": "stm32G474-06 _ Three-phase bridge and Kelvin current sensing",
+        "url": "/image/9177958176c14635ae8ddadf7d106771.svg"
+      },
+      {
+        "name": "stm32G474-07 _ AS5047P motor-shaft encoder",
+        "url": "/image/33eb6aaa5a1b45978e0ae83bf05c9413.svg"
+      },
+      {
+        "name": "stm32G474-08 _ CAN physical interface",
+        "url": "/image/7ce48e466594416c8206b3d8ab53f224.svg"
+      },
+      {
+        "name": "stm32G474-09 _ USB-C data, ESD and VBUS detection",
+        "url": "/image/43b7e571b223439aa0e37f0a639d62f2.svg"
+      },
+      {
+        "name": "stm32G474-10 _ USB, reset and DC-loss rearm interlock",
+        "url": "/image/e21964427c68405e8aa797036b46caec.svg"
+      },
+      {
+        "name": "stm32G474-11 _ DC peripherals, signal isolation and switched reference",
+        "url": "/image/437443cea674441c80cc7dd5afc809c7.svg"
+      },
+      {
+        "name": "stm32G474-12 _ USB current limit and input reverse blocking",
+        "url": "/image/ca71f628894d4fbbbea580d0554e1336.svg"
+      },
+      {
+        "name": "stm32G474",
+        "url": "/image/1d656a0fb46d47d18778fc7312bd9f6f.svg"
+      }
+    ],
+    "desired": "083e42052d4493a6fb8410ac25f677b083c28bb9f9466d07ad1651c1ea49f721",
+    "error": "",
+    "revision": "083e42052d4493a6fb8410ac25f677b083c28bb9f9466d07ad1651c1ea49f721",
+    "rendered": "2026-09-19T23:45:51.593404+09:00",
+    "seconds": 3.33,
+    "evidence": "A:\\_manipulator\\stm32_pmsm\\_review\\live\\runtime\\exports\\20260919-234548-3f538d71"
+  },
+  "lastContact": "2026-09-19T23:21:37.728254+09:00",
+  "now": "2026-09-19T23:46:13.614261+09:00"
+}

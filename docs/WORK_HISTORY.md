@@ -1,5 +1,73 @@
 # 전체 작업 이력
 
+<a id="pcb-docs-publication-2026-09-20"></a>
+## 2026-09-20 PCB 작업 문서와 재개 자료 GitHub 보관
+
+- **요청·범위:** 사용자가 현재 작업 문서를 GitHub에 올려 다음 작업을 이어가도록 요청했다. 기존 main에 문서와 연결된 E10~E16/외부 P6~P7의 회로·계산·검증 이력, PCB 규칙 증거와 재현 도구를 함께 반영한다. 현재 채택본은 E16/외부 P7이며 나머지는 이력이다.
+- **재개 지점:** [HANDOFF](HANDOFF.md#pcb-resume-2026-09-20)에 기준 파일, 남은 입력, 새 PCB 사본 준비, 파트별 직접 설계/자동배선/통합 검사 순서를 모았다. S3-11의 과거 작업 메모는 현행 지침과 구분했다.
+- **검증·보존:** 문서/회로/IOC 회귀와 보존한 native 넷리스트 대조, 보호 입력 해시 및 게시 파일의 누락 여부를 확인한다. 실제 결과는 [게시 검사 기록](../hardware/controller/verification/pcb_rules_2026-09-19/publication_2026-09-20/README.md)을 따른다. 이번에는 CAD/IOC를 수정하거나 새 native ERC/DRC·자동배선을 실행하지 않는다.
+- **비용·게시:** 부품/구매 변화 0. 원격 반영 결과는 이 체크포인트를 포함한 Git commit 및 origin/main으로 확인한다. 배치·제조·구동 완료를 뜻하지 않는다.
+
+## 2026-09-20 파트별 배치·배선·검증 작업 명세
+
+사용자의 문서 수정 요청에 따라 [관절 제14절](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-part-work-instructions)에 18개 블록의 부품 소속, 상대 배치, 실제 pad 경로, P/R/A/I 판정과 변경 시 재검사를 추가했다. [외부 P7](../hardware/power_guard/INPUT_STAGE_DESIGN.md#p7-layout-work-instructions)은 별도 5개 블록으로 정리했다. [배선 원장](../hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)에 넷별 조건부 허용 목록, 층·폭·길이·via 예산, 보호 경로 보존과 실패 결과 거절 절차를 명시했다. 넷리스트 기반 문서 대조는 실제 PCB 배치/배선 검사와 구분한다. 기존 공통 수치를 반복하는 대신 실제 부품/핀에 연결하는 방식을 선택했다. 부품 종류·수량 변화 0, 구매 0원, CAD/IOC 수정 및 원격 반영 없음. [이전 문서·검증 결과](../hardware/controller/verification/pcb_rules_2026-09-19/execution_2026-09-20/README.md). 남은 실물·제조 입력은 제13.8절에서 계속 관리한다.
+
+## 2026-09-20 설계 입력 구체화 — 문서 우선으로 순서 정정
+
+사용자는 배치가 아니라 수치·근거·판정 기준이 갖춰진 문서 작성이 현재 목표라고 명확히 했다. 기존 Ø4×2mm 자석/M3/하우징 간격 조정 가능을 확인하고 [구체 입력 제13절](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-concrete-inputs)을 작성했다. 제조사 계산기에서 표준7628/USB90Ω의0.2906mm 폭·0.1999mm 간격을 확인했다. 동박/비아·ADC 시간 예산을 계산하고 E16의145넷(연결106/NC39)을 명시적으로 분류했다. 입력과 목표를 선택한 것이며 실제 PCB 배치/열/제조 합격이 아니다. 자석/하우징 단면·mating plug·전부품 MPN/최대치·제조회신·외부P7 기구표가 남았다. [직전 문서 보존·계산·회귀 결과](../hardware/controller/verification/pcb_rules_2026-09-19/inputs_2026-09-20/README.md). CAD/IOC/BOM 변경 없음, 구매0원. 다음은 남은 문서 입력 확보이며 CAD 작업은 시작하지 않는다.
+
+## 2026-09-20 PCB 설계·제작 규칙 정리
+
+**후속 상세 보완:** 기존74개 규칙을 유지하고 [8개 수락 검토표](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-detailed-acceptance)에 공차/하네스·실제 copper 손실/열·전류 오차/ADC timing·gate 과도전압·전원 공진/전환·외부 접지 우회·제조 공정·시험 기록 필드를 추가했다. 계산 예시와 미실행 실제 평가를 분리했다. 배선 원장에 남은 E9 USB 선정 재검토 지시를 E16 이후 실행으로 바로잡았다. CAD/BOM/구매 변화 없음. [직전 문서와 후속 검사](../hardware/controller/verification/pcb_rules_2026-09-19/detail_2026-09-20/README.md).
+
+2026-09-19 사용자 요청의 DXF 절단면 J5/J3·곡면 USB 허용·B.Cu 중앙 U4/3시 J2 조건을 [PCB 규칙 원장](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-rule-contract)에 고정했다. 지정 YouTube 게시물의 본문/카드10장과 TI/ST/JLCPCB/부품 자료를 대조하여 기구·제조 수치·전력/귀환/Kelvin·신호·열·조립/측정·외부 P7·제조전달 규칙을 작성했다. L1의 옛1.8mm 자료를 현재 XAL5050 최대5.1mm와 구분하고 모터측4mm 충돌 해결을 배치 조건으로 추가했다. 사용자 시각 안내와 FAB/상태/인수인계도 연결했다. 규칙 작성과 실제 KiCad 적용을 구분하며 기존 CAD/IOC·감속기 모델은 수정하지 않았다. BOM 변경0·구매0원, 특수공정/제조비 미견적. [문서 변경 전 스냅샷과 CAD 해시](../hardware/controller/verification/pcb_rules_2026-09-19/before.json), 검사 결과는 같은 폴더의 README를 따른다. 다음은 E16→새 PCB 사본 동기화·규칙 적용·양면 배치다.
+
+## 2026-09-19 E16 / 외부 P7 회로도 정리
+
+E16의USB관련3연결 변경과 외부P7 공통차단/분기퓨즈 간소화를 채택했다. P7의FET/션트land를 제조사 도면으로 수정하고, PG Schmitt buffer와300nFC0G bank를 확정했다. Native ERC0/0, 핀대조3301/893, 외부216기동조건/15설계검사, USB6검사 통과(USB전류는 할당·실측아님). 회로도SVG를 확인하고 P7 테두리 밖 라벨을 수정한 뒤 최종검사를 재실행했다. 이전CAD/증거와 S3 PCB/IOC 보존. 다음은PCB동기화·배치. [E16](../hardware/controller/verification/e16/README.md), [외부P7](../hardware/power_guard/verification/p7/README.md).
+
+
+<a id="e15-review-decision"></a>
+**2026-09-19 후속 판단:** 모든 신호의 완전 격리를 필수로 확정하지 않는다. 현재 E14는 유지하고, IC 2개/17부품이 늘어난 [E15 비교안](../hardware/controller/verification/e15/README.md)과 [외부 P6 후보](../hardware/power_guard/verification/p6/README.md)는 미채택 검토본으로 보존했다. 두 후보의 ERC0은 확인했지만 필요성·전기 동작·제작 적합성 합격이 아니다. 사용자는 하중/속도 미정, 대략 성인 남성 팔 크기라고 답했다. 이를 제동 에너지 확정값으로 사용하지 않는다. 다음은 실제 핀 정격·상태와 USB 소비전류를 구분한 최소 변경안 선택이다.
+
+실행: E15 독립/native 대조3534, P6 독립/native 대조 결과 JSON, 양쪽 native ERC·SVG 생성. 원본 E14/P5·S3 PCB·IOC 및 live 보존. 부품 추가가 필수라는 초기 설명을 정정했고 제작 완료를 선언하지 않았다.
+
+## 2026-09-19 E13 USB 입력·부품·전원선 검토
+
+- [E13 회로](../hardware/controller/verification/e13/README.md)에 LM66100/TPS2553 입력 보호, TPS709 LDO와 부품값/MPN·퓨즈/인덕터/커패시터 footprint를 반영했다. E12 대비 실장4개 추가,12시트164개. 비변경 연결/식별자는 보존했다.
+- 사용자 위임으로 각 도체1.5mm²/편도1.5m 이하/DC6A RMS를 설계 기준으로 정하고 30A 대신10A UMT-H 후보를 반영했다. 분배기 출구 분기 퓨즈는 외부 P5 후속 구현 대상으로 명시했다. 전류/전압강하·누설/돌입·공차와 부품 근거는 [전원 원장](../hardware/controller/docs/POWER_DESIGN_24V.md#e13-review)이 소유한다.
+- 최종 native ERC0건·12시트 렌더링, 정적/native 대조3160개와 산술18개 통과. 첫 SVG 명령은 기존 출력 폴더 때문에 wrapper에서 거절되어 새 경로로 수정했다. 실제 exit/stderr/timeout과 회귀·보존 해시는 [E13 증거](../hardware/controller/verification/e13/E13_AUDIT_EVIDENCE.json)를 따른다.
+- E12 당시 원장3개를 exact 사본으로 보존했다. PCB/IOC·통전·구매·commit/push 변경 없음. ROM DFU 전류/suspend·전환·MLCC DC bias·열/고장·조달/비용·firmware·PCB 동기화는 남았다.
+
+## 2026-09-19 E12 주변부 전원·신호 분리와 문서 병행
+
+- [E12 회로](../hardware/controller/verification/e12/README.md)에 엔코더 DC 전원·8채널 격리·DRV VREF 차단·LED 저전류화를 반영했다. E11 부품143개 식별자/footprint 보존,17핀 재연결·R13 값 변경, 실장17개 추가.
+- [전원 원장](../hardware/controller/docs/POWER_DESIGN_24V.md#e12-review)에 전원 상태, 제조사 핀·누설·저항 계산, ADC 환산비17.5, 비용/대안과 남은 USB 경계를 기록했다. 요구/핀맵/상태/인수인계와 사용자 전원 그림도 갱신했다.
+- 첫 ERC는 U703 QOD/OUT 직결 오류1건으로 exit5였다.100Ω 방전저항 경유로 수정했으며 검사 제외는 추가하지 않았다. 최종 native/ERC·전체핀 대조·산술/상태·기존 E9/IOC 회귀는 [E12 증거](../hardware/controller/verification/e12/E12_AUDIT_EVIDENCE.json)를 따른다.
+- E11 당시 전원/요구 문서는 해시가 일치하는 사본으로 보존했다. PCB/IOC·통전·구매·commit/push 변경 없음. 남은 작업은 USB 입력 역류/돌입·ROM 절전·전체부하, 나머지 DRV I/O, 보호/열/제조와 firmware/PCB다.
+
+## 2026-09-19 E11 요구 대조·회로 보완·문서 동시 갱신
+
+- [E11](../hardware/controller/verification/e11/README.md)에 TPS73133 LDO, USB/reset/BUCK/VMOT clear와 Schmitt latch/AND 재승인 회로를 작성했다. E10 참조/UUID/footprint 보존, U601 값 교체·의도한4핀 재연결, 실장15개/시험패드3개 추가. S3/원본/IOC는 보존했다.
+- [전원 원장](../hardware/controller/docs/POWER_DESIGN_24V.md#e11-review)에 요구·제조사 근거·공차·부품/비용·firmware 계약·남은 USB 조건을 기록했다. 요구사항/헌장/상태/인수인계의 E9 미반영 문구를 현재 회로·PCB 상태로 구분하고 사용자 설명에 재승인 동작을 반영했다.
+- 검사는 [E11 증거](../hardware/controller/verification/e11/E11_AUDIT_EVIDENCE.json)의 최종 native/ERC·전체 넷리스트 대조·24개 논리 사례/3개 계산 및 기존 E9/IOC 회귀 결과를 따른다. 전원 감시기 stock 심볼의 RESET output 타입을 제조사의 open-drain에 맞춰 프로젝트 심볼로 수정했으며 새 ERC 제외는 없다. 첫 PowerShell5 호출은 버전 요구에서 종료됐고 이후 PowerShell7 격리 runner를 사용했다.
+- USB 최대 부하·suspend·역류/전환·ROM DFU, 재승인 firmware, 보호/열/제조와 PCB 동기화는 미완료다. 통전·구매·commit/push 없음. 다음은 공유 주변부의 USB 부하/꺼진 I/O·전원 격리 계약을 닫는 것이다.
+- 최종 E11 ERC0/정적·native 대조2433개, 상태 모델24사례+계산3개, E9 회귀382개·IOC231개/오류주입7개, 문서921개 통과. 10시트 렌더링을 확인하고 J2 제목란 겹침을 정리했으며 라이브 화면에 반영했다. S3 입력111개/과거 보존39개의 파일 해시는 확인했으나 추가 실행한 S3 전체 verifier는 과거 `C:/manipulator` 절대경로 때문에659개 검사 후 중단됐다. 이를 새 PCB 합격으로 기록하지 않았으며 과거 native/CAD 기록은 변경하지 않았다.
+
+## 2026-09-19 E10 회로 요구 대조·재구성
+
+- 사용자 허용 범위에서 E9/S3 보존본을 대조해 USB-only 전원 경로 부재를 확인했다. [E10](../hardware/controller/verification/e10/README.md)에 USB LDO/mux·서비스 inhibit와9개 기능 시트를 작성했다. 원래114개 기능 심볼 유지,11개 추가. PCB 배치/배선은 변경하지 않았다.
+- [전원 원장](../hardware/controller/docs/POWER_DESIGN_24V.md#e10-review)에 대안·핀·임계/열 계산·추가 수량과 USB 전류/suspend/전환/역급전, 재arm 래치 및 미견적 조건을 기록했다. 사용자 설명과 현재 상태/인수인계를 갱신했다.
+- 검증: 최종 KiCad10.0.5 ERC0, native 넷리스트/정적 대조2115개 통과,9시트 SVG 확인, 기존 E9 정적382개와 IOC231개/변조7개 통과. 후보 초기에 전원 공급원 표식 누락5건과 배선 그리드3건을 수정했고 검사 제외를 추가하지 않았다. 새 native 원시 결과/해시는 E10 증거에 별도 보관한다.
+- 라이브 작업 사본에 회로9장을 반영했다. PCB는 S3-11 그대로여서 회로/PCB 미동기화다. 실제 USB·전류·열·보호·제조 수락은 미완료, 구매·통전·commit/push 없음. 다음은 잔여 USB 운용 조건과 E10 PCB 동기화/넷 클래스/기구·보존 배선 검토다.
+
+## 2026-09-19 현재 PC 설치·작업 화면 자동 갱신
+
+- 사용자 요청 범위인 PCB·자동배선·미리보기 환경을 Windows 10/19045, `A:/_manipulator`에 준비했다. KiCad 10.0.5 전체 라이브러리/Python 3.11.5, Node 22.17.1/npm 10.9.2, sharp 0.35.4, Freerouting 2.3.0/Java 25.0.4.1+1, kicad-python 0.8.0을 확인했다. [설치 원장](../README.md#development-environment)에 경로·검증 범위를 반영했다. 펌웨어 도구는 이번 설치 범위 밖이다.
+- [live_view](../hardware/controller/tools/README.md#작업-화면-자동-갱신)를 추가했다. 전용 작업 사본과 KiCad IPC, 읽기 전용 localhost 미리보기를 연결하며 기존 격리 SVG 실행기를 재사용한다. 원본 파일 덮어쓰기 대신 열린 PCB의 메모리 상태를 별도 사본으로 출력한다. 새 유료 서비스·구매 비용은 없다.
+- PCB 임시 F.Fab 표시의 추가/제거→SVG 갱신과 메모리 내용 복원, 회로도 제목 시험 변경의 4.6초 내 자동 출력·원본 바이트 복원을 확인했다. PCB 4개 레이어/회로도 5시트 출력, 브라우저 표시와 IPC 118풋프린트/607트랙을 확인했다. 시험 기록은 로컬 `_review/live/runtime/exports`와 `schematic-check.json`에 남긴다. 설치 확인 때 문서898·회로382·IOC231 및 변조7 검사를 통과했다. 실제 자동배선/DSN-SES 왕복·새 DRC/ERC·제조 검증은 수행하지 않았다.
+- 기준 commit은 `6e17e274a56696a4b812a3b531eabce5b144c6e4`; 도구·안내는 로컬 미커밋 변경이다. candidate11·IOC·과거 native 기록은 보존한다. 다음 실제 설계 작업은 기존 우선순위인 USB 단독 업데이트 전원 요구 구체화다.
+
 <a id="requirements-env-publication"></a>
 ## 2026-09-19 요구사항·문서 운영·설치 안내의 GitHub 반영
 
@@ -463,3 +531,7 @@ PCB-A4의 모든 부품, 장착홀과 도면을 축 중심 `(100,100)` 기준으
 - geometry24/입력보호34/PG계산20 자체검사를추가했다. 정적PASS·ERC0을배치/제조/보호승인으로해석하지않았다. D4/D5작은후보·Q3타이머열민감도·PG저항1개보완안은CAD미적용검토다.
 - 회로/IOC/기구/공통전원CAD불변. 현재상태/재개/학습질문/판단근거/파일hash를연결했다. 사본검사후원본hash확인·복구백업을거쳐대상파일만배포한다. 구매/발주/통전/commit/push없음.
 - 다음은 [P6 보고서](../hardware/controller/docs/PRE_PCB_REVIEW_P6.md)의S2 실제부품군재배치, 양면방열영역과전력루프우선. 신규부품대기상태를완성배치로보여주지않는다.
+
+## 2026-09-19 — E14 제조사 모델·부품·off-domain 검토
+
+E14에 제조사 실효용량 모델을 적용해 C602교체·C22/C802병렬과 전류입력100k3개를 반영했다. 12시트168개, native ERC0·핀대조3263개·계산31개 통과. 기존 E13·S3 PCB/IOC를 보존했다. USB 절전·역류/전환·ROM GPIO 실측과 외부 분기 보호/퓨즈 열·실제 제조/BOM 조건은 미완료다. [설계 판단](../hardware/controller/docs/POWER_DESIGN_24V.md#e14-review), [검사/보존 증거](../hardware/controller/verification/e14/E14_AUDIT_EVIDENCE.json). PCB 작업·통전·구매·commit/push는 하지 않았다. 다음은 E14 PCB 사본 동기화/공간 검토 및 외부 분기 보호/적층 조건 해소다.

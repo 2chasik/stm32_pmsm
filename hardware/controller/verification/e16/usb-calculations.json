@@ -1,0 +1,63 @@
+{
+  "revision": "E16",
+  "pass": true,
+  "checks": [
+    {
+      "name": "CS pullup supplied only byDC buck",
+      "pass": true
+    },
+    {
+      "name": "Fault pullup supplied only byDC buck",
+      "pass": true
+    },
+    {
+      "name": "NTC excitation disconnected duringUSB/reset/DCinvalid",
+      "pass": true
+    },
+    {
+      "name": "Shared open-drain MISO pullup preserved",
+      "pass": true
+    },
+    {
+      "name": "Allocated suspend target below2500uA",
+      "pass": true
+    },
+    {
+      "name": "Counterexample SDOLOW mustfail suspend budget",
+      "pass": true
+    }
+  ],
+  "allocationsMicroA": {
+    "ldo": 350,
+    "mux": 25,
+    "supervisors": 15,
+    "logic": 40,
+    "usbSwitch": 30,
+    "can": 15,
+    "referenceSwitch": 5,
+    "reserve": 100,
+    "led": 346.53434343434344,
+    "pullups": 147.46142273801846,
+    "outputBleed": 34.65343434343434,
+    "connectorBleed": 241.04683195592287,
+    "detect": 5.2505250525052505,
+    "inputLimiter": 140,
+    "idealDiode": 0.3,
+    "usbPullup": 230
+  },
+  "baselineMicroA": 1725.2465575242245,
+  "mcuBudgetMicroA": 500,
+  "drvOffBudgetMicroA": 200,
+  "totalAllocatedMicroA": 2425.2465575242245,
+  "marginMicroA": 74.7534424757755,
+  "misoLowExtraMicroA": 1575.1561065197427,
+  "requiredFirmware": [
+    "USB service: motor ENABLE held LOW by hardware; do not ARM afterdisconnectwithoutfreshlow-to-highrequest.",
+    "PWM/SCK/MOSI/CS outputs LOW or highZ whileDRVunpowered. No high-level pulls on these lines. R6 MISO remains SYS for shared open-drain SPI.",
+    "PC0/PC1/PC2 ADC analog/no-pull atreset andservice. NTC/VBUS/current samples INVALID whileARM_CLEAR_N LOW. NTC normalfeed remains switched3.3VA.",
+    "AfterstableDC: waitforVREFandADCsettling, calibrate, validatefaults, thennewARMedge. GPIO order and actual ROM state mustbe tested.",
+    "Suspend targetMCU<=500uA, aggregateunmodeledDRVoff<=200uA, D3off, CANstandby, noSDOLOW. Measureconnector total<=2.5mA; allocationisnotacomplianceproof."
+  ],
+  "qualified": false,
+  "reason": "VM=0 off-current and ROM GPIO/suspend behaviour are not guaranteed by the powered DRV input-current specification; bench measurements remain mandatory."
+}

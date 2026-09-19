@@ -1,0 +1,62 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-19T23:37:05",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75",
+            "violations": []
+        },
+        {
+            "path": "/02 / Source isolation, common bus and brake switch/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/6e215483-92fe-5a8b-a174-17e4045bceb8",
+            "violations": []
+        },
+        {
+            "path": "/03 / Brake supply, reference and delayed power-good/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/e99b2da2-081e-5ada-a88f-44faeaa88370",
+            "violations": []
+        },
+        {
+            "path": "/04 / Brake hysteresis and independent reference window/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/4c7eeccf-5883-578d-ab8f-a97b0cf06c5f",
+            "violations": []
+        },
+        {
+            "path": "/05 / Common input slew and latch-off protection/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/e2c97f04-336c-5bc5-a419-e662924e5cea",
+            "violations": []
+        },
+        {
+            "path": "/06 / Fused distribution and regeneration return/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/e7d6a342-7cf9-5274-adeb-b9e91979b611",
+            "violations": []
+        }
+    ],
+    "source": "power_guard.kicad_sch"
+}

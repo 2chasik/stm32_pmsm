@@ -1,4 +1,11 @@
-# 공통 24V 전원 보호부 — P5 회로 초안
+# 공통 24V 전원 보호부 — 외부 P7
+
+현재 PCB 설계 입력은 [P7 회로](verification/p7/candidate-final/power_guard.kicad_sch), 6시트88개 전기 심볼이다. [선정/전류·열/케이블](INPUT_STAGE_DESIGN.md#p7-current), [제동/기동](BRAKE_STARTUP_CLOSURE.md#p7-current), [검사와 부품 목록](verification/p7/README.md)을 따른다. 공통 차단1개+6분기퓨즈/회생 귀환으로 단순화했다. 관절의 역사적 P7 PCB와 다른 모듈이다.
+
+<a id="e15-review-decision"></a>
+P6 188개 확대안은 미채택 비교본이다. P7은88개로100개 감소했다. 회로 연결/ERC 합격은 통전·실물보호·제조 승인 의미가 아니다.
+
+## 아래는 보존한 P5 원장
 
 2026-09-10 · L3 입구/학습. 상위: [현재 상태](../../docs/PROJECT_STATUS.md) → [24V 전원 계약](../controller/docs/POWER_DESIGN_24V.md).
 요구: PWR-03/04/05, SYS-02, COST-01.

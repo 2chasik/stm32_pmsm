@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STM32 · KiCad Live</title>
+<style>
+:root{color-scheme:dark;font-family:Segoe UI,Malgun Gothic,sans-serif;color:#e5eaf2;background:#10151e}*{box-sizing:border-box}body{margin:0}header{display:flex;align-items:center;gap:20px;padding:18px 25px;border-bottom:1px solid #303a4a}h1{font-size:20px;margin:0}small{color:#9eacc0}#connection{margin-left:auto;color:#ffd98a}.good{color:#77e2b0!important}main{padding:18px 24px}nav{display:flex;gap:9px;align-items:center;flex-wrap:wrap}button,select{background:#1c2635;color:inherit;border:1px solid #43536a;border-radius:7px;padding:9px 13px;cursor:pointer}button.active{background:#3564bc;border-color:#5888df}#meta{font-size:13px;color:#b3c2d7;margin:14px 0;min-height:20px}#viewport{position:relative;overflow:hidden;height:calc(100vh - 260px);min-height:340px;background:#fafafa;border:1px solid #364358;border-radius:10px;touch-action:none;cursor:grab}#drawing{width:100%;height:100%;object-fit:contain;transform-origin:center;user-select:none;pointer-events:none}#placeholder{position:absolute;inset:45% 10px auto;color:#415371;text-align:center}footer{display:flex;gap:20px;flex-wrap:wrap;font-size:12px;color:#90a0b8;margin-top:12px}#path{overflow-wrap:anywhere}#error{color:#ffb3a7;white-space:pre-wrap;font-size:12px;max-height:100px;overflow:auto}.grow{flex:1}@media(max-width:650px){header{padding:13px;flex-wrap:wrap}main{padding:12px}#connection{margin-left:0}#viewport{height:65vh}}
+</style>
+<header><h1>STM32 <small>/ KiCad Live</small></h1><small>작업 과정을 자동으로 갱신합니다</small><span id="connection">연결 확인 중</span></header>
+<main><nav><button id="pcb" class="active">PCB</button><button id="schematic">회로도</button><select id="view" aria-label="레이어 또는 시트"></select><span class="grow"></span><button id="minus" aria-label="축소">−</button><button id="fit">화면 맞춤</button><button id="plus" aria-label="확대">＋</button></nav>
+<div id="meta" role="status">첫 미리보기를 준비하고 있습니다.</div><div id="viewport"><span id="placeholder">KiCad 출력 대기 중…</span><img id="drawing" alt="현재 PCB 또는 회로도"></div><div id="error"></div>
+<footer><span>휠로 확대 · 드래그로 이동</span><span>PCB: 열린 편집기의 미저장 변경 포함 · 회로도: 파일 저장 후 반영</span><span>회로도 변경만으로 PCB 연결·배치가 자동 동기화되지는 않습니다.</span><span id="path"></span></footer></main>
+<script>
+let mode='pcb', state=null, selected={pcb:'',schematic:''}, shown='', scale=1,x=0,y=0,drag=null;
+const $=id=>document.getElementById(id), labels={ready:'최신 화면',pending:'변경 감지 · 갱신 대기',rendering:'새 화면 생성 중',waiting:'첫 화면 대기',error:'갱신 실패 · 이전 화면 유지'};
+function transform(){$('drawing').style.transform=`translate(${x}px,${y}px) scale(${scale})`}
+function fit(){scale=1;x=0;y=0;transform()}
+function zoom(amount){scale=Math.min(12,Math.max(.3,scale*amount));transform()}
+function render(){if(!state)return;let item=state[mode];$('connection').textContent=mode==='schematic'?'● 회로도 파일 감시 중':state.ipc==='connected'?'● PCB 편집기 연결됨':'● PCB 편집기 연결 끊김';$('connection').className=mode==='schematic'||state.ipc==='connected'?'good':'';$('path').textContent='작업 사본: '+state.work;
+let names=item.views.map(v=>v.name);if(!names.includes(selected[mode]))selected[mode]=names.find(n=>n.includes('F_Cu'))||names.find(n=>n==='stm32G474')||names[0]||'';
+if(JSON.stringify(names)!==$('view').dataset.names){$('view').replaceChildren(...names.map(n=>new Option(n.replace(/^stm32G474[-_]?/, '')||'전체 회로',n)));$('view').dataset.names=JSON.stringify(names)}$('view').value=selected[mode];
+let view=item.views.find(v=>v.name===selected[mode]);if(view&&shown!==view.url){shown=view.url;$('drawing').src=shown;$('placeholder').hidden=true}
+let disconnected=mode==='pcb'&&state.ipc!=='connected';$('meta').textContent=(disconnected?'연결 끊김 · 마지막 화면 유지':labels[item.status])+(item.rendered?' · '+new Date(item.rendered).toLocaleTimeString('ko-KR')+' 갱신 · 출력 '+item.seconds+'초':'');$('error').textContent=item.error||(disconnected?state.ipcError:'');}
+for(let name of ['pcb','schematic'])$(name).onclick=()=>{mode=name;for(let n of ['pcb','schematic'])$(n).classList.toggle('active',n===mode);fit();render()};
+$('view').onchange=()=>{selected[mode]=$('view').value;fit();render()};$('plus').onclick=()=>zoom(1.25);$('minus').onclick=()=>zoom(.8);$('fit').onclick=fit;
+$('viewport').onwheel=e=>{e.preventDefault();zoom(e.deltaY<0?1.1:1/1.1)};
+$('viewport').onpointerdown=e=>{drag={px:e.clientX,py:e.clientY,x,y};e.currentTarget.setPointerCapture(e.pointerId)};
+$('viewport').onpointermove=e=>{if(drag){x=drag.x+e.clientX-drag.px;y=drag.y+e.clientY-drag.py;transform()}};
+$('viewport').onpointerup=$('viewport').onpointercancel=()=>drag=null;
+async function poll(){try{let response=await fetch('/state',{cache:'no-store'});if(!response.ok)throw Error(response.status);state=await response.json();render()}catch(error){$('connection').textContent='● 미리보기 서버 연결 끊김';$('connection').className='';$('meta').textContent='마지막 화면 유지 · PCB Live View 바로가기로 다시 시작하세요.'}setTimeout(poll,1000)}poll();
+</script></html>

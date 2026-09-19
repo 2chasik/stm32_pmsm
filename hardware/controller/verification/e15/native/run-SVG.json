@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "action": "SVG",
+  "success": true,
+  "wrapperExitCode": 0,
+  "actualExitCode": 0,
+  "timedOut": false,
+  "stdout": "'A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1\\stm32G474.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1\\stm32G474-02 _ DC input, protection and bus measurement.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1\\stm32G474-03 _ DC + USB logic power.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1\\stm32G474-04 _ MCU, clocks, debug and analog acquisition.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1\\stm32G474-05 _ DRV8323RS, local supplies and DC buck.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1\\stm32G474-06 _ Three-phase bridge and Kelvin current sensing.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1\\stm32G474-07 _ AS5047P motor-shaft encoder.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1\\stm32G474-08 _ CAN physical interface.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1\\stm32G474-09 _ USB-C data, ESD and VBUS detection.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1\\stm32G474-10 _ USB, reset and DC-loss rearm interlock.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1\\stm32G474-11 _ DC peripherals, signal isolation and switched reference.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1\\stm32G474-12 _ USB current limit and input reverse blocking.svg'에 플롯됨.\r\n'A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1\\stm32G474-13 _ DC driver isolation and service defaults.svg'에 플롯됨.\r\n완료.\r\n",
+  "stderr": "",
+  "source": "A:\\_manipulator\\stm32_pmsm\\_review\\e15-native\\stm32G474.kicad_sch",
+  "sourceSha256Before": "8786996F20E6477BC2BF01703542D16FDE18C9E84EC28756E7CF08E4CEEFEFBC",
+  "sourceSha256After": "8786996F20E6477BC2BF01703542D16FDE18C9E84EC28756E7CF08E4CEEFEFBC",
+  "sourceUnchanged": true,
+  "output": "A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1",
+  "outputPresent": true,
+  "exe": "A:\\_manipulator\\tools\\KiCad\\10.0\\bin\\kicad-cli.exe",
+  "fileVersion": "10.0.5.50609",
+  "productVersion": "10.0.5",
+  "arguments": [
+    "sch",
+    "export",
+    "svg",
+    "--output",
+    "A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e15\\native\\svg-v1",
+    "A:\\_manipulator\\stm32_pmsm\\_review\\e15-native\\stm32G474.kicad_sch"
+  ],
+  "isolatedConfig": "A:\\_manipulator\\stm32_pmsm\\_review\\e15-svg-v1\\config",
+  "isolatedDocuments": "A:\\_manipulator\\stm32_pmsm\\_review\\e15-svg-v1\\documents",
+  "recordPath": "A:\\_manipulator\\stm32_pmsm\\_review\\e15-svg-v1\\runs\\0842a2a585ac43b18b35c87c2c0ecb69\\result.json",
+  "elapsedMilliseconds": 2763,
+  "failureReasons": [],
+  "hardwareQualified": false
+}

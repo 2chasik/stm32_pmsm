@@ -1,0 +1,711 @@
+{
+  "source": "candidate-final",
+  "procurementReady": false,
+  "note": "CAD BOM. Null MPN means no explicit manufacturer field, not permission to substitute on nominal value. Physical pads/testpoints may be in electrical count but not purchased.",
+  "components": [
+    {
+      "ref": "J1",
+      "value": "MKDS 3/2-5.08 / 1711725",
+      "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": "1711725"
+    },
+    {
+      "ref": "F0",
+      "value": "3403.0286.23 16A T",
+      "footprint": "P7_Footprints:Fuse_Schurter_UMT-H",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "U1",
+      "value": "LM74700QDBVRQ1",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "Q1",
+      "value": "PSMN4R8-100YSE",
+      "footprint": "P7_Footprints:LFPAK56E_SOT1023",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": "PSMN4R8-100YSE"
+    },
+    {
+      "ref": "J2",
+      "value": "MKDS 3/2-5.08 / 1711725",
+      "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": "1711725"
+    },
+    {
+      "ref": "C1",
+      "value": "220nF 25V X7R",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C2",
+      "value": "100nF 63V X7R",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C3",
+      "value": "100nF 63V X7R",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "Q2",
+      "value": "PSMN4R8-100YSE",
+      "footprint": "P7_Footprints:LFPAK56E_SOT1023",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": "PSMN4R8-100YSE"
+    },
+    {
+      "ref": "J3",
+      "value": "MKDS 3/2-5.08 / 1711725",
+      "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": "1711725"
+    },
+    {
+      "ref": "R1",
+      "value": "10R 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R2",
+      "value": "100k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "D1",
+      "value": "STPS30M60SG-TR",
+      "footprint": "Package_TO_SOT_SMD:TO-263-2",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "U2",
+      "value": "LT3013EFE#PBF",
+      "footprint": "Package_SO:TSSOP-16-1EP_4.4x5mm_P0.65mm",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R10",
+      "value": "70.6k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R11",
+      "value": "10k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R12",
+      "value": "100k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R13",
+      "value": "100k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C10",
+      "value": "10uF 63V X7R",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C11",
+      "value": "EEUFR1E470 47uF 25V",
+      "footprint": "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": "EEUFR1E470"
+    },
+    {
+      "ref": "C12",
+      "value": "100nF C0G 50V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "U3",
+      "value": "LM4040A25IDBZR",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R14",
+      "value": "6.8k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C13",
+      "value": "1nF C0G 50V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R15",
+      "value": "10k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R16",
+      "value": "10k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "U8",
+      "value": "SN74LVC1G37DBVR",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R43",
+      "value": "68k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C41",
+      "value": "100nF 16V X7R",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "U4",
+      "value": "LM393BDR",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "U5",
+      "value": "UCC27517DBVR",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R20",
+      "value": "101k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R21",
+      "value": "10.3k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R22",
+      "value": "1M 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R23",
+      "value": "12k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R24",
+      "value": "10k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R25",
+      "value": "75k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R26",
+      "value": "10k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R27",
+      "value": "8.2k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C20",
+      "value": "100pF C0G 50V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C21",
+      "value": "100nF 25V X7R",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C22",
+      "value": "1uF 25V X7R",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "U7",
+      "value": "TPS3700DDCR",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C40",
+      "value": "100nF 25V X7R",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R40",
+      "value": "54.9k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R41",
+      "value": "825R 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R42",
+      "value": "10k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "U6",
+      "value": "LM5069MM-1/NOPB",
+      "footprint": "Package_SO:MSOP-10_3x3mm_P0.5mm",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "Q3",
+      "value": "PSMN4R8-100YSE",
+      "footprint": "P7_Footprints:LFPAK56E_SOT1023",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": "PSMN4R8-100YSE"
+    },
+    {
+      "ref": "R30",
+      "value": "4mR 1% 3W",
+      "footprint": "P7_Footprints:WSLP2512_4mR",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": "WSLP25124L000FEA"
+    },
+    {
+      "ref": "R31",
+      "value": "82k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C30",
+      "value": "10nF C0G 50V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "D3",
+      "value": "1N4148W-7-F",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C31",
+      "value": "100nF 5% C0G 100V",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": "GRM31C5C2A104JA01L"
+    },
+    {
+      "ref": "R36",
+      "value": "1k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "Q4",
+      "value": "MMBT5401LT1G",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C32",
+      "value": "1uF X7R 63V",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "D2",
+      "value": "BAS116",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R32",
+      "value": "10k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "J4",
+      "value": "RUN dry-contact / 2.54mm",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R33",
+      "value": "3.57k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R34",
+      "value": "47k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R35",
+      "value": "4.87k 0.1% 25ppm",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C33",
+      "value": "100nF X7R 63V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "D4",
+      "value": "SMCJ26A-E3/57T",
+      "footprint": "Diode_SMD:D_SMC",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "D5",
+      "value": "STPS30M60SG-TR",
+      "footprint": "Package_TO_SOT_SMD:TO-263-2",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "J5",
+      "value": "DIAGNOSTIC ONLY / 3.3V",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "R37",
+      "value": "10k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "C34",
+      "value": "100nF 5% C0G 100V",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": "GRM31C5C2A104JA01L"
+    },
+    {
+      "ref": "C35",
+      "value": "100nF 5% C0G 100V",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": "GRM31C5C2A104JA01L"
+    },
+    {
+      "ref": "F1",
+      "value": "3403.0284.23 10A T",
+      "footprint": "P7_Footprints:Fuse_Schurter_UMT-H",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "J100",
+      "value": "MKDS 3/2-5.08 / 1711725",
+      "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "D103",
+      "value": "STPS30M60SG-TR",
+      "footprint": "Package_TO_SOT_SMD:TO-263-2",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "F2",
+      "value": "3403.0284.23 10A T",
+      "footprint": "P7_Footprints:Fuse_Schurter_UMT-H",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "J200",
+      "value": "MKDS 3/2-5.08 / 1711725",
+      "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "D203",
+      "value": "STPS30M60SG-TR",
+      "footprint": "Package_TO_SOT_SMD:TO-263-2",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "F3",
+      "value": "3403.0284.23 10A T",
+      "footprint": "P7_Footprints:Fuse_Schurter_UMT-H",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "J300",
+      "value": "MKDS 3/2-5.08 / 1711725",
+      "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "D303",
+      "value": "STPS30M60SG-TR",
+      "footprint": "Package_TO_SOT_SMD:TO-263-2",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "F4",
+      "value": "3403.0284.23 10A T",
+      "footprint": "P7_Footprints:Fuse_Schurter_UMT-H",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "J400",
+      "value": "MKDS 3/2-5.08 / 1711725",
+      "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "D403",
+      "value": "STPS30M60SG-TR",
+      "footprint": "Package_TO_SOT_SMD:TO-263-2",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "F5",
+      "value": "3403.0284.23 10A T",
+      "footprint": "P7_Footprints:Fuse_Schurter_UMT-H",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "J500",
+      "value": "MKDS 3/2-5.08 / 1711725",
+      "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "D503",
+      "value": "STPS30M60SG-TR",
+      "footprint": "Package_TO_SOT_SMD:TO-263-2",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "F6",
+      "value": "3403.0284.23 10A T",
+      "footprint": "P7_Footprints:Fuse_Schurter_UMT-H",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "J600",
+      "value": "MKDS 3/2-5.08 / 1711725",
+      "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    },
+    {
+      "ref": "D603",
+      "value": "STPS30M60SG-TR",
+      "footprint": "Package_TO_SOT_SMD:TO-263-2",
+      "inBom": "yes",
+      "dnp": "no",
+      "mpn": null
+    }
+  ]
+}

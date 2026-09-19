@@ -1,0 +1,10 @@
+{
+  "revision": "E14-DRAFT",
+  "pass": true,
+  "checks": 3263,
+  "sheets": 12,
+  "components": 168,
+  "nativeCompared": true,
+  "errors": [],
+  "hardwareQualified": false
+}

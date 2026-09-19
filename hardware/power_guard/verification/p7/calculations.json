@@ -1,0 +1,178 @@
+{
+  "revision": "P7",
+  "pass": true,
+  "checks": [
+    {
+      "name": "216 prescribed startup corners fit limit",
+      "pass": true
+    },
+    {
+      "name": "10A total peak remains below minimum current limit",
+      "pass": true
+    },
+    {
+      "name": "Cable ampacity exceeds total current-limit maximum including17percent Rs envelope",
+      "pass": true
+    },
+    {
+      "name": "Startup thermal upper screen below165C",
+      "pass": true
+    },
+    {
+      "name": "Fault thermal screen below165C under1ms tail allocation",
+      "pass": true
+    },
+    {
+      "name": "Healthy ref can release UV monitor",
+      "pass": true
+    },
+    {
+      "name": "Healthy ref does not enter OV monitor",
+      "pass": true
+    },
+    {
+      "name": "Healthy ref can recover from OV",
+      "pass": true
+    },
+    {
+      "name": "No false braking below25.2V down to falling UV trip",
+      "pass": true
+    },
+    {
+      "name": "Brake on below28V",
+      "pass": true
+    },
+    {
+      "name": "PG pullup within50uA sink spec",
+      "pass": true
+    },
+    {
+      "name": "Open clamp high exceeds2.4V and staysbelow5.5V",
+      "pass": true
+    },
+    {
+      "name": "50W regen below absorption atlowestON",
+      "pass": true
+    },
+    {
+      "name": "Resistor pulse never relies on overload rating under28V",
+      "pass": true
+    },
+    {
+      "name": "50us loop budget belowenergyheadroom",
+      "pass": true
+    }
+  ],
+  "biasV": {
+    "min": 9.616385948752649,
+    "max": 10.375991717833458,
+    "corners": 16
+  },
+  "brakeOnV": {
+    "min": 26.849582594762044,
+    "max": 27.678083739003377,
+    "corners": 128
+  },
+  "brakeOffV": {
+    "min": 25.813083337530347,
+    "max": 26.71545871881619,
+    "corners": 128
+  },
+  "window": {
+    "uvRise": {
+      "min": 2.39070902019257,
+      "max": 2.4668784403314366,
+      "corners": 64
+    },
+    "uvFall": {
+      "min": 2.336326380961655,
+      "max": 2.4424750832201574,
+      "corners": 64
+    },
+    "ovRise": {
+      "min": 2.587855766674411,
+      "max": 2.6704869655222763,
+      "corners": 64
+    },
+    "ovFall": {
+      "min": 2.5289908168426787,
+      "max": 2.644068428478275,
+      "corners": 64
+    },
+    "degradedOn": {
+      "min": 25.290720336886494,
+      "max": 27.678083739003377,
+      "corners": 128
+    }
+  },
+  "currentLimitA": {
+    "min": 10.363247863247864,
+    "nominal": 13.75,
+    "max": 18.52409638554217
+  },
+  "cable": {
+    "mpn": "igus CF9.15.02",
+    "crossSectionMm2": 1.5,
+    "oneWayM": 1.5,
+    "ambientMaxC": 40,
+    "loadedCores": 2,
+    "unbundled": true,
+    "manufacturerBaseA": 21,
+    "derating40C": 0.91,
+    "capacityA": 19.11,
+    "loopOhmAt100C": 0.054021839999999995,
+    "dropAt6A": 0.32413104,
+    "lossAt6A": 1.9447862399999998
+  },
+  "hot": {
+    "mountingBaseLimitC": 85,
+    "turnoffTailAllocationS": 0.001,
+    "totalFaultScreenS": 0.0018972549019607844,
+    "graphZthKperW": 0.18091549887820313,
+    "graphMargin": 1.2,
+    "faultTjScreenC": 141.96562602846183,
+    "startupPeakW": 86.45833333333334,
+    "startupUpperTjC": 137.91250000000002
+  },
+  "brake": {
+    "resistor": "Ohmite HS100 10R F",
+    "ohm": 10,
+    "resistanceAcceptanceFraction": 0.03,
+    "heatsink": "AH50600V05000FE",
+    "ambientLimitC": 40,
+    "normalRegenPeakW": 50,
+    "eventBudgetJ": 5,
+    "averageBudgetW": 10,
+    "loopDelayAllocationS": 0.00005,
+    "minimumOnAbsorptionW": 62.099081083359614,
+    "maximumInstantaneousW": 80.82474226804125,
+    "mountedDeratedContinuousW": 91.42857142857143,
+    "delayHeadroomS": 0.00006882693326099253,
+    "localIsolatedCapacitorHeadroomJ": 0.022272
+  },
+  "brakeRequestHighV": {
+    "min": 3.371222706392628,
+    "max": 4.750172572517443,
+    "corners": 16
+  },
+  "pg": {
+    "maxSinkA": 0.0000424331550802139,
+    "maxQualifiedSinkA": 0.00005,
+    "nominalDelayS": 0.05333333333333333
+  },
+  "startupSummary": {
+    "caseCount": 216,
+    "screenPassCount": 216,
+    "screenFailCount": 0
+  },
+  "allocationLimits": [
+    "Rs +/-17% combines initial1%, TCR150ppm/C at75C excursion and load-life1%+0.5mOhm; layout Kelvin required. This does not guarantee arbitrary ageing.",
+    "C31/C34/C35 three GRM31C5C2A104JA01L total300nF;20percent effective envelope includes tolerance5%, thermal0.3%, endurance3%, solder2.5% and reserve; inspect damaged components separately.",
+    "82k PLIM +/-30% sensitivity is an engineering screen, not an IC guaranteed full-temperature accuracy.",
+    "CdV gate-current model excludes PNP leakage and feedback transients; startup9W and1ms tail are bench acceptance limits.",
+    "50us brake loop, 384uF bus minimum,3percent hot resistor resistance and85C FET mounting base are acceptance allocations, not measured results.",
+    "Negative bus clamp at fast circuit-breaker peak needs PCB parasitic/transient validation;30A diode VF spec is not a40A clamp guarantee.",
+    "Local isolated joint energy is NOT qualified.22.272mJ cap headroom is not motor/load energy and excludes inductive spikes. Full-arm payload/speed are unknown.",
+    "USB ROM/suspend and reverse source behaviour remain measurements to perform; no motor ARM or manufacturing release."
+  ]
+}

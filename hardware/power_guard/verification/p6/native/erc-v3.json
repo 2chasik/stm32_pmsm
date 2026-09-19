@@ -1,0 +1,126 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-19T22:53:48",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75",
+            "violations": []
+        },
+        {
+            "path": "/02 / Source isolation, common bus and brake switch/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/6e215483-92fe-5a8b-a174-17e4045bceb8",
+            "violations": []
+        },
+        {
+            "path": "/03 / Brake supply, reference and delayed power-good/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/e99b2da2-081e-5ada-a88f-44faeaa88370",
+            "violations": [
+                {
+                    "description": "Power output 및 Power output 유형의 핀이 연결됨",
+                    "items": [
+                        {
+                            "description": "Symbol U2 핀 3 [OUT, Power output, Line]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 0.8382
+                            },
+                            "uuid": "d8008cfc-ea9e-4583-bef7-b66835449a89"
+                        },
+                        {
+                            "description": "Symbol U2 핀 4 [OUT, Power output, Line]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 0.889
+                            },
+                            "uuid": "702376af-24c9-4efe-b8e5-ebebad9e2045"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U8 핀 5 [VCC, Power input, Line]",
+                            "pos": {
+                                "x": 1.7526,
+                                "y": 2.0574
+                            },
+                            "uuid": "22828d83-1a7e-4fa0-9ed5-1b3522143d7b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/04 / Brake hysteresis and independent reference window/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/4c7eeccf-5883-578d-ab8f-a97b0cf06c5f",
+            "violations": []
+        },
+        {
+            "path": "/05 / Common input slew and latch-off protection/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/e2c97f04-336c-5bc5-a419-e662924e5cea",
+            "violations": []
+        },
+        {
+            "path": "/06 / Joint 1 source-side protection/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/1b4654a6-0de2-5b2e-aebd-fba1ab0f914b",
+            "violations": []
+        },
+        {
+            "path": "/07 / Joint 2 source-side protection/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/54bb16f9-ee7c-5fa5-a37e-5fa77a89162c",
+            "violations": []
+        },
+        {
+            "path": "/08 / Joint 3 source-side protection/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/1ad0a20a-b05c-5cfc-a33f-5e288054b36c",
+            "violations": []
+        },
+        {
+            "path": "/09 / Joint 4 source-side protection/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/2417868d-5094-5991-aa77-16ce65782236",
+            "violations": []
+        },
+        {
+            "path": "/10 / Joint 5 source-side protection/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/8a9a603f-b396-5ac1-ac9b-524cb1d675ce",
+            "violations": []
+        },
+        {
+            "path": "/11 / Joint 6 source-side protection/",
+            "uuid_path": "/49fbb392-bcd0-4c89-b9f0-749abb386d75/ea9ebfaa-be59-5d86-a7eb-7ac33eddc360",
+            "violations": []
+        }
+    ],
+    "source": "power_guard.kicad_sch"
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "path": "AGENTS.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/AGENTS.md",
+    "sha256": "922f5b4142655e08574b424a38aa93fcb1642d18170eaa3cfddca995fd96f886"
+  },
+  {
+    "path": "README.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/README.md",
+    "sha256": "3ae7e2ddabe0657154d508f085251975bfb617acd8c4658d28498fa8ff3babbe"
+  },
+  {
+    "path": "docs/PROJECT_STATUS.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/docs__PROJECT_STATUS.md",
+    "sha256": "7599fbf47cc29c5feb264be8fc42f93765653823adc16dd3e36566736611f291"
+  },
+  {
+    "path": "docs/HANDOFF.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/docs__HANDOFF.md",
+    "sha256": "b51d8e80e841c9dadcde038c632c62e2d154969b61011ab841032d8577ad440b"
+  },
+  {
+    "path": "docs/WORK_HISTORY.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/docs__WORK_HISTORY.md",
+    "sha256": "1330fa4573e136245fe27491a970df238d879d01f0f1506edf518718131646b0"
+  },
+  {
+    "path": "docs/VISUAL_OVERVIEW.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/docs__VISUAL_OVERVIEW.md",
+    "sha256": "fe2e5b5036aeda4ec48cd69752d40b4bb497ac9a200cf5f5fd83cf94e7f4cdaf"
+  },
+  {
+    "path": "hardware/controller/docs/POWER_DESIGN_24V.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/hardware__controller__docs__POWER_DESIGN_24V.md",
+    "sha256": "ee62a3eb36f8648dc8b7a32032131eb00293bfc0e4d6aeebbd12678ad757d5ca"
+  },
+  {
+    "path": "hardware/controller/docs/REQUIREMENTS.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/hardware__controller__docs__REQUIREMENTS.md",
+    "sha256": "303eac04c0b73640c6ab4b0e51a552cac49a2cb18383a44c6f010b3afecd99c6"
+  },
+  {
+    "path": "hardware/controller/docs/PINOUT_AUDIT.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/hardware__controller__docs__PINOUT_AUDIT.md",
+    "sha256": "a866209acbe096fcb51a35110474edb72f501821944241227eb6af3b9184d7a2"
+  },
+  {
+    "path": "hardware/controller/docs/FOOTPRINT_SELECTION.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/hardware__controller__docs__FOOTPRINT_SELECTION.md",
+    "sha256": "e368fca5fa564b8eba98c6b486a4cb737eb37ff293ca3dd8614ca8f30ccd195a"
+  },
+  {
+    "path": "hardware/power_guard/README.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/hardware__power_guard__README.md",
+    "sha256": "966671642f05d990b129d2d7baf826e1b3c39d12c1a219ff9fa11a8238389885"
+  },
+  {
+    "path": "hardware/power_guard/INPUT_STAGE_DESIGN.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/hardware__power_guard__INPUT_STAGE_DESIGN.md",
+    "sha256": "8f51c7397e6f1e7aa3a89af2a272bbdfd733c1925a63a9ffe73363523c7ab6aa"
+  },
+  {
+    "path": "hardware/power_guard/BRAKE_STARTUP_CLOSURE.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/hardware__power_guard__BRAKE_STARTUP_CLOSURE.md",
+    "sha256": "32b05627127f85cf2f1f2b76f2b39ef2e244625a0a9b1a8a6eaba94d78cc32c4"
+  },
+  {
+    "path": "hardware/power_guard/INPUT_PROTECTION_REVIEW.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/hardware__power_guard__INPUT_PROTECTION_REVIEW.md",
+    "sha256": "6c3d2770ffe24d5040ddeaab38801b8441c488f348fecdb60160819990745d8f"
+  },
+  {
+    "path": "hardware/controller/README.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/hardware__controller__README.md",
+    "sha256": "cb8bb4b9c2085b7a78cc78e52bfb10b390545ea1a2f1e0f7798ada49ebbad6d7"
+  },
+  {
+    "path": "docs/DECISIONS.md",
+    "snapshot": "hardware/controller/verification/e16/baseline/docs__DECISIONS.md",
+    "sha256": "08cccb9c8ae096c9f314a17c754ec2d8f591fc2724b4eef173120d0433507c17"
+  }
+]

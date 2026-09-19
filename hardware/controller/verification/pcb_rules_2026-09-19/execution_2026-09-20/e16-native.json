@@ -1,0 +1,1972 @@
+{
+  "parts": [
+    {
+      "ref": "C401",
+      "value": "10nF"
+    },
+    {
+      "ref": "C_IN1",
+      "value": "4.7uF 50V X7R"
+    },
+    {
+      "ref": "C_IN2",
+      "value": "100nF 50V X7R"
+    },
+    {
+      "ref": "D_TVS1",
+      "value": "SMCJ28A"
+    },
+    {
+      "ref": "F1",
+      "value": "3403.0284.23 10A T"
+    },
+    {
+      "ref": "J5",
+      "value": "XT60PW-M30.G.Y"
+    },
+    {
+      "ref": "R401",
+      "value": "150k 1%"
+    },
+    {
+      "ref": "R402",
+      "value": "10k 1%"
+    },
+    {
+      "ref": "C601",
+      "value": "1uF 16V X7R"
+    },
+    {
+      "ref": "C602",
+      "value": "4.7uF 16V X7R"
+    },
+    {
+      "ref": "C603",
+      "value": "100nF 16V X7R"
+    },
+    {
+      "ref": "R601",
+      "value": "182k 1%"
+    },
+    {
+      "ref": "R602",
+      "value": "100k 1%"
+    },
+    {
+      "ref": "R604",
+      "value": "100k 1%"
+    },
+    {
+      "ref": "U601",
+      "value": "TPS70933DBVR"
+    },
+    {
+      "ref": "U602",
+      "value": "TPS2116DRLR"
+    },
+    {
+      "ref": "C1",
+      "value": "100nF 50V X7R"
+    },
+    {
+      "ref": "C2",
+      "value": "100nF 50V X7R"
+    },
+    {
+      "ref": "C3",
+      "value": "100nF 50V X7R"
+    },
+    {
+      "ref": "C4",
+      "value": "100nF 50V X7R"
+    },
+    {
+      "ref": "C5",
+      "value": "10uF 16V X7R"
+    },
+    {
+      "ref": "C6",
+      "value": "100nF 50V X7R"
+    },
+    {
+      "ref": "C7",
+      "value": "1uF 16V X7R"
+    },
+    {
+      "ref": "C8",
+      "value": "100nF 50V X7R"
+    },
+    {
+      "ref": "C9",
+      "value": "1uF 16V X7R"
+    },
+    {
+      "ref": "C10",
+      "value": "100nF 50V X7R"
+    },
+    {
+      "ref": "C11",
+      "value": "10pF 50V C0G (TUNE 8.2-12pF)"
+    },
+    {
+      "ref": "C12",
+      "value": "10pF 50V C0G (TUNE 8.2-12pF)"
+    },
+    {
+      "ref": "C13",
+      "value": "100nF 50V X7R"
+    },
+    {
+      "ref": "C23",
+      "value": "1nF"
+    },
+    {
+      "ref": "C24",
+      "value": "1nF"
+    },
+    {
+      "ref": "C25",
+      "value": "1nF"
+    },
+    {
+      "ref": "C503",
+      "value": "100nF 16V X7R"
+    },
+    {
+      "ref": "D2",
+      "value": "APT2012LZGCK"
+    },
+    {
+      "ref": "D3",
+      "value": "APT2012LZGCK"
+    },
+    {
+      "ref": "FB1",
+      "value": "BLM18AG601SN1D"
+    },
+    {
+      "ref": "J1",
+      "value": "SWD_SOLDER_HOLES_5P"
+    },
+    {
+      "ref": "R1",
+      "value": "0R (HSE DRIVE TUNE)"
+    },
+    {
+      "ref": "R2",
+      "value": "10k 1%"
+    },
+    {
+      "ref": "R10",
+      "value": "100R"
+    },
+    {
+      "ref": "R11",
+      "value": "100R"
+    },
+    {
+      "ref": "R12",
+      "value": "100R"
+    },
+    {
+      "ref": "R13",
+      "value": "10k 1%"
+    },
+    {
+      "ref": "R14",
+      "value": "1k"
+    },
+    {
+      "ref": "R506",
+      "value": "10k 1%"
+    },
+    {
+      "ref": "R507",
+      "value": "1k 1%"
+    },
+    {
+      "ref": "R802",
+      "value": "100k 1%"
+    },
+    {
+      "ref": "R803",
+      "value": "100k 1%"
+    },
+    {
+      "ref": "R804",
+      "value": "100k 1%"
+    },
+    {
+      "ref": "SW1",
+      "value": "B3U-1000P RESET"
+    },
+    {
+      "ref": "SW2",
+      "value": "B3U-1000P BOOT"
+    },
+    {
+      "ref": "TH501",
+      "value": "NCP18XH103F03RB"
+    },
+    {
+      "ref": "U1",
+      "value": "STM32G474RET3"
+    },
+    {
+      "ref": "Y1",
+      "value": "ECS-080-8-33AQ-JEN-TR3 8MHz"
+    },
+    {
+      "ref": "C14",
+      "value": "100nF 50V X7R"
+    },
+    {
+      "ref": "C15",
+      "value": "10uF 50V X7R"
+    },
+    {
+      "ref": "C16",
+      "value": "47nF 50V X7R"
+    },
+    {
+      "ref": "C17",
+      "value": "1uF 50V X7R"
+    },
+    {
+      "ref": "C18",
+      "value": "1uF 16V X7R"
+    },
+    {
+      "ref": "C19",
+      "value": "100nF 50V X7R"
+    },
+    {
+      "ref": "C20",
+      "value": "2.2uF 50V X7R"
+    },
+    {
+      "ref": "C21",
+      "value": "100nF 50V X7R"
+    },
+    {
+      "ref": "C22",
+      "value": "22uF 16V X7R"
+    },
+    {
+      "ref": "C802",
+      "value": "22uF 16V X7R"
+    },
+    {
+      "ref": "D1",
+      "value": "SS2FH6 2A 60V"
+    },
+    {
+      "ref": "L1",
+      "value": "XAL5050-223MEC 22uH"
+    },
+    {
+      "ref": "R3",
+      "value": "33.2k 1%"
+    },
+    {
+      "ref": "R4",
+      "value": "10k 1%"
+    },
+    {
+      "ref": "R5",
+      "value": "100k 1%"
+    },
+    {
+      "ref": "R6",
+      "value": "2.2k 1%"
+    },
+    {
+      "ref": "R7",
+      "value": "4.7k 1%"
+    },
+    {
+      "ref": "R9",
+      "value": "4.7k 1%"
+    },
+    {
+      "ref": "U2",
+      "value": "DRV8323RSRGZR"
+    },
+    {
+      "ref": "C_BUS1",
+      "value": "120uF 50V HYBRID (+PIN1)"
+    },
+    {
+      "ref": "C_BUS2",
+      "value": "100nF 50V"
+    },
+    {
+      "ref": "C_BUS3",
+      "value": "4.7uF 50V X7R"
+    },
+    {
+      "ref": "C_BUS4",
+      "value": "120uF 50V HYBRID (+PIN1)"
+    },
+    {
+      "ref": "C_BUS5",
+      "value": "120uF 50V HYBRID (+PIN1)"
+    },
+    {
+      "ref": "C_BUS6",
+      "value": "120uF 50V HYBRID (+PIN1)"
+    },
+    {
+      "ref": "C_BUS7",
+      "value": "4.7uF 50V X7R"
+    },
+    {
+      "ref": "C_BUS8",
+      "value": "100nF 50V"
+    },
+    {
+      "ref": "C_BUS9",
+      "value": "4.7uF 50V X7R"
+    },
+    {
+      "ref": "C_BUS10",
+      "value": "100nF 50V"
+    },
+    {
+      "ref": "J2",
+      "value": "MOTOR_UVW_SOLDER_PADS"
+    },
+    {
+      "ref": "Q1",
+      "value": "CSD18540Q5B"
+    },
+    {
+      "ref": "Q2",
+      "value": "CSD18540Q5B"
+    },
+    {
+      "ref": "Q3",
+      "value": "CSD18540Q5B"
+    },
+    {
+      "ref": "Q4",
+      "value": "CSD18540Q5B"
+    },
+    {
+      "ref": "Q5",
+      "value": "CSD18540Q5B"
+    },
+    {
+      "ref": "Q6",
+      "value": "CSD18540Q5B"
+    },
+    {
+      "ref": "R201",
+      "value": "0R (tune 0-4.7R)"
+    },
+    {
+      "ref": "R202",
+      "value": "0R (tune 0-4.7R)"
+    },
+    {
+      "ref": "R203",
+      "value": "0R (tune 0-4.7R)"
+    },
+    {
+      "ref": "R204",
+      "value": "0R (tune 0-4.7R)"
+    },
+    {
+      "ref": "R205",
+      "value": "0R (tune 0-4.7R)"
+    },
+    {
+      "ref": "R206",
+      "value": "0R (tune 0-4.7R)"
+    },
+    {
+      "ref": "R207",
+      "value": "CRE2512-FZ-R002E-3"
+    },
+    {
+      "ref": "R208",
+      "value": "CRE2512-FZ-R002E-3"
+    },
+    {
+      "ref": "R209",
+      "value": "CRE2512-FZ-R002E-3"
+    },
+    {
+      "ref": "C303",
+      "value": "100nF"
+    },
+    {
+      "ref": "C304",
+      "value": "1uF"
+    },
+    {
+      "ref": "R303",
+      "value": "100R"
+    },
+    {
+      "ref": "R304",
+      "value": "100R"
+    },
+    {
+      "ref": "R305",
+      "value": "100R"
+    },
+    {
+      "ref": "R306",
+      "value": "10k"
+    },
+    {
+      "ref": "R307",
+      "value": "100R"
+    },
+    {
+      "ref": "U4",
+      "value": "AS5047P-ATSM"
+    },
+    {
+      "ref": "C301",
+      "value": "100nF"
+    },
+    {
+      "ref": "C302",
+      "value": "100nF"
+    },
+    {
+      "ref": "D301",
+      "value": "ESD2CANFD24"
+    },
+    {
+      "ref": "J3",
+      "value": "SM03B-GHS-TB CAN"
+    },
+    {
+      "ref": "R301",
+      "value": "120R"
+    },
+    {
+      "ref": "R302",
+      "value": "10k"
+    },
+    {
+      "ref": "U3",
+      "value": "TCAN3413DR"
+    },
+    {
+      "ref": "C501",
+      "value": "100nF 16V X7R"
+    },
+    {
+      "ref": "C502",
+      "value": "100nF 16V X7R"
+    },
+    {
+      "ref": "J6",
+      "value": "USB4105-GF-A"
+    },
+    {
+      "ref": "Q501",
+      "value": "2N7002"
+    },
+    {
+      "ref": "R501",
+      "value": "5.1k 1%"
+    },
+    {
+      "ref": "R502",
+      "value": "5.1k 1%"
+    },
+    {
+      "ref": "R503",
+      "value": "10k 1%"
+    },
+    {
+      "ref": "R504",
+      "value": "1M 1%"
+    },
+    {
+      "ref": "R505",
+      "value": "47k 1%"
+    },
+    {
+      "ref": "U501",
+      "value": "USBLC6-2SC6"
+    },
+    {
+      "ref": "U502",
+      "value": "TS3USB221ARSER"
+    },
+    {
+      "ref": "C604",
+      "value": "100nF 16V X7R"
+    },
+    {
+      "ref": "C605",
+      "value": "100nF 16V X7R"
+    },
+    {
+      "ref": "C606",
+      "value": "100nF 16V X7R"
+    },
+    {
+      "ref": "C607",
+      "value": "100nF 16V X7R"
+    },
+    {
+      "ref": "C608",
+      "value": "1nF 50V C0G"
+    },
+    {
+      "ref": "C609",
+      "value": "100nF 16V X7R"
+    },
+    {
+      "ref": "C610",
+      "value": "1nF 50V C0G"
+    },
+    {
+      "ref": "R8",
+      "value": "10k 1%"
+    },
+    {
+      "ref": "R603",
+      "value": "10k 1%"
+    },
+    {
+      "ref": "R605",
+      "value": "61.9k 0.1%"
+    },
+    {
+      "ref": "R606",
+      "value": "10k 0.1%"
+    },
+    {
+      "ref": "R607",
+      "value": "47k 1%"
+    },
+    {
+      "ref": "R608",
+      "value": "221k 0.1%"
+    },
+    {
+      "ref": "R609",
+      "value": "10k 0.1%"
+    },
+    {
+      "ref": "TP601",
+      "value": "ARM_CLEAR_N"
+    },
+    {
+      "ref": "TP602",
+      "value": "ARM_LATCH_Q"
+    },
+    {
+      "ref": "TP603",
+      "value": "DRV_EN"
+    },
+    {
+      "ref": "U603",
+      "value": "SN74LVC1G97DCKR"
+    },
+    {
+      "ref": "U604",
+      "value": "TPS3808G01DBVR"
+    },
+    {
+      "ref": "U605",
+      "value": "SN74HCS74PWR"
+    },
+    {
+      "ref": "U606",
+      "value": "SN74LVC1G08DBVR"
+    },
+    {
+      "ref": "U607",
+      "value": "TPS3808G01DBVR"
+    },
+    {
+      "ref": "C701",
+      "value": "100nF 16V X7R"
+    },
+    {
+      "ref": "C702",
+      "value": "100nF 16V X7R"
+    },
+    {
+      "ref": "C703",
+      "value": "1uF 16V X7R"
+    },
+    {
+      "ref": "R701",
+      "value": "10k 1%"
+    },
+    {
+      "ref": "R702",
+      "value": "10k 1%"
+    },
+    {
+      "ref": "R703",
+      "value": "100k 1%"
+    },
+    {
+      "ref": "R704",
+      "value": "100k 1%"
+    },
+    {
+      "ref": "R705",
+      "value": "100k 1%"
+    },
+    {
+      "ref": "R706",
+      "value": "100k 1%"
+    },
+    {
+      "ref": "R707",
+      "value": "100k 1%"
+    },
+    {
+      "ref": "R708",
+      "value": "100k 1%"
+    },
+    {
+      "ref": "R709",
+      "value": "100k 1%"
+    },
+    {
+      "ref": "R710",
+      "value": "10k 1%"
+    },
+    {
+      "ref": "R711",
+      "value": "100R 1%"
+    },
+    {
+      "ref": "U701",
+      "value": "SN74CB3Q3245PWR"
+    },
+    {
+      "ref": "U702",
+      "value": "SN74LVC1G14DBVR"
+    },
+    {
+      "ref": "U703",
+      "value": "TPS22919DCKR"
+    },
+    {
+      "ref": "C801",
+      "value": "100nF 16V X7R"
+    },
+    {
+      "ref": "R801",
+      "value": "22k 1%"
+    },
+    {
+      "ref": "U801",
+      "value": "LM66100DCKR"
+    },
+    {
+      "ref": "U802",
+      "value": "TPS2553DBVR"
+    }
+  ],
+  "nets": [
+    {
+      "name": "+3.3V",
+      "pins": [
+        "C1.1",
+        "C10.1",
+        "C2.1",
+        "C3.1",
+        "C301.1",
+        "C302.1",
+        "C4.1",
+        "C5.1",
+        "C502.1",
+        "C604.1",
+        "C605.1",
+        "C606.1",
+        "C607.1",
+        "C609.1",
+        "FB1.1",
+        "J1.1",
+        "R13.1",
+        "R14.1",
+        "R302.2",
+        "R505.1",
+        "R6.2",
+        "R607.1",
+        "SW2.2",
+        "U1.1",
+        "U1.16",
+        "U1.32",
+        "U1.48",
+        "U1.64",
+        "U3.3",
+        "U3.5",
+        "U502.10",
+        "U602.2",
+        "U602.7",
+        "U603.5",
+        "U604.6",
+        "U605.10",
+        "U605.14",
+        "U605.2",
+        "U605.4",
+        "U606.5",
+        "U607.6"
+      ]
+    },
+    {
+      "name": "+3.3VA",
+      "pins": [
+        "C6.1",
+        "C7.1",
+        "C703.1",
+        "C8.1",
+        "C9.1",
+        "FB1.2",
+        "U1.28",
+        "U1.29",
+        "U703.1"
+      ]
+    },
+    {
+      "name": "ARM_CLEAR_N",
+      "pins": [
+        "R607.2",
+        "TP601.1",
+        "U604.1",
+        "U605.1",
+        "U607.1",
+        "U702.2",
+        "U703.3"
+      ]
+    },
+    {
+      "name": "ARM_LATCH_Q",
+      "pins": [
+        "TP602.1",
+        "U605.5",
+        "U606.2"
+      ]
+    },
+    {
+      "name": "ARM_MR_N",
+      "pins": [
+        "U603.4",
+        "U604.3",
+        "U607.3"
+      ]
+    },
+    {
+      "name": "BOOT0",
+      "pins": [
+        "R2.1",
+        "SW2.1",
+        "U1.61"
+      ]
+    },
+    {
+      "name": "BUCK_3V3",
+      "pins": [
+        "C22.1",
+        "C303.1",
+        "C304.1",
+        "C603.1",
+        "C701.1",
+        "C702.1",
+        "C802.1",
+        "L1.2",
+        "R3.1",
+        "R306.1",
+        "R601.1",
+        "R605.1",
+        "R7.2",
+        "R701.1",
+        "R702.1",
+        "R9.2",
+        "U4.11",
+        "U4.12",
+        "U602.3",
+        "U602.5",
+        "U701.20",
+        "U702.5"
+      ]
+    },
+    {
+      "name": "BUCK_SENSE",
+      "pins": [
+        "C608.1",
+        "R605.2",
+        "R606.1",
+        "U604.5"
+      ]
+    },
+    {
+      "name": "CANH",
+      "pins": [
+        "D301.1",
+        "J3.1",
+        "R301.1",
+        "U3.7"
+      ]
+    },
+    {
+      "name": "CANL",
+      "pins": [
+        "D301.2",
+        "J3.2",
+        "R301.2",
+        "U3.6"
+      ]
+    },
+    {
+      "name": "CAN_RX",
+      "pins": [
+        "U1.34",
+        "U3.4"
+      ]
+    },
+    {
+      "name": "CAN_STB",
+      "pins": [
+        "R302.1",
+        "U1.60",
+        "U3.8"
+      ]
+    },
+    {
+      "name": "CAN_TX",
+      "pins": [
+        "U1.35",
+        "U3.1"
+      ]
+    },
+    {
+      "name": "CB",
+      "pins": [
+        "C21.1",
+        "U2.44"
+      ]
+    },
+    {
+      "name": "CPH",
+      "pins": [
+        "C16.1",
+        "U2.4"
+      ]
+    },
+    {
+      "name": "CPL",
+      "pins": [
+        "C16.2",
+        "U2.3"
+      ]
+    },
+    {
+      "name": "CUR_U",
+      "pins": [
+        "C23.1",
+        "R10.2",
+        "R802.1",
+        "U1.8"
+      ]
+    },
+    {
+      "name": "CUR_V",
+      "pins": [
+        "C24.1",
+        "R11.2",
+        "R803.1",
+        "U1.9"
+      ]
+    },
+    {
+      "name": "CUR_W",
+      "pins": [
+        "C25.1",
+        "R12.2",
+        "R804.1",
+        "U1.10"
+      ]
+    },
+    {
+      "name": "DRV_CS",
+      "pins": [
+        "R7.1",
+        "U1.18",
+        "U2.32"
+      ]
+    },
+    {
+      "name": "DRV_EN",
+      "pins": [
+        "R8.1",
+        "TP603.1",
+        "U2.33",
+        "U606.4"
+      ]
+    },
+    {
+      "name": "DRV_VREF",
+      "pins": [
+        "C19.1",
+        "R506.1",
+        "R710.1",
+        "R711.1",
+        "U2.26",
+        "U703.6"
+      ]
+    },
+    {
+      "name": "DRV_VREF_DISCHARGE",
+      "pins": [
+        "R711.2",
+        "U703.5"
+      ]
+    },
+    {
+      "name": "DRV_nFAULT",
+      "pins": [
+        "R9.1",
+        "U1.23",
+        "U2.28"
+      ]
+    },
+    {
+      "name": "DVDD",
+      "pins": [
+        "C18.1",
+        "U2.36"
+      ]
+    },
+    {
+      "name": "ENC_A",
+      "pins": [
+        "U1.12",
+        "U701.6"
+      ]
+    },
+    {
+      "name": "ENC_A_DC",
+      "pins": [
+        "R303.2",
+        "R706.1",
+        "U701.14"
+      ]
+    },
+    {
+      "name": "ENC_A_RAW",
+      "pins": [
+        "R303.1",
+        "U4.7"
+      ]
+    },
+    {
+      "name": "ENC_B",
+      "pins": [
+        "U1.13",
+        "U701.7"
+      ]
+    },
+    {
+      "name": "ENC_B_DC",
+      "pins": [
+        "R304.2",
+        "R707.1",
+        "U701.13"
+      ]
+    },
+    {
+      "name": "ENC_B_RAW",
+      "pins": [
+        "R304.1",
+        "U4.6"
+      ]
+    },
+    {
+      "name": "ENC_CS",
+      "pins": [
+        "U1.14",
+        "U701.4"
+      ]
+    },
+    {
+      "name": "ENC_CS_DC",
+      "pins": [
+        "R306.2",
+        "U4.1",
+        "U701.16"
+      ]
+    },
+    {
+      "name": "ENC_MISO_DC",
+      "pins": [
+        "R307.1",
+        "R705.1",
+        "U701.15"
+      ]
+    },
+    {
+      "name": "ENC_MISO_RAW",
+      "pins": [
+        "R307.2",
+        "U4.3"
+      ]
+    },
+    {
+      "name": "ENC_MOSI_DC",
+      "pins": [
+        "R704.1",
+        "U4.4",
+        "U701.17"
+      ]
+    },
+    {
+      "name": "ENC_SCK_DC",
+      "pins": [
+        "R703.1",
+        "U4.2",
+        "U701.18"
+      ]
+    },
+    {
+      "name": "ENC_Z",
+      "pins": [
+        "U1.51",
+        "U701.8"
+      ]
+    },
+    {
+      "name": "ENC_Z_DC",
+      "pins": [
+        "R305.2",
+        "R708.1",
+        "U701.12"
+      ]
+    },
+    {
+      "name": "ENC_Z_RAW",
+      "pins": [
+        "R305.1",
+        "U4.14"
+      ]
+    },
+    {
+      "name": "FB",
+      "pins": [
+        "R3.2",
+        "R4.1",
+        "U2.1"
+      ]
+    },
+    {
+      "name": "GHA",
+      "pins": [
+        "R201.1",
+        "U2.8"
+      ]
+    },
+    {
+      "name": "GHB",
+      "pins": [
+        "R203.1",
+        "U2.17"
+      ]
+    },
+    {
+      "name": "GHC",
+      "pins": [
+        "R205.1",
+        "U2.18"
+      ]
+    },
+    {
+      "name": "GLA",
+      "pins": [
+        "R202.1",
+        "U2.10"
+      ]
+    },
+    {
+      "name": "GLB",
+      "pins": [
+        "R204.1",
+        "U2.15"
+      ]
+    },
+    {
+      "name": "GLC",
+      "pins": [
+        "R206.1",
+        "U2.20"
+      ]
+    },
+    {
+      "name": "GND",
+      "pins": [
+        "C1.2",
+        "C10.2",
+        "C11.2",
+        "C12.2",
+        "C13.2",
+        "C14.2",
+        "C15.2",
+        "C18.2",
+        "C19.2",
+        "C2.2",
+        "C20.2",
+        "C22.2",
+        "C23.2",
+        "C24.2",
+        "C25.2",
+        "C3.2",
+        "C301.2",
+        "C302.2",
+        "C303.2",
+        "C304.2",
+        "C4.2",
+        "C401.2",
+        "C5.2",
+        "C501.2",
+        "C502.2",
+        "C503.2",
+        "C6.2",
+        "C601.2",
+        "C602.2",
+        "C603.2",
+        "C604.2",
+        "C605.2",
+        "C606.2",
+        "C607.2",
+        "C608.2",
+        "C609.2",
+        "C610.2",
+        "C7.2",
+        "C701.2",
+        "C702.2",
+        "C703.2",
+        "C8.2",
+        "C801.2",
+        "C802.2",
+        "C9.2",
+        "C_BUS1.2",
+        "C_BUS10.2",
+        "C_BUS2.2",
+        "C_BUS3.2",
+        "C_BUS4.2",
+        "C_BUS5.2",
+        "C_BUS6.2",
+        "C_BUS7.2",
+        "C_BUS8.2",
+        "C_BUS9.2",
+        "C_IN1.2",
+        "C_IN2.2",
+        "D1.2",
+        "D2.1",
+        "D301.3",
+        "D_TVS1.2",
+        "J1.5",
+        "J3.3",
+        "J5.1",
+        "J6.A1",
+        "J6.A12",
+        "J6.B1",
+        "J6.B12",
+        "J6.SH",
+        "Q501.2",
+        "R2.2",
+        "R207.2",
+        "R208.2",
+        "R209.2",
+        "R4.2",
+        "R402.2",
+        "R501.2",
+        "R502.2",
+        "R504.2",
+        "R602.2",
+        "R603.2",
+        "R604.2",
+        "R606.2",
+        "R609.2",
+        "R702.2",
+        "R703.2",
+        "R704.2",
+        "R705.2",
+        "R706.2",
+        "R707.2",
+        "R708.2",
+        "R709.2",
+        "R710.2",
+        "R8.2",
+        "R801.2",
+        "R802.2",
+        "R803.2",
+        "R804.2",
+        "SW1.1",
+        "TH501.2",
+        "U1.15",
+        "U1.27",
+        "U1.31",
+        "U1.47",
+        "U1.63",
+        "U2.12",
+        "U2.13",
+        "U2.2",
+        "U2.22",
+        "U2.27",
+        "U2.34",
+        "U2.35",
+        "U2.43",
+        "U2.49",
+        "U3.2",
+        "U4.13",
+        "U4.5",
+        "U501.2",
+        "U502.5",
+        "U502.9",
+        "U601.2",
+        "U602.1",
+        "U603.1",
+        "U603.2",
+        "U604.2",
+        "U605.11",
+        "U605.12",
+        "U605.13",
+        "U605.7",
+        "U606.3",
+        "U607.2",
+        "U701.10",
+        "U702.3",
+        "U703.2",
+        "U801.2",
+        "U802.2"
+      ]
+    },
+    {
+      "name": "MCU_DRV_EN",
+      "pins": [
+        "R603.1",
+        "U1.59",
+        "U605.3",
+        "U606.1"
+      ]
+    },
+    {
+      "name": "MUX_PR1",
+      "pins": [
+        "R601.2",
+        "R602.1",
+        "U602.4"
+      ]
+    },
+    {
+      "name": "NRST",
+      "pins": [
+        "C13.1",
+        "J1.4",
+        "SW1.2",
+        "U1.7",
+        "U603.3"
+      ]
+    },
+    {
+      "name": "NTC_DIV",
+      "pins": [
+        "R506.2",
+        "R507.1",
+        "TH501.1"
+      ]
+    },
+    {
+      "name": "Net-(D2-A)",
+      "pins": [
+        "D2.2",
+        "R13.2"
+      ]
+    },
+    {
+      "name": "Net-(D3-A)",
+      "pins": [
+        "D3.2",
+        "R14.2"
+      ]
+    },
+    {
+      "name": "Net-(Q1-G)",
+      "pins": [
+        "Q1.1",
+        "R201.2"
+      ]
+    },
+    {
+      "name": "Net-(Q2-G)",
+      "pins": [
+        "Q2.1",
+        "R202.2"
+      ]
+    },
+    {
+      "name": "Net-(Q3-G)",
+      "pins": [
+        "Q3.1",
+        "R203.2"
+      ]
+    },
+    {
+      "name": "Net-(Q4-G)",
+      "pins": [
+        "Q4.1",
+        "R204.2"
+      ]
+    },
+    {
+      "name": "Net-(Q5-G)",
+      "pins": [
+        "Q5.1",
+        "R205.2"
+      ]
+    },
+    {
+      "name": "Net-(Q6-G)",
+      "pins": [
+        "Q6.1",
+        "R206.2"
+      ]
+    },
+    {
+      "name": "OSC_IN",
+      "pins": [
+        "C11.1",
+        "U1.5",
+        "Y1.1"
+      ]
+    },
+    {
+      "name": "OSC_MCU_OUT",
+      "pins": [
+        "R1.2",
+        "U1.6"
+      ]
+    },
+    {
+      "name": "OSC_OUT",
+      "pins": [
+        "C12.1",
+        "R1.1",
+        "Y1.2"
+      ]
+    },
+    {
+      "name": "PERIPH_ISOLATE",
+      "pins": [
+        "R701.2",
+        "U701.19",
+        "U702.4"
+      ]
+    },
+    {
+      "name": "PHASE_U",
+      "pins": [
+        "J2.1",
+        "Q1.3",
+        "Q2.2",
+        "U2.9"
+      ]
+    },
+    {
+      "name": "PHASE_V",
+      "pins": [
+        "J2.2",
+        "Q3.3",
+        "Q4.2",
+        "U2.16"
+      ]
+    },
+    {
+      "name": "PHASE_W",
+      "pins": [
+        "J2.3",
+        "Q5.3",
+        "Q6.2",
+        "U2.19"
+      ]
+    },
+    {
+      "name": "SOA",
+      "pins": [
+        "R10.1",
+        "U2.25"
+      ]
+    },
+    {
+      "name": "SOB",
+      "pins": [
+        "R11.1",
+        "U2.24"
+      ]
+    },
+    {
+      "name": "SOC",
+      "pins": [
+        "R12.1",
+        "U2.23"
+      ]
+    },
+    {
+      "name": "SPA",
+      "pins": [
+        "Q2.3",
+        "R207.1",
+        "U2.11"
+      ]
+    },
+    {
+      "name": "SPB",
+      "pins": [
+        "Q4.3",
+        "R208.1",
+        "U2.14"
+      ]
+    },
+    {
+      "name": "SPC",
+      "pins": [
+        "Q6.3",
+        "R209.1",
+        "U2.21"
+      ]
+    },
+    {
+      "name": "SPI1_MISO",
+      "pins": [
+        "R6.1",
+        "U1.20",
+        "U2.29",
+        "U701.5"
+      ]
+    },
+    {
+      "name": "SPI1_MOSI",
+      "pins": [
+        "U1.58",
+        "U2.30",
+        "U701.3"
+      ]
+    },
+    {
+      "name": "SPI1_SCK",
+      "pins": [
+        "U1.19",
+        "U2.31",
+        "U701.2"
+      ]
+    },
+    {
+      "name": "STATUS_LED",
+      "pins": [
+        "D3.1",
+        "U1.38"
+      ]
+    },
+    {
+      "name": "SW",
+      "pins": [
+        "C21.2",
+        "D1.1",
+        "L1.1",
+        "U2.45"
+      ]
+    },
+    {
+      "name": "SWCLK",
+      "pins": [
+        "J1.3",
+        "U1.50"
+      ]
+    },
+    {
+      "name": "SWDIO",
+      "pins": [
+        "J1.2",
+        "U1.49"
+      ]
+    },
+    {
+      "name": "TEMP_BOARD",
+      "pins": [
+        "C503.1",
+        "R507.2",
+        "U1.26"
+      ]
+    },
+    {
+      "name": "TIM1_CH1",
+      "pins": [
+        "U1.42",
+        "U2.37"
+      ]
+    },
+    {
+      "name": "TIM1_CH1N",
+      "pins": [
+        "U1.21",
+        "U2.38"
+      ]
+    },
+    {
+      "name": "TIM1_CH2",
+      "pins": [
+        "U1.43",
+        "U2.39"
+      ]
+    },
+    {
+      "name": "TIM1_CH2N",
+      "pins": [
+        "U1.24",
+        "U2.40"
+      ]
+    },
+    {
+      "name": "TIM1_CH3",
+      "pins": [
+        "U1.44",
+        "U2.41"
+      ]
+    },
+    {
+      "name": "TIM1_CH3N",
+      "pins": [
+        "U1.25",
+        "U2.42"
+      ]
+    },
+    {
+      "name": "USB_3V3",
+      "pins": [
+        "C602.1",
+        "R604.1",
+        "U601.5",
+        "U602.6"
+      ]
+    },
+    {
+      "name": "USB_CC1",
+      "pins": [
+        "J6.A5",
+        "R501.1"
+      ]
+    },
+    {
+      "name": "USB_CC2",
+      "pins": [
+        "J6.B5",
+        "R502.1"
+      ]
+    },
+    {
+      "name": "USB_DM",
+      "pins": [
+        "U1.45",
+        "U502.7"
+      ]
+    },
+    {
+      "name": "USB_DM_PORT",
+      "pins": [
+        "J6.A7",
+        "J6.B7",
+        "U501.1",
+        "U501.6",
+        "U502.2"
+      ]
+    },
+    {
+      "name": "USB_DP",
+      "pins": [
+        "U1.46",
+        "U502.8"
+      ]
+    },
+    {
+      "name": "USB_DP_PORT",
+      "pins": [
+        "J6.A6",
+        "J6.B6",
+        "U501.3",
+        "U501.4",
+        "U502.1"
+      ]
+    },
+    {
+      "name": "USB_LDO_IN",
+      "pins": [
+        "C601.1",
+        "U601.1",
+        "U601.3",
+        "U802.6"
+      ]
+    },
+    {
+      "name": "USB_NO_VBUS",
+      "pins": [
+        "Q501.3",
+        "R505.2",
+        "U1.2",
+        "U502.6",
+        "U603.6"
+      ]
+    },
+    {
+      "name": "USB_REV_SAFE",
+      "pins": [
+        "C801.1",
+        "U801.3",
+        "U801.6",
+        "U802.1",
+        "U802.3",
+        "U802.5"
+      ]
+    },
+    {
+      "name": "USB_VBUS",
+      "pins": [
+        "C501.1",
+        "J6.A4",
+        "J6.A9",
+        "J6.B4",
+        "J6.B9",
+        "R503.1",
+        "R801.1",
+        "U501.5",
+        "U801.1"
+      ]
+    },
+    {
+      "name": "USB_VBUS_GATE",
+      "pins": [
+        "Q501.1",
+        "R503.2",
+        "R504.1"
+      ]
+    },
+    {
+      "name": "VBUS_DIV_RAW",
+      "pins": [
+        "R401.2",
+        "R402.1",
+        "U701.11"
+      ]
+    },
+    {
+      "name": "VBUS_SENSE",
+      "pins": [
+        "C401.1",
+        "R709.1",
+        "U1.11",
+        "U701.9"
+      ]
+    },
+    {
+      "name": "VCP",
+      "pins": [
+        "C17.1",
+        "U2.5"
+      ]
+    },
+    {
+      "name": "VMOT",
+      "pins": [
+        "C14.1",
+        "C15.1",
+        "C17.2",
+        "C20.1",
+        "C_BUS1.1",
+        "C_BUS10.1",
+        "C_BUS2.1",
+        "C_BUS3.1",
+        "C_BUS4.1",
+        "C_BUS5.1",
+        "C_BUS6.1",
+        "C_BUS7.1",
+        "C_BUS8.1",
+        "C_BUS9.1",
+        "C_IN1.1",
+        "C_IN2.1",
+        "D_TVS1.1",
+        "F1.2",
+        "Q1.2",
+        "Q3.2",
+        "Q5.2",
+        "R401.1",
+        "R5.1",
+        "R608.1",
+        "U2.47",
+        "U2.6",
+        "U2.7"
+      ]
+    },
+    {
+      "name": "VMOT_ARM_SENSE",
+      "pins": [
+        "C610.1",
+        "R608.2",
+        "R609.1",
+        "U607.5"
+      ]
+    },
+    {
+      "name": "VMOT_RAW",
+      "pins": [
+        "F1.1",
+        "J5.2"
+      ]
+    },
+    {
+      "name": "nSHDN",
+      "pins": [
+        "R5.2",
+        "U2.48"
+      ]
+    },
+    {
+      "name": "unconnected-(J6-SBU1-PadA8)",
+      "pins": [
+        "J6.A8"
+      ]
+    },
+    {
+      "name": "unconnected-(J6-SBU2-PadB8)",
+      "pins": [
+        "J6.B8"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PA3-Pad17)",
+      "pins": [
+        "U1.17"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PB3-Pad56)",
+      "pins": [
+        "U1.56"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PB4-Pad57)",
+      "pins": [
+        "U1.57"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PB9-Pad62)",
+      "pins": [
+        "U1.62"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PB10-Pad30)",
+      "pins": [
+        "U1.30"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PB11-Pad33)",
+      "pins": [
+        "U1.33"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PB14-Pad36)",
+      "pins": [
+        "U1.36"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PB15-Pad37)",
+      "pins": [
+        "U1.37"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PC4-Pad22)",
+      "pins": [
+        "U1.22"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PC7-Pad39)",
+      "pins": [
+        "U1.39"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PC8-Pad40)",
+      "pins": [
+        "U1.40"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PC9-Pad41)",
+      "pins": [
+        "U1.41"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PC10-Pad52)",
+      "pins": [
+        "U1.52"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PC11-Pad53)",
+      "pins": [
+        "U1.53"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PC12-Pad54)",
+      "pins": [
+        "U1.54"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PC14-Pad3)",
+      "pins": [
+        "U1.3"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PC15-Pad4)",
+      "pins": [
+        "U1.4"
+      ]
+    },
+    {
+      "name": "unconnected-(U1-PD2-Pad55)",
+      "pins": [
+        "U1.55"
+      ]
+    },
+    {
+      "name": "unconnected-(U2-NC-Pad46)",
+      "pins": [
+        "U2.46"
+      ]
+    },
+    {
+      "name": "unconnected-(U4-U-Pad10)",
+      "pins": [
+        "U4.10"
+      ]
+    },
+    {
+      "name": "unconnected-(U4-V-Pad9)",
+      "pins": [
+        "U4.9"
+      ]
+    },
+    {
+      "name": "unconnected-(U4-W/PWM-Pad8)",
+      "pins": [
+        "U4.8"
+      ]
+    },
+    {
+      "name": "unconnected-(U502-2D+-Pad3)",
+      "pins": [
+        "U502.3"
+      ]
+    },
+    {
+      "name": "unconnected-(U502-2D--Pad4)",
+      "pins": [
+        "U502.4"
+      ]
+    },
+    {
+      "name": "unconnected-(U601-NC-Pad4)",
+      "pins": [
+        "U601.4"
+      ]
+    },
+    {
+      "name": "unconnected-(U602-ST-Pad8)",
+      "pins": [
+        "U602.8"
+      ]
+    },
+    {
+      "name": "unconnected-(U604-CT-Pad4)",
+      "pins": [
+        "U604.4"
+      ]
+    },
+    {
+      "name": "unconnected-(U605-2Q-Pad9)",
+      "pins": [
+        "U605.9"
+      ]
+    },
+    {
+      "name": "unconnected-(U605-~{1Q}-Pad6)",
+      "pins": [
+        "U605.6"
+      ]
+    },
+    {
+      "name": "unconnected-(U605-~{2Q}-Pad8)",
+      "pins": [
+        "U605.8"
+      ]
+    },
+    {
+      "name": "unconnected-(U607-CT-Pad4)",
+      "pins": [
+        "U607.4"
+      ]
+    },
+    {
+      "name": "unconnected-(U701-NC-Pad1)",
+      "pins": [
+        "U701.1"
+      ]
+    },
+    {
+      "name": "unconnected-(U702-NC-Pad1)",
+      "pins": [
+        "U702.1"
+      ]
+    },
+    {
+      "name": "unconnected-(U703-NC-Pad4)",
+      "pins": [
+        "U703.4"
+      ]
+    },
+    {
+      "name": "unconnected-(U801-NC-Pad4)",
+      "pins": [
+        "U801.4"
+      ]
+    },
+    {
+      "name": "unconnected-(U801-ST-Pad5)",
+      "pins": [
+        "U801.5"
+      ]
+    },
+    {
+      "name": "unconnected-(U802-~{FAULT}-Pad4)",
+      "pins": [
+        "U802.4"
+      ]
+    }
+  ]
+}

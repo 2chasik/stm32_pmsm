@@ -1,11 +1,17 @@
-# 현재 상태 — 요구사항 보완 / S3 부분 배선 보존
+# 현재 프로젝트 상태
 
-**요구 갱신2026-09-19:** [헌장](PROJECT_CHARTER.md#prototype-scope)에 한 관절 검증 후 6축 확대, 사람 팔 정도 크기의 영상·언어 기반 관절 목표각 조정, USB 단독 업데이트를 사용자 확정 입력으로 반영했다. [파트별 수락 기준](../hardware/controller/docs/REQUIREMENTS.md#acceptance)·미정 관리·기존 CAD 대조와 [시스템 계약](SYSTEM_ARCHITECTURE.md#vision-action)을 보완했다. [문서 운영 규칙](DOCUMENTATION_POLICY.md)은 매 시작 읽는다.
+**2026-09-20 재개 지점 확정:** 현재 문서·관련 설계/검증 자료를 GitHub에 보관하는 체크포인트다. 파트별 작업 지침 작성은 마쳤고, 다음은 남은 실물·부품·제조 입력 확인이다. [HANDOFF의 재개 순서](HANDOFF.md#pcb-resume-2026-09-20)를 따른다. 실제 PCB 설계·자동배선·시제품 시험은 이후 단계다.
 
-- **완료:** 요구 구조와 사용자 결정 반영, 현재 S3/과거 S2 상태 혼동 수정, 사용자용 파트·흐름 설명 동기화.
-- **미완료:** 정량 성능·시험 조건과 제조/전류/열/보호 미정. USB-only는 현 E9의 외부 DC 필수 구조와 불일치하며 회로 변경 필요. FOC/상위 AI 실행·실물 검증 미완료.
-- **다음:** [USB 전원 설계](../hardware/controller/docs/POWER_DESIGN_24V.md#usb-service-power)의 부하·전원 선택/역급전·꺼진 IC I/O·서비스 조건을 먼저 구체화한다. 전체 재개 순서는 [HANDOFF](HANDOFF.md#requirements-first).
-- **변경 경계:** 문서와 S3 현재 문서 해시/갱신 정보만 수정. CAD·IOC·기존 native 결과 불변, 새 native 검사는 수행하지 않았다. 검증 범위/결과는 [WORK_HISTORY](WORK_HISTORY.md) 최신 항목.
+**2026-09-20 파트별 작업 명세 보완:** [관절 지침](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-part-work-instructions)에 부품 소속·상대 배치·핵심 pad 연결·단계별 판정과 전체 통합 검사를 추가했다. [배선 원장](../hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)은 실제 넷별 허용 범위와 도구 보존 조건을 소유한다. [외부 P7](../hardware/power_guard/INPUT_STAGE_DESIGN.md#p7-layout-work-instructions)도 별도 작업 단위로 정리했다. [검사 증거](../hardware/controller/verification/pcb_rules_2026-09-19/execution_2026-09-20/README.md)는 문서 대조 범위이며, 새 PCB 배치·자동배선·형상 검사는 미실시다.
+
+**2026-09-20 사용자 우선순위: 문서 정교화가 먼저.** [구체 설계 입력](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-concrete-inputs)에 실제 적층/USB 치수, 양면 높이·M3·Ø4×2 기존 자석, 하네스, 동박/비아 손실·측정/시간·시험 목표를 작성했다. 사용자에게 하우징 공간 조정이 가능함을 확인했다. 목표 선택과 실측/제조 합격을 구분하며 제13.8절의 남은 실물/조달/제조 입력을 먼저 닫는다. 현재 CAD 동기화·배치·배선은 진행하지 않는다.
+
+**2026-09-19 현재 채택본:** 관절 [E16](../hardware/controller/verification/e16/README.md)과 외부 [P7](../hardware/power_guard/verification/p7/README.md). 회로 작성·정적 연결/ERC 검사를 마쳐 시제품 PCB 입력으로 선택했다. E15/P6 확대안은 미채택 보존본이다. 관절12시트168개·추가0개, 외부6시트88개(P6대비100개 감소). 두 ERC0, native대조3301/893개, 외부 기동216조건 및 설계검사15개 통과.
+
+**다음은 설계 입력 문서의 남은 자료 확보다. PCB 동기화·배치는 이 단계 뒤다.** S3-11 PCB는 그대로 보존되어 E16과 아직 미동기화다. 기존 기구 datum/축/J2/SWD 조건을 보존하고 새 사본으로 시작한다. [입력·범위·후속 시험](../hardware/controller/docs/POWER_DESIGN_24V.md#e16-layout-baseline)을 따른다. USB suspend/ROM, 실제 clamp·발열·제동, 단선된 관절 에너지와 최종 팔 성능은 검증 완료가 아니다. 문서나 ERC 합격으로 제조·구동을 승인하지 않는다.
+
+<a id="e15-review-decision"></a>
+E15 DRV bus-switch2개/17부품 및 P6 분기 active6세트 확대는 채택하지 않기로 결정했다. 같은 후보 선택 검토를 다음 작업의 기본 시작점으로 반복하지 않는다.
 
 ## 보존한 S3 작업 상태와 후속 배선 방식
 

@@ -1,0 +1,159 @@
+{
+  "revision": "P6-REVIEW-ONLY",
+  "date": "2026-09-19",
+  "status": "NOT_ADOPTED_ENGINEERING_REVIEW_OPEN",
+  "hardwareQualified": false,
+  "allRequirementsSatisfied": false,
+  "fabricationReady": false,
+  "livePublished": false,
+  "validation": {
+    "revision": "P6-DRAFT",
+    "pass": true,
+    "checks": 1736,
+    "sheets": 11,
+    "components": 188,
+    "nativeCompared": true,
+    "errors": [],
+    "hardwareQualified": false,
+    "landPatternsQualified": false
+  },
+  "native": [
+    {
+      "action": "ERC",
+      "report": "hardware/power_guard/verification/p6/native/run-ERC.json",
+      "success": true
+    },
+    {
+      "action": "Netlist",
+      "report": "hardware/power_guard/verification/p6/native/run-Netlist.json",
+      "success": true
+    },
+    {
+      "action": "SVG",
+      "report": "hardware/power_guard/verification/p6/native/run-SVG.json",
+      "success": true
+    }
+  ],
+  "ercViolations": 0,
+  "inputs": [
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/brake_bias.kicad_sch",
+      "sha256": "c9d4aa1544588c1b41cf368416d80e843f721c52beaf9daf41cc28c4a591136e"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/brake_control.kicad_sch",
+      "sha256": "73174f4d6062e66596c577859e4dc0e86acd92fed68aade178cd6296c30f4912"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/branch_1.kicad_sch",
+      "sha256": "0f813307737319b308e75aecb88bd65337aaef07c38bc63465cf9081dfd313f7"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/branch_2.kicad_sch",
+      "sha256": "b546aaea56c2175b47c796cec017889491bf31349fa43afade258412237a4773"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/branch_3.kicad_sch",
+      "sha256": "10b32efbb1dbf8e97196ba31f756fbdeee51b263ee1447e5c0fc54f7bfc7d835"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/branch_4.kicad_sch",
+      "sha256": "3dbde3411acc9523c3011c2c84d3fdbd362e6025933828ac403577399ed6dc9a"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/branch_5.kicad_sch",
+      "sha256": "0965a16cbf8ee62511c468d0084022350d38102ea5efee6005aaef4ff9fddfbb"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/branch_6.kicad_sch",
+      "sha256": "37ce91fb2f16bdb688f3f24c74eeaa3158b27a4cdb1b086b6f43ee7da31381b8"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/fp-lib-table",
+      "sha256": "72367aee6572ce69ec8a6f1dd6633b70cd3db07f1d0429119f9958f4c0915c23"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/InputGuard.kicad_sym",
+      "sha256": "2c08aec5e6d24d36e7e59d75e17a950e6118f1a9bfa871920c146cfc19696c79"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/input_control.kicad_sch",
+      "sha256": "c03ff231aa2c453241224b0443e0e9a207ea8631a12f857ed17707e666545c78"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/p6-build-manifest.json",
+      "sha256": "887521d8633f0ace00a5ebb47e6cb3b483b5d1fc650082001fd547224854faba"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/P6Guard.kicad_sym",
+      "sha256": "6cb9dbe800cf0486db60ecb0cdb0073a630f3d33c9af6f13045d8f41a2218a7e"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/P6_Footprints.pretty/Fuse_Schurter_UMT-H.kicad_mod",
+      "sha256": "4e688e4cfe5d12438af3321e99a483fee9819f9fd13038c65cc2a1b5e0673dd3"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/PowerGuard.kicad_sym",
+      "sha256": "7c5dc9003ecbff8c5509cfae07d86a225c0ac6b4498d1d5a73912a78766bd9a6"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/power_guard.kicad_prl",
+      "sha256": "4e85c2fbcc5895937e395e2ab194f05d6f8c3a93057c33f618bfc6ca59814742"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/power_guard.kicad_pro",
+      "sha256": "1a48dbeb623a491c525bb4ea8ef5a7b8e59adddab67a322a47258ebcd518aefd"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/power_guard.kicad_sch",
+      "sha256": "1efdfcdec352603e425f81b32f5b805a475a04cd9651e3ff41637c5435a7c850"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/source_power.kicad_sch",
+      "sha256": "e0844536179ba02ad4d6a21ed589acc5dfa91c483245cd0d5bcee2e8c66c7eea"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/candidate-final/sym-lib-table",
+      "sha256": "3b719fcb2167d57f08c007f73a0c76990187b7e685884d08c85fba47ce01348a"
+    }
+  ],
+  "reports": [
+    {
+      "path": "hardware/power_guard/verification/p6/native/erc-final.json",
+      "sha256": "8361c90a679ce0844b5022f33b686c087e37cd11657a429b1a36a961bef3c3e4"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/native/erc.json",
+      "sha256": "1938b960446f4479cf0599bc39f371d7b0a0744aafaccdd6408bbedfd567be55"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/native/native-final.xml",
+      "sha256": "6a2e3efdfa2c5b7bbdf00dcbb9184831f5cdd8a7178374932b8de890df62db72"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/native/run-ERC.json",
+      "sha256": "f28d97554f995c1907b2b6a382b777ba5710bfba819100d7015e9270a4ba42f8"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/native/run-Netlist.json",
+      "sha256": "29f392c3b2209dbbd69b4a82c6f0bc524c5954b605848a3e350568a5d6150466"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/native/run-SVG.json",
+      "sha256": "5557d850f426b33e9e23200ebe37257d75b56593e87da5c605038899bcbdc9fc"
+    },
+    {
+      "path": "hardware/power_guard/verification/p6/validation.json",
+      "sha256": "21ec317b56ac7eb96a4fcdb177e9d6d91c59c0da02747812dea7758994a66e69"
+    }
+  ],
+  "pcbSha256": "a3b589b0ff623116508aad31e232457516567ab7bae7cbf3e3510c2c7ff685f5",
+  "decision": "Retain E14 as active joint schematic. The two extra bus switches are a conservative candidate, not proven necessary for damage prevention. Separate USB suspend qualification from electrical overstress.",
+  "limitations": [
+    "Final branch/cable/fuse coordination, fault SOA, dynamic clamp and selectivity unqualified",
+    "LT3013/reference-window thresholds and timing require final complete corner review",
+    "LFPAK56 stock SOT669 versus SOT1023 land pattern remains unqualified",
+    "Payload, inertia, speed and brake-resistor energy are unknown",
+    "188-part external candidate has no PCB, pricing or manufacturing qualification"
+  ]
+}
