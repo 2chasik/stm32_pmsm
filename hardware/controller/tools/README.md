@@ -1,5 +1,14 @@
 # 회로/PCB 검증 도구
 
+## 다른 컴퓨터의 실행 환경
+
+설치 목록·공식 링크·버전·기본 확인 명령의 소유자는 **[메인 README 개발 환경](../../../README.md#development-environment)**이다. 아래 역사 기록의 “이 PC” 경로는 새 컴퓨터의 기본값이 아니다.
+
+- 현재 Node 정적 도구는 표준 모듈/저장소 내부 코드를 사용하며 PNG 변환의 sharp만 별도 외부 패키지다. package.json/lockfile은 아직 공통 관리되지 않으므로 이미지 도구용 분리 폴더와 정확한 버전·lockfile을 기록한다.
+- 현재 PCB Python 도구는 KiCad와 함께 설치된 Python/pcbnew를 사용한다. ctypes의 Windows API와 Windows 전용 PowerShell 실행 도구가 있으므로 일반 Python 설치나 OS 변경만으로 같은 실행 환경이 되지 않는다.
+- 두 격리 실행 도구는 PowerShell 7.2 이상이며 기본 KiCad 실행 경로는 D 드라이브다. 다른 설치 위치는 -Executable 인자로 전달한다. Python 도구에도 모든 입력/새 출력 경로를 지정한다.
+- S3 보고서의 C:/manipulator 및 구현 기록의 과거 sharp 절대경로는 보존한다. 경로 한계를 해소할 때 원본 증거의 해시/문자열을 치환하지 않고 실제 실행/명시적 매핑을 별도로 검증한다.
+
 **현재 S3-DRAFT-11:** [verify_s3_routing.js](verify_s3_routing.js)는 [현재 증거](../verification/s3/S3_AUDIT_EVIDENCE.json)의 설계·계획·native 기록·이전 입력 보존을 읽기 전용으로 대조한다. [s3_routing_contract.js](s3_routing_contract.js)는22개 허용 배치와 모든 실제 동박을 검사하고13개 변조 검사를 지원한다. [apply_routing_plan.py](apply_routing_plan.py)는 명시한 미배선 사본과 전체 계획에서 새 PCB만 작성하며 넷/UUID·패드·적층의 저장 보존을 확인한다.
 
 - [말단 검사](audit_s3_gate_endpoints.py): 최종 게이트20/24개·필터2/2개의 실제 패드 접촉과 분기별 동박 그래프. [gate 결과](../verification/s3/implementation/gate_endpoints11.json), [filter 결과](../verification/s3/implementation/filter_endpoints11.json).
@@ -10,7 +19,7 @@
 
 이 검사들은 전체 배선·전류/열·노이즈·제조 합격을 의미하지 않는다. 특히 필터와 게이트/SH의 다른 층 겹침23쌍 및 긴 게이트 왕복은 미완료다. 현재 수치와 남은 작업은 [배선 원장](../docs/ROUTING_PLAN.md)이 소유한다. 기본 verify_pre_pcb.js는11,10A는 [보관 도구](../archive/s3_draft10a/hardware/controller/tools/verify_pre_pcb.js), S2는 --historical-s2-08로 구분한다.
 
-회로 요구 검사에서 라이브러리 기본 경로가 없으면 해당 프로세스의 KICAD10_FOOTPRINT_DIR만 설치 경로로 지정한다. 이 PC는 C:/Program Files/KiCad/10.0/share/kicad/footprints다. SVG 변환용 sharp는 번들 NODE_PATH를 사용했으며 저장소 의존성을 설치하지 않았다.
+회로 요구 검사에서 라이브러리 기본 경로가 없으면 해당 프로세스의 KICAD10_FOOTPRINT_DIR만 설치 경로로 지정한다. 당시 검사 PC는 C:/Program Files/KiCad/10.0/share/kicad/footprints였으며 현재/새 PC 경로는 메인 설치 안내에 따라 확인한다. SVG 변환용 sharp는 당시 번들 NODE_PATH를 사용했으며 저장소 의존성을 설치하지 않았다.
 
 ## 현재 검사 재현 조건
 

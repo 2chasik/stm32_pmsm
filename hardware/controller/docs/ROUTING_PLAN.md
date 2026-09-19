@@ -1,10 +1,10 @@
 # PCB 배선 계획 — S3-DRAFT-11
 
-문서 갱신: 2026-09-18 / CAD·native 기록: 2026-09-11. 상위 요구: [하드웨어 요구](REQUIREMENTS.md), [PCB 제약](PCB_CONSTRAINTS.md), [24V 전력 검토](POWER_DESIGN_24V.md). 사용자 지시에 따라 [JLCPCB 제작 전 체크리스트](#jlcpcb-preflight)의 FAB-01/02를 이어가며 실제 배선과 필요한 국부 배치를 수정했다.
+문서 갱신: 2026-09-19 / CAD·native 기록: 2026-09-11. 상위 요구: [하드웨어 요구](REQUIREMENTS.md), [PCB 제약](PCB_CONSTRAINTS.md), [24V 전력 검토](POWER_DESIGN_24V.md). 사용자 지시에 따라 [JLCPCB 제작 전 체크리스트](#jlcpcb-preflight)의 FAB-01/02를 이어가며 실제 배선과 필요한 국부 배치를 수정했다.
 
 현재 파일은 [S3-DRAFT-11 PCB](../verification/s3/candidate11/stm32G474.kicad_pcb)와 같은 폴더의 프로젝트·회로·라이브러리다. **부분 배선 검토 사본이며 전체 배선·전류/열·노이즈·제조 검증은 미완료다.** [S3 증거](../verification/s3/S3_AUDIT_EVIDENCE.json)가 최종 파일과 검사 수치를 소유한다. P7·S2-08·S3-10A의 당시 입력과 증거는 보존한다.
 
-다음 작업은 [제6절의 핵심 직접 설계·일반 신호 자동배선 방식](#hybrid-routing)을 기본으로 재개한다. 이번 문서 갱신으로 CAD나 제작 완료 상태가 바뀐 것은 아니다.
+**현재 우선순위는 요구 보완이다.** [HANDOFF](../../../docs/HANDOFF.md#requirements-first)에 따라 USB 단독 업데이트 전원/역급전/I/O와 전류·열/제조 입력을 먼저 정리한 뒤 영향 부분의 회로·배선을 재개한다. E9의 외부 DC 필수 업데이트 구조를 새 요구로 고정하지 않는다. 이후 배선에는 [제6절의 핵심 직접 설계·일반 신호 자동배선 방식](#hybrid-routing)을 적용한다. 이 문서 갱신은 CAD나 FAB 완료 상태를 바꾸지 않는다.
 
 ## 1. 반영 범위와 검사 경계
 
@@ -180,7 +180,7 @@ FAB-01과 02는 함께 반복하고, 부품 조달·제조 공정·기구 검토
 
 - [ ] **FAB-03 · 나머지 전원·신호 배선 완성**
 
-  완료 조건: MCU/DRV 공급·바이패스, charge-pump/buck, reset/BOOT, PWM/SPI/엔코더/SWD, USB/CAN을 연결한다. HSE/ADC의 민감 경로, USB self-powered 조건·ESD·차동쌍과 각 기준면을 확인한다. 실제 적층에 따른 USB 임피던스 검토는 FAB-05와 함께 닫는다. 일반 신호의 자동배선은 [제6절](#hybrid-routing)의 허용 목록과 왕복 검증을 따른다.
+  완료 조건: MCU/DRV 공급·바이패스, charge-pump/buck, reset/BOOT, PWM/SPI/엔코더/SWD, USB/CAN을 연결한다. HSE/ADC의 민감 경로, [USB 단독 업데이트 전원·전환/역급전 조건](POWER_DESIGN_24V.md#usb-service-power)과 ESD·차동쌍·각 기준면을 확인한다. 실제 적층에 따른 USB 임피던스 검토는 FAB-05와 함께 닫는다. 일반 신호의 자동배선은 [제6절](#hybrid-routing)의 허용 목록과 왕복 검증을 따른다.
 
   완료 기록: 리비전 — / 근거 — / 확인일 —
 

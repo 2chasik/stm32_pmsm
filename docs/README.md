@@ -1,16 +1,23 @@
 # 문서 지도
 
-상위: [프로젝트 입구](../README.md). 읽기 쉬운 요약: [VISUAL_OVERVIEW](VISUAL_OVERVIEW.md).
+상위: [프로젝트 입구](../README.md). 두 문서 관점과 기록 규칙의 소유자: [DOCUMENTATION_POLICY](DOCUMENTATION_POLICY.md).
 
-## 권장 읽기 순서
+**사용자용 설명:** [VISUAL_OVERVIEW](VISUAL_OVERVIEW.md)에서 제품 전체 → MCU/전원/DRV 등 파트 → 전원·신호 흐름 순서로 읽는다. 일상적인 작업 로그는 포함하지 않는다.
+
+**작업용 설계·기록:** 아래 순서로 상위 목표에서 세부 제작 조건과 검증까지 내려간다. 두 관점은 같은 설계 근거를 연결하며 매번 문서 두 개를 새로 만들지 않는다.
+
+요구를 보완할 때는 [첫 검증 범위·사용자 결정](PROJECT_CHARTER.md#prototype-scope) → [파트별 수락 기준](../hardware/controller/docs/REQUIREMENTS.md#acceptance) → [미정·영향 작업](../hardware/controller/docs/REQUIREMENTS.md#open-items) → [현재 설계 대조](../hardware/controller/docs/REQUIREMENTS.md#design-crosscheck) 순서로 연결한다. 새 USB 전원 요구의 기술 원장은 [전원 제11절](../hardware/controller/docs/POWER_DESIGN_24V.md#usb-service-power)이다.
+
+다른 컴퓨터의 설치 프로그램·버전·드라이버·라이브러리·확인 순서는 **[메인 README의 개발 환경](../README.md#development-environment)** 한 곳에서 관리한다.
+
+## 작업 시작 시 읽기 순서
 
 ```text
-1. PROJECT_CHARTER        최종 목표·유지할 기반·비용 원칙
-2. SYSTEM_ARCHITECTURE   AI / PC / CAN / MCU / 모터 / 기구의 역할
-3. PROJECT_STATUS       현재 완료·미완료 사실
-4. ROADMAP + BUDGET      다음 단계의 조건과 비용
-5. 현재 작업 분야의 요구·검토 보고서
-6. 실제 회로 / IOC / PCB / 모델 / 검사
+1. DOCUMENTATION_POLICY   두 문서 관점·최소 기록 규칙
+2. README / PROJECT_CHARTER   목적·유지할 기반·비용 원칙
+3. PROJECT_STATUS / HANDOFF   현재 사실·우선 작업·다음 행동
+4. 필요한 시스템/분야별 요구·설계 원장
+5. 해당 구현 / 계산 / 검사 증거
 ```
 
 새 작업자는 [HANDOFF](HANDOFF.md)를 함께 읽는다. 전체 과거 대화를 다시 읽기 전에 현재 문서에서 필요한 세부 근거만 찾는다.
@@ -28,7 +35,7 @@
 | [HANDOFF](HANDOFF.md) | 다음 작업자 실행 경로·금지사항 |
 | [DECISIONS](DECISIONS.md) | 선택 이유와 대안 |
 | [WORK_HISTORY](WORK_HISTORY.md) | 시간순 변경 이력 |
-| [VISUAL_OVERVIEW](VISUAL_OVERVIEW.md) | 사람용 도식/요약. 세부 사실은 소유 문서 참조 |
+| [VISUAL_OVERVIEW](VISUAL_OVERVIEW.md) | 사용자용 제품·파트·흐름 설명. 진행 로그는 작업용 문서에서 관리 |
 
 ## 하드웨어 / 펌웨어 / 기구 / 학습
 

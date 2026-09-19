@@ -1,6 +1,15 @@
-# 현재 상태 — S3 배선 진행
+# 현재 상태 — 요구사항 보완 / S3 부분 배선 보존
 
-문서 갱신2026-09-18 / CAD·native 기록2026-09-11. [S3-DRAFT-11 PCB](../hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)를 같은 폴더의 프로젝트·회로·라이브러리와 함께 연다. 수치·파일 해시는 [현재 증거](../hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json), 판단과 대안은 [배선 원장](../hardware/controller/docs/ROUTING_PLAN.md)이 소유한다.
+**요구 갱신2026-09-19:** [헌장](PROJECT_CHARTER.md#prototype-scope)에 한 관절 검증 후 6축 확대, 사람 팔 정도 크기의 영상·언어 기반 관절 목표각 조정, USB 단독 업데이트를 사용자 확정 입력으로 반영했다. [파트별 수락 기준](../hardware/controller/docs/REQUIREMENTS.md#acceptance)·미정 관리·기존 CAD 대조와 [시스템 계약](SYSTEM_ARCHITECTURE.md#vision-action)을 보완했다. [문서 운영 규칙](DOCUMENTATION_POLICY.md)은 매 시작 읽는다.
+
+- **완료:** 요구 구조와 사용자 결정 반영, 현재 S3/과거 S2 상태 혼동 수정, 사용자용 파트·흐름 설명 동기화.
+- **미완료:** 정량 성능·시험 조건과 제조/전류/열/보호 미정. USB-only는 현 E9의 외부 DC 필수 구조와 불일치하며 회로 변경 필요. FOC/상위 AI 실행·실물 검증 미완료.
+- **다음:** [USB 전원 설계](../hardware/controller/docs/POWER_DESIGN_24V.md#usb-service-power)의 부하·전원 선택/역급전·꺼진 IC I/O·서비스 조건을 먼저 구체화한다. 전체 재개 순서는 [HANDOFF](HANDOFF.md#requirements-first).
+- **변경 경계:** 문서와 S3 현재 문서 해시/갱신 정보만 수정. CAD·IOC·기존 native 결과 불변, 새 native 검사는 수행하지 않았다. 검증 범위/결과는 [WORK_HISTORY](WORK_HISTORY.md) 최신 항목.
+
+## 보존한 S3 작업 상태와 후속 배선 방식
+
+아래 S3 기록의 문서 갱신2026-09-18 / CAD·native 기록2026-09-11. [S3-DRAFT-11 PCB](../hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)를 같은 폴더의 프로젝트·회로·라이브러리와 함께 연다. 수치·파일 해시는 [현재 증거](../hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json), 판단과 대안은 [배선 원장](../hardware/controller/docs/ROUTING_PLAN.md)이 소유한다.
 
 **다음 작업 방식 확정(2026-09-18):** [핵심 직접 설계 + 일반 신호 자동배선](../hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)을 기본으로 진행한다. 먼저 중요한 배선·귀환을 정리하고 보호한 뒤 작은 신호 묶음에서 도구/규칙 보존을 검사한다. [검사·결과 비교 자동화/변경점 중심 검토/반복 회로 재사용/제작 조건 조기 확인](../hardware/controller/docs/ROUTING_PLAN.md#workflow-efficiency)도 다음 작업에 함께 적용한다. 이번에는 문서만 반영했으며 실행 절차 구현·자동배선 실행·재사용 적용·사용량 절감 측정은 아직 없다.
 

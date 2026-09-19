@@ -151,35 +151,35 @@
   "inputs": [
     {
       "path": "AGENTS.md",
-      "sha256": "4b0b4e815a1f8b01afcd10849f20bcbaa7d89887db855735589df15dc0112000"
+      "sha256": "5a486a8ea1c945b52ccf67c08bfab40c18b21ba6d149f4a7d036b3ae0443ec02"
     },
     {
       "path": "README.md",
-      "sha256": "9a1d4bd0945c16073b19454a4c8db25a6d9e7f917efe6e21070e85cf5dfa183d"
+      "sha256": "dcdd2b171777ae55d7619a52f2a95566f89e090885e97cf39516e14c24acaa2a"
     },
     {
       "path": "docs/DECISIONS.md",
-      "sha256": "43ef8a003b627d3eab7f3309ec8ff7148f216938f3e8b3f01bf0f6adf71123cd"
+      "sha256": "08cccb9c8ae096c9f314a17c754ec2d8f591fc2724b4eef173120d0433507c17"
     },
     {
       "path": "docs/HANDOFF.md",
-      "sha256": "ad578a33b1a8a0bf3e3a3c64231577c32bef9cd39da39b5d1c8aa02f0dcac673"
+      "sha256": "3129ff4663cacf3ef43b9f845071977d2247bd8dcf7a9edc984a868c1b970c91"
     },
     {
       "path": "docs/PROJECT_STATUS.md",
-      "sha256": "55303c2cd81494e9b04f9005b26b1b1f7fefbc7bcc37806a018daa96f053d9ce"
+      "sha256": "0968cf1d24fa3229c481df4f5f63f9f569d3f4375ae464d301dd384a7d7a1906"
     },
     {
       "path": "docs/README.md",
-      "sha256": "0cb20154f47997432a280ac7edda730a4d0f69c48b5fd1d3b61a02b606d48957"
+      "sha256": "da65d0f184b6f74885685fe29ba2582da992aeaff7caceca46e12e64b497e16b"
     },
     {
       "path": "docs/ROADMAP.md",
-      "sha256": "734f77e54eb38aa1979d49a660ea3efe78c8a53f3bcdfa10ccecf066599904f8"
+      "sha256": "2035225d1fc3e3270e6438845f4be8fcae337db49f69a0b9177fbe7d04d549d8"
     },
     {
       "path": "docs/WORK_HISTORY.md",
-      "sha256": "d50c0e6d7dfd55bd63576811eda39e218f2667937e05f8c3216c8182860767cb"
+      "sha256": "d961bbfde9ecf2bad174286b5781e76a155be868f84a32b6675feea0f5594e0d"
     },
     {
       "path": "hardware/controller/README.md",
@@ -207,11 +207,11 @@
     },
     {
       "path": "hardware/controller/docs/ROUTING_PLAN.md",
-      "sha256": "58696e8fc5b7973c3e46ee7a3bfdb035e78636548bc732f9f4bd2d2b845443fc"
+      "sha256": "8e2b65372e7bd51a917da657826260f903f138ba87b4d90e75ff92e3e223731d"
     },
     {
       "path": "hardware/controller/tools/README.md",
-      "sha256": "a3547a784a71bf9f06485ba225642db94ce86c8366b1f0bb686ee0c3cca4cf1e"
+      "sha256": "19e772351ef26dbcdb2cfee4dc9b5ff03fa8caeee7a482982740b152ee35c443"
     },
     {
       "path": "hardware/controller/tools/apply_routing_plan.py",
@@ -568,6 +568,30 @@
     {
       "path": "hardware/controller/verification/s3/svg11/stm32G474-F_Fab.svg",
       "sha256": "5ce7de062536d277f7cb50ba03128f8003083dc11a3c905fadf263a426de6a30"
+    },
+    {
+      "path": "docs/DOCUMENTATION_POLICY.md",
+      "sha256": "8502e8e136b15190e38f03d419018d296db8557f094151d695f84caedb38f4e6"
+    },
+    {
+      "path": "docs/VISUAL_OVERVIEW.md",
+      "sha256": "65a1cd9e8bd0a358763558bc37921494f049b9b9bdb083fe012f9fad0ea2e028"
+    },
+    {
+      "path": "docs/PROJECT_CHARTER.md",
+      "sha256": "786b5d38d3ab6820100a35538dbe7243787e145a83f140bf0047524ccc944deb"
+    },
+    {
+      "path": "docs/SYSTEM_ARCHITECTURE.md",
+      "sha256": "0959df46b3bf5451a005b992b16fa94d22915abb84c5a53e17c14143ad86da08"
+    },
+    {
+      "path": "hardware/controller/docs/REQUIREMENTS.md",
+      "sha256": "7c005d79d71bd41a8d28a0583e3ac89ce2043fb843b8a6ed984d46370d76215e"
+    },
+    {
+      "path": "hardware/controller/docs/POWER_DESIGN_24V.md",
+      "sha256": "601a677812fd8734e2c1d42613d7e1950659aceb32aada7f47aa19c3ac3c58a3"
     }
   ],
   "preservedInputs": [
@@ -738,24 +762,36 @@
     "resultSource": "Git commit history and remote refs/heads/main comparison; no self-referential commit hash."
   },
   "documentationUpdate": {
-    "date": "2026-09-18",
-    "scope": "Extend the next-session workflow with composed routing/check/report execution, complete checks with change-focused review, conditional repeated-layout reuse and early fabrication constraints; publish documentation to existing origin/main.",
-    "owner": "hardware/controller/docs/ROUTING_PLAN.md#workflow-efficiency",
-    "priorPublishedCommit": "62448eb15474b4f94319645bfe20696c01cff59c",
+    "date": "2026-09-19",
+    "scope": "Publish the user-requested top-down requirements review, two-track documentation policy, user-facing block guide and cross-computer software/setup guide to origin/main. Quantitative requirements, USB service-power implementation and native/hardware qualification remain incomplete. CAD, IOC and historical native reports are unchanged.",
+    "owner": "hardware/controller/docs/REQUIREMENTS.md",
+    "priorPublishedCommit": "efc4f7c25c5610e07ce82b7051a91b0392b1f00c",
     "changedDocuments": [
-      "hardware/controller/docs/ROUTING_PLAN.md",
+      "AGENTS.md",
+      "README.md",
+      "docs/README.md",
+      "docs/DOCUMENTATION_POLICY.md",
+      "docs/VISUAL_OVERVIEW.md",
+      "docs/HANDOFF.md",
+      "docs/PROJECT_STATUS.md",
       "docs/DECISIONS.md",
       "docs/WORK_HISTORY.md",
-      "docs/PROJECT_STATUS.md",
-      "docs/HANDOFF.md",
-      "README.md",
-      "AGENTS.md"
+      "docs/PROJECT_CHARTER.md",
+      "docs/SYSTEM_ARCHITECTURE.md",
+      "docs/ROADMAP.md",
+      "hardware/controller/docs/REQUIREMENTS.md",
+      "hardware/controller/docs/POWER_DESIGN_24V.md",
+      "hardware/controller/docs/ROUTING_PLAN.md",
+      "hardware/controller/tools/README.md"
     ],
     "cadChanged": false,
     "autorouterExecuted": false,
     "nativeChecksRerun": false,
     "workflowAutomationImplemented": false,
     "repeatedLayoutApplied": false,
-    "usageSavingsMeasured": false
+    "usageSavingsMeasured": false,
+    "publicationRequested": true,
+    "publicationTarget": "origin/main",
+    "publicationRecord": "docs/WORK_HISTORY.md#requirements-env-publication"
   }
 }

@@ -1,6 +1,24 @@
-# 다음 작업 인수인계 — S3 배선 진행
+# 다음 작업 인수인계 — 요구사항부터 보완
 
-## 지금 이어갈 지점 / 지침 갱신2026-09-18 · CAD 기준2026-09-11
+<a id="requirements-first"></a>
+## 현재 우선 작업 — 2026-09-19 사용자 지시
+
+매번 [문서 운영 규칙](DOCUMENTATION_POLICY.md) → [헌장](PROJECT_CHARTER.md) → [현재 상태](PROJECT_STATUS.md) → 이 절 → 해당 분야 요구 순서로 읽는다. 작업용 top-down 설계 문서와 [사용자용 파트 설명](VISUAL_OVERVIEW.md)을 함께 관리하고, 작업 경과는 작업용 문서에만 짧게 남긴다.
+
+**새 PC에서 시작한다면:** 먼저 [메인 문서의 설치 목록·확인 절차](../README.md#development-environment)를 따른다. 미커밋/미푸시 변경, KiCad/라이브러리 경로, CubeMX/G4 패키지·툴체인 불일치와 S3의 과거 절대경로 결속을 확인한다. 설치 완료 후 아래 설계 순서로 돌아온다.
+
+**확정 입력:** 한 관절 모터 제어·센서·통신 → 6축 확대. 최종 방향은 사람 팔 정도 크기에서 ChatGPT 영상 인식과 관절 목표각 조정. 외부 DC 없이 USB만으로 업데이트. [헌장 Q-01~03](PROJECT_CHARTER.md#prototype-scope)을 다시 선택 질문으로 돌리지 않는다.
+
+**작성한 기준:** [파트별 수락 표](../hardware/controller/docs/REQUIREMENTS.md#acceptance), [미정 O-01~12](../hardware/controller/docs/REQUIREMENTS.md#open-items), [기존 CAD 대조](../hardware/controller/docs/REQUIREMENTS.md#design-crosscheck). 기능·순서는 확정했으나 하중/길이/속도/정밀도·전류 지속시간·열·시간 한계는 미정이다. 새 USB 요구는 아직 실제 회로에 반영되지 않았다.
+
+1. **먼저 USB 전원 상세안을 만든다:** [전원 제11절](../hardware/controller/docs/POWER_DESIGN_24V.md#usb-service-power)의 실제 3.3V 부하·ROM DFU/BOOT·U501/U502·꺼진 IC I/O·벅 역급전 경로를 핀별 대조한다. 단순 OR/전원 선택과 공유/분리 레일 대안을 비용·전압/열·기동 조건으로 비교한다.
+2. 모터 자료/기구/사용 가능한 측정 수단을 바탕으로 첫 관절 시험의 조건·측정축·오차/시간 기준을 제안한다. 사용자가 아직 모르는 최종 성능을 재촉하거나 임의 숫자로 확정하지 않는다. 조사/계산으로 찾을 수 없는 사용자 선호·장비 정보만 질문한다.
+3. 전류/열·회생/보호·실제 제조 적층과 시험 접근(O-02~05/07/09/11)을 확인한다. 코드 생성 환경과 FW-01~08·CAN/목표각 계약은 독립적으로 검토할 수 있다.
+4. 해당 블록의 입력·부품/회로 변경이 정해진 뒤 S3 사본에서 영향을 받는 부분부터 수정한다. USB-only를 미반영한 채 전원/USB 배선을 확정하지 않는다. 기존 S3/P7/S2와 과거 native 증거를 보존한다.
+
+진행 결과는 [작업 이력](WORK_HISTORY.md)에 짧게 기록한다. 사용자용 설명은 제품·파트가 바뀔 때 갱신하며 로그를 넣지 않는다. 이번 요구 개정은 CAD·IOC·펌웨어 실행 변경이나 전체 성능 검증이 아니다. 아래 배선 목록은 이 순서 이후의 작업이다.
+
+## 요구 검토 후 이어갈 S3 배선 / 지침2026-09-18 · CAD 기준2026-09-11
 
 현재 [S3-DRAFT-11 candidate11](../hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)와 [증거](../hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json)를 사용한다. 실제 진행 수치는 [STATUS](PROJECT_STATUS.md), 제작 체크는 [배선 원장 FAB-01~12](../hardware/controller/docs/ROUTING_PLAN.md#jlcpcb-preflight)가 소유한다. 사용자 배선·필요한 국부 재배치 승인은 유효하다.
 
@@ -13,7 +31,7 @@
 3. 전체 FET/로컬캡 VMOT 공급과 션트 고전류 귀환을 완성한다. 현재 입력50선분/18비아와 W 출력30선분/12비아는 부분 범위다. 얇은 PGND/SN 선을 상전류 귀환으로 사용하지 않는다.
 4. 전력 패드·배선의 엔코더 예약 영역과 PHASE/SH의 HSE 투영을 다시 검사한다. 기존 Q6 패드 침범은 이번에 수정했다. 0.2mm SP Kelvin은 실제 branch/동박에 결속한 별도 분류이며 넷 전체의 금지 면제가 아니다.
 5. [쓰기 기록](../hardware/controller/verification/s3/implementation/write_report11.json)의 실제 Kelvin 비아 UUID로 면 격리와 합류 위치를 구현한 뒤 GND zone을 만든다. 현재 zone0은 분리 구현 완료가 아니다. 온도 필터의 이동·우회와 ADC 기준면도 검토한다.
-6. DRV VM/charge-pump/buck·MCU 공급/바이패스와 민감 로컬 배선은 직접 설계한다. 일반 신호부터 자동배선을 시험하고 reset/BOOT·PWM/SPI/엔코더/SWD는 조건을 확인한 넷만 추가한다. USB/CAN은 각 통신 조건·기준면/ESD를 별도 검토하며 USB의 실제 제조 적층/차동/리턴 및 외부 DC self-powered 조건을 확인한다. 결과의 보호 배선 보존·native DRC·실제 연결·귀환을 검사한 뒤 새 리비전에 채택한다.
+6. DRV VM/charge-pump/buck·MCU 공급/바이패스와 민감 로컬 배선은 직접 설계한다. 일반 신호부터 자동배선을 시험하고 reset/BOOT·PWM/SPI/엔코더/SWD는 조건을 확인한 넷만 추가한다. USB/CAN은 각 통신 조건·기준면/ESD를 별도 검토하며 USB의 실제 제조 적층/차동/리턴 및 [USB 단독 업데이트 전원/전환 조건](../hardware/controller/docs/POWER_DESIGN_24V.md#usb-service-power)을 확인한다. 결과의 보호 배선 보존·native DRC·실제 연결·귀환을 검사한 뒤 새 리비전에 채택한다.
 7. 방열 드릴·USB 홀·라이브러리·실크의 남은 제조 문제를 해결하고 FAB 조건에 따라 검사/견적/제조 파일을 닫는다. 전류·열·파형 실측은 시제품 수령 후의 검증된 로컬 제어 범위에서 진행한다.
 8. 기본 verify_pre_pcb.js는 현재11의 부분 배선 증거만 검사한다. 10A 검사는 archive/s3_draft10a 안의 도구로 재현하고 --historical-s2-08/P7을 구분한다. 원본·IOC와 과거 native 기록을 보존한다. 문서·CAD·검증 이력의 GitHub 반영 범위는 [마감 기록](WORK_HISTORY.md#github-s3-checkpoint)을 따른다. 현재 검사 경로는 C:/manipulator에 결속돼 있으므로 다른 checkout에서는 [재현 한계](../hardware/controller/verification/s3/README.md#검사-환경과-보관-파일)를 먼저 읽는다. 제조·통전은 수행하지 않았다.
 
