@@ -7,14 +7,14 @@
 <header><h1>STM32 <small>/ KiCad Live</small></h1><small>작업 과정을 자동으로 갱신합니다</small><span id="connection">연결 확인 중</span></header>
 <main><nav><button id="pcb" class="active">PCB</button><button id="schematic">회로도</button><select id="view" aria-label="레이어 또는 시트"></select><span class="grow"></span><button id="minus" aria-label="축소">−</button><button id="fit">화면 맞춤</button><button id="plus" aria-label="확대">＋</button></nav>
 <div id="meta" role="status">첫 미리보기를 준비하고 있습니다.</div><div id="viewport"><span id="placeholder">KiCad 출력 대기 중…</span><img id="drawing" alt="현재 PCB 또는 회로도"></div><div id="error"></div>
-<footer><span>휠로 확대 · 드래그로 이동</span><span>PCB: 열린 편집기의 미저장 변경 포함 · 회로도: 파일 저장 후 반영</span><span>회로도 변경만으로 PCB 연결·배치가 자동 동기화되지는 않습니다.</span><span id="path"></span></footer></main>
+<footer><span>휠로 확대 · 드래그로 이동</span><span id="source-note">PCB: 열린 편집기의 미저장 변경 포함 · 회로도: 파일 저장 후 반영</span><span>회로도 변경만으로 PCB 연결·배치가 자동 동기화되지는 않습니다.</span><span id="path"></span></footer></main>
 <script>
 let mode='pcb', state=null, selected={pcb:'',schematic:''}, shown='', scale=1,x=0,y=0,drag=null;
 const $=id=>document.getElementById(id), labels={ready:'최신 화면',pending:'변경 감지 · 갱신 대기',rendering:'새 화면 생성 중',waiting:'첫 화면 대기',error:'갱신 실패 · 이전 화면 유지'};
 function transform(){$('drawing').style.transform=`translate(${x}px,${y}px) scale(${scale})`}
 function fit(){scale=1;x=0;y=0;transform()}
 function zoom(amount){scale=Math.min(12,Math.max(.3,scale*amount));transform()}
-function render(){if(!state)return;let item=state[mode];$('connection').textContent=mode==='schematic'?'● 회로도 파일 감시 중':state.ipc==='connected'?'● PCB 편집기 연결됨':'● PCB 편집기 연결 끊김';$('connection').className=mode==='schematic'||state.ipc==='connected'?'good':'';$('path').textContent='작업 사본: '+state.work;
+function render(){if(!state)return;let item=state[mode];let fileMode=state.sourceMode==='file';$('connection').textContent=mode==='schematic'?'● 회로도 파일 감시 중':state.ipc==='connected'?(fileMode?'● PCB 저장 사본 감시 중':'● PCB 편집기 연결됨'):'● PCB 연결 끊김';$('connection').className=mode==='schematic'||state.ipc==='connected'?'good':'';$('path').textContent=(state.progress?.message?state.progress.message+' · ':'')+'작업 사본: '+state.work;$('source-note').textContent=fileMode?'저장한 작업 단계마다 자동 갱신 · 제조용 최종본 아님':'PCB: 열린 편집기의 미저장 변경 포함 · 회로도: 파일 저장 후 반영';
 let names=item.views.map(v=>v.name);if(!names.includes(selected[mode]))selected[mode]=names.find(n=>n.includes('F_Cu'))||names.find(n=>n==='stm32G474')||names[0]||'';
 if(JSON.stringify(names)!==$('view').dataset.names){$('view').replaceChildren(...names.map(n=>new Option(n.replace(/^stm32G474[-_]?/, '')||'전체 회로',n)));$('view').dataset.names=JSON.stringify(names)}$('view').value=selected[mode];
 let view=item.views.find(v=>v.name===selected[mode]);if(view&&shown!==view.url){shown=view.url;$('drawing').src=shown;$('placeholder').hidden=true}

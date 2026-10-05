@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "action": "DRC",
+  "success": false,
+  "wrapperExitCode": 5,
+  "actualExitCode": 5,
+  "timedOut": false,
+  "stdout": "498 개의 위반 발견\r\n395개의 미연결 항목 발견\r\n0 회로도 패리티 문제 발견\r\nDRC 보고서를 A:/_manipulator/stm32_pmsm/hardware/controller/verification/e16_pcb_2026-09-21/critical07-drc.json에 저장함\r\n",
+  "stderr": "",
+  "source": "A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e16_pcb_2026-09-21\\critical07\\stm32G474.kicad_pcb",
+  "sourceSha256Before": "B200B573209B4D33A802057114F0D9F32BACA95910F944CC84EBB4A4BBE9C819",
+  "sourceSha256After": "B200B573209B4D33A802057114F0D9F32BACA95910F944CC84EBB4A4BBE9C819",
+  "sourceUnchanged": true,
+  "output": "A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e16_pcb_2026-09-21\\critical07-drc.json",
+  "outputPresent": true,
+  "exe": "A:\\_manipulator\\tools\\KiCad\\10.0\\bin\\kicad-cli.exe",
+  "fileVersion": "10.0.5.50609",
+  "productVersion": "10.0.5",
+  "arguments": [
+    "pcb",
+    "drc",
+    "--format",
+    "json",
+    "--severity-all",
+    "--schematic-parity",
+    "--exit-code-violations",
+    "--output",
+    "A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e16_pcb_2026-09-21\\critical07-drc.json",
+    "A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e16_pcb_2026-09-21\\critical07\\stm32G474.kicad_pcb"
+  ],
+  "isolatedConfig": "A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e16_pcb_2026-09-21\\runtime-critical07\\config",
+  "isolatedDocuments": "A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e16_pcb_2026-09-21\\runtime-critical07\\documents",
+  "recordPath": "A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e16_pcb_2026-09-21\\runtime-critical07\\runs\\32fcbb569c6f4bbf85d56e8dbee90361\\result.json",
+  "elapsedMilliseconds": 6259,
+  "failureReasons": [
+    "Native CLI exited with code 5"
+  ],
+  "hardwareQualified": false
+}

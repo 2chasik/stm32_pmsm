@@ -1,0 +1,32 @@
+{
+  "sourceSha256": "d8442909a880036f2de238245a7edc903a523b4976af2eb8bd17f61e5240e32a",
+  "moves": {
+    "U502": [
+      88.8,
+      79.5,
+      90
+    ],
+    "C16": [
+      97.6,
+      83.7,
+      90
+    ],
+    "C17": [
+      97,
+      86.35,
+      0
+    ],
+    "C14": [
+      97.2,
+      88.35,
+      180
+    ],
+    "R4": [
+      98.1,
+      82,
+      180
+    ]
+  },
+  "reason": "Resolve USB overlap; orient charge-pump and feedback lands for direct escape before routing",
+  "outputSha256": "831108c6f9dc3c8f8295cfcd7a3643232f7728918560bf184e3609e63e0bd16e"
+}

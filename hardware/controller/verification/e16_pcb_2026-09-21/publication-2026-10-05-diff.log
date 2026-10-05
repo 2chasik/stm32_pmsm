@@ -1,0 +1,10 @@
+.gitignore:44: trailing whitespace.
++
+.gitignore:45: trailing whitespace.
++# E16 tool-local profiles; native run result.json and routing evidence stay tracked
+.gitignore:46: trailing whitespace.
++hardware/controller/verification/e16_pcb_2026-09-21/runtime-*/config/
+.gitignore:47: trailing whitespace.
++hardware/controller/verification/e16_pcb_2026-09-21/runtime-*/documents/
+.gitignore:48: trailing whitespace.
++hardware/controller/verification/e16_pcb_2026-09-21/router-probe*/profile/

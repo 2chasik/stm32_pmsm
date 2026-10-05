@@ -1,0 +1,5 @@
+(version 1)
+# Unconnected symbol pins must stay unrouted. This does not suppress their pads.
+(rule "S3 explicit unconnected pins remain unrouted"
+  (condition "A.NetClass == 'NC_UNROUTED'")
+  (constraint disallow track via zone))

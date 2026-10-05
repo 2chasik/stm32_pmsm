@@ -1,0 +1,17 @@
+2026-09-21 23:24:43.915 INFO   Freerouting v2.3.0 (build-date: 2026-08-07)
+2026-09-21 23:24:45.605 INFO   [4B7B55\51C753] Loading board file 'allowlisted.dsn'...
+2026-09-21 23:24:45.818 INFO   [4B7B55\51C753] Job '4B7B55\51C753' started at 2026-09-21T14:24:45.818008600Z.
+2026-09-21 23:24:45.845 INFO   New version available: v2.4.1
+2026-09-21 23:24:46.085 INFO   [4B7B55\51C753] Fanout stage started on board '30387cfff3b685fa7ec28b0187ade022' with 556 of 600 SMD pins needing fanout (42 already connected, 2 netless).
+2026-09-21 23:24:53.391 INFO   [4B7B55\51C753] Fanout pass #1 on board 'de944ed03f9a76a07793f0a391a8a213' completed in 7.20 seconds with 93 SMD pins fanouted, 456 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=100).
+2026-09-21 23:24:58.534 INFO   [4B7B55\51C753] Fanout pass #2 on board 'c300b2ed9c63c17aace2b771c066b90b' completed in 5.10 seconds with 10 SMD pins fanouted, 499 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=200).
+2026-09-21 23:25:02.463 INFO   [4B7B55\51C753] Fanout pass #3 on board 'e767e188dc83a0dae3df334ca1b393fc' completed in 3.90 seconds with 8 SMD pins fanouted, 497 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=300).
+2026-09-21 23:25:06.175 INFO   [4B7B55\51C753] Fanout pass #4 on board '51b830fd028b67951934dffb13c66842' completed in 3.68 seconds with 5 SMD pins fanouted, 499 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=400).
+2026-09-21 23:25:09.869 INFO   [4B7B55\51C753] Fanout pass #5 on board 'dd24a5112633526e9f6cf666d0a1a2ca' completed in 3.66 seconds with 7 SMD pins fanouted, 496 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=500).
+2026-09-21 23:25:13.581 INFO   [4B7B55\51C753] Fanout pass #6 on board 'a0842e65c8e03516e16dfd84b3cad885' completed in 3.69 seconds with 10 SMD pins fanouted, 494 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=600).
+2026-09-21 23:25:17.250 INFO   [4B7B55\51C753] Fanout pass #7 on board 'b4edce8c96767e3a7519f4514716ea7a' completed in 3.65 seconds with 8 SMD pins fanouted, 498 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=700).
+2026-09-21 23:25:20.842 INFO   [4B7B55\51C753] Fanout pass #8 on board '80641f03f6a42ba36b65ea3987da2ab3' completed in 3.56 seconds with 7 SMD pins fanouted, 498 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=800).
+2026-09-21 23:25:24.431 INFO   [4B7B55\51C753] Fanout pass #9 on board '805c11444bc73ac4cc530fd407cd9af4' completed in 3.57 seconds with 4 SMD pins fanouted, 499 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=900).
+2026-09-21 23:25:27.787 INFO   [4B7B55\51C753] Fanout pass #10 on board '805c11444bc73ac4cc530fd407cd9af4' completed in 3.33 seconds with 0 SMD pins fanouted, 501 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=1000).
+2026-09-21 23:25:27.853 INFO   [4B7B55\51C753] Fanout stage completed: started with 598 total SMD pins, completed in 41.70 seconds, escaped pins: 127/598 (21.2%), using 40.91 total CPU seconds, 101.92 GB total allocated, and 378.1 MB peak heap usage.
+2026-09-21 23:25:27.879 INFO   [4B7B55\51C753] Auto-routing stage started on board '805c11444bc73ac4cc530fd407cd9af4' for 389 unrouted items.

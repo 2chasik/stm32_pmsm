@@ -10,9 +10,12 @@ from kipy import KiCad
 def load_config(path):
     config = json.loads(Path(path).read_text(encoding="utf-8-sig"))
     work = Path(config["work"]).resolve()
-    allowed = Path(config["repo"]).resolve() / "_review" / "live" / "work"
+    mode = config.get("sourceMode", "ipc")
+    if mode not in ("ipc", "file"):
+        raise ValueError("sourceMode must be ipc or file")
+    allowed = Path(config["repo"]).resolve() / "_review" / ("live-e16" if mode == "file" else "live") / "work"
     if work != allowed or not work.is_dir():
-        raise ValueError("This tool accepts only <repo>/_review/live/work")
+        raise ValueError(f"This tool accepts only {allowed}")
     for field, suffix in (("board", ".kicad_pcb"), ("schematic", ".kicad_sch")):
         if Path(config[field]).name != config[field] or not config[field].endswith(suffix):
             raise ValueError(f"Invalid {field} filename")
@@ -20,6 +23,8 @@ def load_config(path):
 
 
 def connect_board(config, client=None):
+    if config.get("sourceMode") == "file":
+        raise ValueError("File preview is read-only and must not connect to a GUI document")
     client = client or KiCad(socket_path=config["socket"], client_name="stm32-live-view", timeout_ms=1500)
     board = client.get_board()
     actual = Path(board.document.project.path) / board.document.board_filename

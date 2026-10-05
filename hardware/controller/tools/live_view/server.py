@@ -38,6 +38,7 @@ class Preview:
         self.state = {
             "service": "kicad-live-view", "work": config["work"],
             "started": stamp(), "ipc": "waiting", "ipcError": "",
+            "sourceMode": config.get("sourceMode", "ipc"),
             "pcb": {"status": "waiting", "views": []},
             "schematic": {"status": "waiting", "views": []},
         }
@@ -64,6 +65,15 @@ class Preview:
             try:
                 files = self.read_files()
                 self.schedule("schematic", files)
+                if self.config.get("sourceMode") == "file":
+                    serialized = (Path(self.config["work"]) / self.config["board"]).read_bytes()
+                    status_file = Path(self.config["work"]) / "progress.json"
+                    progress = json.loads(status_file.read_text(encoding="utf-8-sig")) if status_file.exists() else {}
+                    with self.lock:
+                        self.state.update(ipc="connected", ipcError="", lastContact=stamp(), progress=progress)
+                    self.schedule("pcb", {**files, self.config["board"]: serialized})
+                    time.sleep(1)
+                    continue
                 if client is None:
                     client, board = connect_board(self.config)
                 else:

@@ -1,0 +1,879 @@
+{
+  "sourceSha256": "7b0bf119628056f1a860aa4c5ce15283157b09de70e1cf2f7c295e5a973f6167",
+  "dsnSha256": "78dcf96b78d7eb2679e3c3a3811f577c873fa57c7db9d58ed8c7a4ce03e7130b",
+  "sourceUnchanged": true,
+  "nativeVersion": "10.0.5",
+  "netclasses": [
+    {
+      "net": "NRST",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "GND",
+      "class": "GND_SHARED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "DVDD",
+      "class": "LOGIC_POWER",
+      "widthMm": 0.5,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "CAN_STB",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "+3.3V",
+      "class": "LOGIC_POWER",
+      "widthMm": 0.5,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "TEMP_BOARD",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "CUR_W",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "VMOT",
+      "class": "VMOT_DC",
+      "widthMm": 3.0,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "CUR_U",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "nSHDN",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "OSC_IN",
+      "class": "CLOCK",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "USB_VBUS",
+      "class": "LOGIC_POWER",
+      "widthMm": 0.5,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "OSC_OUT",
+      "class": "CLOCK",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "USB_NO_VBUS",
+      "class": "USB_AUX",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PC14-Pad3)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PC15-Pad4)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "OSC_MCU_OUT",
+      "class": "CLOCK",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "CUR_V",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "VBUS_SENSE",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_A",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_B",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_CS",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PA3-Pad17)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "DRV_CS",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "SPI1_SCK",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "SPI1_MISO",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "TIM1_CH1N",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PC4-Pad22)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "DRV_nFAULT",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "TIM1_CH2N",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "TIM1_CH3N",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "+3.3VA",
+      "class": "ANALOG_POWER",
+      "widthMm": 0.5,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PB10-Pad30)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PB11-Pad33)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "CAN_RX",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "CAN_TX",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PB14-Pad36)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PB15-Pad37)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "STATUS_LED",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PC7-Pad39)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PC8-Pad40)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PC9-Pad41)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "TIM1_CH1",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "TIM1_CH2",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "TIM1_CH3",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "USB_DM",
+      "class": "USB_DATA",
+      "widthMm": 0.291,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "USB_DP",
+      "class": "USB_DATA",
+      "widthMm": 0.291,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "SWDIO",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "SWCLK",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_Z",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PC10-Pad52)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PC11-Pad53)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PC12-Pad54)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PD2-Pad55)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PB3-Pad56)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PB4-Pad57)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "SPI1_MOSI",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "MCU_DRV_EN",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "BOOT0",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U1-PB9-Pad62)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "VBUS_DIV_RAW",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "SOA",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "DRV_VREF",
+      "class": "ANALOG_POWER",
+      "widthMm": 0.5,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "CANH",
+      "class": "CAN_BUS",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "CANL",
+      "class": "CAN_BUS",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "VMOT_RAW",
+      "class": "VMOT_DC",
+      "widthMm": 3.0,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "SW",
+      "class": "BUCK_SWITCH",
+      "widthMm": 0.5,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "USB_CC2",
+      "class": "USB_AUX",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "NTC_DIV",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "USB_DM_PORT",
+      "class": "USB_DATA",
+      "widthMm": 0.291,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "USB_DP_PORT",
+      "class": "USB_DATA",
+      "widthMm": 0.291,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "USB_CC1",
+      "class": "USB_AUX",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "SOC",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "FB",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "CPL",
+      "class": "GATE_AUX",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "CPH",
+      "class": "GATE_AUX",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "VCP",
+      "class": "GATE_AUX",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "GHA",
+      "class": "GATE_DRIVE",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "PHASE_U",
+      "class": "PHASE_POWER",
+      "widthMm": 3.0,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "GLA",
+      "class": "GATE_DRIVE",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "SPA",
+      "class": "SOURCE_KELVIN_SHARED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "SPB",
+      "class": "SOURCE_KELVIN_SHARED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "GLB",
+      "class": "GATE_DRIVE",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "PHASE_V",
+      "class": "PHASE_POWER",
+      "widthMm": 3.0,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "GHB",
+      "class": "GATE_DRIVE",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "GHC",
+      "class": "GATE_DRIVE",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "PHASE_W",
+      "class": "PHASE_POWER",
+      "widthMm": 3.0,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "GLC",
+      "class": "GATE_DRIVE",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "SPC",
+      "class": "SOURCE_KELVIN_SHARED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "SOB",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "DRV_EN",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "CB",
+      "class": "BUCK_BOOT",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U2-NC-Pad46)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(J6-SBU1-PadA8)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(J6-SBU2-PadB8)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "Net-(D3-A)",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "BUCK_3V3",
+      "class": "LOGIC_POWER",
+      "widthMm": 0.5,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U502-2D+-Pad3)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U502-2D--Pad4)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "Net-(D2-A)",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_Z_DC",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ARM_CLEAR_N",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "USB_LDO_IN",
+      "class": "LOGIC_POWER",
+      "widthMm": 0.5,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "Net-(Q5-G)",
+      "class": "GATE_DRIVE",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_MOSI_DC",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "USB_VBUS_GATE",
+      "class": "USB_AUX",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "BUCK_SENSE",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "PERIPH_ISOLATE",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ARM_MR_N",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U607-CT-Pad4)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "VMOT_ARM_SENSE",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U604-CT-Pad4)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "Net-(Q6-G)",
+      "class": "GATE_DRIVE",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "Net-(Q4-G)",
+      "class": "GATE_DRIVE",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "MUX_PR1",
+      "class": "ANALOG",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U601-NC-Pad4)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "USB_3V3",
+      "class": "LOGIC_POWER",
+      "widthMm": 0.5,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_CS_DC",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_MISO_DC",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_A_DC",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_B_DC",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_SCK_DC",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_MISO_RAW",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_B_RAW",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_A_RAW",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U4-W{slash}PWM-Pad8)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U4-V-Pad9)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U4-U-Pad10)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ENC_Z_RAW",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "USB_REV_SAFE",
+      "class": "LOGIC_POWER",
+      "widthMm": 0.5,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U801-NC-Pad4)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U801-ST-Pad5)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "ARM_LATCH_Q",
+      "class": "LOGIC",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U605-~{1Q}-Pad6)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U605-~{2Q}-Pad8)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U605-2Q-Pad9)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "DRV_VREF_DISCHARGE",
+      "class": "ANALOG_POWER",
+      "widthMm": 0.5,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U701-NC-Pad1)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "Net-(Q2-G)",
+      "class": "GATE_DRIVE",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U703-NC-Pad4)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "Net-(Q1-G)",
+      "class": "GATE_DRIVE",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "Net-(Q3-G)",
+      "class": "GATE_DRIVE",
+      "widthMm": 0.25,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U702-NC-Pad1)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U802-~{FAULT}-Pad4)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    {
+      "net": "unconnected-(U602-ST-Pad8)",
+      "class": "NC_UNROUTED",
+      "widthMm": 0.2,
+      "clearanceMm": 0.2
+    }
+  ],
+  "adoptable": false
+}

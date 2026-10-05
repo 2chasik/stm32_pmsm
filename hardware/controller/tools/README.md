@@ -1,5 +1,16 @@
 # 회로/PCB 검증 도구
 
+## E16 현재 작업 도구 / 2026-09-22
+
+최신 입력·결과·실패·다음 순서는 [E16 PCB 증거](../verification/e16_pcb_2026-09-21/README.md)가 소유한다. KiCad10 포함 Python으로 실행한다. 현재 critical07은 부분 배선이며 합격본이 아니다.
+
+- 동기화/배치: `inspect_e16_pcb_entry.py`, `prepare_e16_pcb.py`, `place_e16_trial.py`. 초기 실패 시험본을 합격 배치로 재실행하지 않는다.
+- 현재 묶음: `refine_e16_gate_placement.py`는 placement07→placement08의 고정 입력/새 출력 도구다. 이미 출력이 있으면 거부한다. `apply_routing_plan.py`에 placement08+critical-plan07+정확한 source SHA를 주어 critical07을 작성했다. 기존95선분/12via와 새 gate/feedback을 한 번에 검사했다. 새 설계는 새 입출력/계획으로 만든다.
+- 검사: 기존 `run_kicad_board_isolated.ps1` DRC/parity, `inspect_pcb_geometry.py`, `compare_native_drc.py`. `audit_e16_checkpoint.py`는 critical07 전용 읽기 감사다. JSON의 영역·거리 실패/accepted=false를 반드시 읽는다. 도구 종료0은 PCB 합격이 아니다. 그림의 courtyard AABB는 native DRC/실물 체적 검사 대체가 아니다.
+- 자동배선: `run_e16_router_probe.py --gui --use-existing-critical` → `extract_e16_probe_routes.py`. Java25/Freerouting2.3.0 사용, headless 제외 설정 실패를 반복하지 않는다. probe06 native 증거를 대조하는 `verify_e16_route_probe.py`는 probe06 전용이다. 다른 묶음에 적용할 때 그 묶음의 DRC 입력/허용 넷/예산과 보호 보존 검사를 명시해야 한다. 현재 일반 신호 생산 채택은 미완료다.
+- live8766: `live_view/start_e16.ps1`은 최초 file-mode 서비스 구성용이다. 이미 `_review/live-e16/config.json`이 있으면 재생성하지 않는다. 기존 서비스를 쓰며 `work/stm32G474.kicad_pcb`에 저장 사본, `work/progress.json`에 상태를 게시한다. 서비스 재시작은 해당 config를 `server.py --config`에 넘긴다. GUI에서 work를 열거나 예전 inspection-placement02를 덮어쓰지 않는다. 이 방식은 저장 파일을 갱신하며 GUI 미저장 편집은 반영하지 않는다.
+
+
 ## 작업 화면 자동 갱신
 
 사용자가 요청한 작업 과정 보기는 [live_view/start.ps1](live_view/start.ps1)로 실행한다. 비용이 드는 서비스 없이 로컬 KiCad IPC와 브라우저 SVG 미리보기를 사용한다. PCB는 열린 편집기의 미저장 상태를 1초마다 확인하고, 회로도는 작업 사본의 저장된 파일을 확인한다. 변경이 있을 때만 기존 격리 CLI로 새 사본을 출력한다. 화면은 출력 완료 후 바뀌므로 영상 스트리밍이나 마우스 이동 중 매 프레임 표시가 아니다. PCB 편집은 IPC의 create/update/remove 및 commit으로 수행하면 KiCad 창에도 반영된다. 외부 파일 덮어쓰기로 열린 편집기를 갱신하지 않는다.

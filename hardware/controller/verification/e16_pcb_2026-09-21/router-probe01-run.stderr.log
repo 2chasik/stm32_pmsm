@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "A:\_manipulator\stm32_pmsm\hardware\controller\tools\run_e16_router_probe.py", line 104, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "A:\_manipulator\stm32_pmsm\hardware\controller\tools\run_e16_router_probe.py", line 48, in main
+    original=snapshot(board)
+             ^^^^^^^^^^^^^^^
+  File "A:\_manipulator\stm32_pmsm\hardware\controller\tools\run_e16_router_probe.py", line 30, in snapshot
+    drawings=sorted(str(d.Format()) if hasattr(d,'Format') else (d.m_Uuid.AsString(),str(d.GetClass()),int(d.GetLayer())) for d in b.GetDrawings())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "A:\_manipulator\stm32_pmsm\hardware\controller\tools\run_e16_router_probe.py", line 30, in <genexpr>
+    drawings=sorted(str(d.Format()) if hasattr(d,'Format') else (d.m_Uuid.AsString(),str(d.GetClass()),int(d.GetLayer())) for d in b.GetDrawings())
+                        ^^^^^^^^^^
+TypeError: EDA_TEXT.Format() missing 2 required positional arguments: 'aFormatter' and 'aControlBits'

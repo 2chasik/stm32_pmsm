@@ -1,0 +1,1457 @@
+{
+  "segments": [
+    {
+      "name": "B01 J5 to fuse",
+      "net": "VMOT_RAW",
+      "width": 3,
+      "layer": "F.Cu",
+      "start": [
+        85.2,
+        102.3
+      ],
+      "end": [
+        88.125,
+        102.3
+      ]
+    },
+    {
+      "name": "B01 J5 to fuse",
+      "net": "VMOT_RAW",
+      "width": 3,
+      "layer": "F.Cu",
+      "start": [
+        88.125,
+        102.3
+      ],
+      "end": [
+        88.55,
+        102.725
+      ]
+    },
+    {
+      "name": "B01 J5 to fuse",
+      "net": "VMOT_RAW",
+      "width": 3,
+      "layer": "F.Cu",
+      "start": [
+        88.55,
+        102.725
+      ],
+      "end": [
+        91.05,
+        102.725
+      ]
+    },
+    {
+      "name": "B01 fuse to bulk5",
+      "net": "VMOT",
+      "width": 3,
+      "layer": "F.Cu",
+      "start": [
+        91.05,
+        116.475
+      ],
+      "end": [
+        96.8,
+        110.725
+      ]
+    },
+    {
+      "name": "B01 fuse to bulk5",
+      "net": "VMOT",
+      "width": 3,
+      "layer": "F.Cu",
+      "start": [
+        96.8,
+        110.725
+      ],
+      "end": [
+        96.8,
+        110.9
+      ]
+    },
+    {
+      "name": "B01 fuse to bulk6",
+      "net": "VMOT",
+      "width": 3,
+      "layer": "F.Cu",
+      "start": [
+        91.05,
+        116.475
+      ],
+      "end": [
+        94.725,
+        116.475
+      ]
+    },
+    {
+      "name": "B01 fuse to bulk6",
+      "net": "VMOT",
+      "width": 3,
+      "layer": "F.Cu",
+      "start": [
+        94.725,
+        116.475
+      ],
+      "end": [
+        97.1,
+        118.85
+      ]
+    },
+    {
+      "name": "B01 fuse to bulk6",
+      "net": "VMOT",
+      "width": 3,
+      "layer": "F.Cu",
+      "start": [
+        97.1,
+        118.85
+      ],
+      "end": [
+        97.1,
+        122.5
+      ]
+    },
+    {
+      "name": "B01 bulk5 dedicated input return",
+      "net": "GND",
+      "width": 3,
+      "layer": "F.Cu",
+      "start": [
+        105.2,
+        110.9
+      ],
+      "end": [
+        105.2,
+        107.2
+      ]
+    },
+    {
+      "name": "B01 bulk5 dedicated input return",
+      "net": "GND",
+      "width": 3,
+      "layer": "F.Cu",
+      "start": [
+        105.2,
+        107.2
+      ],
+      "end": [
+        104.6,
+        106.6
+      ]
+    },
+    {
+      "name": "B01 bulk5 dedicated input return",
+      "net": "GND",
+      "width": 3,
+      "layer": "F.Cu",
+      "start": [
+        104.6,
+        106.6
+      ],
+      "end": [
+        94.5,
+        106.6
+      ]
+    },
+    {
+      "name": "B01 bulk5 dedicated input return",
+      "net": "GND",
+      "width": 3,
+      "layer": "F.Cu",
+      "start": [
+        94.5,
+        106.6
+      ],
+      "end": [
+        91.6,
+        109.5
+      ]
+    },
+    {
+      "name": "B01 bulk5 dedicated input return",
+      "net": "GND",
+      "width": 3,
+      "layer": "F.Cu",
+      "start": [
+        91.6,
+        109.5
+      ],
+      "end": [
+        85.2,
+        109.5
+      ]
+    },
+    {
+      "name": "B06 CPL",
+      "net": "CPL",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        99.5625,
+        83.550001
+      ],
+      "end": [
+        98.225001,
+        83.550001
+      ]
+    },
+    {
+      "name": "B06 CPL",
+      "net": "CPL",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        98.225001,
+        83.550001
+      ],
+      "end": [
+        97.6,
+        82.925
+      ]
+    },
+    {
+      "name": "B06 CPH",
+      "net": "CPH",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        99.5625,
+        84.05
+      ],
+      "end": [
+        98.025,
+        84.05
+      ]
+    },
+    {
+      "name": "B06 CPH",
+      "net": "CPH",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        98.025,
+        84.05
+      ],
+      "end": [
+        97.6,
+        84.475
+      ]
+    },
+    {
+      "name": "B06 VCP",
+      "net": "VCP",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        99.5625,
+        84.55
+      ],
+      "end": [
+        99,
+        84.55
+      ]
+    },
+    {
+      "name": "B06 VCP",
+      "net": "VCP",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        99,
+        84.55
+      ],
+      "end": [
+        98.3,
+        85.25
+      ]
+    },
+    {
+      "name": "B06 VCP",
+      "net": "VCP",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        98.3,
+        85.25
+      ],
+      "end": [
+        96.05,
+        85.25
+      ]
+    },
+    {
+      "name": "B06 VCP",
+      "net": "VCP",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        96.05,
+        85.25
+      ],
+      "end": [
+        96.05,
+        86.35
+      ]
+    },
+    {
+      "name": "B06 local VM bypass",
+      "net": "VMOT",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        99.5625,
+        85.05
+      ],
+      "end": [
+        99.1,
+        85.05
+      ]
+    },
+    {
+      "name": "B06 local VM bypass",
+      "net": "VMOT",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        99.1,
+        85.05
+      ],
+      "end": [
+        97.95,
+        86.2
+      ]
+    },
+    {
+      "name": "B06 local VM bypass",
+      "net": "VMOT",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        97.95,
+        86.2
+      ],
+      "end": [
+        97.95,
+        86.35
+      ]
+    },
+    {
+      "name": "B06 C14 to C17 VM",
+      "net": "VMOT",
+      "width": 0.5,
+      "layer": "F.Cu",
+      "start": [
+        97.95,
+        86.35
+      ],
+      "end": [
+        97.95,
+        88.325
+      ]
+    },
+    {
+      "name": "B06 C14 to C17 VM",
+      "net": "VMOT",
+      "width": 0.5,
+      "layer": "F.Cu",
+      "start": [
+        97.95,
+        88.325
+      ],
+      "end": [
+        97.975,
+        88.35
+      ]
+    },
+    {
+      "name": "B06 C14 ground local",
+      "net": "GND",
+      "width": 0.3,
+      "layer": "F.Cu",
+      "start": [
+        96.425,
+        88.35
+      ],
+      "end": [
+        96.9,
+        88.7
+      ]
+    },
+    {
+      "name": "B06 C15 VM front",
+      "net": "VMOT",
+      "width": 0.3,
+      "layer": "F.Cu",
+      "start": [
+        97.975,
+        88.35
+      ],
+      "end": [
+        98.6,
+        87.725
+      ]
+    },
+    {
+      "name": "B06 C15 VM front",
+      "net": "VMOT",
+      "width": 0.3,
+      "layer": "F.Cu",
+      "start": [
+        98.6,
+        87.725
+      ],
+      "end": [
+        98.6,
+        87.45
+      ]
+    },
+    {
+      "name": "B06 C15 VM back",
+      "net": "VMOT",
+      "width": 0.3,
+      "layer": "B.Cu",
+      "start": [
+        98.6,
+        87.45
+      ],
+      "end": [
+        97.55,
+        87.45
+      ]
+    },
+    {
+      "name": "B06 C15 VM back",
+      "net": "VMOT",
+      "width": 0.3,
+      "layer": "B.Cu",
+      "start": [
+        97.55,
+        87.45
+      ],
+      "end": [
+        97.6,
+        86.725
+      ]
+    },
+    {
+      "name": "B06 C15 ground local",
+      "net": "GND",
+      "width": 0.3,
+      "layer": "B.Cu",
+      "start": [
+        97.6,
+        83.775
+      ],
+      "end": [
+        96.5,
+        84.425
+      ]
+    },
+    {
+      "name": "B06 C18 IC escape",
+      "net": "DVDD",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        106.4375,
+        82.55
+      ],
+      "end": [
+        106.65,
+        82.55
+      ]
+    },
+    {
+      "name": "B06 C18 IC escape",
+      "net": "DVDD",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        106.65,
+        82.55
+      ],
+      "end": [
+        107.45,
+        81.65
+      ]
+    },
+    {
+      "name": "B06 C18 supply back",
+      "net": "DVDD",
+      "width": 0.3,
+      "layer": "B.Cu",
+      "start": [
+        107.45,
+        81.65
+      ],
+      "end": [
+        107.125,
+        82.55
+      ]
+    },
+    {
+      "name": "B06 C18 ground local",
+      "net": "GND",
+      "width": 0.3,
+      "layer": "B.Cu",
+      "start": [
+        108.675,
+        82.55
+      ],
+      "end": [
+        109.8,
+        82.55
+      ]
+    },
+    {
+      "name": "B06 C19 IC escape",
+      "net": "DRV_VREF",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        106.4375,
+        87.55
+      ],
+      "end": [
+        107.1,
+        87.55
+      ]
+    },
+    {
+      "name": "B06 C19 IC escape",
+      "net": "DRV_VREF",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        107.1,
+        87.55
+      ],
+      "end": [
+        107.35,
+        87.8
+      ]
+    },
+    {
+      "name": "B06 C19 IC escape",
+      "net": "DRV_VREF",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        107.35,
+        87.8
+      ],
+      "end": [
+        107.2,
+        88.9
+      ]
+    },
+    {
+      "name": "B06 C19 supply back",
+      "net": "DRV_VREF",
+      "width": 0.3,
+      "layer": "B.Cu",
+      "start": [
+        107.2,
+        88.9
+      ],
+      "end": [
+        107.325,
+        87.55
+      ]
+    },
+    {
+      "name": "B06 C19 ground local",
+      "net": "GND",
+      "width": 0.3,
+      "layer": "B.Cu",
+      "start": [
+        108.875,
+        87.55
+      ],
+      "end": [
+        109.35,
+        88.025
+      ]
+    },
+    {
+      "name": "B06 C19 ground local",
+      "net": "GND",
+      "width": 0.3,
+      "layer": "B.Cu",
+      "start": [
+        109.35,
+        88.025
+      ],
+      "end": [
+        109.35,
+        88.4
+      ]
+    },
+    {
+      "name": "B07 CB",
+      "net": "CB",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        101.525,
+        79.7
+      ],
+      "end": [
+        102.25,
+        80.425
+      ]
+    },
+    {
+      "name": "B07 CB",
+      "net": "CB",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        102.25,
+        80.425
+      ],
+      "end": [
+        102.25,
+        81.8625
+      ]
+    },
+    {
+      "name": "B07 bootstrap SW",
+      "net": "SW",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        99.975,
+        79.7
+      ],
+      "end": [
+        99.975,
+        80.55
+      ]
+    },
+    {
+      "name": "B07 bootstrap SW",
+      "net": "SW",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        99.975,
+        80.55
+      ],
+      "end": [
+        101.75,
+        80.55
+      ]
+    },
+    {
+      "name": "B07 bootstrap SW",
+      "net": "SW",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        101.75,
+        80.55
+      ],
+      "end": [
+        101.75,
+        81.8625
+      ]
+    },
+    {
+      "name": "B07 SW diode",
+      "net": "SW",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        99.975,
+        79.7
+      ],
+      "end": [
+        99.975,
+        78.9
+      ]
+    },
+    {
+      "name": "B07 SW diode",
+      "net": "SW",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        99.975,
+        78.9
+      ],
+      "end": [
+        102.3,
+        78.9
+      ]
+    },
+    {
+      "name": "B07 SW diode",
+      "net": "SW",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        102.3,
+        78.9
+      ],
+      "end": [
+        103.25,
+        79.85
+      ]
+    },
+    {
+      "name": "B07 SW to inductor",
+      "net": "SW",
+      "width": 0.4,
+      "layer": "F.Cu",
+      "start": [
+        103.25,
+        79.85
+      ],
+      "end": [
+        103.25,
+        78.3
+      ]
+    },
+    {
+      "name": "B07 SW to inductor",
+      "net": "SW",
+      "width": 0.4,
+      "layer": "F.Cu",
+      "start": [
+        103.25,
+        78.3
+      ],
+      "end": [
+        107.4,
+        78.3
+      ]
+    },
+    {
+      "name": "B07 SW to inductor",
+      "net": "SW",
+      "width": 0.4,
+      "layer": "F.Cu",
+      "start": [
+        107.4,
+        78.3
+      ],
+      "end": [
+        108.645,
+        79.545
+      ]
+    },
+    {
+      "name": "B07 SW to inductor",
+      "net": "SW",
+      "width": 0.4,
+      "layer": "F.Cu",
+      "start": [
+        108.645,
+        79.545
+      ],
+      "end": [
+        108.645,
+        82
+      ]
+    },
+    {
+      "name": "B07 local VIN",
+      "net": "VMOT",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        97.7,
+        81.3
+      ],
+      "end": [
+        98.4,
+        81.3
+      ]
+    },
+    {
+      "name": "B07 local VIN",
+      "net": "VMOT",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        98.4,
+        81.3
+      ],
+      "end": [
+        98.7,
+        81.0
+      ]
+    },
+    {
+      "name": "B07 local VIN",
+      "net": "VMOT",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        98.7,
+        81.0
+      ],
+      "end": [
+        100.75,
+        81.0
+      ]
+    },
+    {
+      "name": "B07 local VIN",
+      "net": "VMOT",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        100.75,
+        81.0
+      ],
+      "end": [
+        100.75,
+        81.8625
+      ]
+    },
+    {
+      "name": "B07 divider FB",
+      "net": "FB",
+      "width": 0.2,
+      "layer": "B.Cu",
+      "start": [
+        97.275,
+        80
+      ],
+      "end": [
+        97.275,
+        80.85
+      ]
+    },
+    {
+      "name": "B07 divider FB",
+      "net": "FB",
+      "width": 0.2,
+      "layer": "B.Cu",
+      "start": [
+        97.275,
+        80.85
+      ],
+      "end": [
+        98.4,
+        80.85
+      ]
+    },
+    {
+      "name": "B07 divider FB",
+      "net": "FB",
+      "width": 0.2,
+      "layer": "B.Cu",
+      "start": [
+        98.4,
+        80.85
+      ],
+      "end": [
+        98.925,
+        81.375
+      ]
+    },
+    {
+      "name": "B07 divider FB",
+      "net": "FB",
+      "width": 0.2,
+      "layer": "B.Cu",
+      "start": [
+        98.925,
+        81.375
+      ],
+      "end": [
+        98.925,
+        82
+      ]
+    },
+    {
+      "name": "B07 FB front",
+      "net": "FB",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        99.5625,
+        82.55
+      ],
+      "end": [
+        99,
+        82.55
+      ]
+    },
+    {
+      "name": "B07 FB front",
+      "net": "FB",
+      "width": 0.2,
+      "layer": "F.Cu",
+      "start": [
+        99,
+        82.55
+      ],
+      "end": [
+        98.75,
+        82.45
+      ]
+    },
+    {
+      "name": "B07 FB back",
+      "net": "FB",
+      "width": 0.2,
+      "layer": "B.Cu",
+      "start": [
+        98.75,
+        82.45
+      ],
+      "end": [
+        98.925,
+        82
+      ]
+    },
+    {
+      "name": "B07 quiet divider ground",
+      "net": "GND",
+      "width": 0.2,
+      "layer": "B.Cu",
+      "start": [
+        97.275,
+        82
+      ],
+      "end": [
+        97.275,
+        83.1
+      ]
+    },
+    {
+      "name": "B07 quiet divider ground",
+      "net": "GND",
+      "width": 0.2,
+      "layer": "B.Cu",
+      "start": [
+        97.275,
+        83.1
+      ],
+      "end": [
+        99.7,
+        83.1
+      ]
+    },
+    {
+      "name": "B07 quiet divider ground",
+      "net": "GND",
+      "width": 0.2,
+      "layer": "B.Cu",
+      "start": [
+        99.7,
+        83.1
+      ],
+      "end": [
+        100.5,
+        83.7
+      ]
+    },
+    {
+      "name": "B06 PGND to EP",
+      "net": "GND",
+      "width": 0.3,
+      "layer": "F.Cu",
+      "start": [
+        99.5625,
+        83.05
+      ],
+      "end": [
+        100.4,
+        83.05
+      ]
+    },
+    {
+      "name": "B06 PGND to EP",
+      "net": "GND",
+      "width": 0.3,
+      "layer": "F.Cu",
+      "start": [
+        100.4,
+        83.05
+      ],
+      "end": [
+        101,
+        83.65
+      ]
+    },
+    {
+      "name": "B07 BGND to EP",
+      "net": "GND",
+      "width": 0.3,
+      "layer": "F.Cu",
+      "start": [
+        102.75,
+        81.8625
+      ],
+      "end": [
+        102.75,
+        83.0
+      ]
+    },
+    {
+      "name": "B07 input-cap GND escape",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "F.Cu",
+      "start": [
+        97.7,
+        79.4
+      ],
+      "end": [
+        96.5,
+        79.4
+      ]
+    },
+    {
+      "name": "B07 input-cap GND escape",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "F.Cu",
+      "start": [
+        96.5,
+        79.4
+      ],
+      "end": [
+        96.5,
+        82
+      ]
+    },
+    {
+      "name": "B07 input-cap return",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "B.Cu",
+      "start": [
+        96.5,
+        82
+      ],
+      "end": [
+        96.5,
+        84.175
+      ]
+    },
+    {
+      "name": "B07 input-cap return",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "B.Cu",
+      "start": [
+        96.5,
+        84.175
+      ],
+      "end": [
+        97.6,
+        83.775
+      ]
+    },
+    {
+      "name": "B07 input-cap return",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "B.Cu",
+      "start": [
+        97.6,
+        83.775
+      ],
+      "end": [
+        100.4,
+        83.775
+      ]
+    },
+    {
+      "name": "B07 diode GND escape",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "F.Cu",
+      "start": [
+        106.05,
+        79.85
+      ],
+      "end": [
+        106.5,
+        80.3
+      ]
+    },
+    {
+      "name": "B07 diode GND escape",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "F.Cu",
+      "start": [
+        106.5,
+        80.3
+      ],
+      "end": [
+        106.5,
+        81.5
+      ]
+    },
+    {
+      "name": "B07 diode GND return",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "B.Cu",
+      "start": [
+        106.5,
+        81.5
+      ],
+      "end": [
+        105.4,
+        82.6
+      ]
+    },
+    {
+      "name": "B07 diode GND return",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "B.Cu",
+      "start": [
+        105.4,
+        82.6
+      ],
+      "end": [
+        105.4,
+        83.4
+      ]
+    },
+    {
+      "name": "B06 DVDD ground return",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "B.Cu",
+      "start": [
+        109.8,
+        82.55
+      ],
+      "end": [
+        109.8,
+        84.2
+      ]
+    },
+    {
+      "name": "B06 DVDD ground return",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "B.Cu",
+      "start": [
+        109.8,
+        84.2
+      ],
+      "end": [
+        106.9,
+        84.2
+      ]
+    },
+    {
+      "name": "B06 DVDD ground return",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "B.Cu",
+      "start": [
+        106.9,
+        84.2
+      ],
+      "end": [
+        105.4,
+        85.7
+      ]
+    },
+    {
+      "name": "B06 VREF ground return",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "B.Cu",
+      "start": [
+        108.875,
+        87.55
+      ],
+      "end": [
+        108.875,
+        84.2
+      ]
+    },
+    {
+      "name": "B07 inductor to output cap",
+      "net": "BUCK_3V3",
+      "width": 0.8,
+      "layer": "F.Cu",
+      "start": [
+        111.955,
+        82
+      ],
+      "end": [
+        112.5,
+        82.545
+      ]
+    },
+    {
+      "name": "B07 inductor to output cap",
+      "net": "BUCK_3V3",
+      "width": 0.8,
+      "layer": "F.Cu",
+      "start": [
+        112.5,
+        82.545
+      ],
+      "end": [
+        112.5,
+        86.325
+      ]
+    },
+    {
+      "name": "B07 parallel output bulk",
+      "net": "BUCK_3V3",
+      "width": 0.5,
+      "layer": "F.Cu",
+      "start": [
+        112.5,
+        86.325
+      ],
+      "end": [
+        114.8,
+        88.625
+      ]
+    },
+    {
+      "name": "B07 parallel output bulk",
+      "net": "BUCK_3V3",
+      "width": 0.5,
+      "layer": "F.Cu",
+      "start": [
+        114.8,
+        88.625
+      ],
+      "end": [
+        114.8,
+        98.2
+      ]
+    },
+    {
+      "name": "B07 parallel output bulk",
+      "net": "BUCK_3V3",
+      "width": 0.5,
+      "layer": "F.Cu",
+      "start": [
+        114.8,
+        98.2
+      ],
+      "end": [
+        111.975,
+        98.2
+      ]
+    },
+    {
+      "name": "B07 C22 GND escape",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "F.Cu",
+      "start": [
+        112.5,
+        89.275
+      ],
+      "end": [
+        112.5,
+        90.2
+      ]
+    },
+    {
+      "name": "B07 C22 GND return",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "B.Cu",
+      "start": [
+        112.5,
+        90.2
+      ],
+      "end": [
+        112.5,
+        84.9
+      ]
+    },
+    {
+      "name": "B07 C22 GND return",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "B.Cu",
+      "start": [
+        112.5,
+        84.9
+      ],
+      "end": [
+        109.8,
+        82.2
+      ]
+    },
+    {
+      "name": "B07 C22 GND return",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "B.Cu",
+      "start": [
+        109.8,
+        82.2
+      ],
+      "end": [
+        109.8,
+        82.55
+      ]
+    },
+    {
+      "name": "B07 C802 GND escape",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "F.Cu",
+      "start": [
+        109.025,
+        98.2
+      ],
+      "end": [
+        108,
+        97.175
+      ]
+    },
+    {
+      "name": "B07 C802 GND escape",
+      "net": "GND",
+      "width": 0.4,
+      "layer": "F.Cu",
+      "start": [
+        108,
+        97.175
+      ],
+      "end": [
+        108,
+        97.2
+      ]
+    }
+  ],
+  "vias": [
+    {
+      "name": "B06 C14 ground",
+      "net": "GND",
+      "diameter": 0.6,
+      "drill": 0.3,
+      "at": [
+        96.9,
+        88.7
+      ]
+    },
+    {
+      "name": "B06 C15 VM",
+      "net": "VMOT",
+      "diameter": 0.6,
+      "drill": 0.3,
+      "at": [
+        98.6,
+        87.45
+      ]
+    },
+    {
+      "name": "B06 C15 ground",
+      "net": "GND",
+      "diameter": 0.6,
+      "drill": 0.3,
+      "at": [
+        96.5,
+        84.425
+      ]
+    },
+    {
+      "name": "B06 C18 supply",
+      "net": "DVDD",
+      "diameter": 0.6,
+      "drill": 0.3,
+      "at": [
+        107.45,
+        81.65
+      ]
+    },
+    {
+      "name": "B06 C18 ground",
+      "net": "GND",
+      "diameter": 0.6,
+      "drill": 0.3,
+      "at": [
+        109.8,
+        82.55
+      ]
+    },
+    {
+      "name": "B06 C19 supply",
+      "net": "DRV_VREF",
+      "diameter": 0.6,
+      "drill": 0.3,
+      "at": [
+        107.2,
+        88.9
+      ]
+    },
+    {
+      "name": "B06 C19 ground",
+      "net": "GND",
+      "diameter": 0.6,
+      "drill": 0.3,
+      "at": [
+        109.35,
+        88.4
+      ]
+    },
+    {
+      "name": "B07 FB",
+      "net": "FB",
+      "diameter": 0.6,
+      "drill": 0.3,
+      "at": [
+        98.75,
+        82.45
+      ]
+    },
+    {
+      "name": "B07 input-cap GND",
+      "net": "GND",
+      "diameter": 0.6,
+      "drill": 0.3,
+      "at": [
+        96.5,
+        82
+      ]
+    },
+    {
+      "name": "B07 diode GND",
+      "net": "GND",
+      "diameter": 0.6,
+      "drill": 0.3,
+      "at": [
+        106.5,
+        81.5
+      ]
+    },
+    {
+      "name": "B07 C22 GND",
+      "net": "GND",
+      "diameter": 0.6,
+      "drill": 0.3,
+      "at": [
+        112.5,
+        90.2
+      ]
+    },
+    {
+      "name": "B07 C802 GND",
+      "net": "GND",
+      "diameter": 0.6,
+      "drill": 0.3,
+      "at": [
+        108,
+        97.2
+      ]
+    }
+  ],
+  "status": "B01/B06/B07 partial critical routes; no block accepted until complete supply/return/geometry checks"
+}

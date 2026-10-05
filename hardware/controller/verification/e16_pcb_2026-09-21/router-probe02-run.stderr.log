@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "A:\_manipulator\stm32_pmsm\hardware\controller\tools\run_e16_router_probe.py", line 106, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "A:\_manipulator\stm32_pmsm\hardware\controller\tools\run_e16_router_probe.py", line 66, in main
+    if len(ignore)!=18 or raw.count('(net ')!=145 or routed_dsn.count('(net ')!=145:raise ValueError('Unexpected class/net coverage')
+                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Unexpected class/net coverage

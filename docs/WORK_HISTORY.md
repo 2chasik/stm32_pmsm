@@ -1,5 +1,24 @@
 # 전체 작업 이력
 
+## 2026-10-05 E16 PCB 최신 저장본 GitHub 보관
+
+- 사용자 요청에 따라 critical07 부분 배선, 관련 배치/배선/자동배선 시험과 검증 원본, 보기 도구, 상태·인수인계를 기존 origin/main에 게시하는 체크포인트다. CAD 자체를 변경하거나 배선 합격 판정을 바꾸지 않는다.
+- 회로/IOC/문서 회귀 및 PCB·보호 입력 해시를 확인하고 [게시 검사](../hardware/controller/verification/e16_pcb_2026-09-21/publication-2026-10-05.json)에 남긴다. native DRC/자동배선은 재실행하지 않으며 기존 실패를 보존한다.
+- KiCad/Freerouting의 기기별 임시 profile과 잠금·캐시는 Git에서 제외하고, run result.json·DSN/SES·검사 로그는 보존한다. 구매·제조·통전 없음. 게시 결과는 이 체크포인트의 Git commit/origin/main으로 확인한다.
+
+## 2026-09-22 E16 전력 배치·로컬 배선 마감
+
+- B01/B06/B07의 입력·CP/VM·벅과 귀환 일부, gate 저항6개 말단·벅 출력 sense를 critical07에 저장했다. 국부 gate 연결과 native copper/short/courtyard 검사 결과, 중앙 배제 영역·전체 gate 길이의 실패를 구분해 [증거](../hardware/controller/verification/e16_pcb_2026-09-21/README.md)에 기록했다. 전체 P/R/A/I는 미통과다.
+- 기구·전기 계약/원본 해시와 정적 회귀를 확인하고 환경/상태/인수인계를 최신 사본에 맞췄다. 사용자의 오늘 마감 요청에 따라 다음 배선은 중단했다. 다음 시작은 전역 배치·중앙 고전류 귀환 통로 수정이며 도구 설치/A0 시험 반복이 아니다.
+- 부품 종류/수량·구매 변화0. 외부 P7/IOC·원본 CAD 보존, 새 native ERC/제조/통전/commit/push 미실시.
+
+## 2026-09-21 E16 PCB 동기화·배치 시험·선택 자동배선
+
+- 사용자7651662 재개 요청과 F14/B4mm+중앙 포켓 승인을 반영하고, 자석/리드 실측은 독립적인 CAD와 분리해 미정으로 유지했다. [입력 원장](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-concrete-inputs).
+- E16 새 사본 동기화, 부품172개 배치 시험, J5/벌크/HSE 국부 수정 및 HSE12선분 직접 작성. 전력부 국부 거리와 USB 간섭 때문에 배치 완료로 판정하지 않았다. [증거](../hardware/controller/verification/e16_pcb_2026-09-21/README.md).
+- Freerouting headless2회 timeout 뒤 공식 소스를 확인해 GUI 경로의 넷 제외 설정을 사용했다. LED만 자동배선하고 SES 반올림을 막는 copper-only 전달/비동박·보호 copper native 토큰 대조/DRC 차이 검사를 구현했다. 도구 통합 시험 통과, 전체 배치/배선 합격 아님. 사용량 절감은 미측정이다.
+- localhost8766 저장본 미리보기와 고정 KiCad 사본을 제공했다. 원본 S3/E16/외부P7/IOC 보존, 회로/IOC self-test/문서 회귀 수행. 제조/통전/commit/push/구매 없음. 다음은 U2/buck/USB 클러스터 재배치와 핵심 귀환 설계다.
+
 <a id="pcb-docs-publication-2026-09-20"></a>
 ## 2026-09-20 PCB 작업 문서와 재개 자료 GitHub 보관
 

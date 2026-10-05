@@ -1,0 +1,12 @@
+{
+  "revision": "E16-DRAFT",
+  "pass": false,
+  "checks": 3301,
+  "sheets": 12,
+  "components": 168,
+  "nativeCompared": true,
+  "errors": [
+    "Project settings changed"
+  ],
+  "hardwareQualified": false
+}

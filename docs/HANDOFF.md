@@ -1,4 +1,23 @@
-# 다음 작업 인수인계 — PCB 설계 재개 준비
+# 다음 작업 인수인계 — E16 PCB 부분 배선 마감
+
+<a id="github-checkpoint-2026-10-05"></a>
+## 2026-10-05 GitHub 보관
+
+사용자가 최신 버전의 GitHub 업로드를 요청했다. critical07과 관련 PCB/배치 계획·검증 원본·자동배선/보기 도구·문서를 함께 커밋/게시하는 범위다. CAD 상태와 다음 설계 순서는 아래2026-09-22 마감 그대로이며 새 배선은 하지 않는다. 게시 검사 기록은 [publication-2026-10-05.json](../hardware/controller/verification/e16_pcb_2026-09-21/publication-2026-10-05.json), 원격 반영은 이 체크포인트의 Git commit과 origin/main으로 확인한다.
+
+<a id="pcb-resume-2026-09-21"></a>
+<a id="pcb-resume-2026-09-22"></a>
+## 2026-09-22 현재 묶음 마감 / 다음 사용자 재개 때 계속
+
+기준 commit7651662. 사용자는 하우징 F14/B4mm+중앙 포켓을 승인했고 자석/리드 미확인 때문에 독립 CAD를 멈추지 말라고 했다. 마지막 지시는 현재 묶음까지만 검증·문서화하고 내일 이어가자는 것이다. **현재는 정리 후 작업을 멈춘 상태이며 새 배선·설치·자동 실행을 시작하지 않는다.** 당시 commit/push 요청은 없었으며 2026-10-05 게시 요청은 위 절에 별도로 기록했다.
+
+1. **실제 기준:** [critical07 PCB](../hardware/controller/verification/e16_pcb_2026-09-21/critical07/stm32G474.kicad_pcb), [상태·검사·파일 해시](../hardware/controller/verification/e16_pcb_2026-09-21/README.md). 107선분/14via의 부분 배선이며 P/R/A/I 미통과다. 같은 폴더의 project/schematic/library를 함께 사용한다. 이전 placement02/LED 시험본이나 S3-11로 되돌아가 시작하지 않는다.
+2. **내일 첫 작업은 전역 배치/통로 수정:** 독립 감사에서 B01 고전류 GND4선분의 중앙 `[94,106]²` 침범, DRV→Q2/Q3/Q4 gate의20mm 목표 초과 하한을 발견했다. U2–세 상–buck/MCU 경계를 함께 조율하고 거리·전력/귀환 폭·센서 배제를 먼저 검사한다. 게이트 저항6개 국부 연결≤2mm와 기본 DRC의 copper/short/courtyard0만으로 배치 합격을 내리지 않는다.
+3. **핵심 경로:** 좌표/넷이 유지된 것만 critical-plan07에서 재사용한다. 전체 VMOT/phase/고전류 왕복, gate/source와 shunt 독립 Kelvin·면 격리, nSHDN/VDRAIN sense, MCU bypass/HSE/ADC/USB/CAN 직접 경로는 미완료다. 이전 placement02의 HSE12+LED6 배선은 현재 PCB에 없다. Kelvin 분리 전 GND fill 금지. 변경된 이웃/반대면과 전체 통합 검사를 함께 수행한다.
+4. **자동배선 준비는 재설치하지 않는다:** Freerouting2.3.0+Java25 GUI 경로의 A0 시험/DSN·SES/copper-only 전달 검증은 완료했다. headless 클래스 제외는 이 버전에서 실패했고 raw SES는 H1~4 좌표를 반올림한다. 허용16넷·기존 구리/비동박 보존·native DRC 차이 기준을 유지한다. P/R/면 조건 뒤 A0→A1~A4를 작은 묶음으로 진행한다. probe06 결과는 도구 시험이며 현재 PCB의 A 통과가 아니다.
+5. **보기·환경:** localhost8766은 `_review/live-e16/work` 저장 사본을 표시하며 GUI 미저장 편집이 아니다. 현재 critical07을 게시했다. `_review/live-e16/inspection-placement02`는 이전 고정 검토 사본이니 덮어쓰지 않는다. [설치/검사 환경](../README.md#development-environment), [기존 도구 실행 조건](../hardware/controller/tools/README.md)을 사용한다. 모든 다음 출력은 새 폴더로 만든다.
+
+입력 미정/제조 특수홀·USB 홀 간격·실크/라이브러리·실물 조립/동작 검증은 계속 열려 있다. 원본 S3/E16/외부 P7/IOC를 보존했고 제조·통전·구매는 수행하지 않았다. 아래는 이전 문서 단계와 S3 작업의 이력이며 현재 중단/미동기화 지시가 아니다.
 
 <a id="pcb-resume-2026-09-20"></a>
 ## 2026-09-20 GitHub 재개 체크포인트

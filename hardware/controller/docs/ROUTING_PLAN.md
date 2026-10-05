@@ -1,9 +1,15 @@
-# PCB 배선 계획 — S3-DRAFT-11
+# PCB 배선 계획 — E16 작업 사본 / S3-DRAFT-11 보존
 
 문서 갱신: 2026-09-20 / 보존 CAD·native 기록: 2026-09-11. 상위 요구: [하드웨어 요구](REQUIREMENTS.md), [PCB 설계 규칙](PCB_CONSTRAINTS.md#pcb-rule-contract), [24V 전력 검토](POWER_DESIGN_24V.md).
 
 <a id="e16-pcb-entry"></a>
-**현재 작업은 배치가 아니라 문서 정교화다.** [구체 설계 입력](PCB_CONSTRAINTS.md#pcb-concrete-inputs)의 수치·공차·근거·검사 기준과 남은 자료를 먼저 완성한다. 기존 S3/E9 배선 실적과 현재 E16 회로는 보존한다. 새 사본 동기화·KiCad 규칙 적용·배치는 이 문서 작업 이후의 단계다. J3/J5 절단면, J6 곡면 허용, U4 축 중심 B.Cu, J2 반대편3시 B.Cu 직납을 유지한다.
+**2026-09-21 현재: E16 새 사본에서 배치·배선 진행 중.** 사용자 재개 지시로 이전 문서 전용 중단을 해제했다. [입력 제13.8절](PCB_CONSTRAINTS.md#pcb-concrete-inputs)의 승인/미정을 구분하고, [새 시험본·검사 원본](../verification/e16_pcb_2026-09-21/README.md)을 따른다. J3/J5 절단면, J6 곡면 허용, U4 축 중심 B.Cu, J2 반대편3시 B.Cu 직납은 유지한다. S3 원본과 GUI 검토 사본을 덮어쓰지 않는다.
+
+현재 사용자 요청에 따라 critical07 부분 배선을 저장·검증하고 마감했다. [실제 파일·검사](../verification/e16_pcb_2026-09-21/README.md)에 B01/B06/B07 일부와 gate 저항6개 말단 결과를 기록했다. 기본 copper/short/courtyard 검사와 별개로 중앙 고전류 GND4선분의 배제 영역 침범, DRV→Q2/Q3/Q4 gate 거리 목표 초과 하한을 확인했다. **전역 배치·귀환 통로부터 수정하며 P/R/A/I는 미통과**다. 부품 수/종류·구매 변화0. 로컬 이동과 긴 우회를 반복하는 대신 전체 거리/통로를 먼저 검증하는 쪽으로 다음 순서를 명확히 했다.
+
+placement02의 HSE12+LED자동6선분은 이전 도구 시험이며 현재 PCB에 포함되지 않는다. A0 왕복·보호 copper/비동박 보존 검증은 이미 수행했으므로 설치/초기시험을 반복하지 않는다. 현재 핵심/기준면 조건 뒤 허용16넷을 묶음으로 진행한다. 기존 FAB 체크는 닫지 않았다.
+
+Freerouting2.3.0 headless의 클래스 제외 미적용으로2회120초 timeout을 보존했다. 공식 소스의 GuiManager 경로를 확인해 GUI 실행으로 해결했고, SES의 H1~4 좌표 반올림은 원래 보드에 허용된 새 배선만 복사해 방지했다. 전체 검사 원본과 UUID/위치/설명 기반 차이 보고서를 보존한다. 토큰 사용량/설정·수정 포함 절감률은 측정하지 않았다.
 
 | 규칙 묶음 | 기존 제작 체크에 연결 | 다음 작업의 증거 |
 |---|---|---|
@@ -18,7 +24,7 @@
 
 현재 파일은 [S3-DRAFT-11 PCB](../verification/s3/candidate11/stm32G474.kicad_pcb)와 같은 폴더의 프로젝트·회로·라이브러리다. **부분 배선 검토 사본이며 전체 배선·전류/열·노이즈·제조 검증은 미완료다.** [S3 증거](../verification/s3/S3_AUDIT_EVIDENCE.json)가 최종 파일과 검사 수치를 소유한다. P7·S2-08·S3-10A의 당시 입력과 증거는 보존한다.
 
-**E16 이후 실행:** [상세 수락 조건8개](PCB_CONSTRAINTS.md#pcb-detailed-acceptance)의 기구 공차·전류/열·전류 측정/샘플링·과도전압·전원 동적 동작·외부 접지·제조 공정·시험 기록을 [구체 설계 입력](PCB_CONSTRAINTS.md#pcb-concrete-inputs)에서 먼저 정한다. 실제 형상 검사는 후속 CAD 단계에서 한다. E9의 USB 전원 선정 검토로 되돌아가지 않는다. 실제 ref/pad의 상대 배치와 판정은 [파트별 작업 명세](PCB_CONSTRAINTS.md#pcb-part-work-instructions), 배선은 [핵심 직접 설계·일반 신호 자동배선](#hybrid-routing)을 따른다. 아래 S3 배선 결과와 현재 미동기화 상태는 구분한다.
+**E16 이후 실행:** [상세 수락 조건8개](PCB_CONSTRAINTS.md#pcb-detailed-acceptance)의 기구 공차·전류/열·전류 측정/샘플링·과도전압·전원 동적 동작·외부 접지·제조 공정·시험 기록을 [구체 설계 입력](PCB_CONSTRAINTS.md#pcb-concrete-inputs)에서 먼저 정한다. 실제 형상 검사는 후속 CAD 단계에서 한다. E9의 USB 전원 선정 검토로 되돌아가지 않는다. 실제 ref/pad의 상대 배치와 판정은 [파트별 작업 명세](PCB_CONSTRAINTS.md#pcb-part-work-instructions), 배선은 [핵심 직접 설계·일반 신호 자동배선](#hybrid-routing)을 따른다. 아래 S3 배선 이력과 현재 E16 부분 배선 결과는 구분한다.
 
 ## 1. 반영 범위와 검사 경계
 
@@ -102,7 +108,7 @@ VMOT의 전체 FET/로컬캡/U2 분배, C_BUS1과 C_BUS4의 남은 연결, 션�
 <a id="hybrid-routing"></a>
 ## 6. E16 파트별 직접 배선·자동배선·검증 계약
 
-**현행 작업 명세 / 2026-09-20.** 이 절은 이후 PCB 작업에서 사용할 절차이며 이번에는 문서만 수정했다. 자동배선과 DSN/SES 왕복은 아직 실행하지 않았다. 부품의 상대 배치와 P/R/A/I 판정은 [파트별 작업 지침](PCB_CONSTRAINTS.md#pcb-part-work-instructions), 수치는 [설계 입력](PCB_CONSTRAINTS.md#pcb-concrete-inputs)이 소유한다. 이전 제6절은 이번 변경 전 snapshot에 보존했다.
+**현행 작업 명세 / 2026-09-20 작성, 2026-09-22 실행 상태 갱신.** 아래 계약을 실제 작업에 사용한다. E16 동기화·부분 직접 배선과 별도 A0 도구 왕복 시험은 실행했지만 P/R/A/I는 미통과다. 부품의 상대 배치와 P/R/A/I 판정은 [파트별 작업 지침](PCB_CONSTRAINTS.md#pcb-part-work-instructions), 수치는 [설계 입력](PCB_CONSTRAINTS.md#pcb-concrete-inputs)이 소유한다. 이전 제6절은 이번 변경 전 snapshot에 보존했다.
 
 ### 6.1 정확한 자동배선 허용 목록
 
@@ -154,9 +160,9 @@ KiCad의netclass기본선폭/차동간격은그자체로DRC의min/max가아니�
 |---|---|
 | 문서부품168/88개소속·pad/net계약·145넷정책검사 | 이번문서작업에서실행. [문서검증증거](../verification/pcb_rules_2026-09-19/execution_2026-09-20/README.md) |
 | 기존문서/역사E9회로/IOC회귀 | 읽기전용실행. 최신PCB/native ERC/FOC완성검사가아님 |
-| E16→새PCB동기화와native DRC/parity | 이번작업미실행. 설치된KiCad격리실행절차를사용할후속단계 |
-| Freerouting규칙전달·DSN/SES왕복 | 미실행. A0가도구수락시험 |
-| 새PCB보호geometry비교·Kelvin합류/기준면·경로예산검사 | 검사계약은정의했으나E16새PCB용자동검사전체를구현/실행한것이아님. 기존S3도구를새입력에맞춰검증하고부족한항목은명시적으로구현또는수동검토 |
+| E16→새PCB동기화와native DRC/parity | sync01 동기화 및 critical07 격리 native DRC 실행. 현재 수치/실패는 [증거](../verification/e16_pcb_2026-09-21/README.md) |
+| Freerouting규칙전달·DSN/SES왕복 | 이전 probe06 GUI A0 시험에서 수행. raw SES 반올림을 제거한 copper-only 전달 검증. 현재 PCB 일반 배선 채택은 미완료 |
+| 새PCB보호geometry비교·Kelvin합류/기준면·경로예산검사 | 일부 보존/도형/국부 gate 검사를 실행. 중앙 배제와 전체 gate 길이 미통과; Kelvin/기준면·전류/귀환 전체 검사는 미완료 |
 
 각실행기록에는 `block/batch, 입력PCB·회로·규칙hash, ref.pad 경계목록, 보호객체목록, 도구버전/설정, 시작/종료·timeout, 출력SES/PCB hash, 전후DRC·미연결·경로길이/via, P/R/A/I판정, 채택/거절이유, 재검사블록`을남긴다. 실행/설정/검사/수정시간을포함해효율을비교하고확인할수없는사용량절감률은쓰지않는다. 실제파일없는수락결과를미리채우지않는다.
 

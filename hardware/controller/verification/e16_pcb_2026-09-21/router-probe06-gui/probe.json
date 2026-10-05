@@ -1,0 +1,175 @@
+{
+  "kind": "non-adoptable tool integration probe",
+  "allowedNets": [
+    "STATUS_LED"
+  ],
+  "ignoredClasses": [
+    "kicad_default",
+    "BUCK_BOOT",
+    "LOGIC",
+    "LOGIC_POWER",
+    "BUCK_SWITCH",
+    "ANALOG",
+    "ANALOG_POWER",
+    "SOURCE_KELVIN_SHARED",
+    "CAN_BUS",
+    "GATE_DRIVE",
+    "GATE_AUX",
+    "GND_SHARED",
+    "CLOCK",
+    "PHASE_POWER",
+    "USB_AUX",
+    "USB_DATA",
+    "VMOT_DC",
+    "NC_UNROUTED"
+  ],
+  "sourceSha256": "e874c4acc9a7ab37c7fdfbcdedf3b52a6b8070f4f1133e40ca3f6849a0825f01",
+  "seedSha256": "e874c4acc9a7ab37c7fdfbcdedf3b52a6b8070f4f1133e40ca3f6849a0825f01",
+  "completeDsnSha256": "a08fdc9d796891bbadb5a78c76beed1631f9d8e21c6288ffd4a16e0dfeb2e5a0",
+  "configuredDsnSha256": "469e03815449859054a755544bddb402a96e55582c9db8b3c71a8aca4f697172",
+  "java": "A:/_manipulator/tools/java25/jdk-25.0.4.1+1-jre/bin/java.exe",
+  "jarSha256": "3cf18d608437740bc497db6b8ef5888e2e60a08de0def20691d1bad0c0e0ee24",
+  "command": [
+    "A:\\_manipulator\\tools\\java25\\jdk-25.0.4.1+1-jre\\bin\\java.exe",
+    "-Djava.awt.headless=false",
+    "-jar",
+    "A:\\_manipulator\\tools\\freerouting\\freerouting-2.3.0.jar",
+    "-de",
+    "A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e16_pcb_2026-09-21\\router-probe06-gui\\allowlisted.dsn",
+    "-do",
+    "A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e16_pcb_2026-09-21\\router-probe06-gui\\result.ses",
+    "--router.ignore_net_classes=kicad_default,BUCK_BOOT,LOGIC,LOGIC_POWER,BUCK_SWITCH,ANALOG,ANALOG_POWER,SOURCE_KELVIN_SHARED,CAN_BUS,GATE_DRIVE,GATE_AUX,GND_SHARED,CLOCK,PHASE_POWER,USB_AUX,USB_DATA,VMOT_DC,NC_UNROUTED",
+    "-mp",
+    "1",
+    "-mt",
+    "1",
+    "-l",
+    "en",
+    "-da",
+    "--gui.enabled=true",
+    "--gui.exit_when_finished=true",
+    "--gui.dialog_confirmation_timeout=1",
+    "--api_server.enabled=false",
+    "--router.optimizer.enabled=false",
+    "--router.fanout.enabled=false",
+    "--router.allowed_via_types=false",
+    "--router.strict_drc=true",
+    "--router.layers.routable=true,false,false,false",
+    "--user_data_path=A:\\_manipulator\\stm32_pmsm\\hardware\\controller\\verification\\e16_pcb_2026-09-21\\router-probe06-gui\\profile"
+  ],
+  "actualExitCode": 0,
+  "timedOut": false,
+  "seconds": 12.625,
+  "adopted": false,
+  "reason": "P/R/plane gates not passed; use only as routing-tool evidence",
+  "protectedClockSegments": 12,
+  "sourceUnchanged": true,
+  "sesPresent": true,
+  "footprintsUnchanged": false,
+  "drawingsUnchanged": true,
+  "zonesUnchanged": true,
+  "missingProtectedCopper": [],
+  "addedCopper": [
+    [
+      "STATUS_LED",
+      0,
+      [
+        114432100,
+        98894600
+      ],
+      [
+        111115300,
+        98894600
+      ],
+      200000,
+      false
+    ],
+    [
+      "STATUS_LED",
+      0,
+      [
+        97750000,
+        89842900
+      ],
+      [
+        97750000,
+        83525000
+      ],
+      200000,
+      false
+    ],
+    [
+      "STATUS_LED",
+      0,
+      [
+        121600000,
+        106062500
+      ],
+      [
+        114432100,
+        98894600
+      ],
+      200000,
+      false
+    ],
+    [
+      "STATUS_LED",
+      0,
+      [
+        107620700,
+        95400000
+      ],
+      [
+        103307100,
+        95400000
+      ],
+      200000,
+      false
+    ],
+    [
+      "STATUS_LED",
+      0,
+      [
+        111115300,
+        98894600
+      ],
+      [
+        107620700,
+        95400000
+      ],
+      200000,
+      false
+    ],
+    [
+      "STATUS_LED",
+      0,
+      [
+        103307100,
+        95400000
+      ],
+      [
+        97750000,
+        89842900
+      ],
+      200000,
+      false
+    ]
+  ],
+  "changedNets": [
+    "STATUS_LED"
+  ],
+  "sesSha256": "c4360bf5d4ed35744a81e77fa831b3e2e9ff931fbdb4667ed4884750338d76da",
+  "allowlistAndProtectionPass": false,
+  "led": {
+    "segments": 6,
+    "vias": 0,
+    "lengthMm": 36.88627829626665,
+    "layers": [
+      "F.Cu"
+    ],
+    "widthsMm": [
+      0.2
+    ]
+  },
+  "outputSha256": "5d909e376cf82f29e85e9454dc840cb48172bc13d25eef1b92581a27daa5a1e8"
+}

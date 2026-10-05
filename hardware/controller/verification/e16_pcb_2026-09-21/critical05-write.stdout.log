@@ -1,0 +1,1 @@
+{"written": false, "violations": 2, "first": [{"index": 66, "kind": "track", "name": "B07 quiet divider ground", "type": "track_clearance", "otherIndex": 7, "otherKind": "via", "otherName": "B07 FB"}, {"index": 3, "kind": "via", "name": "B06 C18 supply", "type": "track_clearance", "otherIndex": 9, "otherKind": "via", "otherName": "B07 diode GND"}]}

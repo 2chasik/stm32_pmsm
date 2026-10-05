@@ -1,6 +1,6 @@
 # AI 로봇팔 / STM32G4 PMSM 관절 제어기
 
-> **현재 회로: [E16 회로](hardware/controller/verification/e16/candidate/stm32G474.kicad_sch), PCB: S3-DRAFT-11 보존(아직 서로 미동기화).** 매번 [문서 운영 규칙](docs/DOCUMENTATION_POLICY.md)을 먼저 확인한다. 설계 기준본은 [S3-DRAFT-11 배선 사본](hardware/controller/verification/s3/candidate11/stm32G474.kicad_pcb)으로 보존하며, 실제 CAD 상태는 [상태표](docs/PROJECT_STATUS.md)와 [증거](hardware/controller/verification/s3/S3_AUDIT_EVIDENCE.json)를 따른다.
+> **현재 회로: [E16](hardware/controller/verification/e16/candidate/stm32G474.kicad_sch), 작업 PCB: [critical07 부분 배선](hardware/controller/verification/e16_pcb_2026-09-21/critical07/stm32G474.kicad_pcb).** [문서 운영 규칙](docs/DOCUMENTATION_POLICY.md)을 먼저 확인한다. 원본 S3-DRAFT-11은 보존하며, 현재 판정과 남은 실패는 [상태표](docs/PROJECT_STATUS.md)와 [E16 PCB 증거](hardware/controller/verification/e16_pcb_2026-09-21/README.md)를 따른다.
 
 **사용자용:** [파트와 흐름으로 보는 프로젝트](docs/VISUAL_OVERVIEW.md). **작업자용:** [문서 규칙](docs/DOCUMENTATION_POLICY.md) → [헌장](docs/PROJECT_CHARTER.md) → [인수인계](docs/HANDOFF.md) → 관련 분야 요구·설계 원장. 설명 문서에는 일상적인 진행 로그를 넣지 않는다.
 
@@ -9,16 +9,16 @@
 제작 전 진행표: **[JLCPCB 체크리스트](hardware/controller/docs/ROUTING_PLAN.md#jlcpcb-preflight)**. 완료 조건·검사 근거·확인일을 기록하며 하나씩 체크한다. [S2·S3 문서/GitHub 반영 기록](docs/WORK_HISTORY.md#github-s3-checkpoint).
 
 - **이번 회로 반영:** 관절 E16/외부 P7을 시제품 PCB 입력으로 채택했다. USB 전원 연결3곳과 공통/분기 보호를 정리했다. 두 ERC0·native대조3301/893개. [판정표](hardware/controller/docs/POWER_DESIGN_24V.md#e16-layout-baseline), [E16 증거](hardware/controller/verification/e16/README.md), [외부 P7](hardware/power_guard/verification/p7/README.md).
-- **보존한 PCB 반영:** W상 출력, 퓨즈–벌크/TVS 및 입력 접지 일부, 드라이버 출구와 측정선 조정. 게이트·측정 20/24개 분기 연결 확인; 미연결 U_SH, V_GL, V_GH, W_GH. 기구·J2·SWD·패드/넷 계약을 보존했다.
-- **미완료:** 전체 전원 분배·고전류 귀환·게이트 왕복/측정 검토·접지층·통신과 제조 문제. 위반 201건·미연결 218건·회로 parity 0건. 제작 체크리스트는 진행 중이다.
-- **다음 시작:** 파트별 작업 지침은 정리했다. [남은 실물·부품·제조 입력](hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-concrete-inputs)의 제13.8절을 확인한 뒤 E16 기준 새 PCB 사본에서 전체 공간 확보 → 파트별 배치/핵심 배선 → 허용 신호 자동배선/통합 검사를 진행한다. [정확한 재개 순서와 기준 파일](docs/HANDOFF.md#pcb-resume-2026-09-20)을 따른다. 현재 PCB 동기화·배치·자동배선은 미실시이며 제조·실측 합격과 구분한다.
+- **현재 PCB 반영:** E16 동기화와 전력/드라이버/벅 일부 직접 배선, 게이트 저항6개 말단 연결. 이전 사본에서 LED 자동배선 도구 왕복 시험을 마쳤다. 원본 S3는 보존했다.
+- **미완료:** 전역 배치의 gate 거리·중앙 전력 배제 영역, 전체 전원/상전류/귀환·Kelvin·기준면·제어/통신·제조 검사. 현재 PCB는 P/R/A/I 미통과다.
+- **다음 시작:** 사용자의 오늘 마감 요청으로 저장·검증·인수인계를 마치고 멈췄다. [정확한 재개 파일과 첫 수정](docs/HANDOFF.md#pcb-resume-2026-09-22)을 따른다. 기존 도구 설치/A0 시험을 반복하지 말고 전역 배치·고전류 통로 검사를 먼저 닫은 뒤 핵심 직접 배선과 허용16넷 자동배선을 진행한다.
 
 사람 팔 정도 크기에서 ChatGPT가 영상과 언어 지시를 이해하고 관절 목표각을 조정하며 결과를 다시 관찰하는 매니퓰레이터를 만든다. 구체적인 하중·도달거리·속도·정밀도는 아직 미정이다.
 기반은 **STM32G4 + DRV8323R + 5010 360KV + AS5047P + 기존 1:20 사이클로이드 감속기**다. AI는 기존 PC에서 목표를 제안하고, 로컬 제어기와 관절 MCU가 제한된 동작을 실행하도록 설계한다.
 
 ## 여기서 시작
 
-PCB 작업 지침은 [파트별 배치·직접 배선·합격 기준](hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-part-work-instructions)과 [자동배선 허용 넷·실행 순서](hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)에 구체화했다. 문서의 부품·핀 대응을 검사한 상태이며 실제 배치나 자동배선을 실행한 결과는 아니다.
+PCB 작업 지침은 [파트별 배치·직접 배선·합격 기준](hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-part-work-instructions)과 [자동배선 허용 넷·실행 순서](hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)에 구체화했다. 문서 계약과 실제 실행 결과는 구분한다. 현재 부분 배선·도구 시험과 남은 실패는 위 E16 PCB 증거가 소유한다.
 
 | 목적 | 읽을 문서 |
 |---|---|
@@ -66,7 +66,7 @@ PCB 작업 지침은 [파트별 배치·직접 배선·합격 기준](hardware/c
 
 | 작업 | 프로그램·패키지 | 준비 조건 |
 |---|---|---|
-| 선택적 자동배선 | [Freerouting](https://github.com/freerouting/freerouting/releases/tag/v2.3.0) + 필요한 Java 런타임 | 과거 시험판은 **2.3.0**, 현재 S3에서 채택할 조합은 미검증. 공식 [해당 버전 빌드 설정](https://raw.githubusercontent.com/freerouting/freerouting/v2.3.0/build.gradle)은 **Java 25** 대상이다. JAR 방식은 대응 Java 25 런타임 필요; 런타임 포함 배포판은 포함 여부 확인. 현재 PATH의 Java 21을 충분하다고 간주하지 않음. 설치 후 작은 DSN→SES 왕복으로 규칙/보호 배선 보존 검사 |
+| 선택적 자동배선 | [Freerouting](https://github.com/freerouting/freerouting/releases/tag/v2.3.0) + 필요한 Java 런타임 | **2.3.0** GUI 모드의 E16 A0 도구 왕복/보호 보존 검증을 수행했다. 실제 전체 PCB 채택은 미완료다. 공식 [해당 버전 빌드 설정](https://raw.githubusercontent.com/freerouting/freerouting/v2.3.0/build.gradle)은 **Java 25** 대상이다. JAR 방식은 대응 Java 25 런타임 필요; 런타임 포함 배포판은 포함 여부 확인. 현재 PATH의 Java 21을 충분하다고 간주하지 않음. 설치 후 작은 DSN→SES 왕복으로 규칙/보호 배선 보존 검사 |
 | SVG를 PNG 미리보기로 변환 | Node 패키지 [sharp](https://sharp.pixelplumbing.com/install/) | 현재 PC **0.35.4**, `A:/_manipulator/tools/image-tools`의 package.json/lockfile로 고정하고 변환 확인. `render_svg.js`의 외부 의존성이며 저장소 공통 lockfile은 아직 없음. 아래 분리 설치 방법 사용 |
 | PCB·회로도 작업 과정 보기 | [로컬 live_view 도구](hardware/controller/tools/README.md#작업-화면-자동-갱신) + [kicad-python](https://pypi.org/project/kicad-python/) | **0.8.0**, 현재 PC venv는 `A:/_manipulator/tools/kicad-ipc`. PCB IPC 연결·미저장 변경→SVG 자동 갱신과 회로도 저장 변경 감지를 작업 사본에서 검증한다. 브라우저 미리보기는 수초 단위이며 CLI 출력은 기존 격리 runner 사용 |
 | 감속기 원본 편집·조립 간섭 확인 | [Autodesk Fusion](https://www.autodesk.com/products/fusion-360/overview) | `final_cycloid.f3d` 원본용. 계정·사용 라이선스와 원본 열기 확인, 기준 앱 버전은 미기록. [감속기 private 저장소·기준 commit](docs/MECHANICAL_BASELINE.md)을 별도로 받음. STL 보기만으로 원본 편집을 대신하지 않음 |
@@ -74,7 +74,9 @@ PCB 작업 지침은 [파트별 배치·직접 배선·합격 기준](hardware/c
 | AI와 함께 설계·문서 작업 | 평소 사용하는 AI 작업 앱·계정 | 저장소 폴더 접근과 해당 계정 로그인을 별도 준비. 앱 대화/로컬 설정은 Git으로 자동 이동하지 않으므로 AGENTS/인수인계를 기준으로 재개. 현재 설계 검사에 AI API 키는 필요 없음 |
 | 실물 CAN·카메라·계측 시험 | 선택한 PC–CAN 장치/카메라/계측기의 제조사 드라이버·SDK·프로그램 | 장비가 아직 미선정이므로 제품명/버전을 확정할 수 없음. 선정 시 이 표에 추가. ROS·CUDA·PyTorch·VLA SDK·Motor Control Workbench·Docker 등을 현 단계 필수 설치로 임의 추가하지 않음 |
 
-현재 PC에는 Freerouting 2.3.0과 Temurin JRE 25.0.4.1+1을 `A:/_manipulator/tools/freerouting`, `java25`에 준비했고 도움말 실행을 확인했다. 실제 S3 자동배선·DSN/SES 왕복·보호 배선 보존 검증은 아직 수행하지 않았다.
+현재 PC에는 Freerouting 2.3.0과 Temurin JRE 25.0.4.1+1을 `A:/_manipulator/tools/freerouting`, `java25`에 준비했고 도움말 실행을 확인했다. E16 이전 배치 사본에서 GUI A0 DSN/SES 왕복·허용 외 배선0·보호 구리/비동박 보존을 확인했다. headless 클래스 제외는 실패했고 raw SES는 홀 좌표를 반올림하므로 검증된 copper-only 전달을 사용한다. [실행 증거](hardware/controller/verification/e16_pcb_2026-09-21/README.md).
+
+E16 live8766은 저장 사본을 읽는 file 모드이며 GUI 미저장 변경은 표시하지 않는다. 기존 S3 IPC 보기와 별도다.
 
 현재 PCB 검사 도구는 KiCad Python과 표준 모듈/pcbnew를 사용하며, 공통 `requirements.txt`는 없다. 실시간 연결에만 별도 venv와 [전용 의존성 파일](hardware/controller/tools/live_view/requirements.txt)을 사용한다. 기본 Node 정적 검사에는 추가 npm 패키지가 필요 없다. sharp는 이미지 변환에만 필요하며 브라우저 SVG 표시에 필수는 아니다.
 
@@ -82,7 +84,7 @@ PCB 작업 지침은 [파트별 배치·직접 배선·합격 기준](hardware/c
 
 1. **이동할 변경의 버전을 맞춘다.** 작업하던 PC의 미커밋/미푸시 변경은 다른 PC의 pull에 포함되지 않는다. 반영할 변경을 보존·원격 반영한 뒤 두 PC의 `git rev-parse HEAD`와 `git status --short`를 비교한다.
 2. [PCB 저장소](https://github.com/2chasik/stm32_pmsm)를 프로젝트 폴더에 clone한다. 기구 작업이면 감속기 저장소도 별도로 clone하고 접근 권한·기준 버전을 확인한다. 기존 작업 폴더를 덮어쓰지 않는다.
-3. AGENTS → 문서 운영 규칙 → 헌장 → STATUS/HANDOFF를 읽는다. 현재 PCB는 `hardware/controller/verification/s3/candidate11`의 프로젝트·회로·PCB·규칙·라이브러리 묶음으로 연다. 일반 실행 경로와 과거 증거 재현 경로는 아래 구분을 따른다.
+3. AGENTS → 문서 운영 규칙 → 헌장 → STATUS/HANDOFF를 읽는다. 현재 PCB는 `hardware/controller/verification/e16_pcb_2026-09-21/critical07`의 프로젝트·회로·PCB·규칙·라이브러리 묶음으로 연다. `s3/candidate11`은 보존 이력이다. 일반 실행 경로와 과거 증거 재현 경로는 아래 구분을 따른다.
 4. 새 **PowerShell 7 터미널**에서 경로·버전을 확인하고 아래 읽기 전용 검사를 실행한다. KiCad 파일은 먼저 사본으로 열고, 프로그램 버전 차이에 의한 저장 변경을 기존 설계 변경으로 혼동하지 않는다.
 
 ```powershell
@@ -124,7 +126,7 @@ node -e "console.log(require('sharp').versions)"
 
 기존 `implementation/render_native.js`는 과거 사용자 번들의 절대경로를 포함한 재현 자료다. 새 PC에서는 [일반 변환 도구](hardware/controller/tools/render_svg.js)를 위 의존성 경로와 함께 사용한다. PowerShell/Node/sharp 등의 AI 앱 번들 경로도 다른 PC의 공통 설치 경로로 복사하지 않는다. 추가 기술 경계는 [도구 안내](hardware/controller/tools/README.md)에 연결한다.
 
-**환경 준비 기록:** OS/프로그램·패키지의 실제 버전, 설치 경로, 저장소 commit/dirty 상태, 실행한 검사와 남은 불일치를 WORK_HISTORY에 짧게 남긴다. 현재 남은 환경 항목은 CubeMX/G4/IDE 생성·빌드 조합, S3 자동배선 조합, sharp 공통 버전 고정과 새 PC 전체 재현이다. 설치 목록 작성과 이 항목들의 검증 완료를 구분한다.
+**환경 준비 기록:** OS/프로그램·패키지의 실제 버전, 설치 경로, 저장소 commit/dirty 상태, 실행한 검사와 남은 불일치를 WORK_HISTORY에 짧게 남긴다. 현재 남은 환경 항목은 CubeMX/G4/IDE 생성·빌드 조합, 새 PCB 일반 신호 묶음의 실제 채택, sharp 공통 버전 고정과 새 PC 전체 재현이다. 설치 목록 작성과 이 항목들의 검증 완료를 구분한다.
 
 ## 보존한 원본 P7의 경계
 

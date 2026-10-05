@@ -1,0 +1,96 @@
+{
+  "date": "2026-10-05",
+  "scope": "Publish saved E16 critical07 checkpoint and related tools/evidence/documentation; no CAD edits or new native DRC/autorouting",
+  "baseCommit": "7651662361549f6321c29c83047929957b319cca",
+  "pcbSha256": "b200b573209b4d33a802057114f0d9f32baca95910f944cc84ebb4a4bbe9c819",
+  "matchesSavedAudit": true,
+  "protectedSourceFilesChecked": 47,
+  "protectedSourceDifferences": [],
+  "checks": [
+    {
+      "name": "schematic",
+      "command": [
+        "A:\\_manipulator\\tools\\node-v22.17.1-win-x64\\node.exe",
+        "hardware/controller/tools/validate_schematic_requirements.js"
+      ],
+      "exitCode": 0,
+      "log": "publication-2026-10-05-schematic.log"
+    },
+    {
+      "name": "e16",
+      "command": [
+        "A:\\_manipulator\\tools\\node-v22.17.1-win-x64\\node.exe",
+        "hardware/controller/tools/validate_e16_schematic.js",
+        "hardware/controller/verification/e16/candidate",
+        "hardware/controller/verification/e16/native/netlist.xml"
+      ],
+      "exitCode": 0,
+      "log": "publication-2026-10-05-e16.log"
+    },
+    {
+      "name": "ioc",
+      "command": [
+        "A:\\_manipulator\\tools\\node-v22.17.1-win-x64\\node.exe",
+        "firmware/stm32g474_foc/tools/validate_ioc.js",
+        "--self-test"
+      ],
+      "exitCode": 0,
+      "log": "publication-2026-10-05-ioc.log"
+    },
+    {
+      "name": "docs",
+      "command": [
+        "A:\\_manipulator\\tools\\node-v22.17.1-win-x64\\node.exe",
+        "docs/check_docs.js"
+      ],
+      "exitCode": 0,
+      "log": "publication-2026-10-05-docs.log"
+    },
+    {
+      "name": "diff",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exitCode": 0,
+      "log": "publication-2026-10-05-diff-final.log"
+    },
+    {
+      "name": "protected-git",
+      "command": [
+        "git",
+        "diff",
+        "--exit-code",
+        "--",
+        "hardware/power_guard",
+        "firmware/stm32g474_foc"
+      ],
+      "exitCode": 0,
+      "log": "publication-2026-10-05-protected-git.log"
+    }
+  ],
+  "nativeDrcRerun": false,
+  "fabricationQualified": false,
+  "excludedLocalState": [
+    "runtime-*/config",
+    "runtime-*/documents",
+    "router-probe*/profile",
+    "KiCad locks/local state",
+    "_review live copies"
+  ],
+  "publicationChecksPass": true,
+  "resolvedCheckAttempts": [
+    {
+      "name": "diff",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exitCode": 2,
+      "log": "publication-2026-10-05-diff.log",
+      "reason": "New .gitignore CRLF lines reported as whitespace; normalized only .gitignore text to LF"
+    }
+  ]
+}

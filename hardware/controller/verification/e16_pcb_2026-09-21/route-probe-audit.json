@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "allNonCopperNativeTokensPreserved": true,
+    "allExistingCopperTokensPreserved": true,
+    "addedExactlySixSegments": true,
+    "footprintsAndPadsPreserved": true,
+    "protectedTrackGeometryPreserved": true,
+    "nativeDrcAddedZero": true,
+    "nativeParityZero": true,
+    "clockAndLedNoUnconnectedItems": true,
+    "A0LengthAndVias": true
+  },
+  "toolIntegrationPassed": true,
+  "pcbPlacementPassed": false,
+  "pcbRoutingPassed": false,
+  "sourceSha256": "e874c4acc9a7ab37c7fdfbcdedf3b52a6b8070f4f1133e40ca3f6849a0825f01",
+  "finalSha256": "64bd3f16163f38d3770e70c6c83e46f8e0e2ba25656db42449a3f274ed2daec3",
+  "remainingDrc": 516,
+  "remainingUnconnected": 428,
+  "limitations": [
+    "HSE signal branches only; load-cap grounds and reference plane unfinished",
+    "P/R gates open; A0 integration test is not adoption of the board or A1-A4 authorization"
+  ]
+}

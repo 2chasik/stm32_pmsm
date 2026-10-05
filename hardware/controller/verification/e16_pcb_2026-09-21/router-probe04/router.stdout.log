@@ -1,0 +1,5 @@
+2026-09-21 23:27:11.775 INFO   Freerouting v2.3.0 (build-date: 2026-08-07)
+2026-09-21 23:27:13.420 INFO   [9F6216\1A758C] Loading board file 'allowlisted.dsn'...
+2026-09-21 23:27:13.633 INFO   [9F6216\1A758C] Job '9F6216\1A758C' started at 2026-09-21T14:27:13.633712600Z.
+2026-09-21 23:27:13.690 INFO   New version available: v2.4.1
+2026-09-21 23:27:13.793 INFO   [9F6216\1A758C] Auto-routing stage started on board '30387cfff3b685fa7ec28b0187ade022' for 481 unrouted items.

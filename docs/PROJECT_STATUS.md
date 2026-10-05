@@ -1,5 +1,11 @@
 # 현재 프로젝트 상태
 
+**2026-10-05 게시 체크포인트:** 사용자 요청으로 아래 E16 최신 저장본과 관련 도구·검증·문서를 GitHub에 보관한다. PCB 설계 상태는2026-09-22 마감 그대로다. [게시/재개 정보](HANDOFF.md#github-checkpoint-2026-10-05).
+
+**2026-09-22 E16 PCB 마감:** 사용자 요청으로 현재 묶음까지만 저장·검증하고 정리했다. 최신 critical07은107선분/14via/0zone의 부분 배선이다. native DRC498/미연결395/parity0, copper clearance/short/courtyard overlap0. 별도 문서 조건 검사에서 중앙 전력 배제 영역을 침범한 GND4선분과 DRV→gate3경로의 길이 목표 초과 하한을 확인하여 **배치·핵심 배선 미통과**로 남겼다. 게이트 저항6개 말단 연결과 벅 출력 sense는 추가됐으며, 전체 전력/귀환/Kelvin·제어·일반 신호 배선은 미완료다. [검사 증거/최신 파일](../hardware/controller/verification/e16_pcb_2026-09-21/README.md), [내일 첫 작업](HANDOFF.md#pcb-resume-2026-09-22). 자동배선 A0 도구 시험은 이전 사본에서 완료했고 현재 PCB에는 아직 채택하지 않았다. 원본/IOC 보존, 구매·제조·통전·commit/push 없음.
+
+아래2026-09-20 문서 전용/미동기화 상태는 이번 재개 이전 이력이다.
+
 **2026-09-20 재개 지점 확정:** 현재 문서·관련 설계/검증 자료를 GitHub에 보관하는 체크포인트다. 파트별 작업 지침 작성은 마쳤고, 다음은 남은 실물·부품·제조 입력 확인이다. [HANDOFF의 재개 순서](HANDOFF.md#pcb-resume-2026-09-20)를 따른다. 실제 PCB 설계·자동배선·시제품 시험은 이후 단계다.
 
 **2026-09-20 파트별 작업 명세 보완:** [관절 지침](../hardware/controller/docs/PCB_CONSTRAINTS.md#pcb-part-work-instructions)에 부품 소속·상대 배치·핵심 pad 연결·단계별 판정과 전체 통합 검사를 추가했다. [배선 원장](../hardware/controller/docs/ROUTING_PLAN.md#hybrid-routing)은 실제 넷별 허용 범위와 도구 보존 조건을 소유한다. [외부 P7](../hardware/power_guard/INPUT_STAGE_DESIGN.md#p7-layout-work-instructions)도 별도 작업 단위로 정리했다. [검사 증거](../hardware/controller/verification/pcb_rules_2026-09-19/execution_2026-09-20/README.md)는 문서 대조 범위이며, 새 PCB 배치·자동배선·형상 검사는 미실시다.

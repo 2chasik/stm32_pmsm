@@ -1,0 +1,39 @@
+{
+  "currentPcbSha256": "b200b573209b4d33a802057114f0d9f32baca95910f944cc84ebb4a4bbe9c819",
+  "unchangedPCBProjectFromSync01": true,
+  "gitProtectedP7AndFirmwareExitCode": 0,
+  "regressionExits": {
+    "historicalSchematicStatic": 0,
+    "iocSelfTest": 0,
+    "docs": 0,
+    "gitDiffCheck": 0,
+    "adoptedE16NativeComparison": 0,
+    "currentPCBFolderThroughHistoricalE16Checker": 1
+  },
+  "currentPCBCheckerMismatch": "Only Project settings changed: checker line101 requires byte equality with E14 project. New PCB intentionally carries E16 145-net/18-class settings; matches sync01 exactly. No validator weakening.",
+  "drcDelta": {
+    "added": 70,
+    "removed": 77,
+    "addedByType": {
+      "via_dangling": 2,
+      "lib_footprint_mismatch": 9,
+      "text_height": 2,
+      "silk_overlap": 13,
+      "silk_over_copper": 44
+    },
+    "removedByType": {
+      "clearance": 1,
+      "courtyards_overlap": 3,
+      "via_dangling": 3,
+      "lib_footprint_mismatch": 9,
+      "text_height": 2,
+      "silk_overlap": 15,
+      "silk_over_copper": 44
+    }
+  },
+  "accepted": false,
+  "sourcePcbGateAndReservationFailures": "critical07-audit.json",
+  "nativeDRCActualExitCode": 5,
+  "pausedByUser": true,
+  "commitPushPerformed": false
+}

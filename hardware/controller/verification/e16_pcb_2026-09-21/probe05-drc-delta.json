@@ -1,0 +1,281 @@
+{
+  "beforeSha256": "991d7d86617176339cc3a76f3545143e5df33677c096299726e18661e26728d2",
+  "afterSha256": "85b10e3bcf0916bbdf3f91874cc2f1dd8121c3745a5fd283f35ca121d034dc34",
+  "categories": {
+    "violations": {
+      "before": 529,
+      "after": 529,
+      "added": [],
+      "removed": []
+    },
+    "unconnected_items": {
+      "before": 432,
+      "after": 431,
+      "added": [
+        {
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "패드 A1 [GND]의 J6 위F.Cu",
+              "pos": {
+                "x": 99.2,
+                "y": 77.18
+              },
+              "uuid": "8a340ebf-09af-40f0-b8bd-9506da22cd50"
+            },
+            {
+              "description": "패드 2 [GND]의 U801 위B.Cu",
+              "pos": {
+                "x": 98.1625,
+                "y": 78.7
+              },
+              "uuid": "cd56945a-ca53-44b7-bb25-4f72291f024d"
+            }
+          ],
+          "severity": "error",
+          "type": "unconnected_items"
+        },
+        {
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "패드 A1 [GND]의 J6 위F.Cu",
+              "pos": {
+                "x": 99.2,
+                "y": 77.18
+              },
+              "uuid": "8a340ebf-09af-40f0-b8bd-9506da22cd50"
+            },
+            {
+              "description": "SH의 PTH 패드[GND]J6",
+              "pos": {
+                "x": 100.32,
+                "y": 76.605
+              },
+              "uuid": "f66dc00c-2edf-4eca-97a5-78dda3e89f81"
+            }
+          ],
+          "severity": "error",
+          "type": "unconnected_items"
+        },
+        {
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "패드 A1 [GND]의 J6 위F.Cu",
+              "pos": {
+                "x": 99.2,
+                "y": 77.18
+              },
+              "uuid": "8a340ebf-09af-40f0-b8bd-9506da22cd50"
+            },
+            {
+              "description": "패드 2 [GND]의 Q501 위B.Cu",
+              "pos": {
+                "x": 97.05,
+                "y": 76.3375
+              },
+              "uuid": "d3c77715-d6fe-4a9f-b615-f89fafd97877"
+            }
+          ],
+          "severity": "error",
+          "type": "unconnected_items"
+        },
+        {
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "패드 A4 [USB_VBUS]의 J6 위F.Cu",
+              "pos": {
+                "x": 98.4,
+                "y": 77.18
+              },
+              "uuid": "0b1d2be4-2042-4fab-97d2-829dbd1c3a70"
+            },
+            {
+              "description": "패드 B4 [USB_VBUS]의 J6 위F.Cu",
+              "pos": {
+                "x": 93.6,
+                "y": 77.18
+              },
+              "uuid": "c7ded245-d4cc-4902-af7a-63fce0d429d5"
+            }
+          ],
+          "severity": "error",
+          "type": "unconnected_items"
+        },
+        {
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "패드 A4 [USB_VBUS]의 J6 위F.Cu",
+              "pos": {
+                "x": 98.4,
+                "y": 77.18
+              },
+              "uuid": "0b1d2be4-2042-4fab-97d2-829dbd1c3a70"
+            },
+            {
+              "description": "패드 1 [USB_VBUS]의 U801 위B.Cu",
+              "pos": {
+                "x": 98.1625,
+                "y": 79.35
+              },
+              "uuid": "355be8dc-a459-43ba-91fc-f9fe71850dd2"
+            }
+          ],
+          "severity": "error",
+          "type": "unconnected_items"
+        }
+      ],
+      "removed": [
+        {
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "패드 2 [GND]의 U801 위B.Cu",
+              "pos": {
+                "x": 98.1625,
+                "y": 78.7
+              },
+              "uuid": "cd56945a-ca53-44b7-bb25-4f72291f024d"
+            },
+            {
+              "description": "패드 B12 [GND]의 J6 위F.Cu",
+              "pos": {
+                "x": 99.2,
+                "y": 77.18
+              },
+              "uuid": "e9fe751a-3377-4ebd-acdd-d19805b7daff"
+            }
+          ],
+          "severity": "error",
+          "type": "unconnected_items"
+        },
+        {
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "패드 B12 [GND]의 J6 위F.Cu",
+              "pos": {
+                "x": 99.2,
+                "y": 77.18
+              },
+              "uuid": "e9fe751a-3377-4ebd-acdd-d19805b7daff"
+            },
+            {
+              "description": "SH의 PTH 패드[GND]J6",
+              "pos": {
+                "x": 100.32,
+                "y": 76.605
+              },
+              "uuid": "f66dc00c-2edf-4eca-97a5-78dda3e89f81"
+            }
+          ],
+          "severity": "error",
+          "type": "unconnected_items"
+        },
+        {
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "패드 2 [GND]의 Q501 위B.Cu",
+              "pos": {
+                "x": 97.05,
+                "y": 76.3375
+              },
+              "uuid": "d3c77715-d6fe-4a9f-b615-f89fafd97877"
+            },
+            {
+              "description": "패드 B12 [GND]의 J6 위F.Cu",
+              "pos": {
+                "x": 99.2,
+                "y": 77.18
+              },
+              "uuid": "e9fe751a-3377-4ebd-acdd-d19805b7daff"
+            }
+          ],
+          "severity": "error",
+          "type": "unconnected_items"
+        },
+        {
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "패드 B9 [USB_VBUS]의 J6 위F.Cu",
+              "pos": {
+                "x": 98.4,
+                "y": 77.18
+              },
+              "uuid": "43264732-1cea-4383-a1b6-67d55b7f5674"
+            },
+            {
+              "description": "패드 B4 [USB_VBUS]의 J6 위F.Cu",
+              "pos": {
+                "x": 93.6,
+                "y": 77.18
+              },
+              "uuid": "c7ded245-d4cc-4902-af7a-63fce0d429d5"
+            }
+          ],
+          "severity": "error",
+          "type": "unconnected_items"
+        },
+        {
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "패드 1 [USB_VBUS]의 U801 위B.Cu",
+              "pos": {
+                "x": 98.1625,
+                "y": 79.35
+              },
+              "uuid": "355be8dc-a459-43ba-91fc-f9fe71850dd2"
+            },
+            {
+              "description": "패드 B9 [USB_VBUS]의 J6 위F.Cu",
+              "pos": {
+                "x": 98.4,
+                "y": 77.18
+              },
+              "uuid": "43264732-1cea-4383-a1b6-67d55b7f5674"
+            }
+          ],
+          "severity": "error",
+          "type": "unconnected_items"
+        },
+        {
+          "description": "Missing connection between items",
+          "items": [
+            {
+              "description": "패드 38 [STATUS_LED]의 U1 위F.Cu",
+              "pos": {
+                "x": 97.75,
+                "y": 83.525
+              },
+              "uuid": "1bdf3280-7c7e-4a4c-a3d6-2dfc6d594eae"
+            },
+            {
+              "description": "패드 1 [STATUS_LED]의 D3 위F.Cu",
+              "pos": {
+                "x": 121.6,
+                "y": 106.0625
+              },
+              "uuid": "cf463805-c503-40f3-8b69-833b09e850c0"
+            }
+          ],
+          "severity": "error",
+          "type": "unconnected_items"
+        }
+      ]
+    },
+    "schematic_parity": {
+      "before": 0,
+      "after": 0,
+      "added": [],
+      "removed": []
+    }
+  },
+  "newDrcViolations": 0,
+  "noNewViolations": true
+}
