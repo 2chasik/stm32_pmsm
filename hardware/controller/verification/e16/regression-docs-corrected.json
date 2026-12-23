@@ -1,4 +1,0 @@
-{
-  "exitCode": 0,
-  "stdout": "PASS: 971 documentation/evidence checks; 38 maintained Markdown documents; 782 local links.\r\nScope: current links/fences, IOC and historical P1/P2/P3 hashes and selected stale-claim guards. verify_pre_pcb.js checks the S3 partial-routing review when its evidence exists; --historical-s2-08/--historical-p7/--historical-p6 check preserved history. Historical P5 uses archive/p5_baseline overlay. Not semantic proof, native rendering or web-link availability."
-}

@@ -1,2 +1,0 @@
-PASS: 382 schematic requirement/static assertions; 5 sheets; 114 component instances.
-LIMITATION: KiCad ERC, rendering, PCB synchronization, firmware and hardware tests are separate release gates.

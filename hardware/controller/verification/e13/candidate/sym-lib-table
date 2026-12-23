@@ -1,4 +1,0 @@
-(sym_lib_table
-  (version 7)
-  (lib (name "MotorDriver_Custom")(type "KiCad")(uri "${KIPRJMOD}/MotorDriver_Custom.kicad_sym")(options "")(descr "Custom motor driver and CAN symbols"))
-)

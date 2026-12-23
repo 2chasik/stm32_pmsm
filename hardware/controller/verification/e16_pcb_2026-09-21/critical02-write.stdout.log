@@ -1,1 +1,0 @@
-{"written": false, "violations": 1, "first": [{"index": 5, "kind": "via", "name": "B06 C19 supply", "type": "pad_clearance", "against": "C503.1", "net": "TEMP_BOARD", "layer": "F.Cu"}]}

@@ -1,7 +1,7 @@
 'use strict';
 // Design allocations, deliberately separate from USB conformance / ROM proof.
 const g=require('./schematic_static');
-const r=g.analyze(process.argv[2]||'hardware/controller/verification/e16/candidate');
+const r=g.analyze(process.argv[2]||'hardware/controller/kicad/E16');
 const checks=[],check=(name,p)=>checks.push({name,pass:!!p}),net=(ref,p)=>r.components.get(ref).pins.find(x=>x.number===p).net;
 check('CS pullup supplied only byDC buck',net('R7','2')==='BUCK_3V3');
 check('Fault pullup supplied only byDC buck',net('R9','2')==='BUCK_3V3');

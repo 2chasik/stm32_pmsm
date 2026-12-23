@@ -100,7 +100,7 @@ function analyze(dir, rootFilename = 'stm32G474.kicad_sch') {
 }
 module.exports = { parse, children, child, value, prop, pinPosition, analyze };
 if (require.main === module) {
-  const result = analyze(process.argv[2] || path.resolve(__dirname, '..'));
+  const result = analyze(process.argv[2] || path.resolve(__dirname, '../kicad/E16'));
   for (const c of result.components.values()) if (!c.ref.startsWith('#')) console.log(`${c.ref}\t${c.value}\t${c.pins.map(p => `${p.number}:${p.name}=${p.net}`).join(' ; ')}`);
   console.log(`Sheets=${result.sheets.length}; components=${[...result.components.keys()].filter(r=>!r.startsWith('#')).length}; named nets=${result.nets.size}`);
   if (result.errors.length) { console.error(result.errors.join('\n')); process.exitCode = 1; }

@@ -1,0 +1,201 @@
+{
+  "sha256": "b200b573209b4d33a802057114f0d9f32baca95910f944cc84ebb4a4bbe9c819",
+  "nativeVersion": "10.0.5",
+  "accepted": false,
+  "footprints": 172,
+  "segments": 107,
+  "vias": 14,
+  "zones": 0,
+  "gateStubs": [
+    {
+      "resistor": "R201",
+      "fet": "Q1",
+      "net": "Net-(Q1-G)",
+      "centerLengthMm": 1.800174,
+      "padEdgeLengthMmSampled": 0.972393,
+      "samplingResolutionMm": 0.005,
+      "limitMm": 2,
+      "withinTarget": true,
+      "bothPadsContact": true
+    },
+    {
+      "resistor": "R202",
+      "fet": "Q2",
+      "net": "Net-(Q2-G)",
+      "centerLengthMm": 1.775,
+      "padEdgeLengthMmSampled": 0.688062,
+      "samplingResolutionMm": 0.005,
+      "limitMm": 2,
+      "withinTarget": true,
+      "bothPadsContact": true
+    },
+    {
+      "resistor": "R203",
+      "fet": "Q3",
+      "net": "Net-(Q3-G)",
+      "centerLengthMm": 1.775,
+      "padEdgeLengthMmSampled": 1.022121,
+      "samplingResolutionMm": 0.005,
+      "limitMm": 2,
+      "withinTarget": true,
+      "bothPadsContact": true
+    },
+    {
+      "resistor": "R204",
+      "fet": "Q4",
+      "net": "Net-(Q4-G)",
+      "centerLengthMm": 2.000156,
+      "padEdgeLengthMmSampled": 0.837971,
+      "samplingResolutionMm": 0.005,
+      "limitMm": 2,
+      "withinTarget": true,
+      "bothPadsContact": true
+    },
+    {
+      "resistor": "R205",
+      "fet": "Q5",
+      "net": "Net-(Q5-G)",
+      "centerLengthMm": 2.012616,
+      "padEdgeLengthMmSampled": 0.844,
+      "samplingResolutionMm": 0.005,
+      "limitMm": 2,
+      "withinTarget": true,
+      "bothPadsContact": true
+    },
+    {
+      "resistor": "R206",
+      "fet": "Q6",
+      "net": "Net-(Q6-G)",
+      "centerLengthMm": 1.800174,
+      "padEdgeLengthMmSampled": 0.972393,
+      "samplingResolutionMm": 0.005,
+      "limitMm": 2,
+      "withinTarget": true,
+      "bothPadsContact": true
+    }
+  ],
+  "driverToGateStraightLineMinimum": [
+    {
+      "driverPin": "8",
+      "fet": "Q1",
+      "conservativeLowerBoundMm": 19.084,
+      "targetMm": 20,
+      "alreadyExceedsTarget": false,
+      "actualRouteNotCompleted": true
+    },
+    {
+      "driverPin": "10",
+      "fet": "Q2",
+      "conservativeLowerBoundMm": 22.871,
+      "targetMm": 20,
+      "alreadyExceedsTarget": true,
+      "actualRouteNotCompleted": true
+    },
+    {
+      "driverPin": "17",
+      "fet": "Q3",
+      "conservativeLowerBoundMm": 22.026,
+      "targetMm": 20,
+      "alreadyExceedsTarget": true,
+      "actualRouteNotCompleted": true
+    },
+    {
+      "driverPin": "15",
+      "fet": "Q4",
+      "conservativeLowerBoundMm": 20.762,
+      "targetMm": 20,
+      "alreadyExceedsTarget": true,
+      "actualRouteNotCompleted": true
+    },
+    {
+      "driverPin": "18",
+      "fet": "Q5",
+      "conservativeLowerBoundMm": 19.191,
+      "targetMm": 20,
+      "alreadyExceedsTarget": false,
+      "actualRouteNotCompleted": true
+    },
+    {
+      "driverPin": "20",
+      "fet": "Q6",
+      "conservativeLowerBoundMm": 9.118,
+      "targetMm": 20,
+      "alreadyExceedsTarget": false,
+      "actualRouteNotCompleted": true
+    }
+  ],
+  "encoderPowerIntersections": [
+    {
+      "kind": "track",
+      "net": "GND",
+      "uuid": "5be8b7ee-84ff-40fd-9e42-67f3e69beb10",
+      "at": [
+        94.5,
+        106.6
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "net": "GND",
+      "uuid": "7d15362f-70e6-4642-a3d2-04584de7ea0b",
+      "at": [
+        105.2,
+        107.2
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "net": "GND",
+      "uuid": "c73b2e6c-0485-4059-9022-09f6d53ee487",
+      "at": [
+        105.2,
+        110.9
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "net": "GND",
+      "uuid": "e0001c71-893b-4020-9eee-8afe7e893a66",
+      "at": [
+        104.6,
+        106.6
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    }
+  ],
+  "hseSwitchingIntersections": [],
+  "powerObjectsChecked": 144,
+  "drc": {
+    "violations": 498,
+    "byType": {
+      "hole_clearance": 4,
+      "drill_out_of_range": 25,
+      "via_dangling": 2,
+      "silk_edge_clearance": 4,
+      "lib_footprint_mismatch": 67,
+      "text_height": 23,
+      "silk_overlap": 174,
+      "silk_over_copper": 199
+    },
+    "unconnected": 395,
+    "parity": 0
+  },
+  "limits": [
+    "Partial routing, no planes or Kelvin isolation",
+    "Not a current/thermal/noise/assembly/manufacturing qualification",
+    "Gate stub lengths are sampled native pad-edge estimates",
+    "Driver gate length values are lower bounds, not routed lengths",
+    "Reservation failures are kept visible for next placement/route correction"
+  ]
+}

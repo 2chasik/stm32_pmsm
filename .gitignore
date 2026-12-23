@@ -42,7 +42,7 @@ Thumbs.db
 # Local migration backup; never publish to GitHub
 .local_backup/
 
-# E16 tool-local profiles; native run result.json and routing evidence stay tracked
-hardware/controller/verification/e16_pcb_2026-09-21/runtime-*/config/
-hardware/controller/verification/e16_pcb_2026-09-21/runtime-*/documents/
-hardware/controller/verification/e16_pcb_2026-09-21/router-probe*/profile/
+# Local reports
+/placement-review/
+/new-drc.json
+/diff.json

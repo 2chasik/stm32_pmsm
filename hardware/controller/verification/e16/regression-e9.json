@@ -1,8 +1,0 @@
-{
-  "args": [
-    "hardware/controller/tools/validate_schematic_requirements.js"
-  ],
-  "exitCode": null,
-  "signal": null,
-  "error": "spawnSync A:\\_manipulator\\tools\\node-v22.17.1-win-x64\\node.exe EPERM"
-}
